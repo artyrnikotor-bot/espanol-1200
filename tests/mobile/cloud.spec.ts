@@ -120,9 +120,21 @@ test('Google Drive flow merges two devices, retains offline answers and isolates
     await expect
       .poll(() => [...files.values()].some((f) => f.payload.data.attempts.length === 2))
       .toBe(true)
+    // The server may receive the upload before the UI finishes the sync.
+    await expect(p.getByText('Прогрес синхронізовано з Google Drive.')).toBeVisible()
     denied = true
-    await p.getByRole('button', { name: 'Синхронізувати зараз' }).click()
-    await expect(p.getByText(/Поновіть доступ до Google Drive/)).toBeVisible()
+    // An automatic sync can already have replaced this control with the reconnect action.
+    const reconnect = p.getByText(/Поновіть доступ до Google Drive/)
+    await expect
+      .poll(async () => {
+        if (await reconnect.isVisible()) return true
+        await p.getByRole('button', { name: 'Синхронізувати зараз' }).evaluateAll((buttons) => {
+          const button = buttons[0] as HTMLButtonElement | undefined
+          if (button && !button.disabled) button.click()
+        })
+        return await reconnect.isVisible()
+      })
+      .toBe(true)
     denied = false
     await p.reload()
     await expect(p.getByText('student-a@example.com', { exact: true })).toBeVisible()

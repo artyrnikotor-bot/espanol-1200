@@ -1,0 +1,691 @@
+{
+  "id": "C1-03",
+  "title": "Лексичні нюанси й точність значення",
+  "objectives": [
+    "Добирати слова за сферою вживання",
+    "Розрізняти близькі форми з різним значенням"
+  ],
+  "theory": "Звертайте увагу на учасників дії та її наслідок. Infligir una sanción — накласти стягнення, infringir una norma — порушити норму. Un perjuicio — завдана шкода, un prejuicio — упередження. Підміна одного слова іншим може змінити зміст юридичної заяви: Sufrí un perjuicio económico означає, що людина зазнала збитків.",
+  "questions": [
+    {
+      "id": "C1-03-Q01",
+      "topicId": "C1-03",
+      "level": "C1",
+      "conceptIds": [
+        "lexical-infringir"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "El ayuntamiento la multó por ___ la ordenanza de ruidos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "infringir"
+        },
+        {
+          "id": "b",
+          "text": "infligir"
+        },
+        {
+          "id": "c",
+          "text": "inferir"
+        },
+        {
+          "id": "d",
+          "text": "indagar"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Infringir una ordenanza означає порушити постанову. Infligir має додаток на позначення заподіяної шкоди чи кари.",
+      "exampleEs": "El ayuntamiento la multó por infringir la ordenanza de ruidos.",
+      "exampleUk": "Міська рада оштрафувала її за порушення постанови про шум.",
+      "curriculumReference": "PCIC C1–C2 · Nociones específicas"
+    },
+    {
+      "id": "C1-03-Q02",
+      "topicId": "C1-03",
+      "level": "C1",
+      "conceptIds": [
+        "lexical-vigencia"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "La licencia aún está en ___ y caduca en marzo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "rigor"
+        },
+        {
+          "id": "b",
+          "text": "auge"
+        },
+        {
+          "id": "c",
+          "text": "ciernes"
+        },
+        {
+          "id": "d",
+          "text": "vigor"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Estar en vigor стосується чинності документа. Caduca уточнює кінець цього періоду.",
+      "exampleEs": "La licencia aún está en vigor y caduca en marzo.",
+      "exampleUk": "Дозвіл ще чинний, його строк спливає в березні.",
+      "curriculumReference": "PCIC C1–C2 · Nociones específicas"
+    },
+    {
+      "id": "C1-03-Q03",
+      "topicId": "C1-03",
+      "level": "C1",
+      "conceptIds": [
+        "lexical-prever"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Nadie supo ___ el desabastecimiento antes de que faltara pan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "proveer"
+        },
+        {
+          "id": "b",
+          "text": "prever"
+        },
+        {
+          "id": "c",
+          "text": "proscribir"
+        },
+        {
+          "id": "d",
+          "text": "preceder"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Prever означає передбачити подію. Proveer означає забезпечувати когось чимось.",
+      "exampleEs": "Nadie supo prever el desabastecimiento antes de que faltara pan.",
+      "exampleUk": "Ніхто не зумів передбачити перебої з постачанням до того, як забракло хліба.",
+      "curriculumReference": "PCIC C1–C2 · Nociones específicas"
+    },
+    {
+      "id": "C1-03-Q04",
+      "topicId": "C1-03",
+      "level": "C1",
+      "conceptIds": [
+        "lexical-perjuicio"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Por la pérdida demostrada en sus cuentas, la tienda reclamó una indemnización por el ___ económico.",
+      "options": [
+        {
+          "id": "a",
+          "text": "perjuicio"
+        },
+        {
+          "id": "b",
+          "text": "prejuicio"
+        },
+        {
+          "id": "c",
+          "text": "privilegio"
+        },
+        {
+          "id": "d",
+          "text": "presagio"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Perjuicio económico — фактична фінансова шкода, за яку можна вимагати компенсації.",
+      "exampleEs": "Por la pérdida demostrada en sus cuentas, la tienda reclamó una indemnización por el perjuicio económico.",
+      "exampleUk": "Через доведені збитки в бухгалтерських звітах магазин зажадав відшкодування фінансової шкоди.",
+      "curriculumReference": "PCIC C1–C2 · Nociones específicas"
+    },
+    {
+      "id": "C1-03-Q05",
+      "topicId": "C1-03",
+      "level": "C1",
+      "conceptIds": [
+        "lexical-relevar"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Al terminar el turno, otra enfermera vino a ___ a Clara.",
+      "options": [
+        {
+          "id": "a",
+          "text": "revelar"
+        },
+        {
+          "id": "b",
+          "text": "revalidar"
+        },
+        {
+          "id": "c",
+          "text": "revocar"
+        },
+        {
+          "id": "d",
+          "text": "relevar"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Relevar a alguien означає змінити людину на чергуванні. Revelar — розкрити таємницю.",
+      "exampleEs": "Al terminar el turno, otra enfermera vino a relevar a Clara.",
+      "exampleUk": "Наприкінці зміни інша медсестра прийшла змінити Клару.",
+      "curriculumReference": "PCIC C1–C2 · Nociones específicas"
+    },
+    {
+      "id": "C1-03-Q06",
+      "topicId": "C1-03",
+      "level": "C1",
+      "conceptIds": [
+        "lexical-desestimar"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Суд відхилив позов.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "El tribunal estimó la demanda."
+        },
+        {
+          "id": "b",
+          "text": "El tribunal aplazó la vista."
+        },
+        {
+          "id": "c",
+          "text": "El tribunal desestimó la demanda."
+        },
+        {
+          "id": "d",
+          "text": "El tribunal admitió la demanda a trámite."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Desestimar una demanda — вирішити справу не на користь вимоги. Admitir a trámite лише відкриває розгляд.",
+      "exampleEs": "El tribunal desestimó la demanda.",
+      "exampleUk": "Суд відхилив позов.",
+      "curriculumReference": "PCIC C1–C2 · Nociones específicas"
+    },
+    {
+      "id": "C1-03-Q07",
+      "topicId": "C1-03",
+      "level": "C1",
+      "conceptIds": [
+        "lexical-indicio"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Це ознака витоку, але ще не остаточний доказ.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es una prueba irrefutable de que no hay fuga."
+        },
+        {
+          "id": "b",
+          "text": "Es un indicio de fuga, pero aún no es una prueba concluyente."
+        },
+        {
+          "id": "c",
+          "text": "Es una orden de reparar una fuga ya confirmada."
+        },
+        {
+          "id": "d",
+          "text": "Es una predicción de que nunca habrá fugas."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Indicio дає підставу для підозри. Prueba concluyente означає доказ, достатній для остаточного висновку.",
+      "exampleEs": "Es un indicio de fuga, pero aún no es una prueba concluyente.",
+      "exampleUk": "Це ознака витоку, але ще не остаточний доказ.",
+      "curriculumReference": "PCIC C1–C2 · Nociones específicas"
+    },
+    {
+      "id": "C1-03-Q08",
+      "topicId": "C1-03",
+      "level": "C1",
+      "conceptIds": [
+        "lexical-subsanar"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «У заяві треба виправити формальний недолік.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hay que encubrir una falsedad de la solicitud."
+        },
+        {
+          "id": "b",
+          "text": "Hay que retirar la solicitud sin corregirla."
+        },
+        {
+          "id": "c",
+          "text": "Hay que justificar todos los gastos de la solicitud."
+        },
+        {
+          "id": "d",
+          "text": "Hay que subsanar un defecto formal de la solicitud."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Subsanar — усунути помилку чи недолік, особливо в адміністративній процедурі.",
+      "exampleEs": "Hay que subsanar un defecto formal de la solicitud.",
+      "exampleUk": "У заяві треба виправити формальний недолік.",
+      "curriculumReference": "PCIC C1–C2 · Nociones específicas"
+    },
+    {
+      "id": "C1-03-Q09",
+      "topicId": "C1-03",
+      "level": "C1",
+      "conceptIds": [
+        "lexical-renunciar"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Після переговорів він відмовився від свого права на премію.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tras negociar, denegó a otros la prima."
+        },
+        {
+          "id": "b",
+          "text": "Tras negociar, reclamó su derecho a la prima."
+        },
+        {
+          "id": "c",
+          "text": "Tras negociar, renunció a su derecho a la prima."
+        },
+        {
+          "id": "d",
+          "text": "Tras negociar, duplicó el importe de la prima."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Renunciar a означає добровільно поступитися власним правом. Denegar стосується відмови іншому заявникові.",
+      "exampleEs": "Tras negociar, renunció a su derecho a la prima.",
+      "exampleUk": "Після переговорів він відмовився від свого права на премію.",
+      "curriculumReference": "PCIC C1–C2 · Nociones específicas"
+    },
+    {
+      "id": "C1-03-Q10",
+      "topicId": "C1-03",
+      "level": "C1",
+      "conceptIds": [
+        "lexical-prescribir"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «La infracción ya ha prescrito.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Строк давності за цим порушенням уже сплив."
+        },
+        {
+          "id": "b",
+          "text": "Лікар уже виписав рецепт на лікування."
+        },
+        {
+          "id": "c",
+          "text": "Порушення вже передбачене проєктом закону."
+        },
+        {
+          "id": "d",
+          "text": "Порушника вже виправдали за браком доказів."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "У правовій мові prescribir щодо правопорушення означає сплив установленого законом строку.",
+      "exampleEs": "La infracción ya ha prescrito.",
+      "exampleUk": "Строк давності за цим порушенням уже сплив.",
+      "curriculumReference": "PCIC C1–C2 · Nociones específicas"
+    },
+    {
+      "id": "C1-03-Q11",
+      "topicId": "C1-03",
+      "level": "C1",
+      "conceptIds": [
+        "lexical-ratificar"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «La testigo se ratificó en su declaración.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Свідкиня відмовилася від попередніх свідчень."
+        },
+        {
+          "id": "b",
+          "text": "Свідкиня виправила адресу суду."
+        },
+        {
+          "id": "c",
+          "text": "Свідкиня підтвердила свої попередні свідчення."
+        },
+        {
+          "id": "d",
+          "text": "Свідкиня вперше дала показання."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Ratificarse en означає підтвердити раніше висловлену позицію.",
+      "exampleEs": "La testigo se ratificó en su declaración.",
+      "exampleUk": "Свідкиня підтвердила свої попередні свідчення.",
+      "curriculumReference": "PCIC C1–C2 · Nociones específicas"
+    },
+    {
+      "id": "C1-03-Q12",
+      "topicId": "C1-03",
+      "level": "C1",
+      "conceptIds": [
+        "lexical-escasear"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «En la comarca escasea la vivienda de alquiler.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "У цьому краї дешевшає оренда."
+        },
+        {
+          "id": "b",
+          "text": "У цьому краї заборонили здавати житло."
+        },
+        {
+          "id": "c",
+          "text": "У цьому краї бракує орендного житла."
+        },
+        {
+          "id": "d",
+          "text": "У цьому краї всі помешкання орендовані."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Escasear указує на недостатню кількість. Саме слово нічого не повідомляє про ціну.",
+      "exampleEs": "En la comarca escasea la vivienda de alquiler.",
+      "exampleUk": "У цьому краї бракує орендного житла.",
+      "curriculumReference": "PCIC C1–C2 · Nociones específicas"
+    },
+    {
+      "id": "C1-03-Q13",
+      "topicId": "C1-03",
+      "level": "C1",
+      "conceptIds": [
+        "lexical-aludir"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яка фраза означає «натякнув на скандал, не називаючи його прямо»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aludió al escándalo sin nombrarlo."
+        },
+        {
+          "id": "b",
+          "text": "Eludió toda referencia al escándalo."
+        },
+        {
+          "id": "c",
+          "text": "Aplaudió públicamente el escándalo."
+        },
+        {
+          "id": "d",
+          "text": "Negó la existencia del escándalo."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Aludir a означає непрямо згадати. Eludir una referencia — уникнути навіть згадки.",
+      "exampleEs": "Aludió al escándalo sin nombrarlo.",
+      "exampleUk": "Він натякнув на скандал, не називаючи його прямо.",
+      "curriculumReference": "PCIC C1–C2 · Nociones específicas"
+    },
+    {
+      "id": "C1-03-Q14",
+      "topicId": "C1-03",
+      "level": "C1",
+      "conceptIds": [
+        "lexical-aprehender"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Оберіть поліцейський опис фактичного вилучення забороненого товару.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los agentes localizaron el cargamento."
+        },
+        {
+          "id": "b",
+          "text": "Los agentes se desentendieron del cargamento."
+        },
+        {
+          "id": "c",
+          "text": "Los agentes se incautaron del cargamento."
+        },
+        {
+          "id": "d",
+          "text": "Los agentes autorizaron el cargamento."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Incautarse de означає офіційно вилучити майно.",
+      "exampleEs": "Los agentes se incautaron del cargamento.",
+      "exampleUk": "Правоохоронці вилучили вантаж.",
+      "curriculumReference": "PCIC C1–C2 · Nociones específicas"
+    },
+    {
+      "id": "C1-03-Q15",
+      "topicId": "C1-03",
+      "level": "C1",
+      "conceptIds": [
+        "lexical-eliminar"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яка фраза означає, що після вжитого заходу ризик знизився, але все ще існував?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La medida descartó todo riesgo."
+        },
+        {
+          "id": "b",
+          "text": "La medida mitigó el riesgo sin eliminarlo."
+        },
+        {
+          "id": "c",
+          "text": "La medida desencadenó el riesgo."
+        },
+        {
+          "id": "d",
+          "text": "La medida mantuvo intacto el riesgo."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Mitigar означає послабити. Уточнення sin eliminarlo показує межу ефекту.",
+      "exampleEs": "La medida mitigó el riesgo sin eliminarlo.",
+      "exampleUk": "Захід зменшив ризик, хоча частина ризику залишилася.",
+      "curriculumReference": "PCIC C1–C2 · Nociones específicas"
+    },
+    {
+      "id": "C1-03-Q16",
+      "topicId": "C1-03",
+      "level": "C1",
+      "conceptIds": [
+        "lexical-conjetura"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яке формулювання представляє пояснення лише як здогад?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Con los datos, demostró el mecanismo."
+        },
+        {
+          "id": "b",
+          "text": "El peritaje confirmó sin reservas la causa."
+        },
+        {
+          "id": "c",
+          "text": "El ensayo reprodujo el fallo previsto."
+        },
+        {
+          "id": "d",
+          "text": "A falta de datos, aventuró una conjetura."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Aventurar una conjetura — висунути неперевірене припущення.",
+      "exampleEs": "A falta de datos, aventuró una conjetura.",
+      "exampleUk": "За браком даних вона висловила здогад.",
+      "curriculumReference": "PCIC C1–C2 · Nociones específicas"
+    },
+    {
+      "id": "C1-03-Q17",
+      "topicId": "C1-03",
+      "level": "C1",
+      "conceptIds": [
+        "lexical-posponer"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "Секретар каже, що слухання перенесено на пізнішу дату, яку ще визначать. Оберіть оголошення.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La vista queda anulada definitivamente."
+        },
+        {
+          "id": "b",
+          "text": "Se adelanta la vista a esta tarde."
+        },
+        {
+          "id": "c",
+          "text": "Se da por celebrada la vista."
+        },
+        {
+          "id": "d",
+          "text": "La vista queda aplazada hasta nueva fecha."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Aplazar — відкласти подію. Anular definitivamente означало б остаточне скасування.",
+      "exampleEs": "La vista queda aplazada hasta nueva fecha.",
+      "exampleUk": "Слухання відкладено до визначення нової дати.",
+      "curriculumReference": "PCIC C1–C2 · Nociones específicas"
+    },
+    {
+      "id": "C1-03-Q18",
+      "topicId": "C1-03",
+      "level": "C1",
+      "conceptIds": [
+        "lexical-exento"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "«¿Debo abonar la tasa?» Підтвердьте, що заявник звільнений від збору.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tiene usted pendiente el pago."
+        },
+        {
+          "id": "b",
+          "text": "Está usted exento del pago."
+        },
+        {
+          "id": "c",
+          "text": "Se le ha fraccionado el pago."
+        },
+        {
+          "id": "d",
+          "text": "Debe usted anticipar el pago."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Exento del pago означає, що обов’язок платити відсутній. Fraccionado передбачає виплату частинами.",
+      "exampleEs": "Está usted exento del pago.",
+      "exampleUk": "Вас звільнено від оплати.",
+      "curriculumReference": "PCIC C1–C2 · Nociones específicas"
+    },
+    {
+      "id": "C1-03-Q19",
+      "topicId": "C1-03",
+      "level": "C1",
+      "conceptIds": [
+        "lexical-provisional"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "Прочитайте уривок. «La comisión avala a título provisional la estimación que figura en el anexo, pues ha podido contrastarla con las cuentas del ejercicio anterior. No obstante, la revisión no ha incluido todavía los recibos de diciembre. La auditoría podrá rectificar el importe en marzo; hasta entonces, la cifra sirve de referencia para elaborar el presupuesto, pero no se incorporará a la liquidación definitiva.»\n\nЯкий статус має показник, якщо врахувати avala, a título provisional і решту тексту?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Комісія остаточно затвердила показник, а аудит перевірить лише спосіб його подання в додатку."
+        },
+        {
+          "id": "b",
+          "text": "Комісія вважає показник достатньо обґрунтованим для підготовки бюджету, а підсумкові розрахунки ще можуть змінитися."
+        },
+        {
+          "id": "c",
+          "text": "Комісія бере на себе гарантію виплати, а аудит лише збере квитанції без права коригувати суму."
+        },
+        {
+          "id": "d",
+          "text": "Комісія відклала будь-яке використання показника до завершення аудиту, бо квитанції ще не перевірено."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Avala тут означає підтримку достовірності наявної оцінки. A título provisional, майбутній аудит і відкладене внесення до підсумкових розрахунків обмежують силу цієї підтримки.",
+      "exampleEs": "La junta avala la estimación provisional para preparar las cuentas.",
+      "exampleUk": "Правління підтримує попередню оцінку для підготовки фінансових розрахунків.",
+      "curriculumReference": "PCIC C1–C2 · Nociones específicas"
+    },
+    {
+      "id": "C1-03-Q20",
+      "topicId": "C1-03",
+      "level": "C1",
+      "conceptIds": [
+        "lexical-discrepar"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "Прочитайте уривок. «Coincidimos en el diagnóstico: el aumento de las listas de espera se debe, en parte, a que hay menos personal disponible por las tardes. Discrepamos, sin embargo, de la solución propuesta. Abrir los sábados aliviaría la presión durante unas semanas, pero seguiría faltando personal de lunes a viernes. Nuestra enmienda mantiene la dotación prevista y propone distribuirla de otra manera.»\n\nЩо означає discrepamos de la solución, зважаючи на зміст поправки?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Сторони поділяють оцінку причин черг, але розходяться щодо розподілу робочого часу."
+        },
+        {
+          "id": "b",
+          "text": "Сторони погодилися відкривати заклад у суботи, але по-різному оцінюють причини черг."
+        },
+        {
+          "id": "c",
+          "text": "Автори поправки відкидають оцінку проблеми й наполягають на збільшенні загальної кількості працівників."
+        },
+        {
+          "id": "d",
+          "text": "Автори заперечують, що суботній графік міг би тимчасово допомогти, і пропонують скоротити штат."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Discrepar de означає мати іншу думку щодо чогось. Автори розрізняють спільний діагноз і вибір заходу. Вони зберігають загальну кількість персоналу, але хочуть розподілити його по-іншому.",
+      "exampleEs": "Coincidimos en el objetivo, aunque discrepamos de las medidas propuestas.",
+      "exampleUk": "Ми погоджуємося щодо мети, хоча маємо різні погляди на запропоновані заходи.",
+      "curriculumReference": "PCIC C1–C2 · Nociones específicas"
+    }
+  ]
+}

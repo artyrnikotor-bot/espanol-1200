@@ -1,0 +1,692 @@
+{
+  "id": "A1-11",
+  "title": "Tener, hacer та ir",
+  "objectives": [
+    "Називати вік і фізичні відчуття.",
+    "Описувати погоду та напрямок руху.",
+    "Розрізняти форми трьох неправильних дієслів."
+  ],
+  "theory": "Вік і деякі відчуття виражаємо через tener: Tengo veinte años, tengo sed. Для погоди вживаємо безособове hace: Hace frío. Рух до місця передає ir a: Voy al mercado. Перед el прийменник a зливається з артиклем в al. Запам’ятайте форми vosotros: tenéis, hacéis, vais. Для віку помилково вживати ser замість tener.",
+  "questions": [
+    {
+      "id": "A1-11-Q01",
+      "topicId": "A1-11",
+      "level": "A1",
+      "conceptIds": [
+        "tener-age"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Mi prima cumple hoy nueve años. Ahora ___ nueve años.",
+      "options": [
+        {
+          "id": "a",
+          "text": "es"
+        },
+        {
+          "id": "b",
+          "text": "hace"
+        },
+        {
+          "id": "c",
+          "text": "tiene"
+        },
+        {
+          "id": "d",
+          "text": "está"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Вік виражає tener. До mi prima потрібна форма третьої особи однини tiene.",
+      "exampleEs": "Mi prima tiene nueve años.",
+      "exampleUk": "Моїй двоюрідній сестрі дев’ять років.",
+      "curriculumReference": "PCIC A1-A2: Gramática, presente de indicativo; nociones específicas, individuo"
+    },
+    {
+      "id": "A1-11-Q02",
+      "topicId": "A1-11",
+      "level": "A1",
+      "conceptIds": [
+        "hacer-weather"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "En la calle ___ mucho frío esta mañana.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hago"
+        },
+        {
+          "id": "b",
+          "text": "hace"
+        },
+        {
+          "id": "c",
+          "text": "tienen"
+        },
+        {
+          "id": "d",
+          "text": "va"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Для опису холодної погоди вживають безособовий вислів hace frío.",
+      "exampleEs": "Hace mucho frío esta mañana.",
+      "exampleUk": "Сьогодні вранці дуже холодно.",
+      "curriculumReference": "PCIC A1-A2: Gramática, presente de indicativo; nociones específicas, individuo"
+    },
+    {
+      "id": "A1-11-Q03",
+      "topicId": "A1-11",
+      "level": "A1",
+      "conceptIds": [
+        "ir-destination"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "¿Vosotros ___ a pie al instituto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "van"
+        },
+        {
+          "id": "b",
+          "text": "vamos"
+        },
+        {
+          "id": "c",
+          "text": "vais"
+        },
+        {
+          "id": "d",
+          "text": "voy"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "До vosotros належить форма vais. A pie означає «пішки».",
+      "exampleEs": "Vais a pie al instituto.",
+      "exampleUk": "Ви йдете до школи пішки.",
+      "curriculumReference": "PCIC A1-A2: Gramática, presente de indicativo; nociones específicas, individuo"
+    },
+    {
+      "id": "A1-11-Q04",
+      "topicId": "A1-11",
+      "level": "A1",
+      "conceptIds": [
+        "hacer-present"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Yo ___ un dibujo para mi abuelo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hace"
+        },
+        {
+          "id": "b",
+          "text": "haces"
+        },
+        {
+          "id": "c",
+          "text": "hacéis"
+        },
+        {
+          "id": "d",
+          "text": "hago"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "У першій особі однини hacer має неправильну форму hago.",
+      "exampleEs": "Hago un dibujo para mi abuelo.",
+      "exampleUk": "Я малюю для дідуся.",
+      "curriculumReference": "PCIC A1-A2: Gramática, presente de indicativo; nociones específicas, individuo"
+    },
+    {
+      "id": "A1-11-Q05",
+      "topicId": "A1-11",
+      "level": "A1",
+      "conceptIds": [
+        "tener-sensation"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "No hay agua en mi botella y yo ___ sed.",
+      "options": [
+        {
+          "id": "a",
+          "text": "soy"
+        },
+        {
+          "id": "b",
+          "text": "hago"
+        },
+        {
+          "id": "c",
+          "text": "tengo"
+        },
+        {
+          "id": "d",
+          "text": "voy"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Спрагу передає вислів tener sed. Для yo вживаємо tengo.",
+      "exampleEs": "Tengo sed después del paseo.",
+      "exampleUk": "Після прогулянки я хочу пити.",
+      "curriculumReference": "PCIC A1-A2: Gramática, presente de indicativo; nociones específicas, individuo"
+    },
+    {
+      "id": "A1-11-Q06",
+      "topicId": "A1-11",
+      "level": "A1",
+      "conceptIds": [
+        "ir-destination"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Ми їдемо до Толедо потягом».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vais a Toledo en tren."
+        },
+        {
+          "id": "b",
+          "text": "Vamos de Toledo en tren."
+        },
+        {
+          "id": "c",
+          "text": "Van a Toledo en tren."
+        },
+        {
+          "id": "d",
+          "text": "Vamos a Toledo en tren."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Vamos позначає «ми їдемо», a вводить пункт призначення, а en tren указує на транспорт.",
+      "exampleEs": "Vamos a Toledo en tren.",
+      "exampleUk": "Ми їдемо до Толедо потягом.",
+      "curriculumReference": "PCIC A1-A2: Gramática, presente de indicativo; nociones específicas, individuo"
+    },
+    {
+      "id": "A1-11-Q07",
+      "topicId": "A1-11",
+      "level": "A1",
+      "conceptIds": [
+        "tener-possession"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «У тебе є мій ключ?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Tiene mi llave mi madre?"
+        },
+        {
+          "id": "b",
+          "text": "¿Tengo tu llave?"
+        },
+        {
+          "id": "c",
+          "text": "¿Tenéis mi llave?"
+        },
+        {
+          "id": "d",
+          "text": "¿Tienes mi llave?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Запитання до однієї людини на «ти» починається з tienes. Mi llave означає «мій ключ».",
+      "exampleEs": "¿Tienes mi llave?",
+      "exampleUk": "У тебе є мій ключ?",
+      "curriculumReference": "PCIC A1-A2: Gramática, presente de indicativo; nociones específicas, individuo"
+    },
+    {
+      "id": "A1-11-Q08",
+      "topicId": "A1-11",
+      "level": "A1",
+      "conceptIds": [
+        "hacer-activity"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Щосуботи я роблю покупки».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Haces la compra todos los sábados."
+        },
+        {
+          "id": "b",
+          "text": "Hago la compra todos los sábados."
+        },
+        {
+          "id": "c",
+          "text": "Hago la compra todos los domingos."
+        },
+        {
+          "id": "d",
+          "text": "Hacen la compra todos los sábados."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Hacer la compra означає купувати продукти й інші потрібні речі. Hago — форма для yo.",
+      "exampleEs": "Hago la compra todos los sábados.",
+      "exampleUk": "Щосуботи я роблю покупки.",
+      "curriculumReference": "PCIC A1-A2: Gramática, presente de indicativo; nociones específicas, individuo"
+    },
+    {
+      "id": "A1-11-Q09",
+      "topicId": "A1-11",
+      "level": "A1",
+      "conceptIds": [
+        "tener-obligation"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Ми мусимо зачекати».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tenemos que esperar."
+        },
+        {
+          "id": "b",
+          "text": "Tenéis que esperar."
+        },
+        {
+          "id": "c",
+          "text": "Tenemos que salir."
+        },
+        {
+          "id": "d",
+          "text": "Tienen que esperar."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Обов’язок виражає tener que з інфінітивом. Для «ми» потрібна форма tenemos.",
+      "exampleEs": "Tenemos que esperar.",
+      "exampleUk": "Ми мусимо зачекати.",
+      "curriculumReference": "PCIC A1-A2: Gramática, presente de indicativo; nociones específicas, individuo"
+    },
+    {
+      "id": "A1-11-Q10",
+      "topicId": "A1-11",
+      "level": "A1",
+      "conceptIds": [
+        "tener-sensation"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Los niños tienen sueño».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Діти вже сплять."
+        },
+        {
+          "id": "b",
+          "text": "Дітям холодно."
+        },
+        {
+          "id": "c",
+          "text": "Діти хочуть спати."
+        },
+        {
+          "id": "d",
+          "text": "Діти бачать сон."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Tener sueño передає сонливість. Цей вислів сам по собі не вказує, що діти вже заснули.",
+      "exampleEs": "Los niños tienen sueño.",
+      "exampleUk": "Діти хочуть спати.",
+      "curriculumReference": "PCIC A1-A2: Gramática, presente de indicativo; nociones específicas, individuo"
+    },
+    {
+      "id": "A1-11-Q11",
+      "topicId": "A1-11",
+      "level": "A1",
+      "conceptIds": [
+        "ir-destination"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Voy a casa de Inés».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я йду додому до Інес."
+        },
+        {
+          "id": "b",
+          "text": "Інес іде до мене додому."
+        },
+        {
+          "id": "c",
+          "text": "Я виходжу з дому Інес."
+        },
+        {
+          "id": "d",
+          "text": "Ми з Інес ідемо додому."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Voy указує на рух мовця, а a casa de Inés — на дім Інес як пункт призначення.",
+      "exampleEs": "Voy a casa de Inés.",
+      "exampleUk": "Я йду додому до Інес.",
+      "curriculumReference": "PCIC A1-A2: Gramática, presente de indicativo; nociones específicas, individuo"
+    },
+    {
+      "id": "A1-11-Q12",
+      "topicId": "A1-11",
+      "level": "A1",
+      "conceptIds": [
+        "hacer-weather"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Hoy hace viento en la costa».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Сьогодні на узбережжі вітряно."
+        },
+        {
+          "id": "b",
+          "text": "Сьогодні на узбережжі спекотно."
+        },
+        {
+          "id": "c",
+          "text": "Учора на узбережжі було вітряно."
+        },
+        {
+          "id": "d",
+          "text": "Сьогодні на узбережжі тихо."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Hace viento описує вітряну погоду. Hoy означає «сьогодні».",
+      "exampleEs": "Hoy hace viento en la costa.",
+      "exampleUk": "Сьогодні на узбережжі вітряно.",
+      "curriculumReference": "PCIC A1-A2: Gramática, presente de indicativo; nociones específicas, individuo"
+    },
+    {
+      "id": "A1-11-Q13",
+      "topicId": "A1-11",
+      "level": "A1",
+      "conceptIds": [
+        "tener-present"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Яка репліка граматично правильна, якщо говорити про двох сестер?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mis hermanas tiene coche."
+        },
+        {
+          "id": "b",
+          "text": "Mis hermanas tienen coche."
+        },
+        {
+          "id": "c",
+          "text": "Mis hermanas tenéis coche."
+        },
+        {
+          "id": "d",
+          "text": "Mis hermanas tenemos coche."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Підмет mis hermanas відповідає ellas, тому дієслово має форму tienen.",
+      "exampleEs": "Mis hermanas tienen coche.",
+      "exampleUk": "У моїх сестер є машина.",
+      "curriculumReference": "PCIC A1-A2: Gramática, presente de indicativo; nociones específicas, individuo"
+    },
+    {
+      "id": "A1-11-Q14",
+      "topicId": "A1-11",
+      "level": "A1",
+      "conceptIds": [
+        "ir-destination"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Оберіть стандартну письмову форму зі значенням «Я йду до банку».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Voy a el banco."
+        },
+        {
+          "id": "b",
+          "text": "Voy el banco."
+        },
+        {
+          "id": "c",
+          "text": "Yo va al banco."
+        },
+        {
+          "id": "d",
+          "text": "Voy al banco."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Прийменник a та артикль el перед звичайним іменником зливаються в al.",
+      "exampleEs": "Voy al banco antes de comer.",
+      "exampleUk": "Перед обідом я йду до банку.",
+      "curriculumReference": "PCIC A1-A2: Gramática, presente de indicativo; nociones específicas, individuo"
+    },
+    {
+      "id": "A1-11-Q15",
+      "topicId": "A1-11",
+      "level": "A1",
+      "conceptIds": [
+        "hacer-present"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "У якому запитанні до групи друзів правильно вжито vosotros?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Qué hacen vosotros aquí?"
+        },
+        {
+          "id": "b",
+          "text": "¿Qué hago vosotros aquí?"
+        },
+        {
+          "id": "c",
+          "text": "¿Qué hacéis vosotros aquí?"
+        },
+        {
+          "id": "d",
+          "text": "¿Qué haces vosotros aquí?"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Форма другої особи множини дієслова hacer — hacéis, із наголосом на é.",
+      "exampleEs": "¿Qué hacéis aquí?",
+      "exampleUk": "Що ви тут робите?",
+      "curriculumReference": "PCIC A1-A2: Gramática, presente de indicativo; nociones específicas, individuo"
+    },
+    {
+      "id": "A1-11-Q16",
+      "topicId": "A1-11",
+      "level": "A1",
+      "conceptIds": [
+        "tener-age"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Як правильно сказати про себе «Мені тридцять років»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tengo treinta años."
+        },
+        {
+          "id": "b",
+          "text": "Soy treinta años."
+        },
+        {
+          "id": "c",
+          "text": "Tengo treinta año."
+        },
+        {
+          "id": "d",
+          "text": "Cumplo tres años."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Уживаємо tengo та іменник años у множині після treinta.",
+      "exampleEs": "Tengo treinta años.",
+      "exampleUk": "Мені тридцять років.",
+      "curriculumReference": "PCIC A1-A2: Gramática, presente de indicativo; nociones específicas, individuo"
+    },
+    {
+      "id": "A1-11-Q17",
+      "topicId": "A1-11",
+      "level": "A1",
+      "conceptIds": [
+        "tener-sensation"
+      ],
+      "difficulty": 1,
+      "type": "dialogue",
+      "prompt": "За столом друг каже «Tengo hambre». Що йому запропонувати відповідно до сказаного?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Quieres una manta?"
+        },
+        {
+          "id": "b",
+          "text": "¿Quieres un bocadillo?"
+        },
+        {
+          "id": "c",
+          "text": "¿Quieres un mapa?"
+        },
+        {
+          "id": "d",
+          "text": "¿Quieres un paraguas?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Tener hambre означає бути голодним. Bocadillo — бутерброд, який можна запропонувати до їжі.",
+      "exampleEs": "Tengo hambre. ¿Hay pan?",
+      "exampleUk": "Я зголоднів. Є хліб?",
+      "curriculumReference": "PCIC A1-A2: Gramática, presente de indicativo; nociones específicas, individuo"
+    },
+    {
+      "id": "A1-11-Q18",
+      "topicId": "A1-11",
+      "level": "A1",
+      "conceptIds": [
+        "ir-destination"
+      ],
+      "difficulty": 1,
+      "type": "dialogue",
+      "prompt": "Перехожий питає «¿Adónde va este autobús?». Яка відповідь називає пункт призначення?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Va a la estación."
+        },
+        {
+          "id": "b",
+          "text": "Va muy despacio."
+        },
+        {
+          "id": "c",
+          "text": "Va lleno."
+        },
+        {
+          "id": "d",
+          "text": "Va a las seis."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Adónde питає про напрямок. A la estación називає місце, до якого прямує автобус.",
+      "exampleEs": "Este autobús va a la estación.",
+      "exampleUk": "Цей автобус їде на вокзал.",
+      "curriculumReference": "PCIC A1-A2: Gramática, presente de indicativo; nociones específicas, individuo"
+    },
+    {
+      "id": "A1-11-Q19",
+      "topicId": "A1-11",
+      "level": "A1",
+      "conceptIds": [
+        "tener-possession"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Pablo tiene una bici. Hoy va al trabajo en metro porque la bici está en el taller». Як Пабло сьогодні добирається на роботу?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Велосипедом."
+        },
+        {
+          "id": "b",
+          "text": "На метро."
+        },
+        {
+          "id": "c",
+          "text": "Пішки."
+        },
+        {
+          "id": "d",
+          "text": "Автомобілем."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Tiene una bici описує власність, а va al trabajo en metro прямо називає сьогоднішній транспорт.",
+      "exampleEs": "Hoy Pablo va en metro.",
+      "exampleUk": "Сьогодні Пабло їде на метро.",
+      "curriculumReference": "PCIC A1-A2: Gramática, presente de indicativo; nociones específicas, individuo"
+    },
+    {
+      "id": "A1-11-Q20",
+      "topicId": "A1-11",
+      "level": "A1",
+      "conceptIds": [
+        "hacer-activity"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Ana y yo hacemos pan el viernes. El sábado vamos al mercado a comprar queso». Що оповідач та Ана роблять у п’ятницю?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Купують сир."
+        },
+        {
+          "id": "b",
+          "text": "Ідуть на ринок."
+        },
+        {
+          "id": "c",
+          "text": "Продають хліб."
+        },
+        {
+          "id": "d",
+          "text": "Печуть хліб."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Hacemos pan тут означає «ми готуємо хліб». Купівля сиру запланована на суботу.",
+      "exampleEs": "El viernes hacemos pan.",
+      "exampleUk": "У п’ятницю ми печемо хліб.",
+      "curriculumReference": "PCIC A1-A2: Gramática, presente de indicativo; nociones específicas, individuo"
+    }
+  ]
+}

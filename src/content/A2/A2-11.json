@@ -1,0 +1,692 @@
+{
+  "id": "A2-11",
+  "title": "Вибір між por і para",
+  "objectives": [
+    "Розпізнати мету й причину",
+    "Назвати адресата, маршрут і засіб зв’язку",
+    "Відрізнити обмін від призначення"
+  ],
+  "theory": "Para часто вказує на мету (para aprender — щоб навчитися), адресата (para ti) або крайній термін (para el lunes). Por може позначати причину (por la lluvia), шлях (por el parque), обмін (diez euros por el libro) чи засіб зв’язку (por teléfono). Вибір залежить від задуму: lo hice por Ana може означати дію заради Ани, а este regalo es para Ana прямо називає отримувачку.",
+  "questions": [
+    {
+      "id": "A2-11-Q01",
+      "topicId": "A2-11",
+      "level": "A2",
+      "conceptIds": [
+        "por-cause"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "El partido se suspendió ___ la niebla. Туман став причиною скасування.",
+      "options": [
+        {
+          "id": "a",
+          "text": "por"
+        },
+        {
+          "id": "b",
+          "text": "para"
+        },
+        {
+          "id": "c",
+          "text": "desde"
+        },
+        {
+          "id": "d",
+          "text": "hacia"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Por вводить обставину, що спричинила скасування матчу.",
+      "exampleEs": "El partido se suspendió por la niebla.",
+      "exampleUk": "Матч скасували через туман.",
+      "curriculumReference": "PCIC A1-A2: Gramática, preposiciones por y para"
+    },
+    {
+      "id": "A2-11-Q02",
+      "topicId": "A2-11",
+      "level": "A2",
+      "conceptIds": [
+        "para-purpose"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Esta funda sirve ___ proteger la tableta.",
+      "options": [
+        {
+          "id": "a",
+          "text": "por"
+        },
+        {
+          "id": "b",
+          "text": "para"
+        },
+        {
+          "id": "c",
+          "text": "desde"
+        },
+        {
+          "id": "d",
+          "text": "entre"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Servir para + інфінітив виражає призначення предмета.",
+      "exampleEs": "Esta funda sirve para proteger la tableta.",
+      "exampleUk": "Цей чохол призначений для захисту планшета.",
+      "curriculumReference": "PCIC A1-A2: Gramática, preposiciones por y para"
+    },
+    {
+      "id": "A2-11-Q03",
+      "topicId": "A2-11",
+      "level": "A2",
+      "conceptIds": [
+        "por-medium"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Te mandaré el plano ___ correo electrónico.",
+      "options": [
+        {
+          "id": "a",
+          "text": "para"
+        },
+        {
+          "id": "b",
+          "text": "por"
+        },
+        {
+          "id": "c",
+          "text": "hasta"
+        },
+        {
+          "id": "d",
+          "text": "sobre"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "У сталому сполученні por correo electrónico прийменник називає канал передавання.",
+      "exampleEs": "Te mandaré el plano por correo electrónico.",
+      "exampleUk": "Я надішлю тобі план електронною поштою.",
+      "curriculumReference": "PCIC A1-A2: Gramática, preposiciones por y para"
+    },
+    {
+      "id": "A2-11-Q04",
+      "topicId": "A2-11",
+      "level": "A2",
+      "conceptIds": [
+        "para-recipient"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "El paquete es ___ el señor Molina: es el destinatario.",
+      "options": [
+        {
+          "id": "a",
+          "text": "por"
+        },
+        {
+          "id": "b",
+          "text": "desde"
+        },
+        {
+          "id": "c",
+          "text": "para"
+        },
+        {
+          "id": "d",
+          "text": "hacia"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Destinatario — отримувач. Para вводить особу, якій призначена посилка.",
+      "exampleEs": "El paquete es para el señor Molina: es el destinatario.",
+      "exampleUk": "Посилка для пана Моліни: він її отримувач.",
+      "curriculumReference": "PCIC A1-A2: Gramática, preposiciones por y para"
+    },
+    {
+      "id": "A2-11-Q05",
+      "topicId": "A2-11",
+      "level": "A2",
+      "conceptIds": [
+        "por-exchange"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Te cambio mi bocadillo ___ tu manzana.",
+      "options": [
+        {
+          "id": "a",
+          "text": "para"
+        },
+        {
+          "id": "b",
+          "text": "hasta"
+        },
+        {
+          "id": "c",
+          "text": "desde"
+        },
+        {
+          "id": "d",
+          "text": "por"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Cambiar una cosa por otra означає обміняти одну річ на іншу.",
+      "exampleEs": "Te cambio mi bocadillo por tu manzana.",
+      "exampleUk": "Я обміняю свій бутерброд на твоє яблуко.",
+      "curriculumReference": "PCIC A1-A2: Gramática, preposiciones por y para"
+    },
+    {
+      "id": "A2-11-Q06",
+      "topicId": "A2-11",
+      "level": "A2",
+      "conceptIds": [
+        "para-purpose"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Вона заощаджує, щоб купити велосипед.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ahorra para comprar una bicicleta."
+        },
+        {
+          "id": "b",
+          "text": "Ahorra después de comprar una bicicleta."
+        },
+        {
+          "id": "c",
+          "text": "Deja de ahorrar al comprar una bicicleta."
+        },
+        {
+          "id": "d",
+          "text": "Ahorra porque ya ha comprado una bicicleta."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Покупка — майбутня мета заощаджень. Para + інфінітив позначає ціль тієї самої особи.",
+      "exampleEs": "Ahorra para comprar una bicicleta.",
+      "exampleUk": "Вона заощаджує, щоб купити велосипед.",
+      "curriculumReference": "PCIC A1-A2: Gramática, preposiciones por y para"
+    },
+    {
+      "id": "A2-11-Q07",
+      "topicId": "A2-11",
+      "level": "A2",
+      "conceptIds": [
+        "para-purpose"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ці окуляри для читання.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estas gafas son de mi lector."
+        },
+        {
+          "id": "b",
+          "text": "Estas gafas están sobre la lectura."
+        },
+        {
+          "id": "c",
+          "text": "Estas gafas se rompieron al leer."
+        },
+        {
+          "id": "d",
+          "text": "Estas gafas son para leer."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Para leer називає призначення окулярів. Gafas має форму множини.",
+      "exampleEs": "Estas gafas son para leer.",
+      "exampleUk": "Ці окуляри для читання.",
+      "curriculumReference": "PCIC A1-A2: Gramática, preposiciones por y para"
+    },
+    {
+      "id": "A2-11-Q08",
+      "topicId": "A2-11",
+      "level": "A2",
+      "conceptIds": [
+        "por-route"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ми пройшли через тунель.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pasamos por el túnel."
+        },
+        {
+          "id": "b",
+          "text": "Paramos antes del túnel."
+        },
+        {
+          "id": "c",
+          "text": "Vivimos junto al túnel."
+        },
+        {
+          "id": "d",
+          "text": "Volvimos sin pasar por el túnel."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Pasar por позначає місце, через яке проходить маршрут.",
+      "exampleEs": "Pasamos por el túnel.",
+      "exampleUk": "Ми пройшли через тунель.",
+      "curriculumReference": "PCIC A1-A2: Gramática, preposiciones por y para"
+    },
+    {
+      "id": "A2-11-Q09",
+      "topicId": "A2-11",
+      "level": "A2",
+      "conceptIds": [
+        "para-perspective"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. На мою думку, заняття починається зарано.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Por mi culpa, la clase empieza tarde."
+        },
+        {
+          "id": "b",
+          "text": "Para mí, la clase acaba demasiado pronto."
+        },
+        {
+          "id": "c",
+          "text": "Para mí, la clase empieza demasiado pronto."
+        },
+        {
+          "id": "d",
+          "text": "Gracias a mí, la clase empieza a tiempo."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Para mí на початку вислову може вводити особисту оцінку. Empieza — починається.",
+      "exampleEs": "Para mí, la clase empieza demasiado pronto.",
+      "exampleUk": "На мою думку, заняття починається зарано.",
+      "curriculumReference": "PCIC A1-A2: Gramática, preposiciones por y para"
+    },
+    {
+      "id": "A2-11-Q10",
+      "topicId": "A2-11",
+      "level": "A2",
+      "conceptIds": [
+        "por-thanks"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Gracias por acompañarme.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Дякую за майбутнє запрошення."
+        },
+        {
+          "id": "b",
+          "text": "Прошу, зачекай на мене."
+        },
+        {
+          "id": "c",
+          "text": "Дякую, що склав мені компанію."
+        },
+        {
+          "id": "d",
+          "text": "Мені шкода, що ти пішов."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Після gracias привід для вдячності подається через por. Acompañarme означає бути поруч зі мною чи йти зі мною.",
+      "exampleEs": "Gracias por acompañarme.",
+      "exampleUk": "Дякую, що склав мені компанію.",
+      "curriculumReference": "PCIC A1-A2: Gramática, preposiciones por y para"
+    },
+    {
+      "id": "A2-11-Q11",
+      "topicId": "A2-11",
+      "level": "A2",
+      "conceptIds": [
+        "para-deadline"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Necesito el informe para el jueves.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я працюю над звітом щочетверга."
+        },
+        {
+          "id": "b",
+          "text": "Я знайшов звіт минулого четверга."
+        },
+        {
+          "id": "c",
+          "text": "Мені потрібен звіт на четвер."
+        },
+        {
+          "id": "d",
+          "text": "Мені потрібна кімната на весь четвер."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Para el jueves задає термін готовності звіту.",
+      "exampleEs": "Necesito el informe para el jueves.",
+      "exampleUk": "Мені потрібен звіт на четвер.",
+      "curriculumReference": "PCIC A1-A2: Gramática, preposiciones por y para"
+    },
+    {
+      "id": "A2-11-Q12",
+      "topicId": "A2-11",
+      "level": "A2",
+      "conceptIds": [
+        "por-route"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Pasé por tu calle, pero no te vi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я переїхав на твою вулицю, бо побачив тебе."
+        },
+        {
+          "id": "b",
+          "text": "Я чекав тебе на твоїй вулиці весь день."
+        },
+        {
+          "id": "c",
+          "text": "Я не був на твоїй вулиці, але бачив тебе."
+        },
+        {
+          "id": "d",
+          "text": "Я пройшов твоєю вулицею, але тебе не побачив."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Pasar por описує маршрут повз місце або через нього. No te vi — «я тебе не побачив».",
+      "exampleEs": "Pasé por tu calle, pero no te vi.",
+      "exampleUk": "Я пройшов твоєю вулицею, але тебе не побачив.",
+      "curriculumReference": "PCIC A1-A2: Gramática, preposiciones por y para"
+    },
+    {
+      "id": "A2-11-Q13",
+      "topicId": "A2-11",
+      "level": "A2",
+      "conceptIds": [
+        "por-cause"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яка фраза називає саме причину запізнення?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Llegué tarde para la sesión."
+        },
+        {
+          "id": "b",
+          "text": "Llegué tarde por el atasco."
+        },
+        {
+          "id": "c",
+          "text": "Llegué tarde con mi prima."
+        },
+        {
+          "id": "d",
+          "text": "Llegué tarde al teatro."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Por el atasco пояснює, чому мовець спізнився: через затор.",
+      "exampleEs": "Llegué tarde por el atasco.",
+      "exampleUk": "Я запізнився через затор.",
+      "curriculumReference": "PCIC A1-A2: Gramática, preposiciones por y para"
+    },
+    {
+      "id": "A2-11-Q14",
+      "topicId": "A2-11",
+      "level": "A2",
+      "conceptIds": [
+        "por-exchange"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Який варіант повідомляє вартість покупки?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pagué con una tarjeta nueva."
+        },
+        {
+          "id": "b",
+          "text": "Pagué antes de recibir el mapa."
+        },
+        {
+          "id": "c",
+          "text": "Pagué en la tienda de la esquina."
+        },
+        {
+          "id": "d",
+          "text": "Pagué ocho euros por el mapa."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "У конструкції pagar una cantidad por algo називають і суму, і придбану річ.",
+      "exampleEs": "Pagué ocho euros por el mapa.",
+      "exampleUk": "Я заплатив за карту вісім євро.",
+      "curriculumReference": "PCIC A1-A2: Gramática, preposiciones por y para"
+    },
+    {
+      "id": "A2-11-Q15",
+      "topicId": "A2-11",
+      "level": "A2",
+      "conceptIds": [
+        "para-recipient"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яке речення прямо називає адресата записки?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Esta nota es para el portero."
+        },
+        {
+          "id": "b",
+          "text": "Esta nota está bajo la puerta."
+        },
+        {
+          "id": "c",
+          "text": "Esta nota viene del portero."
+        },
+        {
+          "id": "d",
+          "text": "Esta nota habla del portero."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Para el portero вказує, кому адресована записка. Del portero може позначати джерело або тему.",
+      "exampleEs": "Esta nota es para el portero.",
+      "exampleUk": "Ця записка для консьєржа.",
+      "curriculumReference": "PCIC A1-A2: Gramática, preposiciones por y para"
+    },
+    {
+      "id": "A2-11-Q16",
+      "topicId": "A2-11",
+      "level": "A2",
+      "conceptIds": [
+        "por-daypart"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Де час доби передано звичним для Іспанії виразом із por?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trabaja por el cansancio."
+        },
+        {
+          "id": "b",
+          "text": "Trabaja por su cuenta."
+        },
+        {
+          "id": "c",
+          "text": "Trabaja por la tarde."
+        },
+        {
+          "id": "d",
+          "text": "Trabaja por teléfono."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Por la tarde означає час після полудня й до вечора. Решта сполучень мають інші значення.",
+      "exampleEs": "Trabaja por la tarde.",
+      "exampleUk": "Він працює по обіді.",
+      "curriculumReference": "PCIC A1-A2: Gramática, preposiciones por y para"
+    },
+    {
+      "id": "A2-11-Q17",
+      "topicId": "A2-11",
+      "level": "A2",
+      "conceptIds": [
+        "por-cause"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "—¿Por qué has cerrado la ventana? Поясніть причину: зовні багато шуму.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Por el ruido de la calle."
+        },
+        {
+          "id": "b",
+          "text": "Para la visita de mañana."
+        },
+        {
+          "id": "c",
+          "text": "Por la puerta principal."
+        },
+        {
+          "id": "d",
+          "text": "Para el dueño del piso."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Запитання por qué просить пояснити причину. Por el ruido називає шум як причину.",
+      "exampleEs": "La he cerrado por el ruido.",
+      "exampleUk": "Я зачинив вікно через шум.",
+      "curriculumReference": "PCIC A1-A2: Gramática, preposiciones por y para"
+    },
+    {
+      "id": "A2-11-Q18",
+      "topicId": "A2-11",
+      "level": "A2",
+      "conceptIds": [
+        "para-recipient"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "У магазині питають: «¿Para quién es la bufanda?». Шарф буде подарунком бабусі.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Por veinte euros."
+        },
+        {
+          "id": "b",
+          "text": "Por correo."
+        },
+        {
+          "id": "c",
+          "text": "De lana azul."
+        },
+        {
+          "id": "d",
+          "text": "Para mi abuela."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Para quién запитує про адресата подарунка. Матеріал, ціна й спосіб доставки тут не підходять.",
+      "exampleEs": "Es para mi abuela.",
+      "exampleUk": "Це для моєї бабусі.",
+      "curriculumReference": "PCIC A1-A2: Gramática, preposiciones por y para"
+    },
+    {
+      "id": "A2-11-Q19",
+      "topicId": "A2-11",
+      "level": "A2",
+      "conceptIds": [
+        "por-cause"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "Carmen viajó a Teruel por trabajo. Compró una taza para su vecino y regresó el domingo. Чому Кармен поїхала до Теруеля?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Щоб забрати сусіда."
+        },
+        {
+          "id": "b",
+          "text": "У справах, пов’язаних із роботою."
+        },
+        {
+          "id": "c",
+          "text": "Щоб повернути чашку."
+        },
+        {
+          "id": "d",
+          "text": "Через недільне свято."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Por trabajo пояснює привід для поїздки. Para su vecino називає лише адресата покупки.",
+      "exampleEs": "Viajó por trabajo.",
+      "exampleUk": "Вона їздила у справах.",
+      "curriculumReference": "PCIC A1-A2: Gramática, preposiciones por y para"
+    },
+    {
+      "id": "A2-11-Q20",
+      "topicId": "A2-11",
+      "level": "A2",
+      "conceptIds": [
+        "por-route"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "Aviso: «Para entrar al museo, pasad por la puerta azul. Las entradas son para hoy». Який шлях указано в оголошенні?",
+      "options": [
+        {
+          "id": "a",
+          "text": "До каси біля музею."
+        },
+        {
+          "id": "b",
+          "text": "Через сині двері."
+        },
+        {
+          "id": "c",
+          "text": "Через усі зали."
+        },
+        {
+          "id": "d",
+          "text": "Через завтрашню виставку."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Por la puerta azul позначає фізичний шлях. Para entrar виражає мету, а para hoy — день дії квитків.",
+      "exampleEs": "Pasad por la puerta azul.",
+      "exampleUk": "Пройдіть через сині двері.",
+      "curriculumReference": "PCIC A1-A2: Gramática, preposiciones por y para"
+    }
+  ]
+}

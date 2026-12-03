@@ -1,0 +1,691 @@
+{
+  "id": "B2-08",
+  "title": "Ідіоми, аргументація й вибір стилю",
+  "objectives": [
+    "Розпізнавати переносні значення поширених висловів у мовленні Іспанії.",
+    "Добирати регістр, аргумент і застереження відповідно до адресата та сили доказів."
+  ],
+  "theory": "Estar al tanto означає «бути в курсі», а echar una mano — «допомогти». У зверненні до установи обирайте чітке й ввічливе формулювання: Les agradecería que revisaran mi solicitud — Буду вдячний, якщо ви розглянете мою заяву. У дискусії можна визнати факт і водночас попросити обґрунтувати висновок: Comparto su preocupación, aunque no apoyo la medida propuesta. Por ejemplo вводить приклад, en cambio — зіставлення. Типова помилка — подавати припущення як доведений результат.",
+  "questions": [
+    {
+      "id": "B2-08-Q01",
+      "topicId": "B2-08",
+      "level": "B2",
+      "conceptIds": [
+        "idiom-meaning"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "No puedo decidirlo todavía: no estoy al ___ de los cambios. Доповніть вислів зі значенням «бути в курсі».",
+      "options": [
+        {
+          "id": "a",
+          "text": "trato"
+        },
+        {
+          "id": "b",
+          "text": "tanto"
+        },
+        {
+          "id": "c",
+          "text": "turno"
+        },
+        {
+          "id": "d",
+          "text": "tacto"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Estar al tanto de означає мати актуальну інформацію про щось.",
+      "exampleEs": "No estoy al tanto de los cambios en el horario de verano.",
+      "exampleUk": "Я не в курсі змін у літньому розкладі.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, expresar opiniones, argumentar y adecuar el registro"
+    },
+    {
+      "id": "B2-08-Q02",
+      "topicId": "B2-08",
+      "level": "B2",
+      "conceptIds": [
+        "formal-register"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Ввічливо попросіть установу надіслати копію протоколу. Les ___ que me enviaran una copia del acta.",
+      "options": [
+        {
+          "id": "a",
+          "text": "obligaría"
+        },
+        {
+          "id": "b",
+          "text": "advertiría"
+        },
+        {
+          "id": "c",
+          "text": "agradecería"
+        },
+        {
+          "id": "d",
+          "text": "prometería"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Les agradecería que… — усталене ввічливе прохання про послугу, за яку мовець буде вдячний.",
+      "exampleEs": "Les agradecería que me enviaran una copia del contrato firmado.",
+      "exampleUk": "Я був би вдячний, якби ви надіслали мені копію підписаного договору.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, expresar opiniones, argumentar y adecuar el registro"
+    },
+    {
+      "id": "B2-08-Q03",
+      "topicId": "B2-08",
+      "level": "B2",
+      "conceptIds": [
+        "argument-evidence"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Оберіть слово, яке подає пояснення як неперевірене. Aún no tenemos mediciones; de momento, es solo una ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "certeza"
+        },
+        {
+          "id": "b",
+          "text": "hipótesis"
+        },
+        {
+          "id": "c",
+          "text": "demostración"
+        },
+        {
+          "id": "d",
+          "text": "confirmación"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Hipótesis — припущення, яке ще належить перевірити. Слова certeza та confirmación передбачають інший ступінь певності.",
+      "exampleEs": "De momento es solo una hipótesis; necesitamos hacer más mediciones.",
+      "exampleUk": "Поки що це лише гіпотеза. Потрібно провести більше вимірювань.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, expresar opiniones, argumentar y adecuar el registro"
+    },
+    {
+      "id": "B2-08-Q04",
+      "topicId": "B2-08",
+      "level": "B2",
+      "conceptIds": [
+        "discourse-contrast"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "El abono anual cuesta menos por viaje; el billete suelto, ___, da más libertad. Потрібен маркер протиставлення.",
+      "options": [
+        {
+          "id": "a",
+          "text": "por consiguiente"
+        },
+        {
+          "id": "b",
+          "text": "por ejemplo"
+        },
+        {
+          "id": "c",
+          "text": "en resumen"
+        },
+        {
+          "id": "d",
+          "text": "en cambio"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "En cambio зіставляє різні переваги двох варіантів. Друге твердження не випливає з першого.",
+      "exampleEs": "El abono permite ahorrar; el billete suelto, en cambio, da más flexibilidad.",
+      "exampleUk": "Абонемент дає змогу заощадити, тоді як разовий квиток дає більше свободи.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, expresar opiniones, argumentar y adecuar el registro"
+    },
+    {
+      "id": "B2-08-Q05",
+      "topicId": "B2-08",
+      "level": "B2",
+      "conceptIds": [
+        "idiom-meaning"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Tras meses evitando el problema, por fin decidimos coger el toro por los ___. Доповніть ідіому.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cuernos"
+        },
+        {
+          "id": "b",
+          "text": "pasos"
+        },
+        {
+          "id": "c",
+          "text": "hombros"
+        },
+        {
+          "id": "d",
+          "text": "dedos"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Coger el toro por los cuernos означає рішуче взятися за складну справу.",
+      "exampleEs": "Decidió coger el toro por los cuernos y hablar con su socia ese mismo día.",
+      "exampleUk": "Він вирішив узяти бика за роги й того ж дня поговорити зі своєю партнеркою.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, expresar opiniones, argumentar y adecuar el registro"
+    },
+    {
+      "id": "B2-08-Q06",
+      "topicId": "B2-08",
+      "level": "B2",
+      "conceptIds": [
+        "partial-agreement"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я поділяю вашу стурбованість, хоча не підтримую запропонований захід.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comparto la medida propuesta, pues no me preocupa el asunto."
+        },
+        {
+          "id": "b",
+          "text": "Comparto su preocupación, aunque no apoyo la medida propuesta."
+        },
+        {
+          "id": "c",
+          "text": "No comparto ni su preocupación ni la medida propuesta."
+        },
+        {
+          "id": "d",
+          "text": "Apoyo la medida propuesta pese a mi preocupación."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Comparto su preocupación визнає спільну позицію, а aunque обмежує згоду щодо конкретного заходу.",
+      "exampleEs": "Comparto su preocupación, aunque no apoyo la medida propuesta.",
+      "exampleUk": "Я поділяю вашу стурбованість, хоча не підтримую запропонований захід.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, expresar opiniones, argumentar y adecuar el registro"
+    },
+    {
+      "id": "B2-08-Q07",
+      "topicId": "B2-08",
+      "level": "B2",
+      "conceptIds": [
+        "idiom-meaning"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Відразу після пояснення вона вловила, до чого я веду.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Después de explicarlo, olvidó adónde iba yo de viaje."
+        },
+        {
+          "id": "b",
+          "text": "Solo al día siguiente entendió por qué había llegado tarde."
+        },
+        {
+          "id": "c",
+          "text": "Nada más oír la explicación, captó adónde quería llegar."
+        },
+        {
+          "id": "d",
+          "text": "Antes de oír la explicación, me pidió que me fuera."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Captar adónde quería llegar стосується розуміння наміру мовця. Nada más oír передає негайність.",
+      "exampleEs": "Nada más oír la explicación, captó adónde quería llegar.",
+      "exampleUk": "Відразу після пояснення вона вловила, до чого я веду.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, expresar opiniones, argumentar y adecuar el registro"
+    },
+    {
+      "id": "B2-08-Q08",
+      "topicId": "B2-08",
+      "level": "B2",
+      "conceptIds": [
+        "formal-register"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Будь ласка, повідомте мені письмово про рішення. Оберіть формулювання для офіційної заяви.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Os cuento por escrito lo que decidí ayer."
+        },
+        {
+          "id": "b",
+          "text": "Te prometo no comentar la decisión con nadie."
+        },
+        {
+          "id": "c",
+          "text": "Exijo que no dejen constancia escrita de la resolución."
+        },
+        {
+          "id": "d",
+          "text": "Les ruego que me comuniquen la resolución por escrito."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Les ruego que me comuniquen — формальне прохання до адресатів. Por escrito точно задає спосіб відповіді.",
+      "exampleEs": "Les ruego que me comuniquen la resolución por escrito.",
+      "exampleUk": "Будь ласка, повідомте мені письмово про рішення.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, expresar opiniones, argumentar y adecuar el registro"
+    },
+    {
+      "id": "B2-08-Q09",
+      "topicId": "B2-08",
+      "level": "B2",
+      "conceptIds": [
+        "argument-evidence"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ці дані вказують на тенденцію, але їх недостатньо для остаточного висновку.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estos datos apuntan a una tendencia, pero no bastan para sacar una conclusión definitiva."
+        },
+        {
+          "id": "b",
+          "text": "Estos datos descartan toda tendencia y cierran el debate."
+        },
+        {
+          "id": "c",
+          "text": "Estos datos demuestran de manera definitiva la causa del cambio."
+        },
+        {
+          "id": "d",
+          "text": "Sin estos datos, la tendencia ya habría desaparecido."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Apuntar a una tendencia обережно тлумачить дані. No bastan обмежує силу висновку.",
+      "exampleEs": "Estos datos apuntan a una tendencia, pero no bastan para sacar una conclusión definitiva.",
+      "exampleUk": "Ці дані вказують на тенденцію, але їх недостатньо для остаточного висновку.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, expresar opiniones, argumentar y adecuar el registro"
+    },
+    {
+      "id": "B2-08-Q10",
+      "topicId": "B2-08",
+      "level": "B2",
+      "conceptIds": [
+        "idiom-meaning"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. En la reunión, Marta dio en el clavo al señalar la causa del retraso.",
+      "options": [
+        {
+          "id": "a",
+          "text": "На нараді Марта випадково спричинила затримку."
+        },
+        {
+          "id": "b",
+          "text": "На нараді Марта приховала справжню причину затримки."
+        },
+        {
+          "id": "c",
+          "text": "На нараді Марта забила цвях, щоб затримати всіх."
+        },
+        {
+          "id": "d",
+          "text": "На нараді Марта влучно назвала причину затримки."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Dar en el clavo — точно визначити суть. Уривок прямо вказує, що Марта говорила про причину.",
+      "exampleEs": "En la reunión, Marta dio en el clavo al señalar la causa del retraso.",
+      "exampleUk": "На нараді Марта влучно назвала причину затримки.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, expresar opiniones, argumentar y adecuar el registro"
+    },
+    {
+      "id": "B2-08-Q11",
+      "topicId": "B2-08",
+      "level": "B2",
+      "conceptIds": [
+        "discourse-contrast"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Lejos de reducir las colas, el cambio de horario las ha alargado.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Замість того щоб скоротити черги, зміна графіка їх подовжила."
+        },
+        {
+          "id": "b",
+          "text": "Зміна графіка скоротила тільки найдовші черги."
+        },
+        {
+          "id": "c",
+          "text": "Черги скоротилися ще до зміни графіка."
+        },
+        {
+          "id": "d",
+          "text": "Зміна графіка подовжила робочий день, щоб скоротити черги."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Lejos de підкреслює, що фактичний результат протилежний названому на початку.",
+      "exampleEs": "Lejos de reducir las colas, el cambio de horario las ha alargado.",
+      "exampleUk": "Замість того щоб скоротити черги, зміна графіка їх подовжила.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, expresar opiniones, argumentar y adecuar el registro"
+    },
+    {
+      "id": "B2-08-Q12",
+      "topicId": "B2-08",
+      "level": "B2",
+      "conceptIds": [
+        "partial-agreement"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. No pongo en duda las cifras; lo que cuestiono es su interpretación.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я ставлю під сумнів цифри та цілком підтримую їхнє тлумачення."
+        },
+        {
+          "id": "b",
+          "text": "Я не сумніваюся ані в цифрах, ані в їхньому тлумаченні."
+        },
+        {
+          "id": "c",
+          "text": "Я не ставлю під сумнів цифри. Сумнів викликає їхнє тлумачення."
+        },
+        {
+          "id": "d",
+          "text": "Я не можу тлумачити цифри, оскільки їх приховали."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Lo que cuestiono виділяє єдиний об’єкт критики — тлумачення. Самі цифри мовець приймає.",
+      "exampleEs": "No pongo en duda las cifras; lo que cuestiono es su interpretación.",
+      "exampleUk": "Я не ставлю під сумнів цифри. Сумнів викликає їхнє тлумачення.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, expresar opiniones, argumentar y adecuar el registro"
+    },
+    {
+      "id": "B2-08-Q13",
+      "topicId": "B2-08",
+      "level": "B2",
+      "conceptIds": [
+        "formal-register"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Оберіть доречне звернення до незнайомої працівниці університету на usted з проханням підтвердити реєстрацію.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oye, tía, ¿qué pasa con lo mío?"
+        },
+        {
+          "id": "b",
+          "text": "¿Podrías confirmarme si estás matriculada tú?"
+        },
+        {
+          "id": "c",
+          "text": "Te confirmo que mañana me matriculo."
+        },
+        {
+          "id": "d",
+          "text": "¿Podría confirmarme si consta mi matrícula?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Podría і confirmarme виражають ввічливе прохання, а consta mi matrícula точно передає його предмет.",
+      "exampleEs": "¿Podría confirmarme si consta mi inscripción en el seminario?",
+      "exampleUk": "Чи могли б ви підтвердити, що мою реєстрацію на семінар зафіксовано?",
+      "curriculumReference": "PCIC B1-B2 · Funciones, expresar opiniones, argumentar y adecuar el registro"
+    },
+    {
+      "id": "B2-08-Q14",
+      "topicId": "B2-08",
+      "level": "B2",
+      "conceptIds": [
+        "argument-evidence"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "У звіті опитано лише членів одного клубу. Яке речення грамотно обмежує висновок цією групою?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Todo el país comparte sin excepción esa preferencia."
+        },
+        {
+          "id": "b",
+          "text": "Entre los socios encuestados predomina esa preferencia."
+        },
+        {
+          "id": "c",
+          "text": "La encuesta prueba que ningún otro club piensa así."
+        },
+        {
+          "id": "d",
+          "text": "Ese resultado demuestra lo que preferirá la próxima generación."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Entre los socios encuestados обмежує висновок саме тими людьми, дані про яких зібрано.",
+      "exampleEs": "Entre los socios encuestados, casi la mitad prefiere que el club abra antes.",
+      "exampleUk": "Серед опитаних членів клубу майже половина хоче, щоб клуб відчинявся раніше.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, expresar opiniones, argumentar y adecuar el registro"
+    },
+    {
+      "id": "B2-08-Q15",
+      "topicId": "B2-08",
+      "level": "B2",
+      "conceptIds": [
+        "idiom-meaning"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яке речення ідіоматично передає «Через зливу план зірвався»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El plan salió redondo gracias al aguacero."
+        },
+        {
+          "id": "b",
+          "text": "El plan se puso en marcha al empezar el aguacero."
+        },
+        {
+          "id": "c",
+          "text": "El plan salió a la luz después del aguacero."
+        },
+        {
+          "id": "d",
+          "text": "El plan se vino abajo por el aguacero."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Venirse abajo щодо плану означає зазнати краху. Salir redondo, навпаки, означає вдатися.",
+      "exampleEs": "El plan de grabar al aire libre se vino abajo por la tormenta.",
+      "exampleUk": "Через грозу план знімати просто неба зірвався.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, expresar opiniones, argumentar y adecuar el registro"
+    },
+    {
+      "id": "B2-08-Q16",
+      "topicId": "B2-08",
+      "level": "B2",
+      "conceptIds": [
+        "discourse-contrast"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яка фраза вводить конкретний приклад на підтримку загального твердження про доступність музею?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El museo es accesible; sin embargo, sus entradas cuestan mucho."
+        },
+        {
+          "id": "b",
+          "text": "El museo es accesible y, por tanto, habría que confirmarlo."
+        },
+        {
+          "id": "c",
+          "text": "El museo es accesible: por ejemplo, ofrece visitas en lengua de signos."
+        },
+        {
+          "id": "d",
+          "text": "El museo es accesible, si bien nadie ha evaluado todavía el edificio."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Por ejemplo вводить конкретну послугу відвідувачам. Решта варіантів додають застереження або висновок.",
+      "exampleEs": "El museo ofrece varias ayudas para la visita. Por ejemplo, presta sillas de ruedas.",
+      "exampleUk": "Музей пропонує відвідувачам різні види підтримки. Наприклад, надає в користування колісні крісла.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, expresar opiniones, argumentar y adecuar el registro"
+    },
+    {
+      "id": "B2-08-Q17",
+      "topicId": "B2-08",
+      "level": "B2",
+      "conceptIds": [
+        "partial-agreement"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "«Si ampliamos el horario, vendrá más gente.» Ви визнаєте можливість, але хочете спершу перевірити попит. Яка репліка підходить?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eso está demostrado; no hace falta preguntar a nadie."
+        },
+        {
+          "id": "b",
+          "text": "De ninguna manera: sabemos que no vendrá nadie."
+        },
+        {
+          "id": "c",
+          "text": "Puede ser, aunque antes convendría consultar a los vecinos."
+        },
+        {
+          "id": "d",
+          "text": "Totalmente de acuerdo; aprobémoslo sin más."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Puede ser допускає думку співрозмовника. Convendría consultar висуває обережну пропозицію щодо перевірки.",
+      "exampleEs": "Comparto el diagnóstico, aunque propongo otra solución.",
+      "exampleUk": "Я погоджуюся з оцінкою ситуації, хоча пропоную інше рішення.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, expresar opiniones, argumentar y adecuar el registro"
+    },
+    {
+      "id": "B2-08-Q18",
+      "topicId": "B2-08",
+      "level": "B2",
+      "conceptIds": [
+        "idiom-meaning"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "Колега надто довго пояснює передісторію. Ви дружньо просите перейти до суті. Що скажете?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Vamos al grano? ¿Cuál es la propuesta?"
+        },
+        {
+          "id": "b",
+          "text": "¿Nos echas un cable con el proyector?"
+        },
+        {
+          "id": "c",
+          "text": "¿Lo dejamos correr hasta el año que viene?"
+        },
+        {
+          "id": "d",
+          "text": "¿Le damos otra vuelta antes de decidir?"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Ir al grano означає перейти безпосередньо до головного питання.",
+      "exampleEs": "Si te parece, vamos al grano: ¿qué hay que decidir hoy?",
+      "exampleUk": "Якщо ти не проти, перейдімо до суті. Що треба вирішити сьогодні?",
+      "curriculumReference": "PCIC B1-B2 · Funciones, expresar opiniones, argumentar y adecuar el registro"
+    },
+    {
+      "id": "B2-08-Q19",
+      "topicId": "B2-08",
+      "level": "B2",
+      "conceptIds": [
+        "argument-evidence"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "«Desde que pintaron el carril bici, han aumentado los viajes en bici. Sin embargo, también ha subido el precio del autobús. Con estos datos no podemos aislar el efecto de la pintura.» Який висновок робить автор?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Подорожчання автобуса точно не вплинуло на вибір транспорту."
+        },
+        {
+          "id": "b",
+          "text": "Дані не дозволяють установити окремий вплив розмітки."
+        },
+        {
+          "id": "c",
+          "text": "Після нанесення розмітки поїздок велосипедом стало менше."
+        },
+        {
+          "id": "d",
+          "text": "Звіт доводить, що розмітка була єдиною причиною змін."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "También додає інше можливе пояснення. No podemos aislar el efecto застерігає від однозначного причинного висновку.",
+      "exampleEs": "Con estos datos no podemos aislar el efecto del carril bici.",
+      "exampleUk": "За цими даними ми не можемо виокремити вплив велодоріжки.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, expresar opiniones, argumentar y adecuar el registro"
+    },
+    {
+      "id": "B2-08-Q20",
+      "topicId": "B2-08",
+      "level": "B2",
+      "conceptIds": [
+        "formal-register"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "«En un mensaje al grupo, Leo escribió: “El presupuesto se nos va de las manos”. Para el acta redactó: “El gasto previsto supera los recursos disponibles”.» Що змінив Лео в протоколі?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Замінив розмовний вислів точним нейтральним описом фінансової проблеми."
+        },
+        {
+          "id": "b",
+          "text": "Стверджує, що після наради ресурсів стало достатньо."
+        },
+        {
+          "id": "c",
+          "text": "Додав пряму вимогу негайно звільнити бухгалтера."
+        },
+        {
+          "id": "d",
+          "text": "Замінив обговорення бюджету описом фізичної праці."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Irse de las manos означає виходити з-під контролю. Для протоколу автор конкретизував проблему як перевищення наявних ресурсів.",
+      "exampleEs": "Para el acta escribió que el gasto previsto superaba el presupuesto disponible.",
+      "exampleUk": "Для протоколу він написав, що прогнозовані витрати перевищували наявний бюджет.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, expresar opiniones, argumentar y adecuar el registro"
+    }
+  ]
+}

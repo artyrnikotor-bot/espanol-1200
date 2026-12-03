@@ -1,0 +1,691 @@
+{
+  "id": "B2-05",
+  "title": "Непряма мова",
+  "objectives": [
+    "Передавати повідомлення, накази та запитання іншого мовця.",
+    "Перебудовувати займенники, часові й просторові вказівки відповідно до моменту переказу."
+  ],
+  "theory": "У непрямій мові орієнтиром є ситуація переказу. «Vendré mañana» стає Dijo que vendría al día siguiente, коли переказуємо ці слова з пізнішої точки відліку. Якщо факт досі чинний, час може зберегтися. Наказ передавайте через que + субхунтив. Питання з відповіддю «так» чи «ні» вводьте через si. У спеціальних питаннях питальні слова зберігають графічний наголос: Preguntó dónde estaba el hotel. Для aquí та allí враховуйте місце мовця під час переказу.",
+  "questions": [
+    {
+      "id": "B2-05-Q01",
+      "topicId": "B2-05",
+      "level": "B2",
+      "conceptIds": [
+        "reported-question"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "«¿Has reservado mesa?». Me preguntó ___ había reservado mesa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cuándo"
+        },
+        {
+          "id": "b",
+          "text": "qué"
+        },
+        {
+          "id": "c",
+          "text": "por qué"
+        },
+        {
+          "id": "d",
+          "text": "si"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Питання з відповіддю «так» чи «ні» у непрямій формі вводиться через si.",
+      "exampleEs": "La recepcionista me preguntó si había pedido cita.",
+      "exampleUk": "Працівниця приймальні запитала мене, чи я записувався на прийом.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, estilo indirecto"
+    },
+    {
+      "id": "B2-05-Q02",
+      "topicId": "B2-05",
+      "level": "B2",
+      "conceptIds": [
+        "reported-command"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "«No entréis todavía», nos pidió. Nos pidió que no ___ todavía.",
+      "options": [
+        {
+          "id": "a",
+          "text": "entramos"
+        },
+        {
+          "id": "b",
+          "text": "entrásemos"
+        },
+        {
+          "id": "c",
+          "text": "entraríamos"
+        },
+        {
+          "id": "d",
+          "text": "entraremos"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Прохання після pidió que передається через imperfecto de subjuntivo. Ми є адресатами, тому entrásemos.",
+      "exampleEs": "Nos pidió que no abriésemos las puertas hasta su regreso.",
+      "exampleUk": "Вона попросила нас не відчиняти дверей, доки не повернеться.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, estilo indirecto"
+    },
+    {
+      "id": "B2-05-Q03",
+      "topicId": "B2-05",
+      "level": "B2",
+      "conceptIds": [
+        "future-in-past"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "«Volveré en abril», anunció en enero. У травні переказують лише оголошення, без відомостей про фактичне повернення. Anunció que ___ en abril.",
+      "options": [
+        {
+          "id": "a",
+          "text": "volvía antes de enero"
+        },
+        {
+          "id": "b",
+          "text": "había vuelto ya"
+        },
+        {
+          "id": "c",
+          "text": "volvería"
+        },
+        {
+          "id": "d",
+          "text": "ha vuelto hoy"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Volvería позначає майбутню на момент січневого оголошення подію без твердження, що вона відбулася.",
+      "exampleEs": "En enero anunció que viajaría a Menorca en abril.",
+      "exampleUk": "У січні він повідомив, що у квітні поїде на Менорку.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, estilo indirecto"
+    },
+    {
+      "id": "B2-05-Q04",
+      "topicId": "B2-05",
+      "level": "B2",
+      "conceptIds": [
+        "reported-deixis"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "У понеділок Марта сказала «Mañana cierra el banco». Через місяць: Marta dijo que el banco cerraba ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "la víspera"
+        },
+        {
+          "id": "b",
+          "text": "ese mismo lunes"
+        },
+        {
+          "id": "c",
+          "text": "dos días antes"
+        },
+        {
+          "id": "d",
+          "text": "al día siguiente"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Mañana відносно понеділка — наступний день, у пізнішому переказі al día siguiente.",
+      "exampleEs": "Clara dijo que la oficina cerraba al día siguiente.",
+      "exampleUk": "Клара сказала, що наступного дня офіс зачиниться.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, estilo indirecto"
+    },
+    {
+      "id": "B2-05-Q05",
+      "topicId": "B2-05",
+      "level": "B2",
+      "conceptIds": [
+        "reported-anteriority"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "«Ya había enviado la carta», explicó. На той момент надсилання вже завершилось. Explicó que ya ___ la carta.",
+      "options": [
+        {
+          "id": "a",
+          "text": "enviaría después"
+        },
+        {
+          "id": "b",
+          "text": "estaba a punto de enviar"
+        },
+        {
+          "id": "c",
+          "text": "había enviado"
+        },
+        {
+          "id": "d",
+          "text": "iba a enviar"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Pluscuamperfecto можна зберегти, адже дія вже передувала минулій точці відліку.",
+      "exampleEs": "Explicó que ya había entregado la solicitud cuando recibió el aviso.",
+      "exampleUk": "Він пояснив, що вже подав заяву, коли отримав повідомлення.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, estilo indirecto"
+    },
+    {
+      "id": "B2-05-Q06",
+      "topicId": "B2-05",
+      "level": "B2",
+      "conceptIds": [
+        "reported-command"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Лікарка порадила мені більше ходити пішки.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La médica me aconsejó que caminara más."
+        },
+        {
+          "id": "b",
+          "text": "Le aconsejé a la médica que caminara más."
+        },
+        {
+          "id": "c",
+          "text": "La médica comprobó que yo caminaba menos."
+        },
+        {
+          "id": "d",
+          "text": "La médica me preguntó si caminaba mucho."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Aconsejar que передає пораду. Me визначає адресата, а caminara — рекомендовану дію.",
+      "exampleEs": "La médica me aconsejó que caminara más.",
+      "exampleUk": "Лікарка порадила мені більше ходити пішки.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, estilo indirecto"
+    },
+    {
+      "id": "B2-05-Q07",
+      "topicId": "B2-05",
+      "level": "B2",
+      "conceptIds": [
+        "reported-question"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Вона запитала мене, куди я тоді їхав.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le dije de dónde venía ella."
+        },
+        {
+          "id": "b",
+          "text": "Me preguntó quién había venido conmigo."
+        },
+        {
+          "id": "c",
+          "text": "Me explicó por qué iba ella tan deprisa."
+        },
+        {
+          "id": "d",
+          "text": "Me preguntó adónde iba yo en aquel momento."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Adónde зберігає напрямок руху та наголос непрямого питання. Yo уточнює, хто їхав.",
+      "exampleEs": "Me preguntó adónde iba yo en aquel momento.",
+      "exampleUk": "Вона запитала мене, куди я тоді їхав.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, estilo indirecto"
+    },
+    {
+      "id": "B2-05-Q08",
+      "topicId": "B2-05",
+      "level": "B2",
+      "conceptIds": [
+        "reported-deixis"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Вчора він сказав, що залишив ключі там напередодні.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ayer dijo que dejaría aquí las llaves al día siguiente."
+        },
+        {
+          "id": "b",
+          "text": "Hoy dice que ha perdido allí las llaves."
+        },
+        {
+          "id": "c",
+          "text": "Ayer preguntó si alguien tenía sus llaves."
+        },
+        {
+          "id": "d",
+          "text": "Ayer dijo que había dejado allí las llaves el día anterior."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Allí передає «там», el día anterior — попередній щодо вчорашньої розмови день.",
+      "exampleEs": "Ayer dijo que había dejado allí las llaves el día anterior.",
+      "exampleUk": "Вчора він сказав, що залишив ключі там напередодні.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, estilo indirecto"
+    },
+    {
+      "id": "B2-05-Q09",
+      "topicId": "B2-05",
+      "level": "B2",
+      "conceptIds": [
+        "future-in-past"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Вони оголосили, що наступного місяця підвищать ціни.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Anunciaron que subirían los precios ese mismo mes."
+        },
+        {
+          "id": "b",
+          "text": "Les anuncié que el precio no cambiaría."
+        },
+        {
+          "id": "c",
+          "text": "Anunciaron que subirían los precios al mes siguiente."
+        },
+        {
+          "id": "d",
+          "text": "Anunciaron que el precio bajaría al mes siguiente."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Subirían виражає майбутню щодо оголошення дію, al mes siguiente задає відповідний час.",
+      "exampleEs": "Anunciaron que subirían los precios al mes siguiente.",
+      "exampleUk": "Вони оголосили, що наступного місяця підвищать ціни.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, estilo indirecto"
+    },
+    {
+      "id": "B2-05-Q10",
+      "topicId": "B2-05",
+      "level": "B2",
+      "conceptIds": [
+        "reported-question"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Quiso saber de quién era aquella maleta.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Він хотів дізнатися, кому належала та валіза."
+        },
+        {
+          "id": "b",
+          "text": "Він хотів дізнатися, хто привезе цю валізу."
+        },
+        {
+          "id": "c",
+          "text": "Він пояснив, що валіза належить йому."
+        },
+        {
+          "id": "d",
+          "text": "Він попросив дати йому іншу валізу."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "De quién era запитує про власника, а aquella позначає віддалений предмет.",
+      "exampleEs": "Quiso saber de quién era aquella maleta.",
+      "exampleUk": "Він хотів дізнатися, кому належала та валіза.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, estilo indirecto"
+    },
+    {
+      "id": "B2-05-Q11",
+      "topicId": "B2-05",
+      "level": "B2",
+      "conceptIds": [
+        "reported-command"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Nos advirtió que no tocáramos el cable.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Він застеріг нас, щоб ми не торкалися кабелю."
+        },
+        {
+          "id": "b",
+          "text": "Ми попередили його, що кабель пошкоджений."
+        },
+        {
+          "id": "c",
+          "text": "Він запевнив, що ми не торкались кабелю."
+        },
+        {
+          "id": "d",
+          "text": "Він сказав, що сам не помітив кабелю."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "No tocáramos після advirtió передає заборону або застереження, адресоване нам.",
+      "exampleEs": "Nos advirtió que no tocáramos el cable.",
+      "exampleUk": "Він застеріг нас, щоб ми не торкалися кабелю.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, estilo indirecto"
+    },
+    {
+      "id": "B2-05-Q12",
+      "topicId": "B2-05",
+      "level": "B2",
+      "conceptIds": [
+        "reported-anteriority"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Afirmó que nunca había trabajado de noche.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Вона запитала, чи працюватиме вночі."
+        },
+        {
+          "id": "b",
+          "text": "Вона пообіцяла більше не працювати вночі."
+        },
+        {
+          "id": "c",
+          "text": "Вона заявила, що до того ніколи не працювала вночі."
+        },
+        {
+          "id": "d",
+          "text": "Вона заявила, що зараз щоночі працює."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Había trabajado описує досвід до моменту заяви, а nunca його заперечує.",
+      "exampleEs": "Afirmó que nunca había trabajado de noche.",
+      "exampleUk": "Вона заявила, що до того ніколи не працювала вночі.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, estilo indirecto"
+    },
+    {
+      "id": "B2-05-Q13",
+      "topicId": "B2-05",
+      "level": "B2",
+      "conceptIds": [
+        "reported-question"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Як нормативно записати непряме питання про час відправлення?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No recuerdo a qué hora salía el tren."
+        },
+        {
+          "id": "b",
+          "text": "No recuerdo a que hora salía el tren."
+        },
+        {
+          "id": "c",
+          "text": "No recuerdo a qué hora saliendo el tren."
+        },
+        {
+          "id": "d",
+          "text": "No recuerdo a qué el tren hora salía."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Qué в непрямому питанні зберігає наголос. Усе речення є розповідним.",
+      "exampleEs": "El pasajero preguntó a qué hora salía el último autobús.",
+      "exampleUk": "Пасажир запитав, о котрій відправлявся останній автобус.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, estilo indirecto"
+    },
+    {
+      "id": "B2-05-Q14",
+      "topicId": "B2-05",
+      "level": "B2",
+      "conceptIds": [
+        "reported-command"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "«Esperadme aquí», les pidió Ana a sus hijos. Наступного дня Анині слова переказують в іншому місці. Який переказ передає прохання?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ana les preguntó a sus hijos si la esperaban allí."
+        },
+        {
+          "id": "b",
+          "text": "Ana les pidió a sus hijos que la esperaran allí."
+        },
+        {
+          "id": "c",
+          "text": "Ana juró que esperaría allí a sus hijos."
+        },
+        {
+          "id": "d",
+          "text": "Sus hijos le pidieron a Ana que esperara allí."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Pidió que зберігає спонукання, la замінює Ану, а підмет esperaran — діти.",
+      "exampleEs": "La madre les pidió a sus hijos que la esperaran junto a la entrada.",
+      "exampleUk": "Мати попросила дітей зачекати на неї біля входу.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, estilo indirecto"
+    },
+    {
+      "id": "B2-05-Q15",
+      "topicId": "B2-05",
+      "level": "B2",
+      "conceptIds": [
+        "reported-deixis"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Зараз ви у Валенсії. Учора в Луго Інес сказала «Me quedo aquí esta noche». Як відтворити обидві вказівки?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inés dijo que se quedaba en Valencia esta noche."
+        },
+        {
+          "id": "b",
+          "text": "Inés dice que hoy vuelve a Lugo."
+        },
+        {
+          "id": "c",
+          "text": "Inés preguntó si nos quedábamos en Lugo mañana."
+        },
+        {
+          "id": "d",
+          "text": "Inés dijo que se quedaba en Lugo aquella noche."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Вказівки aquí та esta noche віднесено до Луго й ночі початкової репліки.",
+      "exampleEs": "Inés explicó que se quedaba en Lugo aquella noche.",
+      "exampleUk": "Інес пояснила, що тієї ночі залишиться в Луго.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, estilo indirecto"
+    },
+    {
+      "id": "B2-05-Q16",
+      "topicId": "B2-05",
+      "level": "B2",
+      "conceptIds": [
+        "future-in-past"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Який переказ передає обіцянку, не стверджуючи її виконання?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prometió que nos llamaría."
+        },
+        {
+          "id": "b",
+          "text": "Aseguró que ya nos había llamado."
+        },
+        {
+          "id": "c",
+          "text": "Nos llamó según lo prometido."
+        },
+        {
+          "id": "d",
+          "text": "Confirmó que la llamada había terminado."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Llamaría позначає майбутнє з погляду моменту обіцянки.",
+      "exampleEs": "Me prometió que me llamaría al terminar la reunión.",
+      "exampleUk": "Вона пообіцяла зателефонувати мені після зустрічі.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, estilo indirecto"
+    },
+    {
+      "id": "B2-05-Q17",
+      "topicId": "B2-05",
+      "level": "B2",
+      "conceptIds": [
+        "reported-question"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "—«¿Cuántas personas vienen contigo?», me preguntó la guía. Як передати питання, зберігши сенс contigo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me preguntó cuántos guías venían con ella."
+        },
+        {
+          "id": "b",
+          "text": "Me pidió que fuera sin compañía."
+        },
+        {
+          "id": "c",
+          "text": "Me preguntó cuántas personas venían conmigo."
+        },
+        {
+          "id": "d",
+          "text": "Le pregunté cuántas personas iban contigo."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Contigo в прямій репліці стосується адресата. Переказуючи від себе, адресат каже conmigo.",
+      "exampleEs": "La guía me preguntó cuántas personas venían conmigo.",
+      "exampleUk": "Гідеса запитала мене, скільки людей іде зі мною.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, estilo indirecto"
+    },
+    {
+      "id": "B2-05-Q18",
+      "topicId": "B2-05",
+      "level": "B2",
+      "conceptIds": [
+        "reported-command"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "Сусід сказав водієві «Aparque más lejos, por favor». Яка репліка водія правильно передає прохання?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me preguntó si había aparcado cerca."
+        },
+        {
+          "id": "b",
+          "text": "Me pidió que aparcara más lejos."
+        },
+        {
+          "id": "c",
+          "text": "Le pedí que me guardara el sitio."
+        },
+        {
+          "id": "d",
+          "text": "Me dijo que él aparcaba siempre lejos."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Me pidió que aparcara перетворює наказ для usted на непряме прохання від імені водія.",
+      "exampleEs": "El vecino me pidió que aparcara un poco más lejos del portal.",
+      "exampleUk": "Сусід попросив мене припаркуватися трохи далі від під’їзду.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, estilo indirecto"
+    },
+    {
+      "id": "B2-05-Q19",
+      "topicId": "B2-05",
+      "level": "B2",
+      "conceptIds": [
+        "reported-deixis"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "«El viernes Sara dijo: “Entrego el informe pasado mañana”. El lunes expliqué a Jorge que Sara había anunciado la entrega para dos días después del viernes». На який день припадав обіцяний строк?",
+      "options": [
+        {
+          "id": "a",
+          "text": "На понеділок."
+        },
+        {
+          "id": "b",
+          "text": "На неділю."
+        },
+        {
+          "id": "c",
+          "text": "На суботу."
+        },
+        {
+          "id": "d",
+          "text": "На середу."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Pasado mañana рахується від п’ятниці, коли говорила Сара, а не від понеділка переказу.",
+      "exampleEs": "El viernes dijo que volvería dos días después, es decir, el domingo.",
+      "exampleUk": "У п’ятницю він сказав, що повернеться через два дні, тобто в неділю.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, estilo indirecto"
+    },
+    {
+      "id": "B2-05-Q20",
+      "topicId": "B2-05",
+      "level": "B2",
+      "conceptIds": [
+        "reported-anteriority"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "«Tomás explicó que, cuando recibió el presupuesto, ya había comprado las piezas. Añadió que llamaría al taller». Що відбулося до отримання кошторису?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Дзвінок у майстерню."
+        },
+        {
+          "id": "b",
+          "text": "Купівля деталей."
+        },
+        {
+          "id": "c",
+          "text": "Отримання письмової відповіді."
+        },
+        {
+          "id": "d",
+          "text": "Повернення деталей."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Ya había comprado ставить покупку раніше за recibió. Llamaría передає пізніший намір.",
+      "exampleEs": "Contó que ya había comprado las herramientas cuando recibió el presupuesto.",
+      "exampleUk": "Він розповів, що вже купив інструменти, коли отримав кошторис.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, estilo indirecto"
+    }
+  ]
+}

@@ -1,0 +1,691 @@
+{
+  "id": "B1-04",
+  "title": "Індикатив чи субхунтив",
+  "objectives": [
+    "Добирати спосіб залежно від наміру",
+    "Розрізняти твердження, оцінку й пошук невідомого"
+  ],
+  "theory": "Creo que abre a las ocho представляє графік як переконання мовця. No creo que abra a las ocho виражає заперечення такого переконання. Після buscar un lugar que субхунтив доречний, коли шукаємо місце за ознакою і не маємо конкретного на прикметі. У часових підрядних cuando llega описує звичку, а cuando llegue — майбутню подію. Саме слово que не визначає способу.",
+  "questions": [
+    {
+      "id": "B1-04-Q01",
+      "topicId": "B1-04",
+      "level": "B1",
+      "conceptIds": [
+        "mood-assertion"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Sé por el recibo que tú ya ___ la factura ayer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pagaste"
+        },
+        {
+          "id": "b",
+          "text": "pagar"
+        },
+        {
+          "id": "c",
+          "text": "pagues"
+        },
+        {
+          "id": "d",
+          "text": "pagaras"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Мовець стверджує перевірений факт. Ayer і завершена оплата вказують на pagaste.",
+      "exampleEs": "Sé por el recibo que tú ya pagaste la factura ayer.",
+      "exampleUk": "З квитанції я знаю, що ти вже вчора оплатив рахунок.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oposición indicativo/subjuntivo"
+    },
+    {
+      "id": "B1-04-Q02",
+      "topicId": "B1-04",
+      "level": "B1",
+      "conceptIds": [
+        "mood-evaluation"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Me sorprende que el reparto ___ tan puntual hoy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sea"
+        },
+        {
+          "id": "b",
+          "text": "ser"
+        },
+        {
+          "id": "c",
+          "text": "será"
+        },
+        {
+          "id": "d",
+          "text": "es"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Me sorprende que виражає емоційну оцінку, тому вживаємо sea, навіть якщо пунктуальність реальна.",
+      "exampleEs": "Me sorprende que el reparto sea tan puntual hoy.",
+      "exampleUk": "Мене дивує, що сьогодні доставили так вчасно.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oposición indicativo/subjuntivo"
+    },
+    {
+      "id": "B1-04-Q03",
+      "topicId": "B1-04",
+      "level": "B1",
+      "conceptIds": [
+        "mood-time"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Звичка — Cada vez que Ana ___ del gimnasio, se prepara un té.",
+      "options": [
+        {
+          "id": "a",
+          "text": "volver"
+        },
+        {
+          "id": "b",
+          "text": "vuelva"
+        },
+        {
+          "id": "c",
+          "text": "volviera"
+        },
+        {
+          "id": "d",
+          "text": "vuelve"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Cada vez que з повторюваними реальними діями та основним se prepara вимагає індикатива.",
+      "exampleEs": "Cada vez que Ana vuelve del gimnasio, se prepara un té.",
+      "exampleUk": "Щоразу, коли Ана повертається зі спортзалу, вона готує собі чай.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oposición indicativo/subjuntivo"
+    },
+    {
+      "id": "B1-04-Q04",
+      "topicId": "B1-04",
+      "level": "B1",
+      "conceptIds": [
+        "mood-purpose"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Te dejo mi número para que me ___ si hay cambios.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avisarás"
+        },
+        {
+          "id": "b",
+          "text": "avisaste"
+        },
+        {
+          "id": "c",
+          "text": "avisas"
+        },
+        {
+          "id": "d",
+          "text": "avises"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Para que вводить мету, тому особова форма після нього стоїть у субхунтиві.",
+      "exampleEs": "Te dejo mi número para que me avises si hay cambios.",
+      "exampleUk": "Залишаю тобі свій номер, щоб ти попередив мене, якщо будуть зміни.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oposición indicativo/subjuntivo"
+    },
+    {
+      "id": "B1-04-Q05",
+      "topicId": "B1-04",
+      "level": "B1",
+      "conceptIds": [
+        "mood-nonexistent"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "No existe ningún tren que ___ directamente esos dos pueblos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "unirá"
+        },
+        {
+          "id": "b",
+          "text": "une"
+        },
+        {
+          "id": "c",
+          "text": "una"
+        },
+        {
+          "id": "d",
+          "text": "unió"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Заперечується існування такого потяга. Після ningún tren que в цьому контексті потрібен субхунтив unir — una.",
+      "exampleEs": "No existe ningún tren que una directamente esos dos pueblos.",
+      "exampleUk": "Немає жодного потяга, який безпосередньо сполучав би ці два селища.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oposición indicativo/subjuntivo"
+    },
+    {
+      "id": "B1-04-Q06",
+      "topicId": "B1-04",
+      "level": "B1",
+      "conceptIds": [
+        "mood-assertion"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я впевнений, що вона має ключ.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dudo que tenga la llave."
+        },
+        {
+          "id": "b",
+          "text": "Le pido que traiga la llave."
+        },
+        {
+          "id": "c",
+          "text": "Ojalá tenga la llave."
+        },
+        {
+          "id": "d",
+          "text": "Estoy seguro de que tiene la llave."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Estoy seguro de que + індикатив передає впевненість; інші репліки виражають сумнів, побажання або прохання.",
+      "exampleEs": "Estoy seguro de que tiene la llave.",
+      "exampleUk": "Я впевнений, що вона має ключ.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oposición indicativo/subjuntivo"
+    },
+    {
+      "id": "B1-04-Q07",
+      "topicId": "B1-04",
+      "level": "B1",
+      "conceptIds": [
+        "mood-denial"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Не думаю, що є черга.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No creo que haya cola."
+        },
+        {
+          "id": "b",
+          "text": "Creo que hay cola."
+        },
+        {
+          "id": "c",
+          "text": "Sé que hubo cola."
+        },
+        {
+          "id": "d",
+          "text": "Quiero que haya cola."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "No creo que + haya передає відсутність переконання щодо наявності черги.",
+      "exampleEs": "No creo que haya cola.",
+      "exampleUk": "Не думаю, що є черга.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oposición indicativo/subjuntivo"
+    },
+    {
+      "id": "B1-04-Q08",
+      "topicId": "B1-04",
+      "level": "B1",
+      "conceptIds": [
+        "mood-time"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я напишу тобі, щойно дізнаюся ціну.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me escribiste cuando supiste el precio."
+        },
+        {
+          "id": "b",
+          "text": "Te escribo siempre que sé el precio."
+        },
+        {
+          "id": "c",
+          "text": "Te escribiré en cuanto sepa el precio."
+        },
+        {
+          "id": "d",
+          "text": "Te escribiré antes de preguntar el precio."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "En cuanto перед ще не здійсненою майбутньою подією поєднується із sepa.",
+      "exampleEs": "Te escribiré en cuanto sepa el precio.",
+      "exampleUk": "Я напишу тобі, щойно дізнаюся ціну.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oposición indicativo/subjuntivo"
+    },
+    {
+      "id": "B1-04-Q09",
+      "topicId": "B1-04",
+      "level": "B1",
+      "conceptIds": [
+        "mood-known-relative"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я знаю лікарку, яка працює в Севільї.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conozco a una médica que trabaja en Sevilla."
+        },
+        {
+          "id": "b",
+          "text": "No conozco a nadie que trabaje en Sevilla."
+        },
+        {
+          "id": "c",
+          "text": "Conozco Sevilla porque soy médica."
+        },
+        {
+          "id": "d",
+          "text": "Necesito una médica que trabaje en Sevilla."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Йдеться про конкретну знайому людину, тому її місце роботи подано як факт у формі trabaja.",
+      "exampleEs": "Conozco a una médica que trabaja en Sevilla.",
+      "exampleUk": "Я знаю лікарку, яка працює в Севільї.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oposición indicativo/subjuntivo"
+    },
+    {
+      "id": "B1-04-Q10",
+      "topicId": "B1-04",
+      "level": "B1",
+      "conceptIds": [
+        "mood-purpose"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Apaga la radio para que el bebé duerma.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Маля заснуло ще до того, як вимкнули радіо."
+        },
+        {
+          "id": "b",
+          "text": "Увімкни радіо, коли маля засне."
+        },
+        {
+          "id": "c",
+          "text": "Вимкни радіо, бо маля вже прокинулося."
+        },
+        {
+          "id": "d",
+          "text": "Вимкни радіо, щоб маля спало."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Para que + duerma називає мету вимкнення радіо.",
+      "exampleEs": "Apaga la radio para que el bebé duerma.",
+      "exampleUk": "Вимкни радіо, щоб маля спало.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oposición indicativo/subjuntivo"
+    },
+    {
+      "id": "B1-04-Q11",
+      "topicId": "B1-04",
+      "level": "B1",
+      "conceptIds": [
+        "mood-evaluation"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Es una pena que no puedas acompañarnos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я впевнений, що ти нас супроводжуєш."
+        },
+        {
+          "id": "b",
+          "text": "Шкода, що ти не можеш піти з нами."
+        },
+        {
+          "id": "c",
+          "text": "Не варто просити нас тебе провести."
+        },
+        {
+          "id": "d",
+          "text": "Сумніваюся, що ти йшов за нами."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Es una pena que виражає жаль. Puedas стосується співрозмовника.",
+      "exampleEs": "Es una pena que no puedas acompañarnos.",
+      "exampleUk": "Шкода, що ти не можеш піти з нами.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oposición indicativo/subjuntivo"
+    },
+    {
+      "id": "B1-04-Q12",
+      "topicId": "B1-04",
+      "level": "B1",
+      "conceptIds": [
+        "mood-unknown-relative"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Necesito un programa que funcione sin internet.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Моя програма перестала працювати через інтернет."
+        },
+        {
+          "id": "b",
+          "text": "Я шукаю інтернет для вже наявної програми."
+        },
+        {
+          "id": "c",
+          "text": "Я вже встановив програму і перевірив її без інтернету."
+        },
+        {
+          "id": "d",
+          "text": "Мені потрібна програма, яка працювала б без інтернету."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Funcione описує потрібну характеристику шуканої програми; її наявності мовець не стверджує.",
+      "exampleEs": "Necesito un programa que funcione sin internet.",
+      "exampleUk": "Мені потрібна програма, яка працювала б без інтернету.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oposición indicativo/subjuntivo"
+    },
+    {
+      "id": "B1-04-Q13",
+      "topicId": "B1-04",
+      "level": "B1",
+      "conceptIds": [
+        "mood-time"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Яке речення граматично правильно формулює план на випадок майбутнього повернення Пабло?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hablaremos cuando volverá Pablo."
+        },
+        {
+          "id": "b",
+          "text": "Hablaremos cuando vuelva Pablo."
+        },
+        {
+          "id": "c",
+          "text": "Hablaremos cuando volvió Pablo ayer."
+        },
+        {
+          "id": "d",
+          "text": "Hablaremos cuando volver Pablo."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "У підрядному часу майбутнє повернення після cuando передає vuelva.",
+      "exampleEs": "Hablaremos cuando vuelva Pablo.",
+      "exampleUk": "Ми поговоримо, коли повернеться Пабло.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oposición indicativo/subjuntivo"
+    },
+    {
+      "id": "B1-04-Q14",
+      "topicId": "B1-04",
+      "level": "B1",
+      "conceptIds": [
+        "mood-denial"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Оберіть заперечення правдивості повідомлення про закриття, сформульоване граматично правильно.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me alegra que cierren el parque."
+        },
+        {
+          "id": "b",
+          "text": "No es verdad que cierren el parque."
+        },
+        {
+          "id": "c",
+          "text": "Quiero que cierren el parque."
+        },
+        {
+          "id": "d",
+          "text": "Es verdad que cierran el parque."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "No es verdad que + субхунтив спростовує повідомлення. Решта відповідей передають інші наміри.",
+      "exampleEs": "No es verdad que cierren el parque.",
+      "exampleUk": "Неправда, що парк закривають.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oposición indicativo/subjuntivo"
+    },
+    {
+      "id": "B1-04-Q15",
+      "topicId": "B1-04",
+      "level": "B1",
+      "conceptIds": [
+        "mood-purpose"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Яке речення ставить підписання документів за мету передачі ручки?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Te paso el bolígrafo porque ya has firmado."
+        },
+        {
+          "id": "b",
+          "text": "Te paso el bolígrafo cuando me lo pides."
+        },
+        {
+          "id": "c",
+          "text": "Te paso el bolígrafo para que firmes."
+        },
+        {
+          "id": "d",
+          "text": "Te paso el bolígrafo después de que has firmado."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Para que firmes означає «щоб ти підписав» і прямо називає мету.",
+      "exampleEs": "Te paso el bolígrafo para que firmes.",
+      "exampleUk": "Я передаю тобі ручку, щоб ти підписав.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oposición indicativo/subjuntivo"
+    },
+    {
+      "id": "B1-04-Q16",
+      "topicId": "B1-04",
+      "level": "B1",
+      "conceptIds": [
+        "mood-assertion"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Оберіть правильне повідомлення про особисте спостереження тут і зараз.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Necesito que salga humo de la cocina."
+        },
+        {
+          "id": "b",
+          "text": "Veo que sale humo de la cocina."
+        },
+        {
+          "id": "c",
+          "text": "Quizá mañana salga humo de la cocina."
+        },
+        {
+          "id": "d",
+          "text": "Quiero ver si mañana sale humo de la cocina."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Veo que + індикатив представляє дим як факт, який мовець безпосередньо бачить.",
+      "exampleEs": "Veo que sale humo de la cocina.",
+      "exampleUk": "Я бачу, що з кухні йде дим.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oposición indicativo/subjuntivo"
+    },
+    {
+      "id": "B1-04-Q17",
+      "topicId": "B1-04",
+      "level": "B1",
+      "conceptIds": [
+        "mood-unknown-relative"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "У бюро подорожей ви не маєте конкретного готелю на прикметі й формулюєте вимогу до майбутнього вибору. Що скажете?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aquel hotel admitió a mi perro."
+        },
+        {
+          "id": "b",
+          "text": "Busco un hotel que admita perros."
+        },
+        {
+          "id": "c",
+          "text": "Mi hotel admite perros desde marzo."
+        },
+        {
+          "id": "d",
+          "text": "Reservé el hotel que vimos ayer."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Admita описує бажану властивість ще не вибраного готелю.",
+      "exampleEs": "Busco un hotel que admita perros.",
+      "exampleUk": "Я шукаю готель, куди можна з собаками.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oposición indicativo/subjuntivo"
+    },
+    {
+      "id": "B1-04-Q18",
+      "topicId": "B1-04",
+      "level": "B1",
+      "conceptIds": [
+        "mood-evaluation"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "«¡He conseguido plaza!» Ви хочете висловити саме радість через цей успіх. Оберіть репліку.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me alegra que tengas plaza."
+        },
+        {
+          "id": "b",
+          "text": "¿Es necesario tener plaza?"
+        },
+        {
+          "id": "c",
+          "text": "Dudo que tengas plaza."
+        },
+        {
+          "id": "d",
+          "text": "No me consta que tengas plaza."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Me alegra que + tengas передає емоційну реакцію на новину.",
+      "exampleEs": "Me alegra que tengas plaza.",
+      "exampleUk": "Радію, що в тебе є місце.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oposición indicativo/subjuntivo"
+    },
+    {
+      "id": "B1-04-Q19",
+      "topicId": "B1-04",
+      "level": "B1",
+      "conceptIds": [
+        "mood-known-relative"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«He encontrado un taller que repara bicicletas antiguas. Está en mi calle. Mi primo sigue buscando uno que abra los domingos». Що вже встановлено?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Усі недільні майстерні ремонтують старі велосипеди."
+        },
+        {
+          "id": "b",
+          "text": "Двоюрідний брат уже записався на ремонт."
+        },
+        {
+          "id": "c",
+          "text": "На вулиці мовця є майстерня, яка ремонтує старі велосипеди."
+        },
+        {
+          "id": "d",
+          "text": "Саме ця майстерня працює щонеділі."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Repara повідомляє відому властивість знайденої майстерні. Abra формулює окремий критерій пошуку.",
+      "exampleEs": "He encontrado un taller que repara bicicletas antiguas.",
+      "exampleUk": "Я знайшов майстерню, де ремонтують старі велосипеди.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oposición indicativo/subjuntivo"
+    },
+    {
+      "id": "B1-04-Q20",
+      "topicId": "B1-04",
+      "level": "B1",
+      "conceptIds": [
+        "mood-time"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«Cuando nieva, el autobús cambia de ruta. Mañana, si nieva, avisaremos en la web antes de que salga el primero». Що перше речення описує як звичну практику?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Гарантований сніг завтра."
+        },
+        {
+          "id": "b",
+          "text": "Скасування всіх завтрашніх рейсів."
+        },
+        {
+          "id": "c",
+          "text": "Зміну маршруту під час снігопаду."
+        },
+        {
+          "id": "d",
+          "text": "Виїзд першого автобуса без попередження."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Cuando nieva + cambia описує регулярний зв’язок. Mañana та si вводять окрему можливу ситуацію.",
+      "exampleEs": "Cuando nieva, el autobús cambia de ruta.",
+      "exampleUk": "Коли йде сніг, автобус змінює маршрут.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oposición indicativo/subjuntivo"
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+{
+  "id": "A2-04",
+  "title": "Pretérito perfecto: події, пов’язані з теперішнім",
+  "objectives": [
+    "Будувати haber + participio.",
+    "Розрізняти правильні й поширені неправильні дієприкметники.",
+    "Питати про досвід та підсумовувати незавершений період."
+  ],
+  "theory": "Pretérito perfecto compuesto утворюється з he, has, ha, hemos, habéis, han і незмінного дієприкметника: He llegado, Hemos comido, Habéis vivido. Запам’ятайте hecho, visto, dicho, escrito, puesto, abierto, vuelto. У значній частині Іспанії цей час часто вживають для подій у ще актуальному періоді або для досвіду до сьогодні. Звичний вибір часу різниться між регіонами. Не узгоджуйте дієприкметник із підметом: Ellas han vuelto.",
+  "questions": [
+    {
+      "id": "A2-04-Q01",
+      "topicId": "A2-04",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-auxiliary"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Esta semana yo ___ terminado dos libros. Утворіть pretérito perfecto.",
+      "options": [
+        {
+          "id": "a",
+          "text": "he"
+        },
+        {
+          "id": "b",
+          "text": "ha"
+        },
+        {
+          "id": "c",
+          "text": "has"
+        },
+        {
+          "id": "d",
+          "text": "han"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Для yo допоміжне haber має форму he. Terminado залишається незмінним.",
+      "exampleEs": "Esta semana he terminado dos libros.",
+      "exampleUk": "Цього тижня я дочитав або дочитала дві книжки.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pretérito perfecto de indicativo"
+    },
+    {
+      "id": "A2-04-Q02",
+      "topicId": "A2-04",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-participle"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "¿Has ___ la ventana? (abrir)",
+      "options": [
+        {
+          "id": "a",
+          "text": "abrido"
+        },
+        {
+          "id": "b",
+          "text": "abierta"
+        },
+        {
+          "id": "c",
+          "text": "abierto"
+        },
+        {
+          "id": "d",
+          "text": "abriendo"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Неправильний дієприкметник від abrir — abierto. Після haber він не узгоджується з ventana.",
+      "exampleEs": "¿Has abierto la ventana?",
+      "exampleUk": "Ти відчинив чи відчинила вікно?",
+      "curriculumReference": "PCIC A1-A2: Gramática, pretérito perfecto de indicativo"
+    },
+    {
+      "id": "A2-04-Q03",
+      "topicId": "A2-04",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-vosotros"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Chicos, ¿___ llamado ya a casa? Ужийте vosotros.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hemos"
+        },
+        {
+          "id": "b",
+          "text": "han"
+        },
+        {
+          "id": "c",
+          "text": "has"
+        },
+        {
+          "id": "d",
+          "text": "habéis"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "У звертанні до vosotros потрібне habéis. Llamado — дієприкметник від llamar.",
+      "exampleEs": "Chicos, ¿habéis llamado ya a casa?",
+      "exampleUk": "Друзі, ви вже телефонували додому?",
+      "curriculumReference": "PCIC A1-A2: Gramática, pretérito perfecto de indicativo"
+    },
+    {
+      "id": "A2-04-Q04",
+      "topicId": "A2-04",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-participle"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Mis padres han ___ de viaje. (volver)",
+      "options": [
+        {
+          "id": "a",
+          "text": "volvido"
+        },
+        {
+          "id": "b",
+          "text": "vueltos"
+        },
+        {
+          "id": "c",
+          "text": "vuelven"
+        },
+        {
+          "id": "d",
+          "text": "vuelto"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Volver має неправильний дієприкметник vuelto. Після han він не набуває множини.",
+      "exampleEs": "Mis padres han vuelto de viaje.",
+      "exampleUk": "Мої батьки повернулися з подорожі.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pretérito perfecto de indicativo"
+    },
+    {
+      "id": "A2-04-Q05",
+      "topicId": "A2-04",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-auxiliary"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Tú y yo ___ reservado una mesa para cuatro.",
+      "options": [
+        {
+          "id": "a",
+          "text": "habéis"
+        },
+        {
+          "id": "b",
+          "text": "han"
+        },
+        {
+          "id": "c",
+          "text": "hemos"
+        },
+        {
+          "id": "d",
+          "text": "has"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Група з мовцем відповідає nosotros. Її форма haber — hemos.",
+      "exampleEs": "Tú y yo hemos reservado una mesa para cuatro.",
+      "exampleUk": "Ми з тобою забронювали стіл на чотирьох.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pretérito perfecto de indicativo"
+    },
+    {
+      "id": "A2-04-Q06",
+      "topicId": "A2-04",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-experience"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ти коли-небудь бував у Гранаді?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Has estado alguna vez en Granada?"
+        },
+        {
+          "id": "b",
+          "text": "¿Has vivido siempre en Granada?"
+        },
+        {
+          "id": "c",
+          "text": "¿Has salido ya de Granada?"
+        },
+        {
+          "id": "d",
+          "text": "¿Han estado alguna vez en Granada?"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Has estado запитує про досвід співрозмовника до теперішнього моменту. Alguna vez — «коли-небудь».",
+      "exampleEs": "¿Has estado alguna vez en Granada?",
+      "exampleUk": "Ти коли-небудь бував у Гранаді?",
+      "curriculumReference": "PCIC A1-A2: Gramática, pretérito perfecto de indicativo"
+    },
+    {
+      "id": "A2-04-Q07",
+      "topicId": "A2-04",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-negation"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ми ще не снідали.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ya hemos desayunado."
+        },
+        {
+          "id": "b",
+          "text": "Todavía no hemos desayunado."
+        },
+        {
+          "id": "c",
+          "text": "Todavía no habéis desayunado."
+        },
+        {
+          "id": "d",
+          "text": "No hemos cenado todavía."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Todavía no передає «ще не». Hemos desayunado відповідає «ми снідали».",
+      "exampleEs": "Todavía no hemos desayunado.",
+      "exampleUk": "Ми ще не снідали.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pretérito perfecto de indicativo"
+    },
+    {
+      "id": "A2-04-Q08",
+      "topicId": "A2-04",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-participle"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Вона вже написала повідомлення.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ya ha escrito el mensaje."
+        },
+        {
+          "id": "b",
+          "text": "Ya he escrito el mensaje."
+        },
+        {
+          "id": "c",
+          "text": "Ya ha leído el mensaje."
+        },
+        {
+          "id": "d",
+          "text": "Todavía no ha escrito el mensaje."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Ha escrito — форма третьої особи однини від escribir. Ya вказує, що дія вже відбулася.",
+      "exampleEs": "Ya ha escrito el mensaje.",
+      "exampleUk": "Вона вже написала повідомлення.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pretérito perfecto de indicativo"
+    },
+    {
+      "id": "A2-04-Q09",
+      "topicId": "A2-04",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-frequency"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Цього місяця я двічі відвідав музей.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Este año he visitado el museo dos veces."
+        },
+        {
+          "id": "b",
+          "text": "Este mes hemos visitado el museo dos veces."
+        },
+        {
+          "id": "c",
+          "text": "Este mes he visitado el museo una vez."
+        },
+        {
+          "id": "d",
+          "text": "Este mes he visitado el museo dos veces."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Este mes зберігає часову рамку, he visitado — особу мовця, а dos veces — кількість відвідин.",
+      "exampleEs": "Este mes he visitado el museo dos veces.",
+      "exampleUk": "Цього місяця я двічі відвідав музей.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pretérito perfecto de indicativo"
+    },
+    {
+      "id": "A2-04-Q10",
+      "topicId": "A2-04",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-participle"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Як перекласти «Han puesto la mesa en el jardín.» українською?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Вони прибрали стіл із саду."
+        },
+        {
+          "id": "b",
+          "text": "Ви накрили на стіл у кухні."
+        },
+        {
+          "id": "c",
+          "text": "Вони накрили на стіл у саду."
+        },
+        {
+          "id": "d",
+          "text": "Вони купили садовий стіл."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Han puesto — форма множини з дієприкметником puesto. Poner la mesa означає накривати на стіл.",
+      "exampleEs": "Han puesto la mesa en el jardín.",
+      "exampleUk": "Вони накрили на стіл у саду.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pretérito perfecto de indicativo"
+    },
+    {
+      "id": "A2-04-Q11",
+      "topicId": "A2-04",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-experience"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Як перекласти «Nunca he probado el pulpo.» українською?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я більше не їм восьминога."
+        },
+        {
+          "id": "b",
+          "text": "Я ще ніколи не куштував або не куштувала восьминога."
+        },
+        {
+          "id": "c",
+          "text": "Я куштую восьминога щодня."
+        },
+        {
+          "id": "d",
+          "text": "Я ніколи не готував або не готувала восьминога."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Nunca he probado виключає такий досвід до сьогодні. Probar їжу означає скуштувати її.",
+      "exampleEs": "Nunca he probado el pulpo.",
+      "exampleUk": "Я ще ніколи не куштував або не куштувала восьминога.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pretérito perfecto de indicativo"
+    },
+    {
+      "id": "A2-04-Q12",
+      "topicId": "A2-04",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-frequency"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Як перекласти «Hoy ha llovido tres veces.» українською?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Сьогодні дощитиме три дні."
+        },
+        {
+          "id": "b",
+          "text": "Учора дощило три години."
+        },
+        {
+          "id": "c",
+          "text": "Сьогодні дощить безперервно."
+        },
+        {
+          "id": "d",
+          "text": "Сьогодні тричі дощило."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Ha llovido — безособова форма від llover. Tres veces рахує окремі випадки.",
+      "exampleEs": "Hoy ha llovido tres veces.",
+      "exampleUk": "Сьогодні тричі дощило.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pretérito perfecto de indicativo"
+    },
+    {
+      "id": "A2-04-Q13",
+      "topicId": "A2-04",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-agreement"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Оберіть нормативне речення з haber і дієприкметником.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las alumnas han hecho el ejercicio."
+        },
+        {
+          "id": "b",
+          "text": "Las alumnas han hechas el ejercicio."
+        },
+        {
+          "id": "c",
+          "text": "Las alumnas ha hecho el ejercicio."
+        },
+        {
+          "id": "d",
+          "text": "Las alumnas han hacido el ejercicio."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Han узгоджується з las alumnas. Hecho — незмінний неправильний дієприкметник від hacer.",
+      "exampleEs": "Las alumnas han hecho el ejercicio.",
+      "exampleUk": "Учениці виконали вправу.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pretérito perfecto de indicativo"
+    },
+    {
+      "id": "A2-04-Q14",
+      "topicId": "A2-04",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-position"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як правильно вжити lo у стверджувальному pretérito perfecto зі значенням «Я це бачив»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lo he visto."
+        },
+        {
+          "id": "b",
+          "text": "He lo visto."
+        },
+        {
+          "id": "c",
+          "text": "He vístolo."
+        },
+        {
+          "id": "d",
+          "text": "He visto lo."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "У сучасному нейтральному мовленні займенник ставиться перед особовою формою haber.",
+      "exampleEs": "Lo he visto.",
+      "exampleUk": "Я це бачив.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pretérito perfecto de indicativo"
+    },
+    {
+      "id": "A2-04-Q15",
+      "topicId": "A2-04",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-participle"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Який варіант правильно передає «Ти сказав правду» в pretérito perfecto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Has decido la verdad."
+        },
+        {
+          "id": "b",
+          "text": "Has dice la verdad."
+        },
+        {
+          "id": "c",
+          "text": "Has dicho la verdad."
+        },
+        {
+          "id": "d",
+          "text": "Ha dicho tú la verdad."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Decir має неправильний дієприкметник dicho, а для tú допоміжне дієслово має форму has.",
+      "exampleEs": "Has dicho la verdad.",
+      "exampleUk": "Ти сказав правду.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pretérito perfecto de indicativo"
+    },
+    {
+      "id": "A2-04-Q16",
+      "topicId": "A2-04",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-auxiliary"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "У якому запитанні правильно вжито pretérito perfecto з usted?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Has recibido usted la factura?"
+        },
+        {
+          "id": "b",
+          "text": "¿Ha recibido usted la factura?"
+        },
+        {
+          "id": "c",
+          "text": "¿Ha recibida usted la factura?"
+        },
+        {
+          "id": "d",
+          "text": "¿Han recibir usted la factura?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Usted потребує третьої особи однини ha, після якої стоїть recibido.",
+      "exampleEs": "¿Ha recibido usted la factura?",
+      "exampleUk": "Ви отримали рахунок?",
+      "curriculumReference": "PCIC A1-A2: Gramática, pretérito perfecto de indicativo"
+    },
+    {
+      "id": "A2-04-Q17",
+      "topicId": "A2-04",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-negation"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "На запитання «¿Ya has comprado los billetes?» ви хочете відповісти, що ще їх не купили. Що скажете?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sí, ya los he comprado."
+        },
+        {
+          "id": "b",
+          "text": "No, todavía no los has comprado."
+        },
+        {
+          "id": "c",
+          "text": "No, todavía no los he comprado."
+        },
+        {
+          "id": "d",
+          "text": "Sí, ya los han comprado."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Todavía no означає «ще не», los замінює billetes, а he вказує на мовця.",
+      "exampleEs": "No, todavía no los he comprado.",
+      "exampleUk": "Ні, я ще їх не купив або не купила.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pretérito perfecto de indicativo"
+    },
+    {
+      "id": "A2-04-Q18",
+      "topicId": "A2-04",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-result"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "Ви виходите з квартири. Сусід питає, чому ви повернулися. Поясніть у pretérito perfecto, що забули ключі.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me dejaré las llaves en casa."
+        },
+        {
+          "id": "b",
+          "text": "Me he dejado las llaves en casa."
+        },
+        {
+          "id": "c",
+          "text": "Te has dejado las llaves en casa."
+        },
+        {
+          "id": "d",
+          "text": "Me he llevado las llaves de casa."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Dejarse algo en casa означає забути річ удома. Me he dejado називає завершену дію мовця з актуальним наслідком.",
+      "exampleEs": "Me he dejado las llaves en casa.",
+      "exampleUk": "Я забув або забула ключі вдома.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pretérito perfecto de indicativo"
+    },
+    {
+      "id": "A2-04-Q19",
+      "topicId": "A2-04",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-negation"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«Hoy hemos limpiado la cocina y el baño. El salón todavía no lo hemos limpiado». Яка кімната ще чекає на прибирання?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Кухня."
+        },
+        {
+          "id": "b",
+          "text": "Вітальня."
+        },
+        {
+          "id": "c",
+          "text": "Ванна кімната."
+        },
+        {
+          "id": "d",
+          "text": "Кухня й ванна кімната."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "El salón повторно позначено займенником lo. Todavía no заперечує завершення саме цієї частини роботи.",
+      "exampleEs": "Todavía no hemos limpiado el salón.",
+      "exampleUk": "Ми ще не прибрали у вітальні.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pretérito perfecto de indicativo"
+    },
+    {
+      "id": "A2-04-Q20",
+      "topicId": "A2-04",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-frequency"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«Es mi tercera visita a Burgos. Esta vez he venido en autobús; las otras dos veces vine en coche». Як людина приїхала цього разу?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Машиною."
+        },
+        {
+          "id": "b",
+          "text": "Двома різними потягами."
+        },
+        {
+          "id": "c",
+          "text": "Велосипедом."
+        },
+        {
+          "id": "d",
+          "text": "Автобусом."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Esta vez виділяє теперішній приїзд, описаний формою he venido. Автомобіль стосується двох попередніх поїздок.",
+      "exampleEs": "Esta vez he venido en autobús.",
+      "exampleUk": "Цього разу я приїхав або приїхала автобусом.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pretérito perfecto de indicativo"
+    }
+  ]
+}

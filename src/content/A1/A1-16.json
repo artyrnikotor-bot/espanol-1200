@@ -1,0 +1,692 @@
+{
+  "id": "A1-16",
+  "title": "Родина, дім, їжа й повсякденні справи",
+  "objectives": [
+    "Називати родинні зв’язки.",
+    "Розпізнавати кімнати, продукти та побутові дії.",
+    "Розуміти короткі домашні записки."
+  ],
+  "theory": "Hermano — брат, hijo — син, padres — батьки. У квартирі dormitorio слугує для сну, cocina — для приготування їжі. Desayunar означає снідати, cenar — вечеряти. В Іспанії la comida може означати і їжу загалом, і основний денний прийом їжі. Одна поширена пастка — плутати el vaso (склянка) з la taza (чашка).",
+  "questions": [
+    {
+      "id": "A1-16-Q01",
+      "topicId": "A1-16",
+      "level": "A1",
+      "conceptIds": [
+        "family-kinship"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "La madre de mi madre es mi ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tía"
+        },
+        {
+          "id": "b",
+          "text": "hija"
+        },
+        {
+          "id": "c",
+          "text": "prima"
+        },
+        {
+          "id": "d",
+          "text": "abuela"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Матір одного з батьків називають abuela.",
+      "exampleEs": "La madre de mi madre es mi abuela.",
+      "exampleUk": "Мама моєї мами — моя бабуся.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, relaciones personales, alimentación y vivienda"
+    },
+    {
+      "id": "A1-16-Q02",
+      "topicId": "A1-16",
+      "level": "A1",
+      "conceptIds": [
+        "home-rooms"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Як іспанською назвати кімнату, спеціально призначену для сну? Por la noche duermo en mi ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dormitorio"
+        },
+        {
+          "id": "b",
+          "text": "garaje"
+        },
+        {
+          "id": "c",
+          "text": "balcón"
+        },
+        {
+          "id": "d",
+          "text": "pasillo"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Dormitorio — кімната, призначена для сну. Cama означає «ліжко».",
+      "exampleEs": "Por la noche duermo en mi dormitorio, en una cama grande.",
+      "exampleUk": "Уночі я сплю у своїй спальні на великому ліжку.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, relaciones personales, alimentación y vivienda"
+    },
+    {
+      "id": "A1-16-Q03",
+      "topicId": "A1-16",
+      "level": "A1",
+      "conceptIds": [
+        "meals-breakfast"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Por la mañana, antes de ir al colegio, ___ leche con cereales. (снідаю)",
+      "options": [
+        {
+          "id": "a",
+          "text": "desayuno"
+        },
+        {
+          "id": "b",
+          "text": "ceno"
+        },
+        {
+          "id": "c",
+          "text": "cenas"
+        },
+        {
+          "id": "d",
+          "text": "desayunan"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Для ранкового прийому їжі вживають desayunar. Мовець говорить про себе, тому desayuno.",
+      "exampleEs": "Por la mañana, antes de ir al colegio, desayuno leche con cereales.",
+      "exampleUk": "Уранці перед школою я снідаю молоком із пластівцями.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, relaciones personales, alimentación y vivienda"
+    },
+    {
+      "id": "A1-16-Q04",
+      "topicId": "A1-16",
+      "level": "A1",
+      "conceptIds": [
+        "food-utensils"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Para cortar el pan uso un ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tenedor"
+        },
+        {
+          "id": "b",
+          "text": "cuchillo"
+        },
+        {
+          "id": "c",
+          "text": "vaso"
+        },
+        {
+          "id": "d",
+          "text": "plato"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Cuchillo — ніж, яким ріжуть хліб. Tenedor — виделка.",
+      "exampleEs": "Para cortar el pan uso un cuchillo.",
+      "exampleUk": "Щоб нарізати хліб, я користуюся ножем.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, relaciones personales, alimentación y vivienda"
+    },
+    {
+      "id": "A1-16-Q05",
+      "topicId": "A1-16",
+      "level": "A1",
+      "conceptIds": [
+        "daily-chores"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Después de cenar, pongo los platos sucios en el ___. (посудомийну машину)",
+      "options": [
+        {
+          "id": "a",
+          "text": "armario"
+        },
+        {
+          "id": "b",
+          "text": "frigorífico"
+        },
+        {
+          "id": "c",
+          "text": "lavavajillas"
+        },
+        {
+          "id": "d",
+          "text": "horno"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Lavavajillas — посудомийна машина. Слово має однакову форму в однині й множині. Артикль el тут указує на один прилад.",
+      "exampleEs": "Después de cenar, pongo los platos sucios en el lavavajillas.",
+      "exampleUk": "Після вечері я складаю брудні тарілки в посудомийну машину.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, relaciones personales, alimentación y vivienda"
+    },
+    {
+      "id": "A1-16-Q06",
+      "topicId": "A1-16",
+      "level": "A1",
+      "conceptIds": [
+        "family-kinship"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Мій дядько живе сам».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mi primo vive solo."
+        },
+        {
+          "id": "b",
+          "text": "Mi tío vive conmigo."
+        },
+        {
+          "id": "c",
+          "text": "Mi sobrino vive solo."
+        },
+        {
+          "id": "d",
+          "text": "Mi tío vive solo."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Tío — дядько. Vive solo означає «живе сам».",
+      "exampleEs": "Mi tío vive solo.",
+      "exampleUk": "Мій дядько живе сам.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, relaciones personales, alimentación y vivienda"
+    },
+    {
+      "id": "A1-16-Q07",
+      "topicId": "A1-16",
+      "level": "A1",
+      "conceptIds": [
+        "home-rooms"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «У їдальні є стіл».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hay una mesa en el baño."
+        },
+        {
+          "id": "b",
+          "text": "Hay una mesa en el comedor."
+        },
+        {
+          "id": "c",
+          "text": "Hay una silla en el comedor."
+        },
+        {
+          "id": "d",
+          "text": "Hay una cama en la cocina."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Comedor — їдальня, mesa — стіл. Hay вводить предмет, наявний у кімнаті.",
+      "exampleEs": "Hay una mesa en el comedor.",
+      "exampleUk": "У їдальні є стіл.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, relaciones personales, alimentación y vivienda"
+    },
+    {
+      "id": "A1-16-Q08",
+      "topicId": "A1-16",
+      "level": "A1",
+      "conceptIds": [
+        "food-shopping"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Купую пів кілограма помідорів».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Compro medio kilo de tomates."
+        },
+        {
+          "id": "b",
+          "text": "Compro dos kilos de tomates."
+        },
+        {
+          "id": "c",
+          "text": "Vendo medio kilo de tomates."
+        },
+        {
+          "id": "d",
+          "text": "Compro medio kilo de patatas."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Medio kilo de означає пів кілограма певного продукту. Tomates — помідори.",
+      "exampleEs": "Compro medio kilo de tomates.",
+      "exampleUk": "Купую пів кілограма помідорів.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, relaciones personales, alimentación y vivienda"
+    },
+    {
+      "id": "A1-16-Q09",
+      "topicId": "A1-16",
+      "level": "A1",
+      "conceptIds": [
+        "daily-chores"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Ми накриваємо на стіл».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quitamos la mesa."
+        },
+        {
+          "id": "b",
+          "text": "Ponéis la mesa."
+        },
+        {
+          "id": "c",
+          "text": "Ponemos la mesa."
+        },
+        {
+          "id": "d",
+          "text": "Limpiamos el suelo."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Poner la mesa означає розставляти посуд до їжі. Ponemos — «ми накриваємо».",
+      "exampleEs": "Ponemos la mesa.",
+      "exampleUk": "Ми накриваємо на стіл.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, relaciones personales, alimentación y vivienda"
+    },
+    {
+      "id": "A1-16-Q10",
+      "topicId": "A1-16",
+      "level": "A1",
+      "conceptIds": [
+        "family-kinship"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Mi hermana tiene dos hijos».",
+      "options": [
+        {
+          "id": "a",
+          "text": "У моєї сестри два брати."
+        },
+        {
+          "id": "b",
+          "text": "У моєї сестри двоє дітей."
+        },
+        {
+          "id": "c",
+          "text": "У моєї доньки двоє дітей."
+        },
+        {
+          "id": "d",
+          "text": "У мене дві сестри."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Mi hermana — моя сестра. Множина hijos може охоплювати дітей незалежно від їхньої статі.",
+      "exampleEs": "Mi hermana tiene dos hijos.",
+      "exampleUk": "У моєї сестри двоє дітей.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, relaciones personales, alimentación y vivienda"
+    },
+    {
+      "id": "A1-16-Q11",
+      "topicId": "A1-16",
+      "level": "A1",
+      "conceptIds": [
+        "home-furniture"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Las toallas están en el armario».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Рушники в шафі."
+        },
+        {
+          "id": "b",
+          "text": "Рушники на підлозі."
+        },
+        {
+          "id": "c",
+          "text": "Простирадла в шафі."
+        },
+        {
+          "id": "d",
+          "text": "Рушники у пральній машині."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Toallas — рушники, armario — шафа.",
+      "exampleEs": "Las toallas están en el armario.",
+      "exampleUk": "Рушники в шафі.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, relaciones personales, alimentación y vivienda"
+    },
+    {
+      "id": "A1-16-Q12",
+      "topicId": "A1-16",
+      "level": "A1",
+      "conceptIds": [
+        "meals-dinner"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Hoy cenamos fuera de casa».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Сьогодні ми снідаємо надворі."
+        },
+        {
+          "id": "b",
+          "text": "Сьогодні ми вечеряємо вдома."
+        },
+        {
+          "id": "c",
+          "text": "Учора ми вечеряли вдома."
+        },
+        {
+          "id": "d",
+          "text": "Сьогодні ми вечеряємо поза домом."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Cenar — вечеряти, fuera de casa — поза домом. Це може бути й у приміщенні, наприклад у ресторані.",
+      "exampleEs": "Hoy cenamos fuera de casa.",
+      "exampleUk": "Сьогодні ми вечеряємо поза домом.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, relaciones personales, alimentación y vivienda"
+    },
+    {
+      "id": "A1-16-Q13",
+      "topicId": "A1-16",
+      "level": "A1",
+      "conceptIds": [
+        "family-kinship"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "У якому реченні правильно узгоджено назву родички й прикметник?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mi sobrina es pequeño."
+        },
+        {
+          "id": "b",
+          "text": "Mi sobrina son pequeñas."
+        },
+        {
+          "id": "c",
+          "text": "Mi sobrina es pequeña."
+        },
+        {
+          "id": "d",
+          "text": "Mi sobrina eres pequeña."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Sobrina — племінниця. В однині жіночого роду прикметник має форму pequeña.",
+      "exampleEs": "Mi sobrina es pequeña.",
+      "exampleUk": "Моя племінниця мала.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, relaciones personales, alimentación y vivienda"
+    },
+    {
+      "id": "A1-16-Q14",
+      "topicId": "A1-16",
+      "level": "A1",
+      "conceptIds": [
+        "food-units"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Як правильно попросити одну пляшку води?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Me trae un botella de agua?"
+        },
+        {
+          "id": "b",
+          "text": "¿Me trae una botella de agua?"
+        },
+        {
+          "id": "c",
+          "text": "¿Me trae una botella del aguas?"
+        },
+        {
+          "id": "d",
+          "text": "¿Me trae una botella a agua?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Botella жіночого роду, а вміст посудини вводиться через de.",
+      "exampleEs": "Una botella de agua, por favor.",
+      "exampleUk": "Пляшку води, будь ласка.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, relaciones personales, alimentación y vivienda"
+    },
+    {
+      "id": "A1-16-Q15",
+      "topicId": "A1-16",
+      "level": "A1",
+      "conceptIds": [
+        "home-furniture"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Як правильно сказати про два стільці на кухні?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hay dos silla en la cocina."
+        },
+        {
+          "id": "b",
+          "text": "Hay dos sillones en la cocina."
+        },
+        {
+          "id": "c",
+          "text": "Hay dos sillas en la cocina."
+        },
+        {
+          "id": "d",
+          "text": "Hay dos sillas en el cocina."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Після dos потрібна множина sillas. Cocina тут уживається з артиклем la.",
+      "exampleEs": "Hay dos sillas en la cocina.",
+      "exampleUk": "На кухні є два стільці.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, relaciones personales, alimentación y vivienda"
+    },
+    {
+      "id": "A1-16-Q16",
+      "topicId": "A1-16",
+      "level": "A1",
+      "conceptIds": [
+        "daily-chores"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Знайдіть граматично правильний опис звички.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mi padre preparan la cena."
+        },
+        {
+          "id": "b",
+          "text": "Mi padre prepara el cena."
+        },
+        {
+          "id": "c",
+          "text": "Mi padre preparo la cena."
+        },
+        {
+          "id": "d",
+          "text": "Mi padre prepara la cena."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Mi padre вимагає prepara, а cena жіночого роду.",
+      "exampleEs": "Mi padre prepara la cena.",
+      "exampleUk": "Мій батько готує вечерю.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, relaciones personales, alimentación y vivienda"
+    },
+    {
+      "id": "A1-16-Q17",
+      "topicId": "A1-16",
+      "level": "A1",
+      "conceptIds": [
+        "food-utensils"
+      ],
+      "difficulty": 1,
+      "type": "dialogue",
+      "prompt": "До супу вам принесли виделку. Попросіть ложку.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Una servilleta, por favor."
+        },
+        {
+          "id": "b",
+          "text": "Una cuchara, por favor."
+        },
+        {
+          "id": "c",
+          "text": "Un cuchillo, por favor."
+        },
+        {
+          "id": "d",
+          "text": "Un vaso, por favor."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Cuchara — ложка, потрібна для супу. Servilleta — серветка.",
+      "exampleEs": "Una cuchara, por favor.",
+      "exampleUk": "Ложку, будь ласка.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, relaciones personales, alimentación y vivienda"
+    },
+    {
+      "id": "A1-16-Q18",
+      "topicId": "A1-16",
+      "level": "A1",
+      "conceptIds": [
+        "family-kinship"
+      ],
+      "difficulty": 1,
+      "type": "dialogue",
+      "prompt": "Вам показують фото й питають «¿Quién es esta chica?». Як представити свою двоюрідну сестру?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es mi abuela."
+        },
+        {
+          "id": "b",
+          "text": "Es mi tía."
+        },
+        {
+          "id": "c",
+          "text": "Es mi prima."
+        },
+        {
+          "id": "d",
+          "text": "Es mi madre."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Prima означає двоюрідну сестру. Tía — тітка.",
+      "exampleEs": "Es mi prima.",
+      "exampleUk": "Це моя двоюрідна сестра.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, relaciones personales, alimentación y vivienda"
+    },
+    {
+      "id": "A1-16-Q19",
+      "topicId": "A1-16",
+      "level": "A1",
+      "conceptIds": [
+        "food-shopping"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Queda pan para hoy. No hay huevos. Compra seis al volver, por favor». Що просять принести?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Шість хлібин."
+        },
+        {
+          "id": "b",
+          "text": "Шість булочок."
+        },
+        {
+          "id": "c",
+          "text": "Яйця та шість хлібин."
+        },
+        {
+          "id": "d",
+          "text": "Шість яєць."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Після no hay huevos число seis замінює шість яєць. Хліб на сьогодні ще є.",
+      "exampleEs": "Compra seis huevos al volver.",
+      "exampleUk": "На зворотному шляху купи шість яєць.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, relaciones personales, alimentación y vivienda"
+    },
+    {
+      "id": "A1-16-Q20",
+      "topicId": "A1-16",
+      "level": "A1",
+      "conceptIds": [
+        "daily-chores"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Mi madre cocina y yo lavo los platos. Mi hermano pequeño seca los vasos con un paño». Хто витирає склянки?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Молодший брат."
+        },
+        {
+          "id": "b",
+          "text": "Мати."
+        },
+        {
+          "id": "c",
+          "text": "Оповідач."
+        },
+        {
+          "id": "d",
+          "text": "Уся родина разом."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Secar означає витирати насухо. Підмет при seca — mi hermano pequeño.",
+      "exampleEs": "Mi hermano seca los vasos.",
+      "exampleUk": "Мій брат витирає склянки.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, relaciones personales, alimentación y vivienda"
+    }
+  ]
+}

@@ -1,0 +1,691 @@
+{
+  "id": "B1-06",
+  "title": "Минулі часи в розповіді",
+  "objectives": [
+    "Розрізняти тло, послідовні події та попередню дію",
+    "Відстежувати зміст часових маркерів"
+  ],
+  "theory": "Imperfecto описує стан, звичку або перебіг дії зсередини: Dormía cuando sonó el móvil. Indefinido просуває розповідь через завершені події: Contesté y salí. Pluscuamperfecto повертає до попередньої події: Ya habían llamado antes. Не прив’язуйте вибір лише до тривалості: Vivió allí veinte años описує завершений період незалежно від його довжини.",
+  "questions": [
+    {
+      "id": "B1-06-Q01",
+      "topicId": "B1-06",
+      "level": "B1",
+      "conceptIds": [
+        "narration-background"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Опишіть дію, що вже тривала під час раптового звуку — Mientras yo ___ la cebolla, sonó el timbre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "corté"
+        },
+        {
+          "id": "b",
+          "text": "había cortado"
+        },
+        {
+          "id": "c",
+          "text": "corto"
+        },
+        {
+          "id": "d",
+          "text": "cortaba"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Mientras cortaba створює тло для події sonó. З погляду розповіді нарізання ще тривало.",
+      "exampleEs": "Mientras yo cortaba la cebolla, sonó el timbre.",
+      "exampleUk": "Поки я нарізав цибулю, пролунав дзвінок.",
+      "curriculumReference": "PCIC B1-B2: Gramática, tiempos del pasado en la narración"
+    },
+    {
+      "id": "B1-06-Q02",
+      "topicId": "B1-06",
+      "level": "B1",
+      "conceptIds": [
+        "narration-sequence"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Вставте indefinido для наступної завершеної дії — El ciclista frenó, miró a ambos lados y ___ la calle.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cruzó"
+        },
+        {
+          "id": "b",
+          "text": "cruzaba"
+        },
+        {
+          "id": "c",
+          "text": "había cruzado"
+        },
+        {
+          "id": "d",
+          "text": "cruzará"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Послідовні завершені дії перелічено у формі indefinido — frenó, miró, cruzó.",
+      "exampleEs": "El ciclista frenó, miró a ambos lados y cruzó la calle.",
+      "exampleUk": "Велосипедист загальмував, поглянув в обидва боки й перетнув вулицю.",
+      "curriculumReference": "PCIC B1-B2: Gramática, tiempos del pasado en la narración"
+    },
+    {
+      "id": "B1-06-Q03",
+      "topicId": "B1-06",
+      "level": "B1",
+      "conceptIds": [
+        "narration-anterior"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Доповніть згадку про попередню подію в pluscuamperfecto — No reconocí el portal porque lo ___ pintado de azul.",
+      "options": [
+        {
+          "id": "a",
+          "text": "han"
+        },
+        {
+          "id": "b",
+          "text": "habrán"
+        },
+        {
+          "id": "c",
+          "text": "habrían"
+        },
+        {
+          "id": "d",
+          "text": "habían"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Habían pintado означає, що вхід пофарбували до того, як мовець спробував його впізнати.",
+      "exampleEs": "No reconocí el portal porque lo habían pintado de azul.",
+      "exampleUk": "Я не впізнав вхід, бо його пофарбували в синій колір.",
+      "curriculumReference": "PCIC B1-B2: Gramática, tiempos del pasado en la narración"
+    },
+    {
+      "id": "B1-06-Q04",
+      "topicId": "B1-06",
+      "level": "B1",
+      "conceptIds": [
+        "narration-habit"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Для давньої звички в imperfecto — De niños, mis primos y yo ___ cromos todos los recreos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "intercambiáis"
+        },
+        {
+          "id": "b",
+          "text": "intercambiábamos"
+        },
+        {
+          "id": "c",
+          "text": "intercambiaremos"
+        },
+        {
+          "id": "d",
+          "text": "intercambiaste"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Повторювану дитячу звичку описуємо imperfecto. Підмет включає мовця, тож потрібна перша особа множини.",
+      "exampleEs": "De niños, mis primos y yo intercambiábamos cromos todos los recreos.",
+      "exampleUk": "У дитинстві ми з двоюрідними братами обмінювалися колекційними наліпками на кожній перерві.",
+      "curriculumReference": "PCIC B1-B2: Gramática, tiempos del pasado en la narración"
+    },
+    {
+      "id": "B1-06-Q05",
+      "topicId": "B1-06",
+      "level": "B1",
+      "conceptIds": [
+        "narration-bounded"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Завершений період в indefinido — La reunión de ayer ___ exactamente cuarenta minutos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "duró"
+        },
+        {
+          "id": "b",
+          "text": "durábamos"
+        },
+        {
+          "id": "c",
+          "text": "duren"
+        },
+        {
+          "id": "d",
+          "text": "durará"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Duró подає вчорашню зустріч як завершену подію з визначеною тривалістю.",
+      "exampleEs": "La reunión de ayer duró exactamente cuarenta minutos.",
+      "exampleUk": "Учорашня зустріч тривала рівно сорок хвилин.",
+      "curriculumReference": "PCIC B1-B2: Gramática, tiempos del pasado en la narración"
+    },
+    {
+      "id": "B1-06-Q06",
+      "topicId": "B1-06",
+      "level": "B1",
+      "conceptIds": [
+        "narration-interruption"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я саме читав, коли згасло світло.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cuando leí el libro, encendí la luz."
+        },
+        {
+          "id": "b",
+          "text": "Apagué la luz antes de empezar a leer."
+        },
+        {
+          "id": "c",
+          "text": "Estaba leyendo cuando se apagó la luz."
+        },
+        {
+          "id": "d",
+          "text": "Había dejado de leer antes del apagón."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Estaba leyendo передає незавершений процес, se apagó — подію на його тлі.",
+      "exampleEs": "Estaba leyendo cuando se apagó la luz.",
+      "exampleUk": "Я саме читав, коли згасло світло.",
+      "curriculumReference": "PCIC B1-B2: Gramática, tiempos del pasado en la narración"
+    },
+    {
+      "id": "B1-06-Q07",
+      "topicId": "B1-06",
+      "level": "B1",
+      "conceptIds": [
+        "narration-state"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. У дитинстві мій будинок мав зелений балкон.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cuando nací, pintaron de verde mi habitación."
+        },
+        {
+          "id": "b",
+          "text": "De niño vi una casa sin balcón."
+        },
+        {
+          "id": "c",
+          "text": "En mi niñez construí un balcón verde."
+        },
+        {
+          "id": "d",
+          "text": "Cuando era niño, mi casa tenía un balcón verde."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Era й tenía описують вік та стан у минулому без виділення їхніх меж.",
+      "exampleEs": "Cuando era niño, mi casa tenía un balcón verde.",
+      "exampleUk": "У дитинстві мій будинок мав зелений балкон.",
+      "curriculumReference": "PCIC B1-B2: Gramática, tiempos del pasado en la narración"
+    },
+    {
+      "id": "B1-06-Q08",
+      "topicId": "B1-06",
+      "level": "B1",
+      "conceptIds": [
+        "narration-anterior"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. На зупинці я зрозуміла, що залишила проїзний вдома.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En casa recordé que el autobús no tenía parada."
+        },
+        {
+          "id": "b",
+          "text": "En la parada me di cuenta de que me había dejado el abono en casa."
+        },
+        {
+          "id": "c",
+          "text": "Me dejé el abono después de subir al autobús."
+        },
+        {
+          "id": "d",
+          "text": "Al salir de casa compré un abono en la parada."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Me di cuenta — момент усвідомлення, me había dejado — раніша причина.",
+      "exampleEs": "En la parada me di cuenta de que me había dejado el abono en casa.",
+      "exampleUk": "На зупинці я зрозуміла, що залишила проїзний вдома.",
+      "curriculumReference": "PCIC B1-B2: Gramática, tiempos del pasado en la narración"
+    },
+    {
+      "id": "B1-06-Q09",
+      "topicId": "B1-06",
+      "level": "B1",
+      "conceptIds": [
+        "narration-onset"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Щойно ми ступили на площу, почався дощ.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En cuanto pisamos la plaza, empezó a llover."
+        },
+        {
+          "id": "b",
+          "text": "Llovía desde hacía horas cuando pisamos la plaza."
+        },
+        {
+          "id": "c",
+          "text": "Cuando dejó de llover, salimos de la plaza."
+        },
+        {
+          "id": "d",
+          "text": "Solía llover siempre que pasábamos por la plaza."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Empezó a llover позначає початок, а en cuanto — його часову близькість до іншої події.",
+      "exampleEs": "En cuanto pisamos la plaza, empezó a llover.",
+      "exampleUk": "Щойно ми ступили на площу, почався дощ.",
+      "curriculumReference": "PCIC B1-B2: Gramática, tiempos del pasado en la narración"
+    },
+    {
+      "id": "B1-06-Q10",
+      "topicId": "B1-06",
+      "level": "B1",
+      "conceptIds": [
+        "narration-habit"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Solíamos merendar aquí, pero ayer encontramos el local cerrado.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ми зазвичай полуднували тут, але вчора заклад був зачинений, коли ми прийшли."
+        },
+        {
+          "id": "b",
+          "text": "Ми полуднували тут лише вчора, коли заклад відкрили."
+        },
+        {
+          "id": "c",
+          "text": "Ми зачинили заклад, бо ніхто не замовив полуденка."
+        },
+        {
+          "id": "d",
+          "text": "Ми планували сьогодні відкрити заклад після полудня."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Solíamos передає звичку; encontramos описує конкретний учорашній досвід.",
+      "exampleEs": "Solíamos merendar aquí, pero ayer encontramos el local cerrado.",
+      "exampleUk": "Ми зазвичай полуднували тут, але вчора заклад був зачинений, коли ми прийшли.",
+      "curriculumReference": "PCIC B1-B2: Gramática, tiempos del pasado en la narración"
+    },
+    {
+      "id": "B1-06-Q11",
+      "topicId": "B1-06",
+      "level": "B1",
+      "conceptIds": [
+        "narration-background"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. El andén estaba vacío cuando se detuvo el tren.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Платформа спорожніла саме через відправлення потяга."
+        },
+        {
+          "id": "b",
+          "text": "Потяг був порожній, коли ми вийшли на платформу."
+        },
+        {
+          "id": "c",
+          "text": "Потяг рушив, щойно спорожніла платформа."
+        },
+        {
+          "id": "d",
+          "text": "Коли потяг зупинився, платформа була порожня."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Estaba vacío задає стан платформи, а se detuvo передає одиничну подію.",
+      "exampleEs": "El andén estaba vacío cuando se detuvo el tren.",
+      "exampleUk": "Коли потяг зупинився, платформа була порожня.",
+      "curriculumReference": "PCIC B1-B2: Gramática, tiempos del pasado en la narración"
+    },
+    {
+      "id": "B1-06-Q12",
+      "topicId": "B1-06",
+      "level": "B1",
+      "conceptIds": [
+        "narration-result"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. La bombilla parpadeó dos veces y se fundió.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Дві лампочки перегоріли одна за одною."
+        },
+        {
+          "id": "b",
+          "text": "Лампочка двічі блимнула й перегоріла."
+        },
+        {
+          "id": "c",
+          "text": "Лампочка звично блимала, бо вже перегоріла."
+        },
+        {
+          "id": "d",
+          "text": "Лампочка не блимнула перед тим, як перегоріти."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Дві форми indefinido подають ланцюжок завершених подій; dos veces рахує блимання.",
+      "exampleEs": "La bombilla parpadeó dos veces y se fundió.",
+      "exampleUk": "Лампочка двічі блимнула й перегоріла.",
+      "curriculumReference": "PCIC B1-B2: Gramática, tiempos del pasado en la narración"
+    },
+    {
+      "id": "B1-06-Q13",
+      "topicId": "B1-06",
+      "level": "B1",
+      "conceptIds": [
+        "narration-anterior"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Яка фраза означає, що сніданок завершився до приходу таксі?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Desayunaremos después de coger el taxi."
+        },
+        {
+          "id": "b",
+          "text": "Desayunábamos todavía cuando llegó el taxi."
+        },
+        {
+          "id": "c",
+          "text": "Ya habíamos desayunado cuando llegó el taxi."
+        },
+        {
+          "id": "d",
+          "text": "Empezamos a desayunar al llegar el taxi."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Ya habíamos desayunado розташовує завершення сніданку перед llegó.",
+      "exampleEs": "Ya habíamos desayunado cuando llegó el taxi.",
+      "exampleUk": "Коли приїхало таксі, ми вже поснідали.",
+      "curriculumReference": "PCIC B1-B2: Gramática, tiempos del pasado en la narración"
+    },
+    {
+      "id": "B1-06-Q14",
+      "topicId": "B1-06",
+      "level": "B1",
+      "conceptIds": [
+        "narration-interruption"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Яке граматичне речення зображує грім як раптову подію на тлі сну?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los niños dormía cuando se oyeron un trueno."
+        },
+        {
+          "id": "b",
+          "text": "Los niños dormirán ayer cuando tronó."
+        },
+        {
+          "id": "c",
+          "text": "Los niños había dormido cuando trueno."
+        },
+        {
+          "id": "d",
+          "text": "Los niños dormían cuando se oyó un trueno."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Dormían узгоджено з множиною та позначає тривалий сон; se oyó — раптовий звук.",
+      "exampleEs": "Los niños dormían cuando se oyó un trueno.",
+      "exampleUk": "Діти спали, коли пролунав грім.",
+      "curriculumReference": "PCIC B1-B2: Gramática, tiempos del pasado en la narración"
+    },
+    {
+      "id": "B1-06-Q15",
+      "topicId": "B1-06",
+      "level": "B1",
+      "conceptIds": [
+        "narration-bounded"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Оберіть граматичне речення про весь завершений період проживання з 2014 до 2019 року.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Viviremos en Cádiz ayer de 2014 a 2019."
+        },
+        {
+          "id": "b",
+          "text": "Viviendo en Cádiz de 2014 a 2019 nosotros."
+        },
+        {
+          "id": "c",
+          "text": "Vivimos en Cádiz de 2014 a 2019."
+        },
+        {
+          "id": "d",
+          "text": "Habíamos vivir en Cádiz de 2014 a 2019."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Форма vivimos може бути теперішньою або минулою; дві минулі дати тут визначають indefinido.",
+      "exampleEs": "Vivimos en Cádiz de 2014 a 2019.",
+      "exampleUk": "Ми жили в Кадісі з 2014 до 2019 року.",
+      "curriculumReference": "PCIC B1-B2: Gramática, tiempos del pasado en la narración"
+    },
+    {
+      "id": "B1-06-Q16",
+      "topicId": "B1-06",
+      "level": "B1",
+      "conceptIds": [
+        "narration-habit"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Де правильно передано одночасні звичні дії двох людей в дитинстві?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mientras yo dibujamos, mi hermana solía leyó."
+        },
+        {
+          "id": "b",
+          "text": "Mientras yo dibujaban, mi hermana solían leer."
+        },
+        {
+          "id": "c",
+          "text": "Mientras yo dibujaba, mi hermana solía leer."
+        },
+        {
+          "id": "d",
+          "text": "Mientras yo dibujáis, mi hermana solió leyendo."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Dibujaba узгоджено з yo; solía + leer передає звичну дію сестри.",
+      "exampleEs": "Mientras yo dibujaba, mi hermana solía leer.",
+      "exampleUk": "Поки я малював, сестра зазвичай читала.",
+      "curriculumReference": "PCIC B1-B2: Gramática, tiempos del pasado en la narración"
+    },
+    {
+      "id": "B1-06-Q17",
+      "topicId": "B1-06",
+      "level": "B1",
+      "conceptIds": [
+        "narration-state"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "«¿Cómo era el mercado de tu infancia?» Яка репліка описує постійні риси того місця?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acabo de recibir el cambio."
+        },
+        {
+          "id": "b",
+          "text": "Lo abrirán por primera vez mañana."
+        },
+        {
+          "id": "c",
+          "text": "Tenía un patio y olía a especias."
+        },
+        {
+          "id": "d",
+          "text": "Ayer compré allí dos naranjas."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Imperfecto в tenía та olía описує простір і запах зі спогадів.",
+      "exampleEs": "Tenía un patio y olía a especias.",
+      "exampleUk": "Там було подвір’я й пахло прянощами.",
+      "curriculumReference": "PCIC B1-B2: Gramática, tiempos del pasado en la narración"
+    },
+    {
+      "id": "B1-06-Q18",
+      "topicId": "B1-06",
+      "level": "B1",
+      "conceptIds": [
+        "narration-sequence"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "«¿Qué hiciste justo después de oír la alarma?» Дайте відповідь, що саме тоді ви викликали охорону.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estaba pensando en cambiar la alarma."
+        },
+        {
+          "id": "b",
+          "text": "Llamé enseguida al servicio de seguridad."
+        },
+        {
+          "id": "c",
+          "text": "Solía llamar a un amigo cada lunes."
+        },
+        {
+          "id": "d",
+          "text": "Ya había llamado a seguridad el día anterior."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Llamé позначає завершений дзвінок, а enseguida прямо відповідає на запит про негайну дію.",
+      "exampleEs": "Llamé enseguida al servicio de seguridad.",
+      "exampleUk": "Я одразу зателефонував до служби охорони.",
+      "curriculumReference": "PCIC B1-B2: Gramática, tiempos del pasado en la narración"
+    },
+    {
+      "id": "B1-06-Q19",
+      "topicId": "B1-06",
+      "level": "B1",
+      "conceptIds": [
+        "narration-anterior"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«Entré en la sala y busqué mi silla. Alguien la había llevado al pasillo. Mientras yo la traía de vuelta, empezó la charla». Що відбувалося, коли почався виступ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Хтось саме ніс стілець у коридор."
+        },
+        {
+          "id": "b",
+          "text": "Мовець ніс стілець назад."
+        },
+        {
+          "id": "c",
+          "text": "Мовець уперше увійшов до коридору з вулиці."
+        },
+        {
+          "id": "d",
+          "text": "Мовець уже сидів на стільці."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Mientras la traía de vuelta описує дію, на тлі якої empezó la charla.",
+      "exampleEs": "Mientras yo la traía de vuelta, empezó la charla.",
+      "exampleUk": "Поки я ніс стілець назад, почався виступ.",
+      "curriculumReference": "PCIC B1-B2: Gramática, tiempos del pasado en la narración"
+    },
+    {
+      "id": "B1-06-Q20",
+      "topicId": "B1-06",
+      "level": "B1",
+      "conceptIds": [
+        "narration-state"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«La plaza estaba llena de gente. Vi a mi abuelo junto a la fuente. Llevaba un abrigo gris. Me saludó con la mano». Яка подія відбувається останньою за текстом?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Дідусь привітався жестом."
+        },
+        {
+          "id": "b",
+          "text": "Мовець помітив дідуся."
+        },
+        {
+          "id": "c",
+          "text": "Дідусь щойно вдягнув пальто."
+        },
+        {
+          "id": "d",
+          "text": "Площа заповнилася після зустрічі."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Me saludó просуває розповідь після vi. Llevaba описує одяг, у якому дідусь уже був.",
+      "exampleEs": "Me saludó con la mano.",
+      "exampleUk": "Він помахав мені рукою на знак привітання.",
+      "curriculumReference": "PCIC B1-B2: Gramática, tiempos del pasado en la narración"
+    }
+  ]
+}

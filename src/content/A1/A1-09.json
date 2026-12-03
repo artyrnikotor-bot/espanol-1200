@@ -1,0 +1,692 @@
+{
+  "id": "A1-09",
+  "title": "Особові займенники-підмети",
+  "objectives": [
+    "Добирати займенник за особою й числом.",
+    "Розрізняти tú, usted, vosotros та ustedes.",
+    "Відновлювати пропущений підмет за формою дієслова."
+  ],
+  "theory": "Yo, tú, él/ella — займенники однини. Nosotros/nosotras включають мовця. Vosotros/vosotras в більшій частині Іспанії слугують для неформального звертання до кількох осіб. Usted та ustedes — ввічливі форми звертання, але дієслово при них має третю особу: usted lee, ustedes leen. Іспанська дозволяє пропускати займенник, коли закінчення й контекст показують особу.",
+  "questions": [
+    {
+      "id": "A1-09-Q01",
+      "topicId": "A1-09",
+      "level": "A1",
+      "conceptIds": [
+        "subject-yo"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "___ vivo en un pueblo. Хто говорить про себе?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yo"
+        },
+        {
+          "id": "b",
+          "text": "Él"
+        },
+        {
+          "id": "c",
+          "text": "Ellas"
+        },
+        {
+          "id": "d",
+          "text": "Tú"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Форма vivo закінчується на -o й відповідає першій особі однини yo.",
+      "exampleEs": "Yo vivo con mi padre.",
+      "exampleUk": "Я живу з батьком.",
+      "curriculumReference": "PCIC A1-A2: Gramática: pronombres personales de sujeto"
+    },
+    {
+      "id": "A1-09-Q02",
+      "topicId": "A1-09",
+      "level": "A1",
+      "conceptIds": [
+        "subject-inclusive"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Mi hermana y yo somos dos chicas. ___ estudiamos juntas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ustedes"
+        },
+        {
+          "id": "b",
+          "text": "Vosotras"
+        },
+        {
+          "id": "c",
+          "text": "Nosotras"
+        },
+        {
+          "id": "d",
+          "text": "Ellas"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Група включає мовицю та її сестру, тож потрібна жіноча форма першої особи множини nosotras.",
+      "exampleEs": "Nosotras estudiamos juntas.",
+      "exampleUk": "Ми вчимося разом.",
+      "curriculumReference": "PCIC A1-A2: Gramática: pronombres personales de sujeto"
+    },
+    {
+      "id": "A1-09-Q03",
+      "topicId": "A1-09",
+      "level": "A1",
+      "conceptIds": [
+        "subject-vosotros"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Javi y Tomás, ___ sois de aquí, ¿verdad? Ви неформально звертаєтеся до обох друзів.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ellos"
+        },
+        {
+          "id": "b",
+          "text": "vosotros"
+        },
+        {
+          "id": "c",
+          "text": "ustedes"
+        },
+        {
+          "id": "d",
+          "text": "nosotros"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Для двох друзів-хлопців у неформальному звертанні в більшій частині Іспанії вживають vosotros із sois.",
+      "exampleEs": "Vosotros sois mis amigos.",
+      "exampleUk": "Ви мої друзі.",
+      "curriculumReference": "PCIC A1-A2: Gramática: pronombres personales de sujeto"
+    },
+    {
+      "id": "A1-09-Q04",
+      "topicId": "A1-09",
+      "level": "A1",
+      "conceptIds": [
+        "subject-formal"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Señor Martín, ¿vive ___ aquí? Оберіть ввічливе звертання до нього.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tú"
+        },
+        {
+          "id": "b",
+          "text": "usted"
+        },
+        {
+          "id": "c",
+          "text": "ustedes"
+        },
+        {
+          "id": "d",
+          "text": "vosotros"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Для однієї особи за ввічливого звертання вживають usted і форму третьої особи vive.",
+      "exampleEs": "¿Trabaja usted aquí?",
+      "exampleUk": "Ви тут працюєте?",
+      "curriculumReference": "PCIC A1-A2: Gramática: pronombres personales de sujeto"
+    },
+    {
+      "id": "A1-09-Q05",
+      "topicId": "A1-09",
+      "level": "A1",
+      "conceptIds": [
+        "subject-third"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Marta y Nuria hablan inglés. ___ trabajan en un hotel.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ellas"
+        },
+        {
+          "id": "b",
+          "text": "Ella"
+        },
+        {
+          "id": "c",
+          "text": "Él"
+        },
+        {
+          "id": "d",
+          "text": "Ellos"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Замість імен двох жінок уживають третю особу множини ellas.",
+      "exampleEs": "Ellas hablan inglés.",
+      "exampleUk": "Вони розмовляють англійською.",
+      "curriculumReference": "PCIC A1-A2: Gramática: pronombres personales de sujeto"
+    },
+    {
+      "id": "A1-09-Q06",
+      "topicId": "A1-09",
+      "level": "A1",
+      "conceptIds": [
+        "subject-third"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Він — мій сусід».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yo soy su vecino."
+        },
+        {
+          "id": "b",
+          "text": "Ella es mi vecina."
+        },
+        {
+          "id": "c",
+          "text": "Él es mi vecino."
+        },
+        {
+          "id": "d",
+          "text": "Ellos son mis vecinos."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Особовий займенник él означає «він» і має графічний наголос.",
+      "exampleEs": "Él es mi vecino.",
+      "exampleUk": "Він — мій сусід.",
+      "curriculumReference": "PCIC A1-A2: Gramática: pronombres personales de sujeto"
+    },
+    {
+      "id": "A1-09-Q07",
+      "topicId": "A1-09",
+      "level": "A1",
+      "conceptIds": [
+        "subject-vosotros"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Ви обоє тут живете? (Неформально до двох хлопців, форма vosotros.)»",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Vives aquí tú solo?"
+        },
+        {
+          "id": "b",
+          "text": "¿Vivo aquí con los dos?"
+        },
+        {
+          "id": "c",
+          "text": "¿Vivimos aquí los dos?"
+        },
+        {
+          "id": "d",
+          "text": "¿Vivís aquí los dos?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Для vosotros дієслово vivir має закінчення -ís. Los dos уточнює «обоє».",
+      "exampleEs": "¿Vivís aquí los dos?",
+      "exampleUk": "Ви обоє тут живете?",
+      "curriculumReference": "PCIC A1-A2: Gramática: pronombres personales de sujeto"
+    },
+    {
+      "id": "A1-09-Q08",
+      "topicId": "A1-09",
+      "level": "A1",
+      "conceptIds": [
+        "subject-formal"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Ви лікарка, пані Вега? (На usted.)»",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Soy yo médica, señora Vega?"
+        },
+        {
+          "id": "b",
+          "text": "¿Es usted médica, señora Vega?"
+        },
+        {
+          "id": "c",
+          "text": "¿Son ustedes médicas, señora Vega?"
+        },
+        {
+          "id": "d",
+          "text": "¿Eres tú médica, señora Vega?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Для одного ввічливого адресата потрібні usted та es, попри переклад українським «ви».",
+      "exampleEs": "¿Es usted médica, señora Vega?",
+      "exampleUk": "Ви лікарка, пані Вега?",
+      "curriculumReference": "PCIC A1-A2: Gramática: pronombres personales de sujeto"
+    },
+    {
+      "id": "A1-09-Q09",
+      "topicId": "A1-09",
+      "level": "A1",
+      "conceptIds": [
+        "subject-inclusive"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Ми з ним брати».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ella y yo somos hermanas."
+        },
+        {
+          "id": "b",
+          "text": "Tú y él sois hermanos."
+        },
+        {
+          "id": "c",
+          "text": "Él es tu hermano."
+        },
+        {
+          "id": "d",
+          "text": "Él y yo somos hermanos."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Él y yo включає мовця, тож присудок — somos. Hermanos передає родинний зв’язок.",
+      "exampleEs": "Él y yo somos hermanos.",
+      "exampleUk": "Ми з ним брати.",
+      "curriculumReference": "PCIC A1-A2: Gramática: pronombres personales de sujeto"
+    },
+    {
+      "id": "A1-09-Q10",
+      "topicId": "A1-09",
+      "level": "A1",
+      "conceptIds": [
+        "subject-vosotros"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Vosotras cantáis muy bien».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ти дуже добре співаєш."
+        },
+        {
+          "id": "b",
+          "text": "Ми дуже добре співаємо (про дівчат)."
+        },
+        {
+          "id": "c",
+          "text": "Ви дуже добре співаєте (до кількох дівчат)."
+        },
+        {
+          "id": "d",
+          "text": "Вони дуже добре співають."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Vosotras стосується адресаток, а cantáis — форма другої особи множини.",
+      "exampleEs": "Vosotras cantáis muy bien.",
+      "exampleUk": "Ви дуже добре співаєте (до кількох дівчат).",
+      "curriculumReference": "PCIC A1-A2: Gramática: pronombres personales de sujeto"
+    },
+    {
+      "id": "A1-09-Q11",
+      "topicId": "A1-09",
+      "level": "A1",
+      "conceptIds": [
+        "subject-third"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Ellos esperan fuera».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ми чекаємо надворі."
+        },
+        {
+          "id": "b",
+          "text": "Вони чекають надворі."
+        },
+        {
+          "id": "c",
+          "text": "Ви чекаєте надворі."
+        },
+        {
+          "id": "d",
+          "text": "Він чекає всередині."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Ellos називає групу, про яку говорять у третій особі. Fuera означає «надворі, зовні».",
+      "exampleEs": "Ellos esperan fuera.",
+      "exampleUk": "Вони чекають надворі.",
+      "curriculumReference": "PCIC A1-A2: Gramática: pronombres personales de sujeto"
+    },
+    {
+      "id": "A1-09-Q12",
+      "topicId": "A1-09",
+      "level": "A1",
+      "conceptIds": [
+        "subject-omission"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Trabajo por la mañana».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ти працюєш уранці."
+        },
+        {
+          "id": "b",
+          "text": "Я працюю вранці."
+        },
+        {
+          "id": "c",
+          "text": "Вона працює вранці."
+        },
+        {
+          "id": "d",
+          "text": "Ми працюємо вранці."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "У цьому реченні trabajo — форма першої особи однини. Явний займенник yo можна опустити.",
+      "exampleEs": "Trabajo por la mañana.",
+      "exampleUk": "Я працюю вранці.",
+      "curriculumReference": "PCIC A1-A2: Gramática: pronombres personales de sujeto"
+    },
+    {
+      "id": "A1-09-Q13",
+      "topicId": "A1-09",
+      "level": "A1",
+      "conceptIds": [
+        "subject-accent"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Який запис правильно розрізняє займенник tú та присвійне tu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tu tienes tu entrada."
+        },
+        {
+          "id": "b",
+          "text": "Tu tienes tú entrada."
+        },
+        {
+          "id": "c",
+          "text": "Tú tienes tu entrada."
+        },
+        {
+          "id": "d",
+          "text": "Tú tienes tú entrada."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Наголос позначає особовий займенник tú. Перед іменником entrada присвійне tu пишуть без нього.",
+      "exampleEs": "Tú tienes tu billete.",
+      "exampleUk": "Ти маєш свій квиток.",
+      "curriculumReference": "PCIC A1-A2: Gramática: pronombres personales de sujeto"
+    },
+    {
+      "id": "A1-09-Q14",
+      "topicId": "A1-09",
+      "level": "A1",
+      "conceptIds": [
+        "subject-agreement"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Оберіть речення зі стандартним письмовим узгодженням для ustedes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ustedes hablan español."
+        },
+        {
+          "id": "b",
+          "text": "Ustedes hablamos español."
+        },
+        {
+          "id": "c",
+          "text": "Ustedes hablas español."
+        },
+        {
+          "id": "d",
+          "text": "Ustedes habláis español."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "У стандартній письмовій мові з ustedes уживають третю особу множини: hablan. Це правило діє і для ввічливого звертання.",
+      "exampleEs": "Ustedes llegan a tiempo.",
+      "exampleUk": "Ви приходите вчасно.",
+      "curriculumReference": "PCIC A1-A2: Gramática: pronombres personales de sujeto"
+    },
+    {
+      "id": "A1-09-Q15",
+      "topicId": "A1-09",
+      "level": "A1",
+      "conceptIds": [
+        "subject-omission"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "У якому реченні підметом може бути тільки nosotros або nosotras з-поміж особових займенників?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Abrimos la puerta."
+        },
+        {
+          "id": "b",
+          "text": "Abre la puerta."
+        },
+        {
+          "id": "c",
+          "text": "Abro la puerta."
+        },
+        {
+          "id": "d",
+          "text": "Abren la puerta."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Закінчення -imos у abrimos позначає першу особу множини, тобто групу з мовцем.",
+      "exampleEs": "Abrimos a las nueve.",
+      "exampleUk": "Ми відчиняємо о дев’ятій.",
+      "curriculumReference": "PCIC A1-A2: Gramática: pronombres personales de sujeto"
+    },
+    {
+      "id": "A1-09-Q16",
+      "topicId": "A1-09",
+      "level": "A1",
+      "conceptIds": [
+        "subject-accent"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як правильно написати речення «Він має номер»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El tiene el número."
+        },
+        {
+          "id": "b",
+          "text": "El tiene él número."
+        },
+        {
+          "id": "c",
+          "text": "Él tiene él número."
+        },
+        {
+          "id": "d",
+          "text": "Él tiene el número."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Займенник él має знак наголосу, означений артикль el перед número — без наголосу.",
+      "exampleEs": "Él tiene el número de Ana.",
+      "exampleUk": "Він має номер Ани.",
+      "curriculumReference": "PCIC A1-A2: Gramática: pronombres personales de sujeto"
+    },
+    {
+      "id": "A1-09-Q17",
+      "topicId": "A1-09",
+      "level": "A1",
+      "conceptIds": [
+        "subject-formal"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "Працівниця готелю ввічливо звертається до двох гостей. Яке запитання відповідає стандартній формі звертання на ustedes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Tiene ustedes reserva?"
+        },
+        {
+          "id": "b",
+          "text": "¿Tienes ustedes reserva?"
+        },
+        {
+          "id": "c",
+          "text": "¿Tenéis ustedes reserva?"
+        },
+        {
+          "id": "d",
+          "text": "¿Tienen ustedes reserva?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Підмет ustedes потребує третьої особи множини tienen.",
+      "exampleEs": "¿Desean ustedes una habitación doble?",
+      "exampleUk": "Ви бажаєте двомісну кімнату?",
+      "curriculumReference": "PCIC A1-A2: Gramática: pronombres personales de sujeto"
+    },
+    {
+      "id": "A1-09-Q18",
+      "topicId": "A1-09",
+      "level": "A1",
+      "conceptIds": [
+        "subject-inclusive"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "— ¿Quién prepara la cena? Ви відповідаєте за себе й за свого брата. Що сказати?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ellos la preparan."
+        },
+        {
+          "id": "b",
+          "text": "Tú la preparas."
+        },
+        {
+          "id": "c",
+          "text": "Vosotros la preparáis."
+        },
+        {
+          "id": "d",
+          "text": "Nosotros la preparamos."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Мовець зараховує себе до групи, тому вживає nosotros і preparamos.",
+      "exampleEs": "Nosotros cocinamos hoy.",
+      "exampleUk": "Сьогодні готуємо ми.",
+      "curriculumReference": "PCIC A1-A2: Gramática: pronombres personales de sujeto"
+    },
+    {
+      "id": "A1-09-Q19",
+      "topicId": "A1-09",
+      "level": "A1",
+      "conceptIds": [
+        "subject-context"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Yo soy Marina. Vivo con mis primas, Eva y Ana. Ellas van al instituto; yo trabajo». Кого позначає ellas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Лише Маріну."
+        },
+        {
+          "id": "b",
+          "text": "Усіх трьох разом."
+        },
+        {
+          "id": "c",
+          "text": "Еву й Ану."
+        },
+        {
+          "id": "d",
+          "text": "Маріну й Еву."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Третя особа ellas відсилає до попереднього mis primas, Eva y Ana. Маріна розповідає про себе через yo.",
+      "exampleEs": "Ellas son mis primas.",
+      "exampleUk": "Вони мої двоюрідні сестри.",
+      "curriculumReference": "PCIC A1-A2: Gramática: pronombres personales de sujeto"
+    },
+    {
+      "id": "A1-09-Q20",
+      "topicId": "A1-09",
+      "level": "A1",
+      "conceptIds": [
+        "subject-context"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Luis escribe a sus amigos: ¿Venís el domingo? Mi padre y yo os esperamos». Хто чекатиме на друзів?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Луїс і його батько."
+        },
+        {
+          "id": "b",
+          "text": "Друзі та їхні батьки."
+        },
+        {
+          "id": "c",
+          "text": "Тільки батько Луїса."
+        },
+        {
+          "id": "d",
+          "text": "Тільки друзі Луїса."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Mi padre y yo — підмет першої особи множини при esperamos. Os стосується друзів-адресатів.",
+      "exampleEs": "Mi padre y yo esperamos aquí.",
+      "exampleUk": "Ми з батьком чекаємо тут.",
+      "curriculumReference": "PCIC A1-A2: Gramática: pronombres personales de sujeto"
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+{
+  "id": "A1-15",
+  "title": "Запитання, заперечення та основні прийменники",
+  "objectives": [
+    "Обирати питальні слова.",
+    "Уживати no, nada та nadie.",
+    "Пояснювати, звідки, куди і з ким рухається людина."
+  ],
+  "theory": "Dónde питає про місце, de dónde — про походження, adónde — про напрямок. En називає місце перебування, a — пункт призначення, con — супутника. У прямих запитаннях пишемо ¿...? та наголос у qué, quién, cómo, cuándo. Якщо nada або nadie стоїть після дієслова, потрібне попереднє заперечення, наприклад no: No veo a nadie. На початку речення nadie саме виражає заперечення: Nadie viene.",
+  "questions": [
+    {
+      "id": "A1-15-Q01",
+      "topicId": "A1-15",
+      "level": "A1",
+      "conceptIds": [
+        "interrogative-origin"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "¿___ dónde eres? — Soy de León.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A"
+        },
+        {
+          "id": "b",
+          "text": "En"
+        },
+        {
+          "id": "c",
+          "text": "De"
+        },
+        {
+          "id": "d",
+          "text": "Con"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "De dónde питає про походження. У відповіді повторюється de.",
+      "exampleEs": "¿De dónde son tus abuelos?",
+      "exampleUk": "Звідки родом твої дідусь і бабуся?",
+      "curriculumReference": "PCIC A1-A2: Gramática, interrogativos, negación y preposiciones"
+    },
+    {
+      "id": "A1-15-Q02",
+      "topicId": "A1-15",
+      "level": "A1",
+      "conceptIds": [
+        "preposition-location"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "La leche está ___ la nevera, en el estante de arriba.",
+      "options": [
+        {
+          "id": "a",
+          "text": "desde"
+        },
+        {
+          "id": "b",
+          "text": "hacia"
+        },
+        {
+          "id": "c",
+          "text": "en"
+        },
+        {
+          "id": "d",
+          "text": "hasta"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "En указує, де міститься продукт. Друга частина уточнює полицю.",
+      "exampleEs": "La leche está en la nevera, en el estante de arriba.",
+      "exampleUk": "Молоко в холодильнику, на верхній полиці.",
+      "curriculumReference": "PCIC A1-A2: Gramática, interrogativos, negación y preposiciones"
+    },
+    {
+      "id": "A1-15-Q03",
+      "topicId": "A1-15",
+      "level": "A1",
+      "conceptIds": [
+        "negative-concord"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "No veo a ___ en la sala: está vacía.",
+      "options": [
+        {
+          "id": "a",
+          "text": "alguien"
+        },
+        {
+          "id": "b",
+          "text": "todos"
+        },
+        {
+          "id": "c",
+          "text": "cada"
+        },
+        {
+          "id": "d",
+          "text": "nadie"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Після no veo a потрібне nadie, коли немає жодної людини. Порожня зала підтверджує цей зміст.",
+      "exampleEs": "No veo a nadie en la sala.",
+      "exampleUk": "Я нікого не бачу в залі.",
+      "curriculumReference": "PCIC A1-A2: Gramática, interrogativos, negación y preposiciones"
+    },
+    {
+      "id": "A1-15-Q04",
+      "topicId": "A1-15",
+      "level": "A1",
+      "conceptIds": [
+        "interrogative-person"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "¿___ es esa señora? — Es mi tía.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quién"
+        },
+        {
+          "id": "b",
+          "text": "Cuándo"
+        },
+        {
+          "id": "c",
+          "text": "Cuánto"
+        },
+        {
+          "id": "d",
+          "text": "Dónde"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Відповідь називає людину, тому запитуємо quién.",
+      "exampleEs": "¿Quién es esa señora?",
+      "exampleUk": "Хто ця пані?",
+      "curriculumReference": "PCIC A1-A2: Gramática, interrogativos, negación y preposiciones"
+    },
+    {
+      "id": "A1-15-Q05",
+      "topicId": "A1-15",
+      "level": "A1",
+      "conceptIds": [
+        "preposition-company"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Hoy ceno ___ mi vecino; compartimos mesa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hacia"
+        },
+        {
+          "id": "b",
+          "text": "desde"
+        },
+        {
+          "id": "c",
+          "text": "hasta"
+        },
+        {
+          "id": "d",
+          "text": "con"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Con означає «разом із». Compartimos mesa уточнює, що люди вечеряють за одним столом.",
+      "exampleEs": "Hoy ceno con mi vecino.",
+      "exampleUk": "Сьогодні я вечеряю із сусідом.",
+      "curriculumReference": "PCIC A1-A2: Gramática, interrogativos, negación y preposiciones"
+    },
+    {
+      "id": "A1-15-Q06",
+      "topicId": "A1-15",
+      "level": "A1",
+      "conceptIds": [
+        "interrogative-time"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Коли починається концерт?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Dónde empieza el concierto?"
+        },
+        {
+          "id": "b",
+          "text": "¿Cuándo empieza el concierto?"
+        },
+        {
+          "id": "c",
+          "text": "¿Cuánto cuesta el concierto?"
+        },
+        {
+          "id": "d",
+          "text": "¿Quién organiza el concierto?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Коли — cuándo. У запитанні про час слово має графічний наголос.",
+      "exampleEs": "¿Cuándo empieza el concierto?",
+      "exampleUk": "Коли починається концерт?",
+      "curriculumReference": "PCIC A1-A2: Gramática, interrogativos, negación y preposiciones"
+    },
+    {
+      "id": "A1-15-Q07",
+      "topicId": "A1-15",
+      "level": "A1",
+      "conceptIds": [
+        "preposition-source"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Посилка з Валенсії».",
+      "options": [
+        {
+          "id": "a",
+          "text": "El paquete va a Valencia."
+        },
+        {
+          "id": "b",
+          "text": "El paquete es de Valencia."
+        },
+        {
+          "id": "c",
+          "text": "El paquete está en Valencia."
+        },
+        {
+          "id": "d",
+          "text": "El paquete pasa por Valencia."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "De вказує на походження посилки. A, en та por передають інші просторові відношення.",
+      "exampleEs": "El paquete es de Valencia.",
+      "exampleUk": "Посилка з Валенсії.",
+      "curriculumReference": "PCIC A1-A2: Gramática, interrogativos, negación y preposiciones"
+    },
+    {
+      "id": "A1-15-Q08",
+      "topicId": "A1-15",
+      "level": "A1",
+      "conceptIds": [
+        "negative-concord"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «У мене нічого немає».",
+      "options": [
+        {
+          "id": "a",
+          "text": "No tengo nada."
+        },
+        {
+          "id": "b",
+          "text": "No tengo a nadie aquí."
+        },
+        {
+          "id": "c",
+          "text": "Tengo algo."
+        },
+        {
+          "id": "d",
+          "text": "No entiendo nada."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "No ... nada утворює заперечення «нічого». Tengo походить від tener.",
+      "exampleEs": "No tengo nada.",
+      "exampleUk": "У мене нічого немає.",
+      "curriculumReference": "PCIC A1-A2: Gramática, interrogativos, negación y preposiciones"
+    },
+    {
+      "id": "A1-15-Q09",
+      "topicId": "A1-15",
+      "level": "A1",
+      "conceptIds": [
+        "interrogative-quantity"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Скільки людей у групі?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Quién está en el grupo?"
+        },
+        {
+          "id": "b",
+          "text": "¿Cuándo llega el grupo?"
+        },
+        {
+          "id": "c",
+          "text": "¿Cuántos grupos hay?"
+        },
+        {
+          "id": "d",
+          "text": "¿Cuántas personas hay en el grupo?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Cuántas узгоджується з personas у жіночому роді та множині. Hay вказує на наявність.",
+      "exampleEs": "¿Cuántas personas hay en el grupo?",
+      "exampleUk": "Скільки людей у групі?",
+      "curriculumReference": "PCIC A1-A2: Gramática, interrogativos, negación y preposiciones"
+    },
+    {
+      "id": "A1-15-Q10",
+      "topicId": "A1-15",
+      "level": "A1",
+      "conceptIds": [
+        "preposition-limit"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «La tienda abre de lunes a viernes».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Магазин працює з понеділка по п’ятницю."
+        },
+        {
+          "id": "b",
+          "text": "Магазин працює тільки в понеділок і п’ятницю."
+        },
+        {
+          "id": "c",
+          "text": "Магазин зачинений з понеділка по п’ятницю."
+        },
+        {
+          "id": "d",
+          "text": "Магазин працює з п’ятниці по понеділок."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "De ... a задає проміжок із початком та кінцем. У розкладі abre означає, що заклад відчинений у ці дні.",
+      "exampleEs": "La tienda abre de lunes a viernes.",
+      "exampleUk": "Магазин працює з понеділка по п’ятницю.",
+      "curriculumReference": "PCIC A1-A2: Gramática, interrogativos, negación y preposiciones"
+    },
+    {
+      "id": "A1-15-Q11",
+      "topicId": "A1-15",
+      "level": "A1",
+      "conceptIds": [
+        "interrogative-companion"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «¿Con quién vives?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Де ти живеш?"
+        },
+        {
+          "id": "b",
+          "text": "Як довго ти там живеш?"
+        },
+        {
+          "id": "c",
+          "text": "З ким ти живеш?"
+        },
+        {
+          "id": "d",
+          "text": "Хто живе поруч?"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Con quién питає про людину, з якою хтось живе разом.",
+      "exampleEs": "¿Con quién vives?",
+      "exampleUk": "З ким ти живеш?",
+      "curriculumReference": "PCIC A1-A2: Gramática, interrogativos, negación y preposiciones"
+    },
+    {
+      "id": "A1-15-Q12",
+      "topicId": "A1-15",
+      "level": "A1",
+      "conceptIds": [
+        "preposition-without"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Un té sin azúcar, por favor».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Чаю з цукром, будь ласка."
+        },
+        {
+          "id": "b",
+          "text": "Чаю без цукру, будь ласка."
+        },
+        {
+          "id": "c",
+          "text": "Кави без цукру, будь ласка."
+        },
+        {
+          "id": "d",
+          "text": "Лише цукру, будь ласка."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Sin означає «без», té — чай.",
+      "exampleEs": "Un té sin azúcar, por favor.",
+      "exampleUk": "Чаю без цукру, будь ласка.",
+      "curriculumReference": "PCIC A1-A2: Gramática, interrogativos, negación y preposiciones"
+    },
+    {
+      "id": "A1-15-Q13",
+      "topicId": "A1-15",
+      "level": "A1",
+      "conceptIds": [
+        "interrogative-accent"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Яке пряме запитання зі значенням «Як ти готуєш рис?» правильно передає наголос на письмі?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Como preparas el arroz?"
+        },
+        {
+          "id": "b",
+          "text": "¿Cómo preparas el arróz?"
+        },
+        {
+          "id": "c",
+          "text": "¿Comó preparas el arroz?"
+        },
+        {
+          "id": "d",
+          "text": "¿Cómo preparas el arroz?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Питальне cómo пишуть з наголосом на першому o. Arroz не потребує графічного наголосу.",
+      "exampleEs": "¿Cómo preparas el arroz?",
+      "exampleUk": "Як ти готуєш рис?",
+      "curriculumReference": "PCIC A1-A2: Gramática, interrogativos, negación y preposiciones"
+    },
+    {
+      "id": "A1-15-Q14",
+      "topicId": "A1-15",
+      "level": "A1",
+      "conceptIds": [
+        "negative-concord"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Оберіть стандартний порядок слів зі значенням «Ніхто не телефонує».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nadie no llama."
+        },
+        {
+          "id": "b",
+          "text": "No nadie llama."
+        },
+        {
+          "id": "c",
+          "text": "Nadie llama."
+        },
+        {
+          "id": "d",
+          "text": "Llama no nadie."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Коли nadie стоїть перед дієсловом, воно вже виражає заперечення.",
+      "exampleEs": "Nadie llama.",
+      "exampleUk": "Ніхто не телефонує.",
+      "curriculumReference": "PCIC A1-A2: Gramática, interrogativos, negación y preposiciones"
+    },
+    {
+      "id": "A1-15-Q15",
+      "topicId": "A1-15",
+      "level": "A1",
+      "conceptIds": [
+        "preposition-destination"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Як правильно сказати «Діти йдуть до школи», використавши іменник colegio з означеним артиклем?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los niños van al colegio."
+        },
+        {
+          "id": "b",
+          "text": "Los niños van a el colegio."
+        },
+        {
+          "id": "c",
+          "text": "Los niños van en colegio."
+        },
+        {
+          "id": "d",
+          "text": "Los niños van el colegio."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Прийменник a перед артиклем el зливається в al. Colegio чоловічого роду.",
+      "exampleEs": "Los niños van al colegio.",
+      "exampleUk": "Діти йдуть до школи.",
+      "curriculumReference": "PCIC A1-A2: Gramática, interrogativos, negación y preposiciones"
+    },
+    {
+      "id": "A1-15-Q16",
+      "topicId": "A1-15",
+      "level": "A1",
+      "conceptIds": [
+        "interrogative-reason"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Який запис правильно розрізняє запитання й пояснення причини?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Porque estudias? Por qué tengo un examen."
+        },
+        {
+          "id": "b",
+          "text": "¿Porqué estudias? Por que tengo un examen."
+        },
+        {
+          "id": "c",
+          "text": "¿Por que estudias? Porqué tengo un examen."
+        },
+        {
+          "id": "d",
+          "text": "¿Por qué estudias? Porque tengo un examen."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Питальне por qué пишеться окремо й з наголосом, а сполучник відповіді porque — разом.",
+      "exampleEs": "¿Por qué estudias? Porque tengo un examen.",
+      "exampleUk": "Чому ти вчишся? Бо маю іспит.",
+      "curriculumReference": "PCIC A1-A2: Gramática, interrogativos, negación y preposiciones"
+    },
+    {
+      "id": "A1-15-Q17",
+      "topicId": "A1-15",
+      "level": "A1",
+      "conceptIds": [
+        "interrogative-location"
+      ],
+      "difficulty": 1,
+      "type": "dialogue",
+      "prompt": "Ви шукаєте туалет у кафе. Яке запитання допоможе дізнатися розташування?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Dónde está el baño?"
+        },
+        {
+          "id": "b",
+          "text": "¿Cuándo abre el baño?"
+        },
+        {
+          "id": "c",
+          "text": "¿Quién limpia el baño?"
+        },
+        {
+          "id": "d",
+          "text": "¿Cuánto mide el baño?"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Щоб дізнатися, де щось розташоване, запитуємо dónde está.",
+      "exampleEs": "¿Dónde está el baño?",
+      "exampleUk": "Де туалет?",
+      "curriculumReference": "PCIC A1-A2: Gramática, interrogativos, negación y preposiciones"
+    },
+    {
+      "id": "A1-15-Q18",
+      "topicId": "A1-15",
+      "level": "A1",
+      "conceptIds": [
+        "interrogative-route"
+      ],
+      "difficulty": 1,
+      "type": "dialogue",
+      "prompt": "На вокзалі вам потрібно з’ясувати, чи їде цей потяг до Севільї. Що запитати?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Viene usted de Sevilla?"
+        },
+        {
+          "id": "b",
+          "text": "¿Va este tren a Sevilla?"
+        },
+        {
+          "id": "c",
+          "text": "¿Vive alguien en Sevilla?"
+        },
+        {
+          "id": "d",
+          "text": "¿Es Sevilla una ciudad grande?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Ir a Sevilla описує рух до Севільї, а este tren указує на конкретний потяг.",
+      "exampleEs": "¿Va este tren a Sevilla?",
+      "exampleUk": "Цей потяг їде до Севільї?",
+      "curriculumReference": "PCIC A1-A2: Gramática, interrogativos, negación y preposiciones"
+    },
+    {
+      "id": "A1-15-Q19",
+      "topicId": "A1-15",
+      "level": "A1",
+      "conceptIds": [
+        "preposition-location"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«La llave no está en la mesa. Está debajo de la revista, en el sofá». Де шукати ключ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "На столі під журналом."
+        },
+        {
+          "id": "b",
+          "text": "На дивані поверх журналу."
+        },
+        {
+          "id": "c",
+          "text": "На дивані під журналом."
+        },
+        {
+          "id": "d",
+          "text": "Під диваном біля столу."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Debajo de — «під», en el sofá — «на дивані». Місце на столі прямо заперечене.",
+      "exampleEs": "Está debajo de la revista.",
+      "exampleUk": "Він під журналом.",
+      "curriculumReference": "PCIC A1-A2: Gramática, interrogativos, negación y preposiciones"
+    },
+    {
+      "id": "A1-15-Q20",
+      "topicId": "A1-15",
+      "level": "A1",
+      "conceptIds": [
+        "interrogative-origin"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Vengo de Lugo y voy a Vigo con una amiga», dice Alba. Яке питання стосується саме міста відправлення?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Adónde vas?"
+        },
+        {
+          "id": "b",
+          "text": "¿De dónde vienes?"
+        },
+        {
+          "id": "c",
+          "text": "¿Con quién vas?"
+        },
+        {
+          "id": "d",
+          "text": "¿Cuándo vienes?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "De dónde питає про вихідний пункт. У висловленні Альби це Луго.",
+      "exampleEs": "Vengo de Lugo.",
+      "exampleUk": "Я їду з Луго.",
+      "curriculumReference": "PCIC A1-A2: Gramática, interrogativos, negación y preposiciones"
+    }
+  ]
+}

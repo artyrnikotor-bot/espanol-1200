@@ -1,0 +1,691 @@
+{
+  "id": "B2-04",
+  "title": "Умовні речення з si",
+  "objectives": [
+    "Розрізняти відкриту, уявну та нездійснену минулу умову.",
+    "Поєднувати минулу причину із сучасним наслідком."
+  ],
+  "theory": "Для відкритої майбутньої умови після si ставте presente: Si llegas pronto, cenaremos juntos. Для уявної теперішньої — imperfecto de subjuntivo та condicional simple: Si viviera allí, iría andando. Якщо минуле вже не змінити, уживайте si hubiera…; наслідок може належати минулому або теперішньому. У непрямому питанні No sé si vendrá слово si означає «чи», тож futuro тут можливий.",
+  "questions": [
+    {
+      "id": "B2-04-Q01",
+      "topicId": "B2-04",
+      "level": "B2",
+      "conceptIds": [
+        "open-condition"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Si mañana ___ sol, iremos a la cala. Умова відкрита.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hará"
+        },
+        {
+          "id": "b",
+          "text": "hace"
+        },
+        {
+          "id": "c",
+          "text": "haría"
+        },
+        {
+          "id": "d",
+          "text": "haga"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Відкрита майбутня умова після si вимагає presente de indicativo, хоча українською природний майбутній час.",
+      "exampleEs": "Si mañana abre el mercado, compraremos allí el queso.",
+      "exampleUk": "Якщо завтра ринок буде відкритий, ми купимо сир там.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales condicionales"
+    },
+    {
+      "id": "B2-04-Q02",
+      "topicId": "B2-04",
+      "level": "B2",
+      "conceptIds": [
+        "unreal-present"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Si yo ___ carné de conducir, podría turnarme contigo. Зараз посвідчення в мене немає.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tendré"
+        },
+        {
+          "id": "b",
+          "text": "tuviera"
+        },
+        {
+          "id": "c",
+          "text": "tendría"
+        },
+        {
+          "id": "d",
+          "text": "he tenido"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Уявна умова щодо теперішнього передається imperfecto de subjuntivo.",
+      "exampleEs": "Si tuviera carné, podría llevarte al aeropuerto.",
+      "exampleUk": "Якби в мене було посвідчення водія, я міг би відвезти тебе в аеропорт.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales condicionales"
+    },
+    {
+      "id": "B2-04-Q03",
+      "topicId": "B2-04",
+      "level": "B2",
+      "conceptIds": [
+        "unreal-past-condition"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Si hubiéramos salido a las seis, ___ cogido el primer tren.",
+      "options": [
+        {
+          "id": "a",
+          "text": "habríamos"
+        },
+        {
+          "id": "b",
+          "text": "habremos"
+        },
+        {
+          "id": "c",
+          "text": "hemos"
+        },
+        {
+          "id": "d",
+          "text": "habíamos"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Для уявного минулого наслідку тут підходить condicional compuesto habríamos cogido.",
+      "exampleEs": "Si hubiéramos cogido el primer tren, habríamos llegado antes de las ocho.",
+      "exampleUk": "Якби ми сіли на перший потяг, то прибули б до восьмої.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales condicionales"
+    },
+    {
+      "id": "B2-04-Q04",
+      "topicId": "B2-04",
+      "level": "B2",
+      "conceptIds": [
+        "mixed-condition"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Si hubieses estudiado veterinaria, ahora ___ veterinaria. Вкажіть теперішній уявний результат.",
+      "options": [
+        {
+          "id": "a",
+          "text": "serías"
+        },
+        {
+          "id": "b",
+          "text": "serás"
+        },
+        {
+          "id": "c",
+          "text": "has sido"
+        },
+        {
+          "id": "d",
+          "text": "fuiste"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Ahora стосується сьогодення, тому уявний наслідок минулого вибору виражає serías.",
+      "exampleEs": "Si hubieras guardado la garantía, ahora podrías pedir una reparación gratuita.",
+      "exampleUk": "Якби ти зберіг гарантію, то зараз міг би попросити безплатний ремонт.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales condicionales"
+    },
+    {
+      "id": "B2-04-Q05",
+      "topicId": "B2-04",
+      "level": "B2",
+      "conceptIds": [
+        "interrogative-si"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "«No sé ___ abrirán mañana». Уведіть непряме питання «чи».",
+      "options": [
+        {
+          "id": "a",
+          "text": "sí"
+        },
+        {
+          "id": "b",
+          "text": "aunque"
+        },
+        {
+          "id": "c",
+          "text": "para"
+        },
+        {
+          "id": "d",
+          "text": "si"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Ненаголошене si означає «чи». Тут abrirán можливе, бо це непряме питання.",
+      "exampleEs": "No sé si quedarán plazas en el curso de abril.",
+      "exampleUk": "Я не знаю, чи залишаться місця на квітневому курсі.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales condicionales"
+    },
+    {
+      "id": "B2-04-Q06",
+      "topicId": "B2-04",
+      "level": "B2",
+      "conceptIds": [
+        "open-condition"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Якщо побачиш Ольгу, передай їй мій номер.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si verás a Olga, me dio su número."
+        },
+        {
+          "id": "b",
+          "text": "Cuando vi a Olga, le pedí mi número."
+        },
+        {
+          "id": "c",
+          "text": "Si ves a Olga, dale mi número."
+        },
+        {
+          "id": "d",
+          "text": "Si Olga me ve, te quitará el número."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Відкрита умова має форму ves, а наслідок подано як наказ dale.",
+      "exampleEs": "Si ves a Olga, dale mi número.",
+      "exampleUk": "Якщо побачиш Ольгу, передай їй мій номер.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales condicionales"
+    },
+    {
+      "id": "B2-04-Q07",
+      "topicId": "B2-04",
+      "level": "B2",
+      "conceptIds": [
+        "unreal-present"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Якби квартира мала ліфт, ми б її орендували.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alquilamos el piso porque tenía ascensor."
+        },
+        {
+          "id": "b",
+          "text": "Si el piso tuviera ascensor, lo alquilaríamos."
+        },
+        {
+          "id": "c",
+          "text": "Si alquilamos el piso, instalarán ascensor."
+        },
+        {
+          "id": "d",
+          "text": "El piso que alquilábamos ya tenía ascensor."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Tuviera та alquilaríamos зберігають непідтверджену уявну умову й рішення, що від неї залежить.",
+      "exampleEs": "Si el piso tuviera ascensor, lo alquilaríamos.",
+      "exampleUk": "Якби квартира мала ліфт, ми б її орендували.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales condicionales"
+    },
+    {
+      "id": "B2-04-Q08",
+      "topicId": "B2-04",
+      "level": "B2",
+      "conceptIds": [
+        "unreal-past-condition"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Якби не пішов дощ, ми б учора закінчили матч.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aunque llovió, ayer terminamos el partido."
+        },
+        {
+          "id": "b",
+          "text": "Si llueve, mañana acabaremos el partido."
+        },
+        {
+          "id": "c",
+          "text": "Si no hubiera llovido, ayer habríamos terminado el partido."
+        },
+        {
+          "id": "d",
+          "text": "Como no llovió, no jugamos ayer."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Si no hubiera llovido задає нереальну умову в минулому, habríamos terminado — можливий тоді результат.",
+      "exampleEs": "Si no hubiera llovido, ayer habríamos terminado el partido.",
+      "exampleUk": "Якби не пішов дощ, ми б учора закінчили матч.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales condicionales"
+    },
+    {
+      "id": "B2-04-Q09",
+      "topicId": "B2-04",
+      "level": "B2",
+      "conceptIds": [
+        "mixed-condition"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Якби я тоді зберіг пароль, зараз мав би доступ.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si ahora guardo la contraseña, ayer tuve acceso."
+        },
+        {
+          "id": "b",
+          "text": "Si tengo acceso ahora, guardaré la contraseña mañana."
+        },
+        {
+          "id": "c",
+          "text": "Si entonces hubiera guardado la contraseña, ahora tendría acceso."
+        },
+        {
+          "id": "d",
+          "text": "Guardé la contraseña y entonces perdí el acceso."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Hubiera guardado стосується минулого, а tendría з ahora — нинішньої можливості.",
+      "exampleEs": "Si entonces hubiera guardado la contraseña, ahora tendría acceso.",
+      "exampleUk": "Якби я тоді зберіг пароль, зараз мав би доступ.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales condicionales"
+    },
+    {
+      "id": "B2-04-Q10",
+      "topicId": "B2-04",
+      "level": "B2",
+      "conceptIds": [
+        "interrogative-si"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Comprueba si queda leche antes de comprar más.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Якщо купиш молоко, перевір його смак."
+        },
+        {
+          "id": "b",
+          "text": "Переконайся, що молоко вже купили."
+        },
+        {
+          "id": "c",
+          "text": "Купи молоко, лише якщо воно свіже."
+        },
+        {
+          "id": "d",
+          "text": "Перевір, чи залишилося молоко, перш ніж купувати ще."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Si після comprueba вводить питання для перевірки, а не умову наказу.",
+      "exampleEs": "Comprueba si queda leche antes de comprar más.",
+      "exampleUk": "Перевір, чи залишилося молоко, перш ніж купувати ще.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales condicionales"
+    },
+    {
+      "id": "B2-04-Q11",
+      "topicId": "B2-04",
+      "level": "B2",
+      "conceptIds": [
+        "open-condition"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Si te mareas, siéntate junto a la ventana.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ти сидиш біля вікна, тому голова паморочиться."
+        },
+        {
+          "id": "b",
+          "text": "Якщо в тебе запаморочиться голова, сядь біля вікна."
+        },
+        {
+          "id": "c",
+          "text": "Навіть якщо добре почуваєшся, поступися місцем."
+        },
+        {
+          "id": "d",
+          "text": "Сядь біля вікна, щоб мені стало краще."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Si te mareas установлює умову для поради siéntate.",
+      "exampleEs": "Si te mareas, siéntate junto a la ventana.",
+      "exampleUk": "Якщо в тебе запаморочиться голова, сядь біля вікна.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales condicionales"
+    },
+    {
+      "id": "B2-04-Q12",
+      "topicId": "B2-04",
+      "level": "B2",
+      "conceptIds": [
+        "unreal-present"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Yo, si fuera tú, pediría una segunda opinión médica.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Коли я був тобою, я звернувся по допомогу."
+        },
+        {
+          "id": "b",
+          "text": "Ти на моєму місці вже все вирішив."
+        },
+        {
+          "id": "c",
+          "text": "На твоєму місці я б порадився ще з одним лікарем."
+        },
+        {
+          "id": "d",
+          "text": "Якщо ти мене попросиш, я зміню думку."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Si fuera tú — звична конструкція для поради з позиції співрозмовника.",
+      "exampleEs": "Yo, si fuera tú, pediría una segunda opinión médica.",
+      "exampleUk": "На твоєму місці я б порадився ще з одним лікарем.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales condicionales"
+    },
+    {
+      "id": "B2-04-Q13",
+      "topicId": "B2-04",
+      "level": "B2",
+      "conceptIds": [
+        "open-condition"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Де правильно виражено реальну умову наступного дзвінка?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si cambiará el horario, te avisaré."
+        },
+        {
+          "id": "b",
+          "text": "Si cambiaría el horario, te avisaré."
+        },
+        {
+          "id": "c",
+          "text": "Si cambie el horario, te avisaré."
+        },
+        {
+          "id": "d",
+          "text": "Si cambia el horario, te avisaré."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "В умовній частині з si потрібне cambia, а майбутній наслідок допускає avisaré.",
+      "exampleEs": "Si cambia la hora de la reunión, te avisaré por mensaje.",
+      "exampleUk": "Якщо час зустрічі зміниться, я напишу тобі.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales condicionales"
+    },
+    {
+      "id": "B2-04-Q14",
+      "topicId": "B2-04",
+      "level": "B2",
+      "conceptIds": [
+        "unreal-present"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яка пара форм відповідає малоймовірному виграшу в майбутньому?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si me tocara la lotería, viajaría a Chile."
+        },
+        {
+          "id": "b",
+          "text": "Si me tocará la lotería, viajaría a Chile."
+        },
+        {
+          "id": "c",
+          "text": "Si me tocaría la lotería, viajaré a Chile."
+        },
+        {
+          "id": "d",
+          "text": "Si me tocando la lotería, viajase a Chile."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Tocara задає гіпотетичну можливість, viajaría — її наслідок.",
+      "exampleEs": "Si me tocara un viaje, elegiría una ruta por el norte.",
+      "exampleUk": "Якби я виграла поїздку, то обрала б маршрут на півночі.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales condicionales"
+    },
+    {
+      "id": "B2-04-Q15",
+      "topicId": "B2-04",
+      "level": "B2",
+      "conceptIds": [
+        "mixed-condition"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Де уявна умова стосується вчорашньої події, а наслідок — теперішнього стану?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si mañana hace frío, hoy compraré guantes."
+        },
+        {
+          "id": "b",
+          "text": "Si tengo fiebre, me quedaré en casa."
+        },
+        {
+          "id": "c",
+          "text": "Si trabajara menos, descansaría más."
+        },
+        {
+          "id": "d",
+          "text": "Si ayer no me hubiera torcido el tobillo, ahora podría correr."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Ayer і ahora розводять умову та наслідок у часі. Минуле травмування унеможливлює біг зараз.",
+      "exampleEs": "Si no me hubiera lesionado ayer, hoy podría jugar el partido.",
+      "exampleUk": "Якби я вчора не травмувався, то сьогодні міг би зіграти в матчі.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales condicionales"
+    },
+    {
+      "id": "B2-04-Q16",
+      "topicId": "B2-04",
+      "level": "B2",
+      "conceptIds": [
+        "interrogative-si"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Де si вводить непряме питання, в якому нормативно вжито futuro?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pregúntale si vendrá con nosotros."
+        },
+        {
+          "id": "b",
+          "text": "Si vendrá con nosotros, compraremos pan."
+        },
+        {
+          "id": "c",
+          "text": "Si tendrá hambre, le daremos sopa."
+        },
+        {
+          "id": "d",
+          "text": "Si hará frío, llevaré guantes."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Pregúntale si vendrá передає запитання «чи прийде», тому обмеження умовної частини тут не діє.",
+      "exampleEs": "Pregúntale si vendrá sola a la cena.",
+      "exampleUk": "Запитай її, чи вона прийде сама на вечерю.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales condicionales"
+    },
+    {
+      "id": "B2-04-Q17",
+      "topicId": "B2-04",
+      "level": "B2",
+      "conceptIds": [
+        "unreal-present"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "—¿Te mudarías al campo? Погодьтеся лише за уявної умови віддаленої роботи.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sí, si pudiera trabajar desde casa."
+        },
+        {
+          "id": "b",
+          "text": "Sí, porque ya me mudé el año pasado."
+        },
+        {
+          "id": "c",
+          "text": "No, ni siquiera si pudiera teletrabajar."
+        },
+        {
+          "id": "d",
+          "text": "Sí, me da igual dónde esté la oficina."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Si pudiera виражає уявну умову щодо можливості працювати вдома. Sí означає, що за цієї умови мовець погодився б переїхати.",
+      "exampleEs": "Si pudiera trabajar a distancia, me mudaría a un pueblo de la sierra.",
+      "exampleUk": "Якби я міг працювати дистанційно, то переїхав би до села в горах.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales condicionales"
+    },
+    {
+      "id": "B2-04-Q18",
+      "topicId": "B2-04",
+      "level": "B2",
+      "conceptIds": [
+        "unreal-past-condition"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "Ви пропустили потяг через довгу чергу. Визнайте, що купівля онлайн допомогла б.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si hay cola, perderé el tren mañana."
+        },
+        {
+          "id": "b",
+          "text": "Compré el billete por internet porque no había cola."
+        },
+        {
+          "id": "c",
+          "text": "Aunque compré el billete ayer, no salí de casa."
+        },
+        {
+          "id": "d",
+          "text": "Si hubiera comprado el billete por internet, habría evitado la cola."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Hubiera comprado та habría evitado описують альтернативу події, яка вже завершилася.",
+      "exampleEs": "Si hubiera comprado el billete en la aplicación, no habría hecho cola.",
+      "exampleUk": "Якби я придбав квиток у застосунку, то не стояв би в черзі.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales condicionales"
+    },
+    {
+      "id": "B2-04-Q19",
+      "topicId": "B2-04",
+      "level": "B2",
+      "conceptIds": [
+        "open-condition"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "«Si se reúnen quince personas, la visita será el sábado. De momento solo hay doce inscritas». Чи підтверджено суботню екскурсію?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Так, дванадцяти вже досить."
+        },
+        {
+          "id": "b",
+          "text": "Ні, екскурсію остаточно скасували."
+        },
+        {
+          "id": "c",
+          "text": "Ще ні, бракує трьох учасників."
+        },
+        {
+          "id": "d",
+          "text": "Так, її перенесли на п’ятницю."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Si задає мінімум п’ятнадцять. Поточна кількість менша, але умову ще можна виконати.",
+      "exampleEs": "La visita guiada se celebrará el viernes si se apuntan al menos diez personas.",
+      "exampleUk": "Екскурсія з гідом відбудеться в п’ятницю, якщо запишуться щонайменше десятеро.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales condicionales"
+    },
+    {
+      "id": "B2-04-Q20",
+      "topicId": "B2-04",
+      "level": "B2",
+      "conceptIds": [
+        "mixed-condition"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "«Si hubiera seguido en la empresa, ahora dirigiría el taller. Sin embargo, hace dos años abrí mi propia tienda». Який висновок випливає?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Автор і зараз керує майстернею на підприємстві."
+        },
+        {
+          "id": "b",
+          "text": "Автор пішов із підприємства, а керівництво майстернею є уявним наслідком."
+        },
+        {
+          "id": "c",
+          "text": "Автор лише планує відкрити магазин."
+        },
+        {
+          "id": "d",
+          "text": "Автор повернувся на підприємство два роки тому."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Минуле hubiera seguido та теперішнє dirigiría пов’язані як нездійснена умова та її сучасний наслідок.",
+      "exampleEs": "Si hubiera seguido estudiando música, ahora tocaría en una orquesta.",
+      "exampleUk": "Якби я продовжила вчитися музики, зараз грала б в оркестрі.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales condicionales"
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+{
+  "id": "A2-12",
+  "title": "Дія в процесі: estar + gerundio",
+  "objectives": [
+    "Описати дію в момент мовлення",
+    "Утворити герундій",
+    "Правильно розташувати займенник"
+  ],
+  "theory": "Конструкція estar + gerundio показує дію в процесі: Estamos buscando la parada — «Ми зараз шукаємо зупинку». Герундій має закінчення -ando для дієслів на -ar і -iendo для більшості дієслів на -er та -ir. Запам’ятайте leyendo, durmiendo, pidiendo. Герундій не змінюється за особами. Займенник можна поставити перед estar або приєднати до герундія: la estoy leyendo / estoy leyéndola.",
+  "questions": [
+    {
+      "id": "A2-12-Q01",
+      "topicId": "A2-12",
+      "level": "A2",
+      "conceptIds": [
+        "gerund-ando"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "No entres: están ___ la pared.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pintando"
+        },
+        {
+          "id": "b",
+          "text": "pintan"
+        },
+        {
+          "id": "c",
+          "text": "pintados"
+        },
+        {
+          "id": "d",
+          "text": "pintar"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Están виражає особу й число, а pintando — процес фарбування.",
+      "exampleEs": "No entres: están pintando la pared.",
+      "exampleUk": "Не заходь: стіну зараз фарбують.",
+      "curriculumReference": "PCIC A1-A2: Gramática, formas no personales: gerundio"
+    },
+    {
+      "id": "A2-12-Q02",
+      "topicId": "A2-12",
+      "level": "A2",
+      "conceptIds": [
+        "gerund-vowel"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "La niña está ___ un cuento en voz alta.",
+      "options": [
+        {
+          "id": "a",
+          "text": "leído"
+        },
+        {
+          "id": "b",
+          "text": "leiendo"
+        },
+        {
+          "id": "c",
+          "text": "leyendo"
+        },
+        {
+          "id": "d",
+          "text": "lee"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Герундій leer пишеться leyendo з y між голосними.",
+      "exampleEs": "La niña está leyendo un cuento en voz alta.",
+      "exampleUk": "Дівчинка читає оповідання вголос.",
+      "curriculumReference": "PCIC A1-A2: Gramática, formas no personales: gerundio"
+    },
+    {
+      "id": "A2-12-Q03",
+      "topicId": "A2-12",
+      "level": "A2",
+      "conceptIds": [
+        "progressive-auxiliary"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Ahora mismo yo ___ esperando el ascensor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "está"
+        },
+        {
+          "id": "b",
+          "text": "soy"
+        },
+        {
+          "id": "c",
+          "text": "estoy"
+        },
+        {
+          "id": "d",
+          "text": "es"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Для yo потрібне estoy від estar. Після нього йде герундій esperando.",
+      "exampleEs": "Ahora mismo yo estoy esperando el ascensor.",
+      "exampleUk": "Просто зараз я чекаю на ліфт.",
+      "curriculumReference": "PCIC A1-A2: Gramática, formas no personales: gerundio"
+    },
+    {
+      "id": "A2-12-Q04",
+      "topicId": "A2-12",
+      "level": "A2",
+      "conceptIds": [
+        "gerund-stem"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Bajad la voz: el bebé está ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dormiendo"
+        },
+        {
+          "id": "b",
+          "text": "durmiendo"
+        },
+        {
+          "id": "c",
+          "text": "duermiendo"
+        },
+        {
+          "id": "d",
+          "text": "dormir"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "У герундії від dormir кореневе o змінюється на u: durmiendo.",
+      "exampleEs": "Bajad la voz: el bebé está durmiendo.",
+      "exampleUk": "Говоріть тихіше: немовля спить.",
+      "curriculumReference": "PCIC A1-A2: Gramática, formas no personales: gerundio"
+    },
+    {
+      "id": "A2-12-Q05",
+      "topicId": "A2-12",
+      "level": "A2",
+      "conceptIds": [
+        "gerund-stem"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Los clientes están ___ la cuenta.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pediendo"
+        },
+        {
+          "id": "b",
+          "text": "piden"
+        },
+        {
+          "id": "c",
+          "text": "pidiendo"
+        },
+        {
+          "id": "d",
+          "text": "pedido"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Pedir утворює герундій зі зміною e → i. Pedir la cuenta означає попросити рахунок.",
+      "exampleEs": "Los clientes están pidiendo la cuenta.",
+      "exampleUk": "Клієнти зараз просять рахунок.",
+      "curriculumReference": "PCIC A1-A2: Gramática, formas no personales: gerundio"
+    },
+    {
+      "id": "A2-12-Q06",
+      "topicId": "A2-12",
+      "level": "A2",
+      "conceptIds": [
+        "progressive-current"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ми зараз переходимо міст.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estamos debajo del puente."
+        },
+        {
+          "id": "b",
+          "text": "Acabamos de cruzar el puente."
+        },
+        {
+          "id": "c",
+          "text": "Vamos a cruzar el puente mañana."
+        },
+        {
+          "id": "d",
+          "text": "Estamos cruzando el puente."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Estamos cruzando зосереджує увагу на дії в її перебігу.",
+      "exampleEs": "Estamos cruzando el puente.",
+      "exampleUk": "Ми зараз переходимо міст.",
+      "curriculumReference": "PCIC A1-A2: Gramática, formas no personales: gerundio"
+    },
+    {
+      "id": "A2-12-Q07",
+      "topicId": "A2-12",
+      "level": "A2",
+      "conceptIds": [
+        "progressive-current"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ти зараз слухаєш радіо?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Estás escuchando la radio?"
+        },
+        {
+          "id": "b",
+          "text": "¿Has apagado la radio?"
+        },
+        {
+          "id": "c",
+          "text": "¿Estáis arreglando la radio?"
+        },
+        {
+          "id": "d",
+          "text": "¿Vas a comprar una radio?"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Estás escuchando адресоване одній людині на tú й запитує про поточне слухання.",
+      "exampleEs": "¿Estás escuchando la radio?",
+      "exampleUk": "Ти зараз слухаєш радіо?",
+      "curriculumReference": "PCIC A1-A2: Gramática, formas no personales: gerundio"
+    },
+    {
+      "id": "A2-12-Q08",
+      "topicId": "A2-12",
+      "level": "A2",
+      "conceptIds": [
+        "gerund-clitic"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Вони надягають пальта.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nos estamos poniendo los abrigos."
+        },
+        {
+          "id": "b",
+          "text": "Se están quitando los abrigos."
+        },
+        {
+          "id": "c",
+          "text": "Están buscando mis abrigos."
+        },
+        {
+          "id": "d",
+          "text": "Se están poniendo los abrigos."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Ponerse означає надягати на себе. Se перед están стосується групи в третій особі.",
+      "exampleEs": "Se están poniendo los abrigos.",
+      "exampleUk": "Вони надягають пальта.",
+      "curriculumReference": "PCIC A1-A2: Gramática, formas no personales: gerundio"
+    },
+    {
+      "id": "A2-12-Q09",
+      "topicId": "A2-12",
+      "level": "A2",
+      "conceptIds": [
+        "progressive-vosotros"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ви зараз пишете адресу? Зверніться на vosotros.",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Está usted escribiendo la dirección?"
+        },
+        {
+          "id": "b",
+          "text": "¿Estáis leyendo la dirección?"
+        },
+        {
+          "id": "c",
+          "text": "¿Habéis borrado la dirección?"
+        },
+        {
+          "id": "d",
+          "text": "¿Estáis escribiendo la dirección?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Estáis — форма vosotros. Escribiendo передає дію письма в процесі.",
+      "exampleEs": "¿Estáis escribiendo la dirección?",
+      "exampleUk": "Ви зараз пишете адресу?",
+      "curriculumReference": "PCIC A1-A2: Gramática, formas no personales: gerundio"
+    },
+    {
+      "id": "A2-12-Q10",
+      "topicId": "A2-12",
+      "level": "A2",
+      "conceptIds": [
+        "progressive-current"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. La profesora está corrigiendo los ejercicios.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Викладачка зараз перевіряє вправи."
+        },
+        {
+          "id": "b",
+          "text": "Викладачка вже закінчила перевіряти вправи."
+        },
+        {
+          "id": "c",
+          "text": "Викладачка планує задати вправи."
+        },
+        {
+          "id": "d",
+          "text": "Учні виправили викладачку."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Está corrigiendo вказує, що перевірка триває.",
+      "exampleEs": "La profesora está corrigiendo los ejercicios.",
+      "exampleUk": "Викладачка зараз перевіряє вправи.",
+      "curriculumReference": "PCIC A1-A2: Gramática, formas no personales: gerundio"
+    },
+    {
+      "id": "A2-12-Q11",
+      "topicId": "A2-12",
+      "level": "A2",
+      "conceptIds": [
+        "progressive-question"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. ¿A quién estás llamando?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Кому ти зараз телефонуєш?"
+        },
+        {
+          "id": "b",
+          "text": "Хто тобі вже зателефонував?"
+        },
+        {
+          "id": "c",
+          "text": "Коли ти подзвониш?"
+        },
+        {
+          "id": "d",
+          "text": "Чому твій телефон вимкнений?"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "A quién запитує, кому адресований дзвінок. Estás llamando — дія співрозмовника в процесі.",
+      "exampleEs": "¿A quién estás llamando?",
+      "exampleUk": "Кому ти зараз телефонуєш?",
+      "curriculumReference": "PCIC A1-A2: Gramática, formas no personales: gerundio"
+    },
+    {
+      "id": "A2-12-Q12",
+      "topicId": "A2-12",
+      "level": "A2",
+      "conceptIds": [
+        "gerund-clitic"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Nos están haciendo una foto.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ми вже надрукували фото."
+        },
+        {
+          "id": "b",
+          "text": "Нас зараз фотографують."
+        },
+        {
+          "id": "c",
+          "text": "Ми їх зараз фотографуємо."
+        },
+        {
+          "id": "d",
+          "text": "Вони показали нам фото."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "У сполученні hacer una foto a alguien займенник nos позначає людей, яких фотографують, а están — інших виконавців.",
+      "exampleEs": "Nos están haciendo una foto.",
+      "exampleUk": "Нас зараз фотографують.",
+      "curriculumReference": "PCIC A1-A2: Gramática, formas no personales: gerundio"
+    },
+    {
+      "id": "A2-12-Q13",
+      "topicId": "A2-12",
+      "level": "A2",
+      "conceptIds": [
+        "gerund-vowel"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Де нормативно утворено герундій від traer?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El camarero está traendo el pan."
+        },
+        {
+          "id": "b",
+          "text": "El camarero está traído el pan."
+        },
+        {
+          "id": "c",
+          "text": "El camarero está trayendo el pan."
+        },
+        {
+          "id": "d",
+          "text": "El camarero está traíndo el pan."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Від traer утворюється trayendo, як leer → leyendo.",
+      "exampleEs": "El camarero está trayendo el pan.",
+      "exampleUk": "Офіціант несе хліб.",
+      "curriculumReference": "PCIC A1-A2: Gramática, formas no personales: gerundio"
+    },
+    {
+      "id": "A2-12-Q14",
+      "topicId": "A2-12",
+      "level": "A2",
+      "conceptIds": [
+        "gerund-clitic"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Виберіть нормативну альтернативу до Estoy lavándome las manos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estoy me lavando las manos."
+        },
+        {
+          "id": "b",
+          "text": "Me estoy lavando las manos."
+        },
+        {
+          "id": "c",
+          "text": "Estoy lavando me las manos."
+        },
+        {
+          "id": "d",
+          "text": "Me lavo estando las manos."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Займенник me може стояти перед усією конструкцією або писатися разом з герундієм.",
+      "exampleEs": "Me estoy lavando las manos.",
+      "exampleUk": "Я зараз мию руки.",
+      "curriculumReference": "PCIC A1-A2: Gramática, formas no personales: gerundio"
+    },
+    {
+      "id": "A2-12-Q15",
+      "topicId": "A2-12",
+      "level": "A2",
+      "conceptIds": [
+        "progressive-vosotros"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Оберіть речення про дію, яку два співрозмовники виконують саме зараз, зі звертанням на vosotros.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Montad la estantería mañana."
+        },
+        {
+          "id": "b",
+          "text": "Soléis montar estanterías."
+        },
+        {
+          "id": "c",
+          "text": "Estáis montando la estantería."
+        },
+        {
+          "id": "d",
+          "text": "Habéis montado ya la estantería."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Estáis montando прямо подає складання стелажа як поточний процес. Habéis montado подає результат.",
+      "exampleEs": "Estáis montando la estantería.",
+      "exampleUk": "Ви зараз збираєте стелаж.",
+      "curriculumReference": "PCIC A1-A2: Gramática, formas no personales: gerundio"
+    },
+    {
+      "id": "A2-12-Q16",
+      "topicId": "A2-12",
+      "level": "A2",
+      "conceptIds": [
+        "gerund-invariant"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Де герундій має правильну незмінну форму при множинному підметі?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las chicas están corriendas."
+        },
+        {
+          "id": "b",
+          "text": "Las chicas están corriendos."
+        },
+        {
+          "id": "c",
+          "text": "Las chicas están a correr."
+        },
+        {
+          "id": "d",
+          "text": "Las chicas están corriendo."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Corriendo не отримує закінчень жіночого роду чи множини. Число передає están.",
+      "exampleEs": "Las chicas están corriendo.",
+      "exampleUk": "Дівчата зараз біжать.",
+      "curriculumReference": "PCIC A1-A2: Gramática, formas no personales: gerundio"
+    },
+    {
+      "id": "A2-12-Q17",
+      "topicId": "A2-12",
+      "level": "A2",
+      "conceptIds": [
+        "progressive-current"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "Телефонує приятель: «¿Puedes hablar?». Ви за кермом у цей момент.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sí, ayer vendí el coche."
+        },
+        {
+          "id": "b",
+          "text": "Ahora no, estoy conduciendo."
+        },
+        {
+          "id": "c",
+          "text": "No, mañana conduciré."
+        },
+        {
+          "id": "d",
+          "text": "Sí, ya he aparcado en casa."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Estoy conduciendo пояснює, чим ви зайняті саме під час дзвінка.",
+      "exampleEs": "Ahora estoy conduciendo.",
+      "exampleUk": "Я зараз за кермом.",
+      "curriculumReference": "PCIC A1-A2: Gramática, formas no personales: gerundio"
+    },
+    {
+      "id": "A2-12-Q18",
+      "topicId": "A2-12",
+      "level": "A2",
+      "conceptIds": [
+        "progressive-question"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "Ви шукаєте відділ взуття. Як відповісти продавчині на «¿Qué está buscando?»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me estoy probando un sombrero."
+        },
+        {
+          "id": "b",
+          "text": "Estoy buscando la sección de calzado."
+        },
+        {
+          "id": "c",
+          "text": "He pagado en la caja."
+        },
+        {
+          "id": "d",
+          "text": "La tienda abre a las diez."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Запитання стосується об’єкта пошуку. La sección de calzado — відділ взуття.",
+      "exampleEs": "Estoy buscando la sección de calzado.",
+      "exampleUk": "Я шукаю відділ взуття.",
+      "curriculumReference": "PCIC A1-A2: Gramática, formas no personales: gerundio"
+    },
+    {
+      "id": "A2-12-Q19",
+      "topicId": "A2-12",
+      "level": "A2",
+      "conceptIds": [
+        "progressive-current"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "Mensaje: «No puedo bajar todavía. Estoy dando de comer al gato. Después sacaré la basura». Що автор робить у момент написання?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Виносить сміття."
+        },
+        {
+          "id": "b",
+          "text": "Спускається сходами."
+        },
+        {
+          "id": "c",
+          "text": "Купує корм."
+        },
+        {
+          "id": "d",
+          "text": "Годує кота."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Dar de comer означає годувати. Estoy dando протиставлено майбутньому sacaré.",
+      "exampleEs": "Estoy dando de comer al gato.",
+      "exampleUk": "Я годую кота.",
+      "curriculumReference": "PCIC A1-A2: Gramática, formas no personales: gerundio"
+    },
+    {
+      "id": "A2-12-Q20",
+      "topicId": "A2-12",
+      "level": "A2",
+      "conceptIds": [
+        "progressive-description"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "En la foto, Eva está cortando pan y Dani está poniendo vasos en la mesa. La sopa ya está en los platos. ¿Qué está haciendo Dani?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Está colocando vasos."
+        },
+        {
+          "id": "b",
+          "text": "Está sirviendo la sopa."
+        },
+        {
+          "id": "c",
+          "text": "Está partiendo el pan."
+        },
+        {
+          "id": "d",
+          "text": "Está lavando los platos."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Poniendo vasos означає розставляння склянок. Хліб нарізає Ева, а суп уже в тарілках.",
+      "exampleEs": "Dani está colocando vasos en la mesa.",
+      "exampleUk": "Дані розставляє склянки на столі.",
+      "curriculumReference": "PCIC A1-A2: Gramática, formas no personales: gerundio"
+    }
+  ]
+}

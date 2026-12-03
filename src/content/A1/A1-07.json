@@ -1,0 +1,692 @@
+{
+  "id": "A1-07",
+  "title": "Рід і множина іменників",
+  "objectives": [
+    "Утворювати множину на -s та -es.",
+    "Помічати зміну z на c.",
+    "Упізнавати рід поширених іменників."
+  ],
+  "theory": "Після ненаголошеної голосної у множині додають -s: mesa → mesas. Після багатьох приголосних додають -es: papel → papeles. Кінцева z перед -es стає c: luz → luces. Рід краще запам’ятовувати разом з артиклем: la mano, el mapa. У словах на зразок estudiante рід людини може передавати артикль: el estudiante, la estudiante.",
+  "questions": [
+    {
+      "id": "A1-07-Q01",
+      "topicId": "A1-07",
+      "level": "A1",
+      "conceptIds": [
+        "plural-s"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Один стілець — una silla, три стільці — tres ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "silles"
+        },
+        {
+          "id": "b",
+          "text": "silla"
+        },
+        {
+          "id": "c",
+          "text": "sillaes"
+        },
+        {
+          "id": "d",
+          "text": "sillas"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "До silla після ненаголошеної a додають -s.",
+      "exampleEs": "Hay tres sillas en el pasillo.",
+      "exampleUk": "У коридорі три стільці.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el sustantivo"
+    },
+    {
+      "id": "A1-07-Q02",
+      "topicId": "A1-07",
+      "level": "A1",
+      "conceptIds": [
+        "plural-es"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Un reloj, dos ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "relojés"
+        },
+        {
+          "id": "b",
+          "text": "relojes"
+        },
+        {
+          "id": "c",
+          "text": "relojs"
+        },
+        {
+          "id": "d",
+          "text": "reloj"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Після кінцевої j іменник reloj отримує -es. Наголос лишається на складі lo.",
+      "exampleEs": "Tengo dos relojes.",
+      "exampleUk": "У мене два годинники.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el sustantivo"
+    },
+    {
+      "id": "A1-07-Q03",
+      "topicId": "A1-07",
+      "level": "A1",
+      "conceptIds": [
+        "plural-z"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Una nariz, varias ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "narizs"
+        },
+        {
+          "id": "b",
+          "text": "narizes"
+        },
+        {
+          "id": "c",
+          "text": "narices"
+        },
+        {
+          "id": "d",
+          "text": "narics"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Для множини кінцева z перед e переходить у c, тому narices.",
+      "exampleEs": "Las narices de los gatos son pequeñas.",
+      "exampleUk": "У котів маленькі носи.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el sustantivo"
+    },
+    {
+      "id": "A1-07-Q04",
+      "topicId": "A1-07",
+      "level": "A1",
+      "conceptIds": [
+        "gender-exception"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "___ mano izquierda me duele. Оберіть означений артикль.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La"
+        },
+        {
+          "id": "b",
+          "text": "El"
+        },
+        {
+          "id": "c",
+          "text": "Los"
+        },
+        {
+          "id": "d",
+          "text": "Lo"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Mano жіночого роду, хоча закінчується на -o.",
+      "exampleEs": "Levanto la mano izquierda.",
+      "exampleUk": "Я піднімаю ліву руку.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el sustantivo"
+    },
+    {
+      "id": "A1-07-Q05",
+      "topicId": "A1-07",
+      "level": "A1",
+      "conceptIds": [
+        "common-gender"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "La ___ atiende a una paciente. Назвіть жінку, яка лікує зуби.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dentistas"
+        },
+        {
+          "id": "b",
+          "text": "dentista"
+        },
+        {
+          "id": "c",
+          "text": "dentistos"
+        },
+        {
+          "id": "d",
+          "text": "dentisto"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Форма dentista в однині однакова для обох родів. Тут la вказує на жінку.",
+      "exampleEs": "La dentista trabaja hoy.",
+      "exampleUk": "Стоматологиня сьогодні працює.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el sustantivo"
+    },
+    {
+      "id": "A1-07-Q06",
+      "topicId": "A1-07",
+      "level": "A1",
+      "conceptIds": [
+        "gender-exception"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Паперова карта».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Una mapa de papel."
+        },
+        {
+          "id": "b",
+          "text": "Un papel de mapas."
+        },
+        {
+          "id": "c",
+          "text": "Un mapa de papel."
+        },
+        {
+          "id": "d",
+          "text": "Una mano de papel."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Mapa — іменник чоловічого роду, тож один предмет називають un mapa.",
+      "exampleEs": "Un mapa de papel.",
+      "exampleUk": "Паперова карта.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el sustantivo"
+    },
+    {
+      "id": "A1-07-Q07",
+      "topicId": "A1-07",
+      "level": "A1",
+      "conceptIds": [
+        "plural-z"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Дві риби (живі, у воді)».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dos peces."
+        },
+        {
+          "id": "b",
+          "text": "Dos pezes."
+        },
+        {
+          "id": "c",
+          "text": "Dos pez."
+        },
+        {
+          "id": "d",
+          "text": "Dos pesces."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Однина pez дає множину peces зі зміною z на c.",
+      "exampleEs": "Dos peces.",
+      "exampleUk": "Дві риби (живі, у воді).",
+      "curriculumReference": "PCIC A1-A2: Gramática: el sustantivo"
+    },
+    {
+      "id": "A1-07-Q08",
+      "topicId": "A1-07",
+      "level": "A1",
+      "conceptIds": [
+        "gender-person"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Моя тітка й мій дядько».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mi tío y mi primo."
+        },
+        {
+          "id": "b",
+          "text": "Mi abuela y mi tío."
+        },
+        {
+          "id": "c",
+          "text": "Mi tía y mi tío."
+        },
+        {
+          "id": "d",
+          "text": "Mis tías y mi padre."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Tía називає тітку, а tío — дядька. Обидві назви мають знак наголосу на í.",
+      "exampleEs": "Mi tía y mi tío.",
+      "exampleUk": "Моя тітка й мій дядько.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el sustantivo"
+    },
+    {
+      "id": "A1-07-Q09",
+      "topicId": "A1-07",
+      "level": "A1",
+      "conceptIds": [
+        "plural-es"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Чотири готелі».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cuatro hotel."
+        },
+        {
+          "id": "b",
+          "text": "Cuatro hostales."
+        },
+        {
+          "id": "c",
+          "text": "Cuatro hoteles."
+        },
+        {
+          "id": "d",
+          "text": "Cuatro hotéls."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "До hotel у множині додають -es. Hostal називає інший тип закладу.",
+      "exampleEs": "Cuatro hoteles.",
+      "exampleUk": "Чотири готелі.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el sustantivo"
+    },
+    {
+      "id": "A1-07-Q10",
+      "topicId": "A1-07",
+      "level": "A1",
+      "conceptIds": [
+        "invariable-plural"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Los lunes descanso».",
+      "options": [
+        {
+          "id": "a",
+          "text": "З понеділка я на відпочинку."
+        },
+        {
+          "id": "b",
+          "text": "Щопонеділка я відпочиваю."
+        },
+        {
+          "id": "c",
+          "text": "У неділю я відпочиваю."
+        },
+        {
+          "id": "d",
+          "text": "Цього понеділка я працюю."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Lunes однаково звучить в однині та множині, а los показує повторення щотижня.",
+      "exampleEs": "Los lunes descanso.",
+      "exampleUk": "Щопонеділка я відпочиваю.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el sustantivo"
+    },
+    {
+      "id": "A1-07-Q11",
+      "topicId": "A1-07",
+      "level": "A1",
+      "conceptIds": [
+        "gender-meaning"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «La capital está al norte».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Столиця розташована на півночі."
+        },
+        {
+          "id": "b",
+          "text": "Капітал зберігають на півночі."
+        },
+        {
+          "id": "c",
+          "text": "Північ розташована у столиці."
+        },
+        {
+          "id": "d",
+          "text": "Головна вулиця веде на південь."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "La capital жіночого роду означає столицю. При значенні «капітал, кошти» вживають el capital.",
+      "exampleEs": "La capital está al norte.",
+      "exampleUk": "Столиця розташована на півночі.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el sustantivo"
+    },
+    {
+      "id": "A1-07-Q12",
+      "topicId": "A1-07",
+      "level": "A1",
+      "conceptIds": [
+        "gender-person"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «El niño está con sus abuelas».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Дівчинка зі своєю бабусею."
+        },
+        {
+          "id": "b",
+          "text": "Хлопчик зі своїми батьками."
+        },
+        {
+          "id": "c",
+          "text": "Хлопчик зі своїми дідусями."
+        },
+        {
+          "id": "d",
+          "text": "Хлопчик зі своїми бабусями."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Abuelas — жіноча множина від abuela, а el niño позначає хлопчика.",
+      "exampleEs": "El niño está con sus abuelas.",
+      "exampleUk": "Хлопчик зі своїми бабусями.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el sustantivo"
+    },
+    {
+      "id": "A1-07-Q13",
+      "topicId": "A1-07",
+      "level": "A1",
+      "conceptIds": [
+        "plural-accent"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "У якому реченні правильно написана множина іменника canción?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Escucho dos cancion."
+        },
+        {
+          "id": "b",
+          "text": "Escucho dos canciones."
+        },
+        {
+          "id": "c",
+          "text": "Escucho dos canciónes."
+        },
+        {
+          "id": "d",
+          "text": "Escucho dos cancións."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "У canciones наголос лишається на складі cio, який тепер передостанній. Знак наголосу зникає.",
+      "exampleEs": "Escucho dos canciones.",
+      "exampleUk": "Я слухаю дві пісні.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el sustantivo"
+    },
+    {
+      "id": "A1-07-Q14",
+      "topicId": "A1-07",
+      "level": "A1",
+      "conceptIds": [
+        "gender-exception"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "У якому реченні артиклі правильно передають рід обох іменників?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Miro el foto de la moto."
+        },
+        {
+          "id": "b",
+          "text": "Miro el foto del moto."
+        },
+        {
+          "id": "c",
+          "text": "Miro la foto del moto."
+        },
+        {
+          "id": "d",
+          "text": "Miro la foto de la moto."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Foto і moto — скорочення від fotografía та motocicleta. Обидва зберегли жіночий рід.",
+      "exampleEs": "Hago una foto de la moto.",
+      "exampleUk": "Я фотографую мотоцикл.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el sustantivo"
+    },
+    {
+      "id": "A1-07-Q15",
+      "topicId": "A1-07",
+      "level": "A1",
+      "conceptIds": [
+        "common-gender"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як стандартно назвати одну ученицю словом estudiante з означеним артиклем?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las estudiante lee en clase."
+        },
+        {
+          "id": "b",
+          "text": "El estudianta lee en clase."
+        },
+        {
+          "id": "c",
+          "text": "La estudianto lee en clase."
+        },
+        {
+          "id": "d",
+          "text": "La estudiante lee en clase."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Estudiante зберігає форму, а артикль la позначає одну ученицю.",
+      "exampleEs": "La estudiante lee en clase.",
+      "exampleUk": "Учениця читає на занятті.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el sustantivo"
+    },
+    {
+      "id": "A1-07-Q16",
+      "topicId": "A1-07",
+      "level": "A1",
+      "conceptIds": [
+        "plural-s"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "У якому реченні правильно утворено множину обох слів, calle та café?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hay cafés en estas calleses."
+        },
+        {
+          "id": "b",
+          "text": "Hay cafés en estas calles."
+        },
+        {
+          "id": "c",
+          "text": "Hay cafes en estas calles."
+        },
+        {
+          "id": "d",
+          "text": "Hay cafeses en estas callas."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Calle утворює calles. Café утворює cafés і зберігає графічний наголос.",
+      "exampleEs": "Hay cafés en estas calles.",
+      "exampleUk": "На цих вулицях є кав’ярні.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el sustantivo"
+    },
+    {
+      "id": "A1-07-Q17",
+      "topicId": "A1-07",
+      "level": "A1",
+      "conceptIds": [
+        "plural-es"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "Ви купуєте хліб у булочній. Потрібні дві хлібини. Що відповісти на запитання «¿Uno o dos?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dos panes, por favor."
+        },
+        {
+          "id": "b",
+          "text": "Un pan, por favor."
+        },
+        {
+          "id": "c",
+          "text": "Dos pan, por favor."
+        },
+        {
+          "id": "d",
+          "text": "Dos barras de chocolate, por favor."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Множина pan — panes, оскільки іменник закінчується на приголосну n.",
+      "exampleEs": "Me llevo dos panes.",
+      "exampleUk": "Я беру дві хлібини.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el sustantivo"
+    },
+    {
+      "id": "A1-07-Q18",
+      "topicId": "A1-07",
+      "level": "A1",
+      "conceptIds": [
+        "invariable-plural"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "Продавець перепитує кількість парасольок. Вам потрібна тільки одна. Який варіант правильний?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un paraguas."
+        },
+        {
+          "id": "b",
+          "text": "Una paraguas."
+        },
+        {
+          "id": "c",
+          "text": "Un paragua."
+        },
+        {
+          "id": "d",
+          "text": "Unos paraguas."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Paraguas зберігає кінцеву -s навіть в однині. Un указує на один предмет.",
+      "exampleEs": "Llevo un paraguas.",
+      "exampleUk": "Я ношу парасолю.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el sustantivo"
+    },
+    {
+      "id": "A1-07-Q19",
+      "topicId": "A1-07",
+      "level": "A1",
+      "conceptIds": [
+        "plural-context"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«En mi bolsa hay un cuaderno, dos pinceles y una regla». Який предмет у сумці є в кількох примірниках?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Сумка."
+        },
+        {
+          "id": "b",
+          "text": "Зошит."
+        },
+        {
+          "id": "c",
+          "text": "Лінійка."
+        },
+        {
+          "id": "d",
+          "text": "Пензлик."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Dos pinceles — два пензлики. В однині це pincel.",
+      "exampleEs": "Guardo los pinceles en la bolsa.",
+      "exampleUk": "Я кладу пензлики в сумку.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el sustantivo"
+    },
+    {
+      "id": "A1-07-Q20",
+      "topicId": "A1-07",
+      "level": "A1",
+      "conceptIds": [
+        "gender-person"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Sara es la directora del centro. Su hermano Pablo es profesor. Su madre, Ana, trabaja en la biblioteca». Хто керує центром?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Пабло."
+        },
+        {
+          "id": "b",
+          "text": "Ана."
+        },
+        {
+          "id": "c",
+          "text": "Сара."
+        },
+        {
+          "id": "d",
+          "text": "Сара й Пабло разом."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "La directora — керівниця. Ця форма в тексті стосується Сари, тоді як Пабло названо profesor.",
+      "exampleEs": "Sara dirige el centro.",
+      "exampleUk": "Сара керує центром.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el sustantivo"
+    }
+  ]
+}

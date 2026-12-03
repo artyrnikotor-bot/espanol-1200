@@ -1,0 +1,691 @@
+{
+  "id": "B2-01",
+  "title": "Imperfecto de subjuntivo",
+  "objectives": [
+    "Утворювати форми на -ra та -se, зокрема для vosotros.",
+    "Уживати минулий subjuntivo після прохання, бажання та порівняння."
+  ],
+  "theory": "Від третьої особи множини indefinido відкиньте -ron і додайте закінчення: dijeron → dijera, dijeras, dijéramos. Ряди -ra та -se зазвичай рівнозначні в підрядних реченнях. Після Me pidió que… прохання, висловлене в минулому, передаємо через imperfecto de subjuntivo. Після como si також можливий цей час, навіть коли головне дієслово у теперішньому.",
+  "questions": [
+    {
+      "id": "B2-01-Q01",
+      "topicId": "B2-01",
+      "level": "B2",
+      "conceptIds": [
+        "past-request"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "La médica insistió en que yo ___ reposo durante dos días.",
+      "options": [
+        {
+          "id": "a",
+          "text": "guardara"
+        },
+        {
+          "id": "b",
+          "text": "guardé"
+        },
+        {
+          "id": "c",
+          "text": "guardaré"
+        },
+        {
+          "id": "d",
+          "text": "guardando"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Insistir en que виражає вимогу. Після минулого insistió вжито guardara.",
+      "exampleEs": "El médico le pidió que guardara reposo hasta el viernes.",
+      "exampleUk": "Лікар попросив її відпочивати до п’ятниці.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, imperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-01-Q02",
+      "topicId": "B2-01",
+      "level": "B2",
+      "conceptIds": [
+        "past-subjunctive-form"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Era preciso que vosotros ___ la verdad. Оберіть форму decir на -se.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dijisteis"
+        },
+        {
+          "id": "b",
+          "text": "decíais"
+        },
+        {
+          "id": "c",
+          "text": "diríais"
+        },
+        {
+          "id": "d",
+          "text": "dijeseis"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Від dijeron утворюється dijeseis, друга особа множини ряду -se.",
+      "exampleEs": "Me extrañó que dijeseis lo mismo que el director.",
+      "exampleUk": "Мене здивувало, що ви сказали те саме, що й директор.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, imperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-01-Q03",
+      "topicId": "B2-01",
+      "level": "B2",
+      "conceptIds": [
+        "hypothetical-comparison"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Habla del palacio como si lo ___ de memoria, aunque nunca ha entrado.",
+      "options": [
+        {
+          "id": "a",
+          "text": "conoce"
+        },
+        {
+          "id": "b",
+          "text": "conocerá"
+        },
+        {
+          "id": "c",
+          "text": "conociera"
+        },
+        {
+          "id": "d",
+          "text": "ha conocido"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Como si вводить уявне порівняння й вимагає тут imperfecto de subjuntivo.",
+      "exampleEs": "Describe la cueva como si la conociera palmo a palmo.",
+      "exampleUk": "Він описує печеру так, ніби знає її до найменших подробиць.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, imperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-01-Q04",
+      "topicId": "B2-01",
+      "level": "B2",
+      "conceptIds": [
+        "past-wish"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "¡Ojalá ___ yo tiempo ahora para echarte una mano!",
+      "options": [
+        {
+          "id": "a",
+          "text": "tuve"
+        },
+        {
+          "id": "b",
+          "text": "tendré"
+        },
+        {
+          "id": "c",
+          "text": "tuviera"
+        },
+        {
+          "id": "d",
+          "text": "tengo"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Tuviera після ojalá представляє теперішнє бажання як малоздійсненне.",
+      "exampleEs": "¡Ojalá tuviera ahora una hora libre para ayudarte!",
+      "exampleUk": "От якби я зараз мав вільну годину, щоб тобі допомогти!",
+      "curriculumReference": "PCIC B1-B2 · Gramática, imperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-01-Q05",
+      "topicId": "B2-01",
+      "level": "B2",
+      "conceptIds": [
+        "past-subjunctive-form"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "No convenía que nosotros ___ solos. Потрібна форма salir на -ra.",
+      "options": [
+        {
+          "id": "a",
+          "text": "salieran"
+        },
+        {
+          "id": "b",
+          "text": "salíamos"
+        },
+        {
+          "id": "c",
+          "text": "saliéramos"
+        },
+        {
+          "id": "d",
+          "text": "saldremos"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Від salieron утворюється saliéramos. У першій особі множини наголос позначено графічно.",
+      "exampleEs": "Preferían que saliéramos antes del amanecer.",
+      "exampleUk": "Вони воліли, щоб ми вирушили до світанку.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, imperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-01-Q06",
+      "topicId": "B2-01",
+      "level": "B2",
+      "conceptIds": [
+        "past-request"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Директор попросив нас зачекати надворі.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le pedimos al director que esperara fuera."
+        },
+        {
+          "id": "b",
+          "text": "El director nos dijo que ya esperaba fuera."
+        },
+        {
+          "id": "c",
+          "text": "El director nos pidió que esperáramos fuera."
+        },
+        {
+          "id": "d",
+          "text": "El director esperaba que le pidiéramos ayuda."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Nos pidió que вводить прохання до нас, тому присудок підрядного стоїть у першій особі множини.",
+      "exampleEs": "El director nos pidió que esperáramos fuera.",
+      "exampleUk": "Директор попросив нас зачекати надворі.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, imperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-01-Q07",
+      "topicId": "B2-01",
+      "level": "B2",
+      "conceptIds": [
+        "hypothetical-comparison"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Він одягнений так, ніби надворі зима.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Va vestido como si fuera invierno."
+        },
+        {
+          "id": "b",
+          "text": "Se viste así porque es invierno."
+        },
+        {
+          "id": "c",
+          "text": "Va vestido para cuando llegue el invierno."
+        },
+        {
+          "id": "d",
+          "text": "Se vestía así todos los inviernos."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Como si fuera зберігає характер уявного порівняння без твердження про пору року.",
+      "exampleEs": "Va vestido como si fuera invierno.",
+      "exampleUk": "Він одягнений так, ніби надворі зима.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, imperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-01-Q08",
+      "topicId": "B2-01",
+      "level": "B2",
+      "conceptIds": [
+        "past-wish"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Якби ж ми жили ближче одне до одного!",
+      "options": [
+        {
+          "id": "a",
+          "text": "¡Vivimos cada vez más lejos el uno del otro!"
+        },
+        {
+          "id": "b",
+          "text": "¡Qué bien que vivamos tan cerca!"
+        },
+        {
+          "id": "c",
+          "text": "¡Si vivimos juntos, ahorraremos dinero!"
+        },
+        {
+          "id": "d",
+          "text": "¡Ojalá viviéramos más cerca el uno del otro!"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Ojalá з viviéramos передає бажану зміну нинішньої ситуації.",
+      "exampleEs": "¡Ojalá viviéramos más cerca el uno del otro!",
+      "exampleUk": "Якби ж ми жили ближче одне до одного!",
+      "curriculumReference": "PCIC B1-B2 · Gramática, imperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-01-Q09",
+      "topicId": "B2-01",
+      "level": "B2",
+      "conceptIds": [
+        "past-subjunctive-form"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Було важливо, щоб ви всі це знали. Звертання vosotros.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Era importante que todos nosotros lo supiéramos."
+        },
+        {
+          "id": "b",
+          "text": "Era importante que todos vosotros lo sabréis."
+        },
+        {
+          "id": "c",
+          "text": "Era importante que todos ellos lo supiesen."
+        },
+        {
+          "id": "d",
+          "text": "Era importante que todos vosotros lo supierais."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Supierais є формою saber для vosotros від основи supie-.",
+      "exampleEs": "Era importante que todos vosotros lo supierais.",
+      "exampleUk": "Було важливо, щоб ви всі це знали.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, imperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-01-Q10",
+      "topicId": "B2-01",
+      "level": "B2",
+      "conceptIds": [
+        "past-request"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Me aconsejaron que no firmase todavía.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я порадив їм уже підписати."
+        },
+        {
+          "id": "b",
+          "text": "Мені підтвердили, що я вже підписав."
+        },
+        {
+          "id": "c",
+          "text": "Я підписав, хоча не мав поради."
+        },
+        {
+          "id": "d",
+          "text": "Мені порадили поки що не підписувати."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Aconsejaron вводить пораду, а no firmase — дію, від якої радили утриматися.",
+      "exampleEs": "Me aconsejaron que no firmase todavía.",
+      "exampleUk": "Мені порадили поки що не підписувати.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, imperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-01-Q11",
+      "topicId": "B2-01",
+      "level": "B2",
+      "conceptIds": [
+        "hypothetical-comparison"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Nos miró como si fuéramos desconocidos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Він нас не впізнав і підтвердив це."
+        },
+        {
+          "id": "b",
+          "text": "Ми дивилися на нього як на знайомого."
+        },
+        {
+          "id": "c",
+          "text": "Він подивився на нас так, ніби ми були незнайомцями."
+        },
+        {
+          "id": "d",
+          "text": "Ми були незнайомі, тому він відвернувся."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Como si описує враження від погляду, а fuéramos стосується нас.",
+      "exampleEs": "Nos miró como si fuéramos desconocidos.",
+      "exampleUk": "Він подивився на нас так, ніби ми були незнайомцями.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, imperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-01-Q12",
+      "topicId": "B2-01",
+      "level": "B2",
+      "conceptIds": [
+        "past-wish"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Yo preferiría que te quedaras hasta mañana.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ти волів би, щоб я залишився до завтра."
+        },
+        {
+          "id": "b",
+          "text": "Я волів би, щоб ти залишився до завтра."
+        },
+        {
+          "id": "c",
+          "text": "Я знаю, що ти залишишся до завтра."
+        },
+        {
+          "id": "d",
+          "text": "Я хотів раніше поїхати з тобою."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Preferiría пом’якшує висловлення бажання. Te quedaras позначає дію співрозмовника.",
+      "exampleEs": "Yo preferiría que te quedaras hasta mañana.",
+      "exampleUk": "Я волів би, щоб ти залишився до завтра.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, imperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-01-Q13",
+      "topicId": "B2-01",
+      "level": "B2",
+      "conceptIds": [
+        "past-subjunctive-form"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "У якій парі обидві форми є imperfecto de subjuntivo дієслова traer для ella?",
+      "options": [
+        {
+          "id": "a",
+          "text": "trajera / trajese"
+        },
+        {
+          "id": "b",
+          "text": "traería / traerá"
+        },
+        {
+          "id": "c",
+          "text": "traía / trajo"
+        },
+        {
+          "id": "d",
+          "text": "traiga / traes"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Обидва ряди утворено від trajeron. Закінчення -ra та -se можливі для ella.",
+      "exampleEs": "La encargada pidió que Inés trajese una copia; también valdría «trajera».",
+      "exampleUk": "Керівниця попросила Інес принести копію. Тут можна вжити і trajese, і trajera.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, imperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-01-Q14",
+      "topicId": "B2-01",
+      "level": "B2",
+      "conceptIds": [
+        "past-request"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Оберіть граматичне речення з проханням зачинити вікно.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le rogué que cerrando la ventana."
+        },
+        {
+          "id": "b",
+          "text": "Le rogué que cerraría la ventana."
+        },
+        {
+          "id": "c",
+          "text": "Le rogué que cerró la ventana."
+        },
+        {
+          "id": "d",
+          "text": "Le rogué que cerrase la ventana."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Rogar que виражає спонукання. Минуле rogué узгоджується з cerrase.",
+      "exampleEs": "Le rogué que cerrase la ventana del pasillo.",
+      "exampleUk": "Я попросив його зачинити вікно в коридорі.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, imperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-01-Q15",
+      "topicId": "B2-01",
+      "level": "B2",
+      "conceptIds": [
+        "past-subjunctive-form"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Де правильно передано особу після antes de que?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Salí antes de que llegase mis padres."
+        },
+        {
+          "id": "b",
+          "text": "Salí antes de que llegasen mis padres."
+        },
+        {
+          "id": "c",
+          "text": "Salí antes de que llegases mis padres."
+        },
+        {
+          "id": "d",
+          "text": "Salí antes de que llegásemos mis padres."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Підмет mis padres вимагає третьої особи множини llegasen.",
+      "exampleEs": "Reservé una mesa antes de que llegasen mis padres.",
+      "exampleUk": "Я забронював столик до того, як приїхали мої батьки.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, imperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-01-Q16",
+      "topicId": "B2-01",
+      "level": "B2",
+      "conceptIds": [
+        "hypothetical-comparison"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яке граматичне речення порівнює витрати людини з витратами мільйонера, не стверджуючи, що вона мільйонер?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gasta como si es millonario."
+        },
+        {
+          "id": "b",
+          "text": "Gasta como si fuese millonario."
+        },
+        {
+          "id": "c",
+          "text": "Gasta como si será millonario."
+        },
+        {
+          "id": "d",
+          "text": "Gasta como si sería millonario."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Після como si для одночасної уявної ситуації потрібне fuese.",
+      "exampleEs": "Se movía por el vestíbulo como si aquel hotel fuese suyo.",
+      "exampleUk": "Вона ходила вестибюлем так, ніби той готель належав їй.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, imperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-01-Q17",
+      "topicId": "B2-01",
+      "level": "B2",
+      "conceptIds": [
+        "past-request"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "—¿Te dejaban usar el móvil en clase? Відповідайте, що викладач вимагав його вимикати.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No, exigía que lo apagáramos."
+        },
+        {
+          "id": "b",
+          "text": "Sí, sabía que lo llevábamos."
+        },
+        {
+          "id": "c",
+          "text": "No, lo apagó una sola vez."
+        },
+        {
+          "id": "d",
+          "text": "Sí, exigíamos que nos llamara."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Exigía que з apagáramos виражає регулярну вимогу до учнів.",
+      "exampleEs": "El profesor exigía que apagáramos el móvil antes de cada examen.",
+      "exampleUk": "Викладач вимагав, щоб ми вимикали телефон перед кожним іспитом.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, imperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-01-Q18",
+      "topicId": "B2-01",
+      "level": "B2",
+      "conceptIds": [
+        "past-wish"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "—¿Vienes a cenar? Відмовтеся, висловивши щире, але нездійсненне бажання.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ojalá pudiera, pero estoy de guardia."
+        },
+        {
+          "id": "b",
+          "text": "Si vienes, cenamos juntos."
+        },
+        {
+          "id": "c",
+          "text": "Cuenta conmigo, claro que voy."
+        },
+        {
+          "id": "d",
+          "text": "Ya he cenado allí muchas veces."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Ojalá pudiera передає жаль, а estoy de guardia пояснює перешкоду.",
+      "exampleEs": "Ojalá pudiera ir al concierto, pero esa noche estoy de guardia.",
+      "exampleUk": "От якби я міг піти на концерт, але того вечора я чергую.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, imperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-01-Q19",
+      "topicId": "B2-01",
+      "level": "B2",
+      "conceptIds": [
+        "past-request"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "«Antes de la excursión, Elena recomendó que llevásemos botas. Al final casi todos fuimos con zapatillas». Що відомо про черевики?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Усім наказали купити однакові черевики."
+        },
+        {
+          "id": "b",
+          "text": "Їх радили взути, але більшість поради не дотрималася."
+        },
+        {
+          "id": "c",
+          "text": "Усі пішли в черевиках."
+        },
+        {
+          "id": "d",
+          "text": "Елена заборонила взувати черевики."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Recomendó que вводить пораду, а не підтвердження дії. Zapatillas вказує на інше взуття.",
+      "exampleEs": "La guía recomendó que llevásemos una linterna por si se hacía de noche.",
+      "exampleUk": "Гідеса порадила взяти ліхтарик на випадок, якщо стемніє.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, imperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-01-Q20",
+      "topicId": "B2-01",
+      "level": "B2",
+      "conceptIds": [
+        "past-wish"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "«Me encantaría que mis sobrinos vinieran este verano. Aún no han decidido dónde pasarán las vacaciones». Який статус приїзду?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Племінники вже приїхали."
+        },
+        {
+          "id": "b",
+          "text": "Це бажання автора, рішення ще немає."
+        },
+        {
+          "id": "c",
+          "text": "Автор достеменно знає дату приїзду."
+        },
+        {
+          "id": "d",
+          "text": "Племінники остаточно відмовилися."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Me encantaría que vinieran передає бажання. Друге речення прямо вказує на невизначеність.",
+      "exampleEs": "Me encantaría que mis sobrinos vinieran a pasar unos días en junio.",
+      "exampleUk": "Я дуже хотіла б, щоб мої племінники приїхали на кілька днів у червні.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, imperfecto de subjuntivo"
+    }
+  ]
+}

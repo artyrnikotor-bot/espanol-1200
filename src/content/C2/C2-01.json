@@ -1,0 +1,692 @@
+{
+  "id": "C2-01",
+  "title": "Тонкощі граматичного й стилістичного вибору",
+  "objectives": [
+    "Розрізняти сферу дії заперечення та фокус прислівника.",
+    "Розпізнавати надану й нову інформацію за способом і порядком слів.",
+    "Зберігати значення поступки, контрфактичності та виправлення."
+  ],
+  "theory": "Іспанська позначає ставлення мовця до вже відомих фактів. У Aunque sea caro, lo compro висока ціна може бути відомою обом: мовець відсуває її як несуттєву для рішення. Порядок складників теж змінює фокус: Hasta Eva llamó включає Єву до несподіваних учасників, а Eva hasta llamó подає як несподіваний сам дзвінок. Звертайте увагу на квантори: No todos vinieron допускає присутність частини людей. Поширена помилка — тлумачити кожен субхунтив як сумнів щодо факту.",
+  "questions": [
+    {
+      "id": "C2-01-Q01",
+      "topicId": "C2-01",
+      "level": "C2",
+      "conceptIds": [
+        "concession-subjunctive"
+      ],
+      "difficulty": 5,
+      "type": "fill-in-the-blank",
+      "prompt": "___ esté ya firmado, impugnaremos el contrato. Заповніть сполучником поступки.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aunque"
+        },
+        {
+          "id": "b",
+          "text": "Como si"
+        },
+        {
+          "id": "c",
+          "text": "Con tal de que"
+        },
+        {
+          "id": "d",
+          "text": "Salvo que"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Aunque вводить перешкоду, яка не змінює наміру оскаржити договір.",
+      "exampleEs": "Aunque esté ya firmado, impugnaremos el contrato.",
+      "exampleUk": "Хай навіть договір уже підписано, ми його оскаржимо.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C2-01-Q02",
+      "topicId": "C2-01",
+      "level": "C2",
+      "conceptIds": [
+        "restrictive-relative"
+      ],
+      "difficulty": 5,
+      "type": "fill-in-the-blank",
+      "prompt": "Entregaremos la llave a ___ presente el resguardo. Потрібен один відносний займенник на позначення особи без названого антецедента.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cuyo"
+        },
+        {
+          "id": "b",
+          "text": "donde"
+        },
+        {
+          "id": "c",
+          "text": "quien"
+        },
+        {
+          "id": "d",
+          "text": "la cual"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Quien сам позначає особу, а presente задає умову її визначення. La cual вимагає названого антецедента.",
+      "exampleEs": "Entregaremos la llave a quien presente el resguardo.",
+      "exampleUk": "Ключ ми віддамо тому, хто пред’явить квитанцію.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C2-01-Q03",
+      "topicId": "C2-01",
+      "level": "C2",
+      "conceptIds": [
+        "counterfactual-inversion"
+      ],
+      "difficulty": 5,
+      "type": "fill-in-the-blank",
+      "prompt": "De ___ el informe a tiempo, habríamos evitado el retraso. Оберіть складний інфінітив із перехідним дієсловом «отримати».",
+      "options": [
+        {
+          "id": "a",
+          "text": "haber recibidos"
+        },
+        {
+          "id": "b",
+          "text": "haber recibiendo"
+        },
+        {
+          "id": "c",
+          "text": "habiendo recibido"
+        },
+        {
+          "id": "d",
+          "text": "haber recibido"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "De + haber + participio утворює нереалізовану умову в минулому. У цій конструкції participio незмінний.",
+      "exampleEs": "De haber recibido el informe a tiempo, habríamos evitado el retraso.",
+      "exampleUk": "Якби ми вчасно отримали звіт, то уникнули б затримки.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C2-01-Q04",
+      "topicId": "C2-01",
+      "level": "C2",
+      "conceptIds": [
+        "scalar-focus"
+      ],
+      "difficulty": 5,
+      "type": "fill-in-the-blank",
+      "prompt": "No solo frenó la caída, ___ además generó empleo. Яка форма продовжує парну конструкцію перед особовою формою generó?",
+      "options": [
+        {
+          "id": "a",
+          "text": "sino que"
+        },
+        {
+          "id": "b",
+          "text": "si no"
+        },
+        {
+          "id": "c",
+          "text": "sino de"
+        },
+        {
+          "id": "d",
+          "text": "mas que"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "No solo… sino que además додає друге твердження з особовим дієсловом. Si no вводило б умову.",
+      "exampleEs": "No solo frenó la caída, sino que además generó empleo.",
+      "exampleUk": "Це не лише зупинило падіння, а й створило робочі місця.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C2-01-Q05",
+      "topicId": "C2-01",
+      "level": "C2",
+      "conceptIds": [
+        "corrective-focus"
+      ],
+      "difficulty": 5,
+      "type": "fill-in-the-blank",
+      "prompt": "No es que yo ___ de tu criterio: es que faltan datos. Уставте форму dudar, яка відхиляє приписане мені пояснення.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dudo"
+        },
+        {
+          "id": "b",
+          "text": "dudaré"
+        },
+        {
+          "id": "c",
+          "text": "dude"
+        },
+        {
+          "id": "d",
+          "text": "dudando"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "No es que з відкинутим поясненням вимагає субхунтива. Далі мовець називає справжню причину.",
+      "exampleEs": "No es que yo dude de tu criterio: es que faltan datos.",
+      "exampleUk": "Річ не в тім, що я сумніваюся у твоїх судженнях. Річ у браку даних.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C2-01-Q06",
+      "topicId": "C2-01",
+      "level": "C2",
+      "conceptIds": [
+        "quantifier-scope"
+      ],
+      "difficulty": 5,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Не всі, хто підписав листа, погоджуються з його висновком.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ninguno de los que firmaron la carta comparte su conclusión."
+        },
+        {
+          "id": "b",
+          "text": "Todos los que firmaron la carta rechazan su conclusión."
+        },
+        {
+          "id": "c",
+          "text": "Solo los que firmaron la carta comparten su conclusión."
+        },
+        {
+          "id": "d",
+          "text": "No todos los que firmaron la carta comparten su conclusión."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Заперечення перед todos стосується загальності твердження. Ninguno виключив би всіх підписантів.",
+      "exampleEs": "No todos los que firmaron la carta comparten su conclusión.",
+      "exampleUk": "Не всі, хто підписав листа, погоджуються з його висновком.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C2-01-Q07",
+      "topicId": "C2-01",
+      "level": "C2",
+      "conceptIds": [
+        "relative-apposition"
+      ],
+      "difficulty": 5,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Ділянки, усі без винятку заболочені, залишили недоторканими». Передайте додаткову ознаку відокремленим відносним реченням.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las parcelas que eran pantanosas se dejaron intactas."
+        },
+        {
+          "id": "b",
+          "text": "Las parcelas dejaron intactas las zonas pantanosas."
+        },
+        {
+          "id": "c",
+          "text": "Las parcelas, que eran pantanosas, se dejaron intactas."
+        },
+        {
+          "id": "d",
+          "text": "Se dejaron intactas las parcelas para que fueran pantanosas."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Коми виділяють пояснювальне речення. Без ком воно обмежувало б вибір заболоченими ділянками.",
+      "exampleEs": "Las parcelas, que eran pantanosas, se dejaron intactas.",
+      "exampleUk": "Ділянки, усі без винятку заболочені, залишили недоторканими.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C2-01-Q08",
+      "topicId": "C2-01",
+      "level": "C2",
+      "conceptIds": [
+        "prospective-retrospective"
+      ],
+      "difficulty": 5,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Коли повернуся, вони вже встигнуть це полагодити.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cuando volví, ya lo habían reparado."
+        },
+        {
+          "id": "b",
+          "text": "Cuando volvía, lo estaban reparando."
+        },
+        {
+          "id": "c",
+          "text": "Cuando vuelva, empezarán a repararlo."
+        },
+        {
+          "id": "d",
+          "text": "Cuando vuelva, ya lo habrán reparado."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Vuelva відносить повернення до майбутнього. Futuro compuesto передає результат, досягнутий до цього моменту.",
+      "exampleEs": "Cuando vuelva, ya lo habrán reparado.",
+      "exampleUk": "Коли повернуся, вони вже встигнуть це полагодити.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C2-01-Q09",
+      "topicId": "C2-01",
+      "level": "C2",
+      "conceptIds": [
+        "free-choice-relative"
+      ],
+      "difficulty": 5,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Хто б це не запропонував, рішення видається слушним.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Solo si sabemos quién lo propuso parece acertada la decisión."
+        },
+        {
+          "id": "b",
+          "text": "Lo haya propuesto quien lo haya propuesto, la decisión parece acertada."
+        },
+        {
+          "id": "c",
+          "text": "La decisión parece acertada porque sabemos quién la propuso."
+        },
+        {
+          "id": "d",
+          "text": "Quien lo propuso considera desacertada la decisión."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Повтор дієслівної форми навколо quien виражає байдужість до особи автора рішення.",
+      "exampleEs": "Lo haya propuesto quien lo haya propuesto, la decisión parece acertada.",
+      "exampleUk": "Хто б це не запропонував, рішення видається слушним.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C2-01-Q10",
+      "topicId": "C2-01",
+      "level": "C2",
+      "conceptIds": [
+        "negated-obligation"
+      ],
+      "difficulty": 5,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «No tienes por qué dar explicaciones.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ти зобов’язаний утриматися від пояснень."
+        },
+        {
+          "id": "b",
+          "text": "Ти не зобов’язаний давати пояснення."
+        },
+        {
+          "id": "c",
+          "text": "У тебе немає пояснення."
+        },
+        {
+          "id": "d",
+          "text": "Ти мусиш запитати про причину."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "No tener por qué заперечує необхідність дії. Заборона була б сильнішим твердженням.",
+      "exampleEs": "No tienes por qué dar explicaciones.",
+      "exampleUk": "Ти не зобов’язаний давати пояснення.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C2-01-Q11",
+      "topicId": "C2-01",
+      "level": "C2",
+      "conceptIds": [
+        "aspect-almost"
+      ],
+      "difficulty": 5,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Le prometí guardar el secreto. Por poco se me escapa el nombre».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я пообіцяв зберегти таємницю й мало не проговорився, назвавши ім’я."
+        },
+        {
+          "id": "b",
+          "text": "Я пообіцяв зберегти таємницю, але мені таки довелося назвати ім’я."
+        },
+        {
+          "id": "c",
+          "text": "Я пообіцяв зберегти таємницю, бо ніяк не міг пригадати ім’я."
+        },
+        {
+          "id": "d",
+          "text": "Я пообіцяв зберегти таємницю й таки домігся розголошення імені."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Por poco + presente в ретроспективній розповіді може означати мало не здійснену дію. Тут ім’я ледве не зірвалося з язика.",
+      "exampleEs": "Le prometí guardar el secreto. Por poco se me escapa el nombre.",
+      "exampleUk": "Я пообіцяв зберегти таємницю й мало не проговорився, назвавши ім’я.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C2-01-Q12",
+      "topicId": "C2-01",
+      "level": "C2",
+      "conceptIds": [
+        "scalar-even"
+      ],
+      "difficulty": 5,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Hasta el propio auditor pidió otra revisión.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "До самого аудитора просили про перевірку."
+        },
+        {
+          "id": "b",
+          "text": "Лише аудитор вимагав скасувати перевірку."
+        },
+        {
+          "id": "c",
+          "text": "Аудитор перевіряв аж дотепер."
+        },
+        {
+          "id": "d",
+          "text": "Навіть сам аудитор попросив ще одну перевірку."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Hasta перед підметом має включальне значення: аудитор особливо несподіваний серед тих, хто звернувся з проханням.",
+      "exampleEs": "Hasta el propio auditor pidió otra revisión.",
+      "exampleUk": "Навіть сам аудитор попросив ще одну перевірку.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C2-01-Q13",
+      "topicId": "C2-01",
+      "level": "C2",
+      "conceptIds": [
+        "contrastive-dislocation"
+      ],
+      "difficulty": 5,
+      "type": "grammar",
+      "prompt": "Яке речення робить los informes темою висловлення, а далі відновлює цей прямий додаток узгодженим ненаголошеним займенником?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En cuanto a los informes, ya he leído tres."
+        },
+        {
+          "id": "b",
+          "text": "Los informes, ya los he leído."
+        },
+        {
+          "id": "c",
+          "text": "Ya he leído los informes que me enviaste."
+        },
+        {
+          "id": "d",
+          "text": "Los informes ya se han leído en comisión."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "При винесенні прямого додатка в позицію теми los повторює informes у множині чоловічого роду.",
+      "exampleEs": "Los informes, ya los he leído.",
+      "exampleUk": "Щодо звітів — я їх уже прочитав.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C2-01-Q14",
+      "topicId": "C2-01",
+      "level": "C2",
+      "conceptIds": [
+        "relative-preposition"
+      ],
+      "difficulty": 5,
+      "type": "grammar",
+      "prompt": "Який варіант зберігає керування prescindir de у відносному реченні?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es un trámite al que podemos prescindir."
+        },
+        {
+          "id": "b",
+          "text": "Es un trámite por el que podemos prescindir de."
+        },
+        {
+          "id": "c",
+          "text": "Es un trámite cuyo podemos prescindir."
+        },
+        {
+          "id": "d",
+          "text": "Es un trámite del que podemos prescindir."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Прийменник de, якого вимагає prescindir, переходить перед el que. De та el скорочуються до del.",
+      "exampleEs": "Es un trámite del que podemos prescindir.",
+      "exampleUk": "Це процедура, без якої ми можемо обійтися.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C2-01-Q15",
+      "topicId": "C2-01",
+      "level": "C2",
+      "conceptIds": [
+        "focus-solo"
+      ],
+      "difficulty": 5,
+      "type": "grammar",
+      "prompt": "Який варіант однозначно обмежує лише час зустрічей, залишаючи можливим обговорення різних питань?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nos reunimos únicamente los jueves, para tratar asuntos diversos."
+        },
+        {
+          "id": "b",
+          "text": "Los jueves nos reunimos únicamente para votar."
+        },
+        {
+          "id": "c",
+          "text": "Únicamente nosotros nos reunimos los jueves."
+        },
+        {
+          "id": "d",
+          "text": "Nos reunimos los jueves únicamente con la portavoz."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Únicamente стоїть безпосередньо перед los jueves, а кінцева частина підтверджує різноманіття тем.",
+      "exampleEs": "Nos reunimos únicamente los jueves.",
+      "exampleUk": "Збираємося тільки по четвергах.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C2-01-Q16",
+      "topicId": "C2-01",
+      "level": "C2",
+      "conceptIds": [
+        "causal-negation"
+      ],
+      "difficulty": 5,
+      "type": "grammar",
+      "prompt": "Яке речення відхиляє запропоновану причину відмови, водночас підтверджуючи саму відмову?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No me negué, porque había dinero."
+        },
+        {
+          "id": "b",
+          "text": "Me negué, pero no porque faltara dinero."
+        },
+        {
+          "id": "c",
+          "text": "Quizá me niegue si falta dinero."
+        },
+        {
+          "id": "d",
+          "text": "Me negué precisamente porque faltaba dinero."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "У pero no porque faltara заперечення стосується причини. Дію стверджує me negué.",
+      "exampleEs": "Me negué, pero no porque faltara dinero.",
+      "exampleUk": "Я відмовився, але причина була не в нестачі грошей.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C2-01-Q17",
+      "topicId": "C2-01",
+      "level": "C2",
+      "conceptIds": [
+        "polite-imperfect"
+      ],
+      "difficulty": 5,
+      "type": "dialogue",
+      "prompt": "У приймальні ви звертаєтеся з теперішнім проханням. Яка репліка використовує imperfecto de cortesía саме для пом’якшення цього прохання?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quería saber si podría hablar ahora con la directora."
+        },
+        {
+          "id": "b",
+          "text": "Ayer quería hablar con la directora, pero se me pasó."
+        },
+        {
+          "id": "c",
+          "text": "Antes preguntaba siempre por la directora."
+        },
+        {
+          "id": "d",
+          "text": "Antes de la reunión ya había hablado con la directora."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Quería saber разом з ahora позначає актуальне прохання. Минула форма створює ввічливу дистанцію.",
+      "exampleEs": "Quería saber si podría hablar ahora con la directora.",
+      "exampleUk": "Я хотів би дізнатися, чи можна зараз поговорити з директоркою.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C2-01-Q18",
+      "topicId": "C2-01",
+      "level": "C2",
+      "conceptIds": [
+        "concession-echo"
+      ],
+      "difficulty": 5,
+      "type": "dialogue",
+      "prompt": "Співрозмовник твердить: «Es legal». Ви приймаєте це як вихідну тезу й ставите під сумнів лише доцільність. Яка відповідь підходить?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No es legal y por eso no conviene hacerlo."
+        },
+        {
+          "id": "b",
+          "text": "Que sea legal no implica que convenga hacerlo."
+        },
+        {
+          "id": "c",
+          "text": "Solo conviene hacerlo cuando resulta ilegal."
+        },
+        {
+          "id": "d",
+          "text": "Si conviene, por fuerza será legal."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Que sea legal тематизує вже згаданий факт. No implica заперечує логічний перехід від законності до доцільності.",
+      "exampleEs": "Que sea legal no implica que convenga hacerlo.",
+      "exampleUk": "Законність такого кроку ще не означає, що його варто робити.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C2-01-Q19",
+      "topicId": "C2-01",
+      "level": "C2",
+      "conceptIds": [
+        "conditional-hearsay"
+      ],
+      "difficulty": 5,
+      "type": "reading",
+      "prompt": "Прочитайте уривок. «La redacción recibió ayer dos versiones del borrador. Una recoge una ampliación de seis meses y la otra se limita a autorizar una renegociación. Según fuentes próximas a la mesa, el acuerdo incluiría finalmente una prórroga. El ministerio se ha negado a confirmarlo y ha recordado que el documento puede cambiar hasta la firma. La agencia ha distribuido el avance sin identificar a sus informantes.»\n\nЧи зберігає редакція «El acuerdo incluirá una prórroga» ту саму доказову позицію, що й текст? Оберіть точне тлумачення.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Incluiría позначає виключно майбутнє в минулому після recibió. Incluirá змінить відлік часу, але збереже джерело й міру впевненості."
+        },
+        {
+          "id": "b",
+          "text": "Incluiría є непрямим цитуванням офіційної обіцянки міністерства. Incluirá передасть ту саму обіцянку пряміше."
+        },
+        {
+          "id": "c",
+          "text": "Incluiría позначає дистанцію агенції від непідтвердженого повідомлення. Заміна на incluirá без атрибуції подасть продовження як упевненіший прогноз."
+        },
+        {
+          "id": "d",
+          "text": "Incluiría задає умовний наслідок мовчання міністерства. Incluirá означатиме, що це мовчання вже настало."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Condicional de rumor разом із посиланням на джерела передає чужу непідтверджену інформацію. Міністерство її не підтверджує. Стверджувальне incluirá без атрибуції зменшує цю дистанцію.",
+      "exampleEs": "Según dos fuentes, las partes habrían alcanzado un principio de acuerdo.",
+      "exampleUk": "За даними двох джерел, сторони, ймовірно, досягли попередньої домовленості.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C2-01-Q20",
+      "topicId": "C2-01",
+      "level": "C2",
+      "conceptIds": [
+        "presupposition-cessation"
+      ],
+      "difficulty": 5,
+      "type": "reading",
+      "prompt": "Прочитайте уривок. «En abril, la comisión dejó de exigir copias en papel para las solicitudes ordinarias. Desde entonces basta con adjuntar el archivo, aunque se conserva una ventanilla para quienes elijan la vía presencial. Los expedientes sujetos a un convenio específico siguen rigiéndose por sus propias instrucciones. A raíz de varias consultas, la secretaría ha pedido que en la circular se distinga entre suprimir un requisito y cerrar un canal.»\n\nЯкий висновок випливає саме з dejó de exigir і з обмеження para las solicitudes ordinarias?",
+      "options": [
+        {
+          "id": "a",
+          "text": "У квітні всі заяви перевели виключно в електронний формат, а віконце тепер лише надає довідки щодо особливих правил."
+        },
+        {
+          "id": "b",
+          "text": "Раніше саме особливі справи вимагали паперових копій, а тепер комісія скасувала вимогу для обох видів заяв."
+        },
+        {
+          "id": "c",
+          "text": "Раніше для звичайних заяв вимагали паперові копії. З припинення цієї вимоги не випливає заборона паперового каналу чи зміна особливих правил."
+        },
+        {
+          "id": "d",
+          "text": "Комісія відмовилася від пропозиції запровадити паперові копії, отже їх ніколи не вимагали для звичайних заяв."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Dejar de + інфінітив виражає припинення й припускає, що вимога діяла раніше. Уточнення para las solicitudes ordinarias обмежує сферу дії. Решта уривка окремо описує доступні канали та виняткові справи.",
+      "exampleEs": "El procedimiento ordinario dejó de exigir el original.",
+      "exampleUk": "У межах звичайної процедури оригінал перестали вимагати.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    }
+  ]
+}

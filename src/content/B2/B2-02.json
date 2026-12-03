@@ -1,0 +1,691 @@
+{
+  "id": "B2-02",
+  "title": "Pretérito perfecto de subjuntivo",
+  "objectives": [
+    "Утворювати haya, hayas, haya, hayamos, hayáis, hayan із дієприкметником.",
+    "Виражати оцінку або сумнів щодо попередньої завершеної дії."
+  ],
+  "theory": "Haber у presente de subjuntivo плюс незмінний participio виражає завершеність щодо теперішньої або майбутньої точки відліку. Me alegro de que hayáis vuelto — радію, що ви повернулися. Te llamaré cuando haya terminado — зателефоную після завершення. Узгоджується лише haber. Наприклад, ellas hayan escrito, а не hayan escritas.",
+  "questions": [
+    {
+      "id": "B2-02-Q01",
+      "topicId": "B2-02",
+      "level": "B2",
+      "conceptIds": [
+        "reaction-completed"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Me alegra que vosotros ___ encontrado las llaves que buscabais.",
+      "options": [
+        {
+          "id": "a",
+          "text": "habéis"
+        },
+        {
+          "id": "b",
+          "text": "hayamos"
+        },
+        {
+          "id": "c",
+          "text": "hayáis"
+        },
+        {
+          "id": "d",
+          "text": "hayan"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Me alegra que вимагає subjuntivo. Для vosotros допоміжна форма — hayáis.",
+      "exampleEs": "Me alegra que hayáis encontrado un sitio donde dejar las bicis.",
+      "exampleUk": "Я рада, що ви знайшли місце, де залишити велосипеди.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pretérito perfecto de subjuntivo"
+    },
+    {
+      "id": "B2-02-Q02",
+      "topicId": "B2-02",
+      "level": "B2",
+      "conceptIds": [
+        "perfect-subj-form"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Es raro que hayan ___ la puerta sin avisar. Використайте abrir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "abrido"
+        },
+        {
+          "id": "b",
+          "text": "abierto"
+        },
+        {
+          "id": "c",
+          "text": "abierta"
+        },
+        {
+          "id": "d",
+          "text": "abriendo"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Неправильний дієприкметник abrir — abierto. Після haber він незмінний.",
+      "exampleEs": "Es raro que hayan abierto las urnas tan pronto.",
+      "exampleUk": "Дивно, що вони так рано відкрили виборчі скриньки.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pretérito perfecto de subjuntivo"
+    },
+    {
+      "id": "B2-02-Q03",
+      "topicId": "B2-02",
+      "level": "B2",
+      "conceptIds": [
+        "doubt-completed"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "No creo que Ana ___ leído aún el informe.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hayáis"
+        },
+        {
+          "id": "b",
+          "text": "hayamos"
+        },
+        {
+          "id": "c",
+          "text": "haya"
+        },
+        {
+          "id": "d",
+          "text": "hayan"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Заперечення впевненості no creo que вводить subjuntivo. Підмет Ana вимагає однини.",
+      "exampleEs": "No creo que Luis haya leído el borrador entero.",
+      "exampleUk": "Гадаю, Луїс ще не прочитав усієї чернетки.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pretérito perfecto de subjuntivo"
+    },
+    {
+      "id": "B2-02-Q04",
+      "topicId": "B2-02",
+      "level": "B2",
+      "conceptIds": [
+        "future-completion"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Te enviaré el archivo en cuanto lo ___ revisado. Дію виконую я.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hayas"
+        },
+        {
+          "id": "b",
+          "text": "han"
+        },
+        {
+          "id": "c",
+          "text": "habrán"
+        },
+        {
+          "id": "d",
+          "text": "haya"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "У майбутній часовій підрядній subjuntivo вказує, що перевірка передуватиме надсиланню.",
+      "exampleEs": "Publicaré la nota en cuanto haya comprobado la cita.",
+      "exampleUk": "Я опублікую замітку, щойно перевірю цитату.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pretérito perfecto de subjuntivo"
+    },
+    {
+      "id": "B2-02-Q05",
+      "topicId": "B2-02",
+      "level": "B2",
+      "conceptIds": [
+        "perfect-subj-form"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Puede que los técnicos hayan ___ una pieza nueva. Потрібна форма poner.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ponido"
+        },
+        {
+          "id": "b",
+          "text": "puesta"
+        },
+        {
+          "id": "c",
+          "text": "poniendo"
+        },
+        {
+          "id": "d",
+          "text": "puesto"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Puesto — неправильний дієприкметник. Він не узгоджується з pieza після hayan.",
+      "exampleEs": "Puede que hayan puesto el cartel en la puerta equivocada.",
+      "exampleUk": "Можливо, вони повісили табличку не на ті двері.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pretérito perfecto de subjuntivo"
+    },
+    {
+      "id": "B2-02-Q06",
+      "topicId": "B2-02",
+      "level": "B2",
+      "conceptIds": [
+        "reaction-completed"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я радий, що ти вже одужала.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me alegro de que ya te hayas recuperado."
+        },
+        {
+          "id": "b",
+          "text": "Me alegraré si algún día enfermas."
+        },
+        {
+          "id": "c",
+          "text": "Me alegra que aún no te hayas recuperado."
+        },
+        {
+          "id": "d",
+          "text": "Me alegro de haberme recuperado yo."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Me alegro de que вводить оцінку завершеної зміни, hayas recuperado стосується співрозмовниці.",
+      "exampleEs": "Me alegro de que ya te hayas recuperado.",
+      "exampleUk": "Я радий, що ти вже одужала.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pretérito perfecto de subjuntivo"
+    },
+    {
+      "id": "B2-02-Q07",
+      "topicId": "B2-02",
+      "level": "B2",
+      "conceptIds": [
+        "doubt-completed"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Сумніваюся, що вони правильно зрозуміли інструкції.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dudan de que yo entienda sus instrucciones."
+        },
+        {
+          "id": "b",
+          "text": "Dudo que hayan entendido bien las instrucciones."
+        },
+        {
+          "id": "c",
+          "text": "Sé que entenderán pronto las instrucciones."
+        },
+        {
+          "id": "d",
+          "text": "Me consta que las instrucciones son erróneas."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Dudo que вимагає subjuntivo, а завершене розуміння передано hayan entendido.",
+      "exampleEs": "Dudo que hayan entendido bien las instrucciones.",
+      "exampleUk": "Сумніваюся, що вони правильно зрозуміли інструкції.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pretérito perfecto de subjuntivo"
+    },
+    {
+      "id": "B2-02-Q08",
+      "topicId": "B2-02",
+      "level": "B2",
+      "conceptIds": [
+        "future-completion"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Зателефонуй мені, коли вже дійдеш додому.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Te llamaré antes de salir de casa."
+        },
+        {
+          "id": "b",
+          "text": "Llámame para que yo llegue a casa."
+        },
+        {
+          "id": "c",
+          "text": "Me llamaste mientras volvía a casa."
+        },
+        {
+          "id": "d",
+          "text": "Llámame cuando hayas llegado a casa."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Llámame адресовано співрозмовнику, а hayas llegado позначає прибуття до моменту дзвінка.",
+      "exampleEs": "Llámame cuando hayas llegado a casa.",
+      "exampleUk": "Зателефонуй мені, коли вже дійдеш додому.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pretérito perfecto de subjuntivo"
+    },
+    {
+      "id": "B2-02-Q09",
+      "topicId": "B2-02",
+      "level": "B2",
+      "conceptIds": [
+        "perfect-subj-form"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Можливо, ми залишили квитки в машині.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Puede que nos dejen entrar en coche."
+        },
+        {
+          "id": "b",
+          "text": "Puede que hayamos dejado las entradas en el coche."
+        },
+        {
+          "id": "c",
+          "text": "Hemos comprado entradas para el coche."
+        },
+        {
+          "id": "d",
+          "text": "Quizá dejen el coche junto a la entrada."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Можливість виражає puede que, а hayamos dejado відносить залишені квитки до попередньої дії.",
+      "exampleEs": "Puede que hayamos dejado las entradas en el coche.",
+      "exampleUk": "Можливо, ми залишили квитки в машині.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pretérito perfecto de subjuntivo"
+    },
+    {
+      "id": "B2-02-Q10",
+      "topicId": "B2-02",
+      "level": "B2",
+      "conceptIds": [
+        "reaction-completed"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. ¡Qué pena que os hayáis perdido el concierto!",
+      "options": [
+        {
+          "id": "a",
+          "text": "Добре, що ви знайшли концертну залу."
+        },
+        {
+          "id": "b",
+          "text": "Шкода, що ви пропустили концерт."
+        },
+        {
+          "id": "c",
+          "text": "Шкода, що ми втратили квитки."
+        },
+        {
+          "id": "d",
+          "text": "Мабуть, концерт ще не почався."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Perderse el concierto означає пропустити концерт, os hayáis стосується vosotros.",
+      "exampleEs": "¡Qué pena que os hayáis perdido el concierto!",
+      "exampleUk": "Шкода, що ви пропустили концерт.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pretérito perfecto de subjuntivo"
+    },
+    {
+      "id": "B2-02-Q11",
+      "topicId": "B2-02",
+      "level": "B2",
+      "conceptIds": [
+        "doubt-completed"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. No me consta que se haya aprobado el presupuesto.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я підтверджую, що бюджет відхилено."
+        },
+        {
+          "id": "b",
+          "text": "Я не маю підтвердження, що бюджет ухвалили."
+        },
+        {
+          "id": "c",
+          "text": "Мене не влаштовує затверджений бюджет."
+        },
+        {
+          "id": "d",
+          "text": "Я знаю, хто затвердить бюджет."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "No me consta que вказує на відсутність підтвердження, а не на доведене відхилення.",
+      "exampleEs": "No me consta que se haya aprobado el presupuesto.",
+      "exampleUk": "Я не маю підтвердження, що бюджет ухвалили.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pretérito perfecto de subjuntivo"
+    },
+    {
+      "id": "B2-02-Q12",
+      "topicId": "B2-02",
+      "level": "B2",
+      "conceptIds": [
+        "future-completion"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Podrás salir una vez que hayas entregado el examen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ти зможеш вийти після того, як здаси роботу."
+        },
+        {
+          "id": "b",
+          "text": "Ти вийшов до того, як отримав завдання."
+        },
+        {
+          "id": "c",
+          "text": "Ти зможеш вийти, щоб забрати роботу."
+        },
+        {
+          "id": "d",
+          "text": "Ти маєш вийти під час іспиту."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Una vez que пов’язує дозвіл вийти із завершеною здачею роботи.",
+      "exampleEs": "Podrás salir una vez que hayas entregado el examen.",
+      "exampleUk": "Ти зможеш вийти після того, як здаси роботу.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pretérito perfecto de subjuntivo"
+    },
+    {
+      "id": "B2-02-Q13",
+      "topicId": "B2-02",
+      "level": "B2",
+      "conceptIds": [
+        "perfect-subj-form"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Оберіть правильне узгодження для las alumnas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es posible que las alumnas hayan vuelto."
+        },
+        {
+          "id": "b",
+          "text": "Es posible que las alumnas hayan vueltas."
+        },
+        {
+          "id": "c",
+          "text": "Es posible que las alumnas haya vuelto."
+        },
+        {
+          "id": "d",
+          "text": "Es posible que las alumnas hayamos vuelto."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Hayan відповідає третій особі множини, а vuelto залишається незмінним.",
+      "exampleEs": "Es improbable que las delegadas hayan vuelto ya del congreso.",
+      "exampleUk": "Малоймовірно, що делегатки вже повернулися з конгресу.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pretérito perfecto de subjuntivo"
+    },
+    {
+      "id": "B2-02-Q14",
+      "topicId": "B2-02",
+      "level": "B2",
+      "conceptIds": [
+        "reaction-completed"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Виберіть граматичну оцінку вже отриманої відповіді, звертаючись до однієї подруги на tú.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me encanta que me contestarás tan pronto."
+        },
+        {
+          "id": "b",
+          "text": "Me encanta que me hayas contestas tan pronto."
+        },
+        {
+          "id": "c",
+          "text": "Me encanta que me hayáis contestado tan pronto, Marta."
+        },
+        {
+          "id": "d",
+          "text": "Me encanta que me hayas contestado tan pronto."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Після оцінки me encanta que завершену відповідь передає hayas contestado.",
+      "exampleEs": "Me encanta que hayas contestado con tanta rapidez.",
+      "exampleUk": "Мені дуже приємно, що ти відповів так швидко.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pretérito perfecto de subjuntivo"
+    },
+    {
+      "id": "B2-02-Q15",
+      "topicId": "B2-02",
+      "level": "B2",
+      "conceptIds": [
+        "doubt-completed"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Виберіть правильну форму дієслова hacer після haya.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No parece que haya hacido frío."
+        },
+        {
+          "id": "b",
+          "text": "No parece que haya hace frío."
+        },
+        {
+          "id": "c",
+          "text": "No parece que haya hacía frío."
+        },
+        {
+          "id": "d",
+          "text": "No parece que haya hecho frío."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Неправильний дієприкметник hacer — hecho.",
+      "exampleEs": "Dudo que haya hecho la transferencia a tiempo.",
+      "exampleUk": "Сумніваюся, що він вчасно здійснив переказ.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pretérito perfecto de subjuntivo"
+    },
+    {
+      "id": "B2-02-Q16",
+      "topicId": "B2-02",
+      "level": "B2",
+      "conceptIds": [
+        "future-completion"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Де явно позначено завершення ремонту перед передачею ключів у майбутньому?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Darán las llaves cuando hayan terminado la reforma."
+        },
+        {
+          "id": "b",
+          "text": "Dieron las llaves mientras duraba la reforma."
+        },
+        {
+          "id": "c",
+          "text": "Darán las llaves antes de empezar la reforma."
+        },
+        {
+          "id": "d",
+          "text": "Conservarán las llaves incluso después de la reforma."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Cuando hayan terminado визначає завершення ремонту як умову наступної передачі ключів.",
+      "exampleEs": "Os devolveremos las llaves una vez que hayamos terminado la inspección.",
+      "exampleUk": "Ми повернемо вам ключі, щойно завершимо огляд.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pretérito perfecto de subjuntivo"
+    },
+    {
+      "id": "B2-02-Q17",
+      "topicId": "B2-02",
+      "level": "B2",
+      "conceptIds": [
+        "reaction-completed"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "—Ya hemos encontrado piso. Висловіть радість через отриману новину.",
+      "options": [
+        {
+          "id": "a",
+          "text": "¡Ojalá busquéis uno algún día!"
+        },
+        {
+          "id": "b",
+          "text": "¿Todavía no habéis empezado a buscar?"
+        },
+        {
+          "id": "c",
+          "text": "¡Qué bien que hayáis encontrado uno!"
+        },
+        {
+          "id": "d",
+          "text": "Lamento que no os acepten."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "¡Qué bien que…! оцінює результат. Hayáis encontrado відсилає до співрозмовників.",
+      "exampleEs": "¡Qué bien que hayáis conseguido entradas para el estreno!",
+      "exampleUk": "Як добре, що ви дістали квитки на прем’єру!",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pretérito perfecto de subjuntivo"
+    },
+    {
+      "id": "B2-02-Q18",
+      "topicId": "B2-02",
+      "level": "B2",
+      "conceptIds": [
+        "doubt-completed"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "—¿Sabes si ha llegado el paquete? Передайте можливість прибуття без підтвердження.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Te aseguro que llegará mañana."
+        },
+        {
+          "id": "b",
+          "text": "Lo he recibido personalmente."
+        },
+        {
+          "id": "c",
+          "text": "Puede que haya llegado, pero no lo he comprobado."
+        },
+        {
+          "id": "d",
+          "text": "Sé con certeza que nunca salió."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Puede que haya llegado залишає прибуття відкритим, а друга частина пояснює брак перевірки.",
+      "exampleEs": "Puede que el paquete haya llegado al punto de recogida.",
+      "exampleUk": "Можливо, посилка вже надійшла до пункту видачі.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pretérito perfecto de subjuntivo"
+    },
+    {
+      "id": "B2-02-Q19",
+      "topicId": "B2-02",
+      "level": "B2",
+      "conceptIds": [
+        "future-completion"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "«El programa no emitirá el justificante hasta que se haya validado el pago. Este paso puede tardar una hora». Що передує видачі підтвердження?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Перевірка платежу має завершитися."
+        },
+        {
+          "id": "b",
+          "text": "Користувач має роздрукувати квитанцію."
+        },
+        {
+          "id": "c",
+          "text": "Має неодмінно минути повна година."
+        },
+        {
+          "id": "d",
+          "text": "Спочатку видадуть підтвердження."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Hasta que se haya validado вказує на необхідне завершення перевірки. Puede tardar означає можливу тривалість.",
+      "exampleEs": "No se expedirá la tarjeta hasta que se haya verificado la identidad del solicitante.",
+      "exampleUk": "Картку видадуть лише після перевірки особи заявника.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pretérito perfecto de subjuntivo"
+    },
+    {
+      "id": "B2-02-Q20",
+      "topicId": "B2-02",
+      "level": "B2",
+      "conceptIds": [
+        "reaction-completed"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "«Me molesta que hayan cambiado el andén sin anunciarlo. El tren sigue saliendo a la misma hora». Що викликало невдоволення?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Зміна часу відправлення."
+        },
+        {
+          "id": "b",
+          "text": "Затримка оголошеного поїзда."
+        },
+        {
+          "id": "c",
+          "text": "Зміна платформи без оголошення."
+        },
+        {
+          "id": "d",
+          "text": "Відмова змінити платформу."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Me molesta que вводить оцінений факт. Друга фраза зберігає початковий час відправлення.",
+      "exampleEs": "Me molesta que hayan adelantado la cita sin consultarme.",
+      "exampleUk": "Мене дратує, що прийом перенесли на раніший час, не порадившись зі мною.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pretérito perfecto de subjuntivo"
+    }
+  ]
+}

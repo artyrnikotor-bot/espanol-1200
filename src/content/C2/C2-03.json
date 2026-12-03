@@ -1,0 +1,692 @@
+{
+  "id": "C2-03",
+  "title": "Іронія, натяк і прагматичний зміст",
+  "objectives": [
+    "Відрізняти буквальний зміст від іронічної оцінки.",
+    "Інтерпретувати непряме прохання або відмову з опорою на обставини.",
+    "Відрізняти пресупозицію від скасовуваного розмовного висновку."
+  ],
+  "theory": "Висновок про намір мовця потребує контексту. ¡Qué puntual! може бути похвалою або докором: затримка на годину підтримує друге прочитання. Відповідь Mañana madrugo на запрошення залишитися довше може слугувати непрямою відмовою. Водночас слово algunos саме по собі не виключає всіх: Algunos han llegado; quizá todos цілком послідовне. Типова помилка — вважати натяк буквальним твердженням, яке неможливо уточнити.",
+  "questions": [
+    {
+      "id": "C2-03-Q01",
+      "topicId": "C2-03",
+      "level": "C2",
+      "conceptIds": [
+        "ironic-menos-mal"
+      ],
+      "difficulty": 5,
+      "type": "fill-in-the-blank",
+      "prompt": "Після того як «водонепроникний» чохол промок, власник із гіркою усмішкою сказав: «___ que era impermeable». Відновіть усталений іронічний зачин.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A fin"
+        },
+        {
+          "id": "b",
+          "text": "A menos"
+        },
+        {
+          "id": "c",
+          "text": "De ahí"
+        },
+        {
+          "id": "d",
+          "text": "Menos mal"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Menos mal que буквально виражає полегшення, але суперечність із результатом перетворює репліку на докір.",
+      "exampleEs": "Menos mal que era impermeable.",
+      "exampleUk": "Добре ж, що він «водонепроникний»!",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C2-03-Q02",
+      "topicId": "C2-03",
+      "level": "C2",
+      "conceptIds": [
+        "hedge-que-yo-sepa"
+      ],
+      "difficulty": 5,
+      "type": "fill-in-the-blank",
+      "prompt": "У відповідь на запитання «¿Han cambiado el horario?» працівниця обмежує достовірність власним знанням: «Que yo ___, no».",
+      "options": [
+        {
+          "id": "a",
+          "text": "supiera de eso ayer"
+        },
+        {
+          "id": "b",
+          "text": "sabré"
+        },
+        {
+          "id": "c",
+          "text": "sepa"
+        },
+        {
+          "id": "d",
+          "text": "sé que"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Que yo sepa — усталене застереження «наскільки мені відомо». Воно залишає можливість нової інформації.",
+      "exampleEs": "Que yo sepa, mantienen el horario.",
+      "exampleUk": "Наскільки мені відомо, розклад лишився той самий.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C2-03-Q03",
+      "topicId": "C2-03",
+      "level": "C2",
+      "conceptIds": [
+        "ironic-como-para"
+      ],
+      "difficulty": 5,
+      "type": "fill-in-the-blank",
+      "prompt": "«Se ha perdido tres veces con el GPS. ¡___ para dejarle el mapa!» Доповніть іронічний висновок, що доручати карту йому не варто.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Salvo"
+        },
+        {
+          "id": "b",
+          "text": "Desde"
+        },
+        {
+          "id": "c",
+          "text": "Como"
+        },
+        {
+          "id": "d",
+          "text": "Aun"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "¡Como para + infinitivo! у такому контексті виражає недоцільність дії. Попередня репліка пояснює іронію.",
+      "exampleEs": "¡Como para dejarle el mapa!",
+      "exampleUk": "Тільки й лишилося довірити йому карту!",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C2-03-Q04",
+      "topicId": "C2-03",
+      "level": "C2",
+      "conceptIds": [
+        "indirect-criticism"
+      ],
+      "difficulty": 5,
+      "type": "fill-in-the-blank",
+      "prompt": "Після відверто образливої промови колега стримано зауважує: «No ha sido precisamente un modelo de ___». Який іменник робить це докором через применшення?",
+      "options": [
+        {
+          "id": "a",
+          "text": "descortesía"
+        },
+        {
+          "id": "b",
+          "text": "hostilidad"
+        },
+        {
+          "id": "c",
+          "text": "torpeza"
+        },
+        {
+          "id": "d",
+          "text": "tacto"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Мовець заперечує м’яку позитивну характеристику tacto й дає зрозуміти, що виступ був вельми нетактовним.",
+      "exampleEs": "No ha sido precisamente un modelo de tacto.",
+      "exampleUk": "Тактовністю він, м’яко кажучи, не відзначився.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C2-03-Q05",
+      "topicId": "C2-03",
+      "level": "C2",
+      "conceptIds": [
+        "corrective-metalinguistic"
+      ],
+      "difficulty": 5,
+      "type": "fill-in-the-blank",
+      "prompt": "«¿Una demora? Un mes entero es un bloqueo, si me ___ la precisión». Яка форма ввічливо просить співрозмовника дозволити уточнення у звертанні на usted?",
+      "options": [
+        {
+          "id": "a",
+          "text": "permito"
+        },
+        {
+          "id": "b",
+          "text": "permitirnos"
+        },
+        {
+          "id": "c",
+          "text": "permite"
+        },
+        {
+          "id": "d",
+          "text": "permitisteis"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Si me permite la precisión пом’якшує виправлення чужого формулювання. Третя особа однини узгоджена з usted.",
+      "exampleEs": "Si me permite la precisión, fue una suspensión.",
+      "exampleUk": "Дозвольте уточнити: це було призупинення.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C2-03-Q06",
+      "topicId": "C2-03",
+      "level": "C2",
+      "conceptIds": [
+        "ironic-bravo"
+      ],
+      "difficulty": 5,
+      "type": "uk-es",
+      "prompt": "Після випадкового видалення тексту редакторка іронічно каже: «Браво! Тепер доведеться набирати все заново». Перекладіть її слова іспанською.",
+      "options": [
+        {
+          "id": "a",
+          "text": "¡Por fin nos hemos ahorrado tener que teclearlo todo!"
+        },
+        {
+          "id": "b",
+          "text": "¡Bravo! Ahora habrá que volver a teclearlo todo."
+        },
+        {
+          "id": "c",
+          "text": "¡Bravo! Ya está todo guardado y a salvo."
+        },
+        {
+          "id": "d",
+          "text": "¡Menos mal! Con restaurar la copia basta."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Контраст між Bravo й необхідністю відновлювати текст дозволяє розпізнати іронічне несхвалення.",
+      "exampleEs": "¡Bravo! Ahora habrá que volver a teclearlo todo.",
+      "exampleUk": "Браво! Тепер доведеться набирати все заново.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C2-03-Q07",
+      "topicId": "C2-03",
+      "level": "C2",
+      "conceptIds": [
+        "hedged-refusal"
+      ],
+      "difficulty": 5,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Боюся, у п’ятницю я не зможу вас прийняти. Іншого дня — залюбки.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me temo que el viernes no podré atenderle. Otro día, con mucho gusto."
+        },
+        {
+          "id": "b",
+          "text": "Temo que ustedes no me reciban el viernes ni ningún otro día."
+        },
+        {
+          "id": "c",
+          "text": "El viernes podré atenderle; otro día me temo que no."
+        },
+        {
+          "id": "d",
+          "text": "Me niego a atenderle tanto el viernes como cualquier otro día."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Me temo que пом’якшує повідомлення про відмову. Інша дата лишається відкритою.",
+      "exampleEs": "Me temo que el viernes no podré atenderle. Otro día, con mucho gusto.",
+      "exampleUk": "Боюся, у п’ятницю я не зможу вас прийняти. Іншого дня — залюбки.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C2-03-Q08",
+      "topicId": "C2-03",
+      "level": "C2",
+      "conceptIds": [
+        "ironic-only-missing"
+      ],
+      "difficulty": 5,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Тільки бракувало, щоб після всього цього з нас ще й узяли плату за ремонт!»",
+      "options": [
+        {
+          "id": "a",
+          "text": "¡Solo faltaba que, después de todo esto, encima nos cobraran la reparación!"
+        },
+        {
+          "id": "b",
+          "text": "Solo faltó que termináramos de pagarles la reparación a tiempo."
+        },
+        {
+          "id": "c",
+          "text": "Faltaba dinero porque nosotros ya habíamos cobrado la reparación."
+        },
+        {
+          "id": "d",
+          "text": "Solo nos cobraron una reparación y eso nos pareció estupendo."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "¡Solo faltaba que…! виражає обурення небажаною можливістю. Encima додає відтінок «ще й».",
+      "exampleEs": "¡Solo faltaba que, después de todo esto, encima nos cobraran la reparación!",
+      "exampleUk": "Тільки бракувало, щоб після всього цього з нас ще й узяли плату за ремонт!",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C2-03-Q09",
+      "topicId": "C2-03",
+      "level": "C2",
+      "conceptIds": [
+        "permission-disagreement"
+      ],
+      "difficulty": 5,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «З вашого дозволу, я не погоджуюся саме з цим висновком».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le niego el permiso porque discrepamos de toda conclusión."
+        },
+        {
+          "id": "b",
+          "text": "Pido que usted discrepe de mi conclusión en público."
+        },
+        {
+          "id": "c",
+          "text": "Con su permiso, discrepo precisamente de esa conclusión."
+        },
+        {
+          "id": "d",
+          "text": "Con su permiso, doy por aceptada esa conclusión."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Con su permiso оформлює ввічливий вступ. Discrepar de зберігає напрям незгоди мовця.",
+      "exampleEs": "Con su permiso, discrepo precisamente de esa conclusión.",
+      "exampleUk": "З вашого дозволу, я не погоджуюся саме з цим висновком.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C2-03-Q10",
+      "topicId": "C2-03",
+      "level": "C2",
+      "conceptIds": [
+        "indirect-reproach"
+      ],
+      "difficulty": 5,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «¡A buenas horas avisas, si el tren ya ha salido!»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ти попередив завчасно, тому потяг затримали!"
+        },
+        {
+          "id": "b",
+          "text": "Ну й вчасно ж ти попереджаєш, коли потяг уже вирушив!"
+        },
+        {
+          "id": "c",
+          "text": "Як добре, що до відправлення ще вдосталь часу!"
+        },
+        {
+          "id": "d",
+          "text": "Попереджай лише в прийнятні години, коли їздять потяги!"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "A buenas horas у цій формулі докоряє за запізніле повідомлення. Час відправлення підтверджує оцінку.",
+      "exampleEs": "¡A buenas horas avisas, si el tren ya ha salido!",
+      "exampleUk": "Ну й вчасно ж ти попереджаєш, коли потяг уже вирушив!",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C2-03-Q11",
+      "topicId": "C2-03",
+      "level": "C2",
+      "conceptIds": [
+        "modest-evaluation"
+      ],
+      "difficulty": 5,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Me atrevería a sugerir que revisáramos esa cifra.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я вимагаю, щоб саме ви негайно виправили цифру."
+        },
+        {
+          "id": "b",
+          "text": "Я не наважився запропонувати жодної перевірки."
+        },
+        {
+          "id": "c",
+          "text": "Я обіцяю, що цю цифру вже перевірено."
+        },
+        {
+          "id": "d",
+          "text": "Я наважився б запропонувати перевірити цей показник."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Умовний спосіб і формула atreverse a знижують категоричність пропозиції, зберігаючи її зміст.",
+      "exampleEs": "Me atrevería a sugerir que revisáramos esa cifra.",
+      "exampleUk": "Я наважився б запропонувати перевірити цей показник.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C2-03-Q12",
+      "topicId": "C2-03",
+      "level": "C2",
+      "conceptIds": [
+        "echoic-disbelief"
+      ],
+      "difficulty": 5,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «¿Que no sabías nada? ¡Pero si firmaste el acta!»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ти нічого не підписував, бо не знав про протокол?"
+        },
+        {
+          "id": "b",
+          "text": "Ти кажеш, що нічого не знав? Та ти ж підписав протокол!"
+        },
+        {
+          "id": "c",
+          "text": "Якщо ти підпишеш протокол, то нічого не дізнаєшся."
+        },
+        {
+          "id": "d",
+          "text": "Прошу підписати протокол, якщо ти нічого не знаєш."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Перше питання повторює слова співрозмовника із сумнівом. Pero si вводить аргумент, що суперечить цим словам.",
+      "exampleEs": "¿Que no sabías nada? ¡Pero si firmaste el acta!",
+      "exampleUk": "Ти кажеш, що нічого не знав? Та ти ж підписав протокол!",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C2-03-Q13",
+      "topicId": "C2-03",
+      "level": "C2",
+      "conceptIds": [
+        "cancellable-implicature"
+      ],
+      "difficulty": 5,
+      "type": "grammar",
+      "prompt": "Яке продовження природно скасовує можливий висновок «не всі», залишаючи початкове твердження Algunos han contestado істинним?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Algunos han contestado; es decir, nadie ha contestado."
+        },
+        {
+          "id": "b",
+          "text": "Algunos han contestado; por tanto, con seguridad no existe ninguna respuesta."
+        },
+        {
+          "id": "c",
+          "text": "Algunos han contestado; pero es imposible que haya contestado alguien."
+        },
+        {
+          "id": "d",
+          "text": "Algunos han contestado; de hecho, puede que hayan contestado todos."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Algunos сумісне з todos на рівні буквального значення. Висновок про неповноту можна скасувати уточненням.",
+      "exampleEs": "Algunos han contestado, quizá todos.",
+      "exampleUk": "Дехто відповів, а можливо, і всі.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C2-03-Q14",
+      "topicId": "C2-03",
+      "level": "C2",
+      "conceptIds": [
+        "leading-question"
+      ],
+      "difficulty": 5,
+      "type": "grammar",
+      "prompt": "У якому питанні мовець уже представляє *повторення* дії як вихідну передумову?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Has pensado alguna vez en aplazar la reunión?"
+        },
+        {
+          "id": "b",
+          "text": "¿Por qué has vuelto a aplazar la reunión?"
+        },
+        {
+          "id": "c",
+          "text": "¿Sería posible aplazar la reunión por primera vez?"
+        },
+        {
+          "id": "d",
+          "text": "¿Quién propone celebrar la reunión mañana?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Volver a aplazar позначає чергове перенесення. Питальне слово por qué стосується причини, а не самого факту повторення.",
+      "exampleEs": "¿Por qué has vuelto a aplazar la reunión?",
+      "exampleUk": "Чому ти знову переніс зустріч?",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C2-03-Q15",
+      "topicId": "C2-03",
+      "level": "C2",
+      "conceptIds": [
+        "mitigated-disagreement"
+      ],
+      "difficulty": 5,
+      "type": "grammar",
+      "prompt": "Яке формулювання робить незгоду менш прямою завдяки запереченню повної впевненості мовця?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No estoy del todo convencida de que esa sea la única salida."
+        },
+        {
+          "id": "b",
+          "text": "Esa es, sin lugar a dudas, la única salida."
+        },
+        {
+          "id": "c",
+          "text": "Descarto sin reservas cualquier otra salida."
+        },
+        {
+          "id": "d",
+          "text": "Estoy plenamente convencida de que esa salida es inevitable."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "No estar del todo convencida ставить під сумнів винятковість запропонованого шляху, не проголошуючи категоричної відмови.",
+      "exampleEs": "No estoy del todo convencida de que funcione.",
+      "exampleUk": "Я ще не зовсім переконана, що це спрацює.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C2-03-Q16",
+      "topicId": "C2-03",
+      "level": "C2",
+      "conceptIds": [
+        "indirect-request"
+      ],
+      "difficulty": 5,
+      "type": "grammar",
+      "prompt": "Яке запитання буквально стосується заперечень співрозмовника, але у звертанні до людини біля дверей служить ввічливим проханням зачинити їх?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Te importaría cerrar la puerta, por favor?"
+        },
+        {
+          "id": "b",
+          "text": "¿Por qué no se cerró la puerta ayer?"
+        },
+        {
+          "id": "c",
+          "text": "¿Quién fabricó la puerta que da al patio?"
+        },
+        {
+          "id": "d",
+          "text": "¿Se puede saber cuándo se instaló esa puerta?"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Умовний спосіб у ¿Te importaría…? пом’якшує спонукання. Por favor і присутність адресата уточнюють намір.",
+      "exampleEs": "¿Te importaría cerrar la puerta?",
+      "exampleUk": "Чи не міг би ти зачинити двері?",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C2-03-Q17",
+      "topicId": "C2-03",
+      "level": "C2",
+      "conceptIds": [
+        "ironic-context"
+      ],
+      "difficulty": 5,
+      "type": "dialogue",
+      "prompt": "—Acaban de duplicar la cuota sin avisar. —¡Qué detalle por su parte! Друга репліка вимовлена з насмішкою. Як підтримати її зміст без іронії?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me alegra que hayan anunciado la rebaja con tiempo."
+        },
+        {
+          "id": "b",
+          "text": "Me parece una falta de consideración que no hayan avisado."
+        },
+        {
+          "id": "c",
+          "text": "Agradezco que hayan respetado el precio anterior."
+        },
+        {
+          "id": "d",
+          "text": "Celebro que la cuota siga exactamente igual."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Qué detalle зазвичай схвалює уважний жест, а тут відсутність попередження й задана інтонація перевертають оцінку.",
+      "exampleEs": "¡Qué detalle por su parte!",
+      "exampleUk": "Яка ж із їхнього боку «уважність»!",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C2-03-Q18",
+      "topicId": "C2-03",
+      "level": "C2",
+      "conceptIds": [
+        "indirect-decline"
+      ],
+      "difficulty": 5,
+      "type": "dialogue",
+      "prompt": "—¿Te quedas a cenar? —Mañana salgo a las cinco y aún no he hecho la maleta. Співрозмовник уже бере пальто. Яка відповідь господині найточніше враховує натяк?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perfecto, te sirvo ya el segundo plato."
+        },
+        {
+          "id": "b",
+          "text": "Entonces pondré la mesa para dos personas más."
+        },
+        {
+          "id": "c",
+          "text": "Gracias por confirmar que te quedas toda la noche."
+        },
+        {
+          "id": "d",
+          "text": "Lo entiendo, te acompaño a la puerta."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Ранній виїзд, незапаковані речі й жест із пальтом разом підказують відмову. Господиня може прийняти її без прямого «ні».",
+      "exampleEs": "Lo entiendo, te acompaño a la puerta.",
+      "exampleUk": "Розумію, проведу тебе до дверей.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C2-03-Q19",
+      "topicId": "C2-03",
+      "level": "C2",
+      "conceptIds": [
+        "relevance-implicature"
+      ],
+      "difficulty": 5,
+      "type": "reading",
+      "prompt": "Прочитайте рекомендацію: «Para el puesto se exige dirigir equipos. Conozco a Marta desde hace diez años y puedo asegurar que entrega los partes con impecable puntualidad». У листі більше нічого немає. Який висновок обережно враховує вибір похвали?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Лист прямо доводить, що Марта ніколи не очолювала команди."
+        },
+        {
+          "id": "b",
+          "text": "Пунктуальність у листі прямо прирівняно до досвіду керівництва."
+        },
+        {
+          "id": "c",
+          "text": "Автор уникає оцінки керівних навичок, тож адресат може запідозрити стримане ставлення."
+        },
+        {
+          "id": "d",
+          "text": "Автор заперечує, що давно знає Марту."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Єдина похвала стосується другорядної для посади риси. Такий вибір може бути натяком, хоча прямих відомостей про керівний досвід немає.",
+      "exampleEs": "De su capacidad para dirigir equipos no dice nada.",
+      "exampleUk": "Про її здатність керувати командами він нічого не говорить.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C2-03-Q20",
+      "topicId": "C2-03",
+      "level": "C2",
+      "conceptIds": [
+        "ironic-echo"
+      ],
+      "difficulty": 5,
+      "type": "reading",
+      "prompt": "Прочитайте: «El folleto prometía una “gestión sin esperas”. Clara pasó la mañana haciendo cola en tres ventanillas. Al salir escribió: “Sin esperas, desde luego”». З якою метою Клара повторює слова з буклета?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Підкреслити розрив між обіцянкою та пережитим досвідом."
+        },
+        {
+          "id": "b",
+          "text": "Підтвердити, що в усіх трьох віконцях обслуговували миттєво."
+        },
+        {
+          "id": "c",
+          "text": "Виправити граматику рекламного формулювання."
+        },
+        {
+          "id": "d",
+          "text": "Дати дослівну інструкцію, як уникнути черги."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Повтор обіцянки після опису змарнованого ранку створює іронічне відлуння. Desde luego посилює удаване погодження.",
+      "exampleEs": "«Sin esperas», escribió después de tres horas de cola.",
+      "exampleUk": "«Без очікування», — написала вона після трьох годин у черзі.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    }
+  ]
+}

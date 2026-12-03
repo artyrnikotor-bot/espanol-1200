@@ -1,0 +1,692 @@
+{
+  "id": "A2-06",
+  "title": "Звички й описи в минулому",
+  "objectives": [
+    "Описати дитячу звичку",
+    "Передати стан і тло історії",
+    "Утворити форми ser, ir та ver"
+  ],
+  "theory": "Imperfecto показує звичку, стан або перебіг дії в минулому. De niña iba al río — «Дитиною я ходила до річки». Дієслова на -ar мають форми на -aba, на -er та -ir — на -ía. Неправильні основи в цьому часі мають ser (era), ir (iba) і ver (veía). Вік, годину й погоду в описі часто передаємо через tenía, eran, hacía. Форма hablaba може означати і «я», і «він/вона», тому зважайте на підмет.",
+  "questions": [
+    {
+      "id": "A2-06-Q01",
+      "topicId": "A2-06",
+      "level": "A2",
+      "conceptIds": [
+        "imperfecto-habit"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Antes mi abuelo ___ el periódico todas las mañanas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "leían"
+        },
+        {
+          "id": "b",
+          "text": "leía"
+        },
+        {
+          "id": "c",
+          "text": "leíais"
+        },
+        {
+          "id": "d",
+          "text": "leíamos"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Щоденне читання — звичка. Abuelo вимагає однини leía.",
+      "exampleEs": "Antes mi abuelo leía el periódico todas las mañanas.",
+      "exampleUk": "Раніше дідусь щоранку читав газету.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito imperfecto"
+    },
+    {
+      "id": "A2-06-Q02",
+      "topicId": "A2-06",
+      "level": "A2",
+      "conceptIds": [
+        "imperfecto-ir"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Cuando vivíamos en Cádiz, tú ___ al cole a pie.",
+      "options": [
+        {
+          "id": "a",
+          "text": "iba"
+        },
+        {
+          "id": "b",
+          "text": "ibas"
+        },
+        {
+          "id": "c",
+          "text": "iban"
+        },
+        {
+          "id": "d",
+          "text": "íbamos"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Звичний маршрут передає ir в imperfecto. З tú це ibas.",
+      "exampleEs": "Cuando vivíamos en Cádiz, tú ibas al cole a pie.",
+      "exampleUk": "Коли ми жили в Кадісі, ти ходив до школи пішки.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito imperfecto"
+    },
+    {
+      "id": "A2-06-Q03",
+      "topicId": "A2-06",
+      "level": "A2",
+      "conceptIds": [
+        "imperfecto-description"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "En la foto de 1999, mis tías ___ el pelo corto.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tenía"
+        },
+        {
+          "id": "b",
+          "text": "teníamos"
+        },
+        {
+          "id": "c",
+          "text": "tenían"
+        },
+        {
+          "id": "d",
+          "text": "teníais"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Опис зовнішності стосується mis tías, тож потрібна множина tenían.",
+      "exampleEs": "En la foto de 1999, mis tías tenían el pelo corto.",
+      "exampleUk": "На фото 1999 року мої тітки мали коротке волосся.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito imperfecto"
+    },
+    {
+      "id": "A2-06-Q04",
+      "topicId": "A2-06",
+      "level": "A2",
+      "conceptIds": [
+        "imperfecto-state"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "A los seis años yo no ___ nadar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sabías"
+        },
+        {
+          "id": "b",
+          "text": "sabían"
+        },
+        {
+          "id": "c",
+          "text": "sabía"
+        },
+        {
+          "id": "d",
+          "text": "sabíamos"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Вміння чи його брак у певному віці є станом. Для yo вживаємо sabía.",
+      "exampleEs": "A los seis años yo no sabía nadar.",
+      "exampleUk": "У шість років я ще не вмів плавати.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito imperfecto"
+    },
+    {
+      "id": "A2-06-Q05",
+      "topicId": "A2-06",
+      "level": "A2",
+      "conceptIds": [
+        "imperfecto-vosotros"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "En invierno vosotros ___ las excursiones los viernes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "preparabais"
+        },
+        {
+          "id": "b",
+          "text": "preparaban"
+        },
+        {
+          "id": "c",
+          "text": "preparabas"
+        },
+        {
+          "id": "d",
+          "text": "preparábamos"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Звичку групи співрозмовників передає форма vosotros на -abais.",
+      "exampleEs": "En invierno vosotros preparabais las excursiones los viernes.",
+      "exampleUk": "Узимку по п’ятницях ви готували екскурсії.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito imperfecto"
+    },
+    {
+      "id": "A2-06-Q06",
+      "topicId": "A2-06",
+      "level": "A2",
+      "conceptIds": [
+        "imperfecto-haber"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. У нашому селі був один кінотеатр.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En nuestro pueblo éramos un cine."
+        },
+        {
+          "id": "b",
+          "text": "En nuestro cine había un pueblo."
+        },
+        {
+          "id": "c",
+          "text": "En nuestro pueblo no había ningún cine."
+        },
+        {
+          "id": "d",
+          "text": "En nuestro pueblo había un cine."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Існування закладу на тлі спогадів передає безособове había.",
+      "exampleEs": "En nuestro pueblo había un cine.",
+      "exampleUk": "У нашому селі був один кінотеатр.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito imperfecto"
+    },
+    {
+      "id": "A2-06-Q07",
+      "topicId": "A2-06",
+      "level": "A2",
+      "conceptIds": [
+        "imperfecto-ver"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. У дитинстві ми часто бачилися.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De pequeños os veíais a menudo."
+        },
+        {
+          "id": "b",
+          "text": "De pequeños nunca nos veíamos."
+        },
+        {
+          "id": "c",
+          "text": "De pequeños nos oíamos muy poco."
+        },
+        {
+          "id": "d",
+          "text": "De pequeños nos veíamos a menudo."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Nos veíamos у множині може означати взаємну дію, а a menudo передає частотність.",
+      "exampleEs": "De pequeños nos veíamos a menudo.",
+      "exampleUk": "У дитинстві ми часто бачилися.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito imperfecto"
+    },
+    {
+      "id": "A2-06-Q08",
+      "topicId": "A2-06",
+      "level": "A2",
+      "conceptIds": [
+        "imperfecto-description"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Раніше її кімната виходила у двір.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Antes su habitación daba al patio."
+        },
+        {
+          "id": "b",
+          "text": "Antes el patio daba a la calle."
+        },
+        {
+          "id": "c",
+          "text": "Antes dormía en el patio."
+        },
+        {
+          "id": "d",
+          "text": "Antes su habitación no tenía ventanas."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Dar a у мовленні про приміщення вказує, куди виходять вікна. Daba описує минулу характеристику.",
+      "exampleEs": "Antes su habitación daba al patio.",
+      "exampleUk": "Раніше її кімната виходила у двір.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito imperfecto"
+    },
+    {
+      "id": "A2-06-Q09",
+      "topicId": "A2-06",
+      "level": "A2",
+      "conceptIds": [
+        "imperfecto-habit"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Коли я працював у пекарні, я вставав удосвіта.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cuando trabajaba en la panadería, me acostaba al amanecer."
+        },
+        {
+          "id": "b",
+          "text": "Cuando trabajabas en la panadería, te levantabas al amanecer."
+        },
+        {
+          "id": "c",
+          "text": "Cuando trabajaba en la panadería, me levantaba al mediodía."
+        },
+        {
+          "id": "d",
+          "text": "Cuando trabajaba en la panadería, me levantaba al amanecer."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Обидва дієслова описують повторюваний розпорядок. Al amanecer означає «удосвіта».",
+      "exampleEs": "Cuando trabajaba en la panadería, me levantaba al amanecer.",
+      "exampleUk": "Коли я працював у пекарні, я вставав удосвіта.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito imperfecto"
+    },
+    {
+      "id": "A2-06-Q10",
+      "topicId": "A2-06",
+      "level": "A2",
+      "conceptIds": [
+        "imperfecto-time-weather"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Eran las once y hacía frío.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Було одинадцять градусів тепла."
+        },
+        {
+          "id": "b",
+          "text": "Одинадцятеро людей змерзли."
+        },
+        {
+          "id": "c",
+          "text": "Була одинадцята, і було холодно."
+        },
+        {
+          "id": "d",
+          "text": "Об одинадцятій холод минув."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Eran las once повідомляє годину, а hacía frío описує погоду.",
+      "exampleEs": "Eran las once y hacía frío.",
+      "exampleUk": "Була одинадцята, і було холодно.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito imperfecto"
+    },
+    {
+      "id": "A2-06-Q11",
+      "topicId": "A2-06",
+      "level": "A2",
+      "conceptIds": [
+        "imperfecto-state"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. La casa no tenía ascensor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "У будинку не було ліфта."
+        },
+        {
+          "id": "b",
+          "text": "Ліфт не доїхав до будинку."
+        },
+        {
+          "id": "c",
+          "text": "У будинку зламався ліфт."
+        },
+        {
+          "id": "d",
+          "text": "До будинку привезли ліфт."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "No tenía виражає відсутність ознаки будинку в описуваний час.",
+      "exampleEs": "La casa no tenía ascensor.",
+      "exampleUk": "У будинку не було ліфта.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito imperfecto"
+    },
+    {
+      "id": "A2-06-Q12",
+      "topicId": "A2-06",
+      "level": "A2",
+      "conceptIds": [
+        "imperfecto-vosotros"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Siempre ibais al mismo camping.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Вони один раз їздили до кемпінгу."
+        },
+        {
+          "id": "b",
+          "text": "Ви завжди їздили до того самого кемпінгу."
+        },
+        {
+          "id": "c",
+          "text": "Ми жили в тому самому кемпінгу."
+        },
+        {
+          "id": "d",
+          "text": "Ти щоразу обирав інший кемпінг."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Ibais — форма vosotros. Siempre і al mismo вказують на повторюваність і незмінне місце.",
+      "exampleEs": "Siempre ibais al mismo camping.",
+      "exampleUk": "Ви завжди їздили до того самого кемпінгу.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito imperfecto"
+    },
+    {
+      "id": "A2-06-Q13",
+      "topicId": "A2-06",
+      "level": "A2",
+      "conceptIds": [
+        "imperfecto-ser"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Оберіть граматичний опис колишньої професії Марії.",
+      "options": [
+        {
+          "id": "a",
+          "text": "María eran cartera."
+        },
+        {
+          "id": "b",
+          "text": "María eras cartera."
+        },
+        {
+          "id": "c",
+          "text": "María era cartera."
+        },
+        {
+          "id": "d",
+          "text": "María éramos cartera."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "З іменем однієї особи потрібна третя особа однини era. Cartera тут означає листоношу.",
+      "exampleEs": "María era cartera.",
+      "exampleUk": "Марія була листоношею.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito imperfecto"
+    },
+    {
+      "id": "A2-06-Q14",
+      "topicId": "A2-06",
+      "level": "A2",
+      "conceptIds": [
+        "imperfecto-stress"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Оберіть нормативне написання форми nosotros від jugar в imperfecto.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jugábamos en el parque."
+        },
+        {
+          "id": "b",
+          "text": "Jugabámos en el parque."
+        },
+        {
+          "id": "c",
+          "text": "Jugabamos en el parque."
+        },
+        {
+          "id": "d",
+          "text": "Júgabamos en el parque."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "У jugábamos наголошений третій склад від кінця, тому потрібне á.",
+      "exampleEs": "Jugábamos en el parque.",
+      "exampleUk": "Ми гралися в парку.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito imperfecto"
+    },
+    {
+      "id": "A2-06-Q15",
+      "topicId": "A2-06",
+      "level": "A2",
+      "conceptIds": [
+        "imperfecto-gustar"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як описати те, що в дитинстві Лусії подобалися комікси?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A Lucía le gustaba los tebeos."
+        },
+        {
+          "id": "b",
+          "text": "A Lucía le gustaban los tebeos."
+        },
+        {
+          "id": "c",
+          "text": "A Lucía les gustaban los tebeos."
+        },
+        {
+          "id": "d",
+          "text": "A Lucía le gustabas los tebeos."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Множинний підмет los tebeos вимагає gustaban, а адресат Lucía — займенника le.",
+      "exampleEs": "A Lucía le gustaban los tebeos.",
+      "exampleUk": "Лусії подобалися комікси.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito imperfecto"
+    },
+    {
+      "id": "A2-06-Q16",
+      "topicId": "A2-06",
+      "level": "A2",
+      "conceptIds": [
+        "imperfecto-habit"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яке речення граматично описує минулу звичку учнів виходити зі школи о другій?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los alumnos salía del colegio a las dos."
+        },
+        {
+          "id": "b",
+          "text": "Los alumnos salían del colegio a las dos."
+        },
+        {
+          "id": "c",
+          "text": "Los alumnos salieron del colegio ayer a las dos."
+        },
+        {
+          "id": "d",
+          "text": "Los alumnos saldrán del colegio a las dos."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Los alumnos salían має узгоджену третю особу множини. Час виражає a las dos.",
+      "exampleEs": "Los alumnos salían del colegio a las dos.",
+      "exampleUk": "Учні виходили зі школи о другій.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito imperfecto"
+    },
+    {
+      "id": "A2-06-Q17",
+      "topicId": "A2-06",
+      "level": "A2",
+      "conceptIds": [
+        "imperfecto-description"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "—¿Cómo era tu maestra? Опишіть характер учительки.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Llegó a las ocho."
+        },
+        {
+          "id": "b",
+          "text": "Se llama Carmen ahora."
+        },
+        {
+          "id": "c",
+          "text": "Vivía cerca del colegio."
+        },
+        {
+          "id": "d",
+          "text": "Era muy paciente."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Запитання cómo era просить дати характеристику. Paciente описує рису характеру.",
+      "exampleEs": "Era muy paciente.",
+      "exampleUk": "Вона була дуже терпляча.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito imperfecto"
+    },
+    {
+      "id": "A2-06-Q18",
+      "topicId": "A2-06",
+      "level": "A2",
+      "conceptIds": [
+        "imperfecto-habit"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "—¿Qué hacíais los domingos de niños? Ви з братом зазвичай рибалили.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pescaste ayer en el lago."
+        },
+        {
+          "id": "b",
+          "text": "Pescabais en el lago."
+        },
+        {
+          "id": "c",
+          "text": "Pescábamos en el lago."
+        },
+        {
+          "id": "d",
+          "text": "Mañana pescaremos allí."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Відповідаючи за себе й брата, обираємо nosotros. Pescábamos передає дитячу звичку.",
+      "exampleEs": "Pescábamos en el lago.",
+      "exampleUk": "Ми рибалили на озері.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito imperfecto"
+    },
+    {
+      "id": "A2-06-Q19",
+      "topicId": "A2-06",
+      "level": "A2",
+      "conceptIds": [
+        "imperfecto-frequency"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "De niño, Raúl vivía encima de una tienda. Los sábados ayudaba allí. ¿Qué hacía habitualmente?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Допомагав у магазині по суботах."
+        },
+        {
+          "id": "b",
+          "text": "Щодня купував іграшки."
+        },
+        {
+          "id": "c",
+          "text": "Працював поверхом вище від дому."
+        },
+        {
+          "id": "d",
+          "text": "Відчиняв магазин лише раз на рік."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Los sábados із ayudaba вказує на щотижневу дію, а allí відсилає до магазину.",
+      "exampleEs": "Raúl ayudaba en la tienda.",
+      "exampleUk": "Рауль допомагав у магазині.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito imperfecto"
+    },
+    {
+      "id": "A2-06-Q20",
+      "topicId": "A2-06",
+      "level": "A2",
+      "conceptIds": [
+        "imperfecto-background"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "En aquella carretera no había farolas. De noche los vecinos llevaban linternas. Чому сусіди брали ліхтарики?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Сусіди продавали світильники."
+        },
+        {
+          "id": "b",
+          "text": "Вони не мали права виходити вночі."
+        },
+        {
+          "id": "c",
+          "text": "На дорозі було багато машин."
+        },
+        {
+          "id": "d",
+          "text": "На дорозі не було вуличного освітлення."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "No había farolas описує обставину, що пояснює звичку носити linternas.",
+      "exampleEs": "No había farolas en la carretera.",
+      "exampleUk": "На дорозі не було вуличних ліхтарів.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito imperfecto"
+    }
+  ]
+}

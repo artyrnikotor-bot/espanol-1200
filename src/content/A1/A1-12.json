@@ -1,0 +1,692 @@
+{
+  "id": "A1-12",
+  "title": "Теперішній час правильних дієслів",
+  "objectives": [
+    "Узгоджувати дієслово з підметом.",
+    "Уживати закінчення -ar, -er та -ir.",
+    "Розпізнавати звичні дії."
+  ],
+  "theory": "Відкиньте -ar, -er або -ir й додайте особове закінчення. Порівняйте habla, come, vive й множину hablan, comen, viven. У nosotros та vosotros відмінності добре чути: hablamos/habláis, comemos/coméis, vivimos/vivís. Діяч може бути пропущений: Trabajo aquí — «Я працюю тут». Не додавайте -s у формі третьої особи однини.",
+  "questions": [
+    {
+      "id": "A1-12-Q01",
+      "topicId": "A1-12",
+      "level": "A1",
+      "conceptIds": [
+        "present-ar"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Nosotros ___ el coche delante de casa. (паркуємо)",
+      "options": [
+        {
+          "id": "a",
+          "text": "aparca"
+        },
+        {
+          "id": "b",
+          "text": "aparcamos"
+        },
+        {
+          "id": "c",
+          "text": "aparcáis"
+        },
+        {
+          "id": "d",
+          "text": "aparcan"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "До nosotros потрібне закінчення -amos. Aparcar означає паркувати.",
+      "exampleEs": "Aparcamos el coche delante de casa.",
+      "exampleUk": "Ми паркуємо машину перед будинком.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos regulares en presente"
+    },
+    {
+      "id": "A1-12-Q02",
+      "topicId": "A1-12",
+      "level": "A1",
+      "conceptIds": [
+        "present-er"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Mi hermana ___ novelas de aventuras.",
+      "options": [
+        {
+          "id": "a",
+          "text": "leen"
+        },
+        {
+          "id": "b",
+          "text": "lees"
+        },
+        {
+          "id": "c",
+          "text": "lee"
+        },
+        {
+          "id": "d",
+          "text": "leemos"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Підмет mi hermana стоїть в однині. Leer у третій особі має форму lee.",
+      "exampleEs": "Mi hermana lee novelas de aventuras.",
+      "exampleUk": "Моя сестра читає пригодницькі романи.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos regulares en presente"
+    },
+    {
+      "id": "A1-12-Q03",
+      "topicId": "A1-12",
+      "level": "A1",
+      "conceptIds": [
+        "present-ir"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "¿Vosotros ___ los gastos del piso? (ділите)",
+      "options": [
+        {
+          "id": "a",
+          "text": "comparten"
+        },
+        {
+          "id": "b",
+          "text": "compartís"
+        },
+        {
+          "id": "c",
+          "text": "compartes"
+        },
+        {
+          "id": "d",
+          "text": "compartimos"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Compartir у формі vosotros отримує закінчення -ís.",
+      "exampleEs": "¿Vosotros compartís los gastos del piso?",
+      "exampleUk": "Ви ділите між собою витрати на житло?",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos regulares en presente"
+    },
+    {
+      "id": "A1-12-Q04",
+      "topicId": "A1-12",
+      "level": "A1",
+      "conceptIds": [
+        "present-ar"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Los alumnos ___ a Segovia en autobús. (подорожують)",
+      "options": [
+        {
+          "id": "a",
+          "text": "viaja"
+        },
+        {
+          "id": "b",
+          "text": "viajamos"
+        },
+        {
+          "id": "c",
+          "text": "viajas"
+        },
+        {
+          "id": "d",
+          "text": "viajan"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Los alumnos відповідає ellos, тому viajar отримує закінчення -an.",
+      "exampleEs": "Los alumnos viajan a Segovia en autobús.",
+      "exampleUk": "Учні їдуть до Сеговії автобусом.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos regulares en presente"
+    },
+    {
+      "id": "A1-12-Q05",
+      "topicId": "A1-12",
+      "level": "A1",
+      "conceptIds": [
+        "present-er"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Yo ___ mantener el secreto. (обіцяю)",
+      "options": [
+        {
+          "id": "a",
+          "text": "promete"
+        },
+        {
+          "id": "b",
+          "text": "prometes"
+        },
+        {
+          "id": "c",
+          "text": "prometen"
+        },
+        {
+          "id": "d",
+          "text": "prometo"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "У першій особі однини правильні дієслова на -er мають закінчення -o.",
+      "exampleEs": "Prometo mantener el secreto.",
+      "exampleUk": "Я обіцяю зберегти таємницю.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos regulares en presente"
+    },
+    {
+      "id": "A1-12-Q06",
+      "topicId": "A1-12",
+      "level": "A1",
+      "conceptIds": [
+        "present-ar"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Ти танцюєш дуже добре».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bailas muy bien."
+        },
+        {
+          "id": "b",
+          "text": "Baila muy bien."
+        },
+        {
+          "id": "c",
+          "text": "Bailáis muy bien."
+        },
+        {
+          "id": "d",
+          "text": "Bailamos muy bien."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Bailar у другій особі однини має закінчення -as.",
+      "exampleEs": "Bailas muy bien.",
+      "exampleUk": "Ти танцюєш дуже добре.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos regulares en presente"
+    },
+    {
+      "id": "A1-12-Q07",
+      "topicId": "A1-12",
+      "level": "A1",
+      "conceptIds": [
+        "present-ir"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Ми живемо над аптекою».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vivo encima de la farmacia."
+        },
+        {
+          "id": "b",
+          "text": "Vivimos debajo de la farmacia."
+        },
+        {
+          "id": "c",
+          "text": "Vivimos encima de la farmacia."
+        },
+        {
+          "id": "d",
+          "text": "Viven encima de la farmacia."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Vivimos відповідає підмету «ми». Encima de означає «над».",
+      "exampleEs": "Vivimos encima de la farmacia.",
+      "exampleUk": "Ми живемо над аптекою.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos regulares en presente"
+    },
+    {
+      "id": "A1-12-Q08",
+      "topicId": "A1-12",
+      "level": "A1",
+      "conceptIds": [
+        "present-er"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Гості їдять на терасі».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los invitados beben en la terraza."
+        },
+        {
+          "id": "b",
+          "text": "Los invitados comen en la terraza."
+        },
+        {
+          "id": "c",
+          "text": "El invitado come en la terraza."
+        },
+        {
+          "id": "d",
+          "text": "Los invitados comen en la cocina."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Comen узгоджено з множиною los invitados. La terraza — тераса.",
+      "exampleEs": "Los invitados comen en la terraza.",
+      "exampleUk": "Гості їдять на терасі.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos regulares en presente"
+    },
+    {
+      "id": "A1-12-Q09",
+      "topicId": "A1-12",
+      "level": "A1",
+      "conceptIds": [
+        "present-ir"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Я отримую листи від дідуся».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Recibo cartas de mi abuelo."
+        },
+        {
+          "id": "b",
+          "text": "Escribo cartas a mi abuelo."
+        },
+        {
+          "id": "c",
+          "text": "Recibe cartas de mi abuelo."
+        },
+        {
+          "id": "d",
+          "text": "Recibo cartas de mi nieto."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Recibir означає отримувати. Recibo називає дію мовця, а de mi abuelo вказує, від кого надходять листи.",
+      "exampleEs": "Recibo cartas de mi abuelo.",
+      "exampleUk": "Я отримую листи від дідуся.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos regulares en presente"
+    },
+    {
+      "id": "A1-12-Q10",
+      "topicId": "A1-12",
+      "level": "A1",
+      "conceptIds": [
+        "present-er"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Vendéis fruta los martes».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ви продаєте фрукти щовівторка."
+        },
+        {
+          "id": "b",
+          "text": "Вони продають фрукти щовівторка."
+        },
+        {
+          "id": "c",
+          "text": "Ви купуєте фрукти щовівторка."
+        },
+        {
+          "id": "d",
+          "text": "Ви продаєте фрукти щочетверга."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Закінчення -éis указує на vosotros. Los martes позначає повторювану дію по вівторках.",
+      "exampleEs": "Vendéis fruta los martes.",
+      "exampleUk": "Ви продаєте фрукти щовівторка.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos regulares en presente"
+    },
+    {
+      "id": "A1-12-Q11",
+      "topicId": "A1-12",
+      "level": "A1",
+      "conceptIds": [
+        "present-ar"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Busco un piso pequeño».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я здаю невелику квартиру."
+        },
+        {
+          "id": "b",
+          "text": "Він шукає невелику квартиру."
+        },
+        {
+          "id": "c",
+          "text": "Я шукаю невелику квартиру."
+        },
+        {
+          "id": "d",
+          "text": "Я шукаю великий будинок."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Busco — форма yo від buscar. Piso в цьому контексті означає квартиру.",
+      "exampleEs": "Busco un piso pequeño.",
+      "exampleUk": "Я шукаю невелику квартиру.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos regulares en presente"
+    },
+    {
+      "id": "A1-12-Q12",
+      "topicId": "A1-12",
+      "level": "A1",
+      "conceptIds": [
+        "present-ir"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Las tiendas abren a las diez».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Магазини зачиняються о десятій."
+        },
+        {
+          "id": "b",
+          "text": "Магазин відчиняється о десятій."
+        },
+        {
+          "id": "c",
+          "text": "Магазини відчиняються о десятій."
+        },
+        {
+          "id": "d",
+          "text": "Магазини відчиняються об одинадцятій."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Abren — форма множини від abrir. A las diez — о десятій.",
+      "exampleEs": "Las tiendas abren a las diez.",
+      "exampleUk": "Магазини відчиняються о десятій.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos regulares en presente"
+    },
+    {
+      "id": "A1-12-Q13",
+      "topicId": "A1-12",
+      "level": "A1",
+      "conceptIds": [
+        "present-subject"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "У якому реченні дієслово узгоджене з підметом «Лусія і я»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lucía y yo paseamos por el parque."
+        },
+        {
+          "id": "b",
+          "text": "Lucía y yo pasean por el parque."
+        },
+        {
+          "id": "c",
+          "text": "Lucía y yo paseo por el parque."
+        },
+        {
+          "id": "d",
+          "text": "Lucía y yo paseáis por el parque."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Група, до якої належить мовець, вимагає форми nosotros: paseamos.",
+      "exampleEs": "Lucía y yo paseamos por el parque.",
+      "exampleUk": "Ми з Лусією гуляємо парком.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos regulares en presente"
+    },
+    {
+      "id": "A1-12-Q14",
+      "topicId": "A1-12",
+      "level": "A1",
+      "conceptIds": [
+        "present-er"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Яка форма пасує до звертання usted?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Usted aprendes deprisa."
+        },
+        {
+          "id": "b",
+          "text": "Usted aprendéis deprisa."
+        },
+        {
+          "id": "c",
+          "text": "Usted aprenden deprisa."
+        },
+        {
+          "id": "d",
+          "text": "Usted aprende deprisa."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Usted називає співрозмовника, але граматично потребує третьої особи однини.",
+      "exampleEs": "Usted aprende deprisa.",
+      "exampleUk": "Ви швидко вчитеся.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos regulares en presente"
+    },
+    {
+      "id": "A1-12-Q15",
+      "topicId": "A1-12",
+      "level": "A1",
+      "conceptIds": [
+        "present-ir"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Як за стандартною нормою Іспанії сказати на tú «Ти пишеш олівцем»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tú escribir con lápiz."
+        },
+        {
+          "id": "b",
+          "text": "Tú escribís con lápiz."
+        },
+        {
+          "id": "c",
+          "text": "Tú escriben con lápiz."
+        },
+        {
+          "id": "d",
+          "text": "Tú escribes con lápiz."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "У теперішньому часі дійсного способу друга особа однини від escribir — escribes.",
+      "exampleEs": "Tú escribes con lápiz.",
+      "exampleUk": "Ти пишеш олівцем.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos regulares en presente"
+    },
+    {
+      "id": "A1-12-Q16",
+      "topicId": "A1-12",
+      "level": "A1",
+      "conceptIds": [
+        "present-ar"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Як правильно запитати групу друзів із займенником vosotros?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Dónde estudiáis vosotros?"
+        },
+        {
+          "id": "b",
+          "text": "¿Dónde estudian vosotros?"
+        },
+        {
+          "id": "c",
+          "text": "¿Dónde estudias vosotros?"
+        },
+        {
+          "id": "d",
+          "text": "¿Dónde estudiamos vosotros?"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Estudiar у другій особі множини має закінчення -áis з графічним наголосом.",
+      "exampleEs": "¿Dónde estudiáis vosotros?",
+      "exampleUk": "Де ви навчаєтеся?",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos regulares en presente"
+    },
+    {
+      "id": "A1-12-Q17",
+      "topicId": "A1-12",
+      "level": "A1",
+      "conceptIds": [
+        "present-ar"
+      ],
+      "difficulty": 1,
+      "type": "dialogue",
+      "prompt": "На уроці викладач питає: «¿Qué idiomas hablas?». Як відповісти про себе?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hablas ucraniano y español."
+        },
+        {
+          "id": "b",
+          "text": "Hablo ucraniano y español."
+        },
+        {
+          "id": "c",
+          "text": "Hablan ucraniano y español."
+        },
+        {
+          "id": "d",
+          "text": "Habláis ucraniano y español."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "У відповіді мовець переходить від tú до yo. Тому вживає hablo.",
+      "exampleEs": "Hablo ucraniano y español.",
+      "exampleUk": "Я розмовляю українською та іспанською.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos regulares en presente"
+    },
+    {
+      "id": "A1-12-Q18",
+      "topicId": "A1-12",
+      "level": "A1",
+      "conceptIds": [
+        "present-er"
+      ],
+      "difficulty": 1,
+      "type": "dialogue",
+      "prompt": "«¿Qué bebéis con la comida?» Група відповідає від свого імені. Яка репліка підходить?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bebéis agua."
+        },
+        {
+          "id": "b",
+          "text": "Bebemos agua."
+        },
+        {
+          "id": "c",
+          "text": "Beben agua."
+        },
+        {
+          "id": "d",
+          "text": "Bebes agua."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Група говорить «ми» і вживає bebemos. Bebéis — форма того, хто до неї звернувся.",
+      "exampleEs": "Bebemos agua.",
+      "exampleUk": "Ми п’ємо воду.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos regulares en presente"
+    },
+    {
+      "id": "A1-12-Q19",
+      "topicId": "A1-12",
+      "level": "A1",
+      "conceptIds": [
+        "present-ar"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Marina trabaja en una biblioteca. Por la tarde, sus hijas estudian allí». Хто навчається в бібліотеці?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Марина."
+        },
+        {
+          "id": "b",
+          "text": "Усі працівники бібліотеки."
+        },
+        {
+          "id": "c",
+          "text": "Доньки Марини."
+        },
+        {
+          "id": "d",
+          "text": "Марина та її доньки разом."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "У другому реченні підмет sus hijas узгоджується зі словом estudian. Про Марину сказано, що вона там працює.",
+      "exampleEs": "Sus hijas estudian allí.",
+      "exampleUk": "Її доньки там навчаються.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos regulares en presente"
+    },
+    {
+      "id": "A1-12-Q20",
+      "topicId": "A1-12",
+      "level": "A1",
+      "conceptIds": [
+        "present-ir"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Escribimos un blog de viajes. Yo preparo las fotos y mis amigos escriben los textos». Хто пише тексти для блогу?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Лише оповідач."
+        },
+        {
+          "id": "b",
+          "text": "Читачі блогу."
+        },
+        {
+          "id": "c",
+          "text": "Батьки оповідача."
+        },
+        {
+          "id": "d",
+          "text": "Друзі оповідача."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Після вступного escribimos обов’язки розподілено: mis amigos escriben los textos, а мовець готує фото.",
+      "exampleEs": "Mis amigos escriben los textos.",
+      "exampleUk": "Мої друзі пишуть тексти.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos regulares en presente"
+    }
+  ]
+}

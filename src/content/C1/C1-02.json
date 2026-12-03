@@ -1,0 +1,691 @@
+{
+  "id": "C1-02",
+  "title": "Складні дієслівні конструкції",
+  "objectives": [
+    "Розпізнавати фазу та повторюваність дії",
+    "Розрізняти результат, тривалість і приблизність"
+  ],
+  "theory": "Конструкції з неособовими формами дієслова виділяють різні моменти дії. Echó a correr позначає раптовий початок, acabó cediendo — підсумок процесу, lleva leídas tres páginas — накопичений результат. Після llevar герундій залишається незмінним (lleva dos horas leyendo las cartas), а дієприкметник узгоджується з додатком (lleva leídas dos cartas).",
+  "questions": [
+    {
+      "id": "C1-02-Q01",
+      "topicId": "C1-02",
+      "level": "C1",
+      "conceptIds": [
+        "cumulative-participle"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "De las cien cartas previstas, el secretario lleva ___ cuarenta.",
+      "options": [
+        {
+          "id": "a",
+          "text": "redactados"
+        },
+        {
+          "id": "b",
+          "text": "redactadas"
+        },
+        {
+          "id": "c",
+          "text": "redactada"
+        },
+        {
+          "id": "d",
+          "text": "redactar"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Redactadas узгоджується з cartas. Lleva ... cuarenta підсумовує вже виконану частину роботи.",
+      "exampleEs": "De las cien cartas previstas, el secretario lleva redactadas cuarenta.",
+      "exampleUk": "Із запланованих ста листів секретар уже склав сорок.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-02-Q02",
+      "topicId": "C1-02",
+      "level": "C1",
+      "conceptIds": [
+        "unexpected-outcome"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Tras negarse tres veces, acabó ___ el acuerdo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "firmando"
+        },
+        {
+          "id": "b",
+          "text": "firmar"
+        },
+        {
+          "id": "c",
+          "text": "por firmando"
+        },
+        {
+          "id": "d",
+          "text": "a firmar"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Acabar + gerundio позначає остаточний результат процесу після початкового опору.",
+      "exampleEs": "Tras negarse tres veces, acabó firmando el acuerdo.",
+      "exampleUk": "Після трьох відмов він зрештою підписав угоду.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-02-Q03",
+      "topicId": "C1-02",
+      "level": "C1",
+      "conceptIds": [
+        "interrupted-onset"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "La niña rompió ___ llorar al ver la jaula vacía.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "por"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "a"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Romper a + infinitivo позначає різкий початок дії. З іменником можлива інша конструкція, наприклад romper en llanto.",
+      "exampleEs": "La niña rompió a llorar al ver la jaula vacía.",
+      "exampleUk": "Дівчинка розплакалася, побачивши порожню клітку.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-02-Q04",
+      "topicId": "C1-02",
+      "level": "C1",
+      "conceptIds": [
+        "pending-action"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Quedan ___ resolver dos incidencias antes del cierre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "desde"
+        },
+        {
+          "id": "b",
+          "text": "hasta"
+        },
+        {
+          "id": "c",
+          "text": "hacia"
+        },
+        {
+          "id": "d",
+          "text": "por"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Quedar por + infinitivo стосується роботи, яку ще слід виконати.",
+      "exampleEs": "Quedan por resolver dos incidencias antes del cierre.",
+      "exampleUk": "До закриття залишилося владнати два інциденти.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-02-Q05",
+      "topicId": "C1-02",
+      "level": "C1",
+      "conceptIds": [
+        "retrospective-duration"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Cuando llegó el relevo, llevábamos seis horas ___ la avería.",
+      "options": [
+        {
+          "id": "a",
+          "text": "buscar"
+        },
+        {
+          "id": "b",
+          "text": "buscadas"
+        },
+        {
+          "id": "c",
+          "text": "buscando"
+        },
+        {
+          "id": "d",
+          "text": "buscó"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Llevar + відрізок часу + gerundio вимірює тривалість дії до вибраної точки відліку.",
+      "exampleEs": "Cuando llegó el relevo, llevábamos seis horas buscando la avería.",
+      "exampleUk": "Коли прибула зміна, ми вже шість годин шукали несправність.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-02-Q06",
+      "topicId": "C1-02",
+      "level": "C1",
+      "conceptIds": [
+        "imminent-interrupted"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Я вже збирався натиснути «видалити», коли зателефонувала Марта.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acababa de pulsar «eliminar» cuando llamó Marta."
+        },
+        {
+          "id": "b",
+          "text": "Estaba a punto de pulsar «eliminar» cuando llamó Marta."
+        },
+        {
+          "id": "c",
+          "text": "Volví a pulsar «eliminar» después de llamar a Marta."
+        },
+        {
+          "id": "d",
+          "text": "Marta me llamó por haber pulsado «eliminar»."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Estar a punto de передає безпосередню близькість дії. Acabar de означало б, що кнопку вже натиснули.",
+      "exampleEs": "Estaba a punto de pulsar «eliminar» cuando llamó Marta.",
+      "exampleUk": "Я вже збирався натиснути «видалити», коли зателефонувала Марта.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-02-Q07",
+      "topicId": "C1-02",
+      "level": "C1",
+      "conceptIds": [
+        "approximate-equivalence"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Це приблизно дорівнює трьом місячним зарплатам.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eso viene a equivaler a tres sueldos mensuales."
+        },
+        {
+          "id": "b",
+          "text": "Eso deja de equivaler a tres sueldos mensuales."
+        },
+        {
+          "id": "c",
+          "text": "Eso debe restarse de tres sueldos mensuales."
+        },
+        {
+          "id": "d",
+          "text": "Eso acaba con tres mensualidades pendientes."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Venir a + infinitivo може виражати приблизну оцінку величини.",
+      "exampleEs": "Eso viene a equivaler a tres sueldos mensuales.",
+      "exampleUk": "Це приблизно дорівнює трьом місячним зарплатам.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-02-Q08",
+      "topicId": "C1-02",
+      "level": "C1",
+      "conceptIds": [
+        "cessation"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Відтоді вона перестала просити аванси.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Desde entonces no dejó de pedir anticipos."
+        },
+        {
+          "id": "b",
+          "text": "Desde entonces se puso a pedir anticipos."
+        },
+        {
+          "id": "c",
+          "text": "Desde entonces dejó de pedir anticipos."
+        },
+        {
+          "id": "d",
+          "text": "Desde entonces volvió a pedir anticipos."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Dejar de виражає припинення дії. No dejar de дало б протилежний зміст.",
+      "exampleEs": "Desde entonces dejó de pedir anticipos.",
+      "exampleUk": "Відтоді вона перестала просити аванси.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-02-Q09",
+      "topicId": "C1-02",
+      "level": "C1",
+      "conceptIds": [
+        "ongoing-trend"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Ціни поступово стабілізуються.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los precios se van estabilizando."
+        },
+        {
+          "id": "b",
+          "text": "Los precios acaban de dispararse."
+        },
+        {
+          "id": "c",
+          "text": "Los precios llevan un año congelados."
+        },
+        {
+          "id": "d",
+          "text": "Los precios están por fijar."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Ir + gerundio подає стабілізацію як поступову зміну.",
+      "exampleEs": "Los precios se van estabilizando.",
+      "exampleUk": "Ціни поступово стабілізуються.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-02-Q10",
+      "topicId": "C1-02",
+      "level": "C1",
+      "conceptIds": [
+        "repetition"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Tras la pausa, volvió a tomar la palabra.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Після перерви вона відмовилася виступати."
+        },
+        {
+          "id": "b",
+          "text": "До перерви вона ще не мала слова."
+        },
+        {
+          "id": "c",
+          "text": "Після перерви вона знову взяла слово."
+        },
+        {
+          "id": "d",
+          "text": "Після перерви їй заборонили говорити."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Volver a + infinitivo виражає повторення виступу.",
+      "exampleEs": "Tras la pausa, volvió a tomar la palabra.",
+      "exampleUk": "Після перерви вона знову взяла слово.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-02-Q11",
+      "topicId": "C1-02",
+      "level": "C1",
+      "conceptIds": [
+        "failed-attainment"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «No llegó a enterarse de la dimisión.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Він дізнався про відставку щойно по прибутті."
+        },
+        {
+          "id": "b",
+          "text": "Він так і не дізнався про відставку."
+        },
+        {
+          "id": "c",
+          "text": "Він оголосив про власну відставку."
+        },
+        {
+          "id": "d",
+          "text": "Він збирався повідомити про відставку."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "No llegar a передає недосягнутий результат, а enterarse de означає дізнатися.",
+      "exampleEs": "No llegó a enterarse de la dimisión.",
+      "exampleUk": "Він так і не дізнався про відставку.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-02-Q12",
+      "topicId": "C1-02",
+      "level": "C1",
+      "conceptIds": [
+        "unexpected-encounter"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Fue a parar a un pueblo sin estación.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Він поїхав зупинити потяг у селі."
+        },
+        {
+          "id": "b",
+          "text": "Він перестав їздити до села без станції."
+        },
+        {
+          "id": "c",
+          "text": "Він урешті опинився в селі без станції."
+        },
+        {
+          "id": "d",
+          "text": "Він велів збудувати в селі станцію."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Ir a parar a описує кінцеве місце, часто несподіване.",
+      "exampleEs": "Fue a parar a un pueblo sin estación.",
+      "exampleUk": "Він урешті опинився в селі без станції.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-02-Q13",
+      "topicId": "C1-02",
+      "level": "C1",
+      "conceptIds": [
+        "habitual-action"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яке речення виражає колишню звичку без твердження про конкретний випадок?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ayer cenamos en la terraza."
+        },
+        {
+          "id": "b",
+          "text": "Tenemos que cenar en la terraza."
+        },
+        {
+          "id": "c",
+          "text": "Casi cenamos en la terraza el lunes."
+        },
+        {
+          "id": "d",
+          "text": "Solíamos cenar en la terraza."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Soler + infinitivo називає звичну дію, а imperfecto відносить її до минулого.",
+      "exampleEs": "Solíamos cenar en la terraza.",
+      "exampleUk": "Ми зазвичай вечеряли на терасі.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-02-Q14",
+      "topicId": "C1-02",
+      "level": "C1",
+      "conceptIds": [
+        "inchoative-action"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яка конструкція виділяє момент початку обговорення?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Siguieron discutiendo el presupuesto."
+        },
+        {
+          "id": "b",
+          "text": "Se pusieron a discutir el presupuesto."
+        },
+        {
+          "id": "c",
+          "text": "Dejaron discutido el presupuesto."
+        },
+        {
+          "id": "d",
+          "text": "Acabaron de discutir el presupuesto."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Ponerse a фокусує початок дії, тоді як seguir описує продовження.",
+      "exampleEs": "Se pusieron a discutir el presupuesto.",
+      "exampleUk": "Вони почали обговорювати кошторис.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-02-Q15",
+      "topicId": "C1-02",
+      "level": "C1",
+      "conceptIds": [
+        "resultative-agreement"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Оберіть нормативне узгодження в конструкції з tener.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tengo archivadas las facturas."
+        },
+        {
+          "id": "b",
+          "text": "Tengo archivados las facturas."
+        },
+        {
+          "id": "c",
+          "text": "Tengo archivado las facturas."
+        },
+        {
+          "id": "d",
+          "text": "Tengo archivada las facturas."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "У результативній конструкції дієприкметник узгоджується з las facturas у жіночому роді множини.",
+      "exampleEs": "Tengo archivadas las facturas.",
+      "exampleUk": "Рахунки в мене вже підшито.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-02-Q16",
+      "topicId": "C1-02",
+      "level": "C1",
+      "conceptIds": [
+        "near-miss"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яке речення передає, що падіння було ось-ось можливе?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acabó cayéndose."
+        },
+        {
+          "id": "b",
+          "text": "Volvió a caerse."
+        },
+        {
+          "id": "c",
+          "text": "No paraba de caerse."
+        },
+        {
+          "id": "d",
+          "text": "Estuvo a punto de caerse."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Estar a punto de виділяє мить, коли до події залишалося зовсім мало. Інші варіанти говорять про наслідок або повторення падіння.",
+      "exampleEs": "Estuvo a punto de caerse.",
+      "exampleUk": "Він ледь не впав.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-02-Q17",
+      "topicId": "C1-02",
+      "level": "C1",
+      "conceptIds": [
+        "insistent-reminder"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "Майстер наголошує, що багато разів просив не вимикати насос. Що він скаже?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acabo de descubrir dónde está la bomba."
+        },
+        {
+          "id": "b",
+          "text": "Os dejaré apagar la bomba mañana."
+        },
+        {
+          "id": "c",
+          "text": "Me queda por explicaros cómo encender la bomba."
+        },
+        {
+          "id": "d",
+          "text": "Os tengo dicho que no apaguéis la bomba."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Tener dicho підкреслює чинність уже висловленої, часто повторюваної настанови.",
+      "exampleEs": "Os tengo dicho que no apaguéis la bomba.",
+      "exampleUk": "Я ж вам казав не вимикати насос.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-02-Q18",
+      "topicId": "C1-02",
+      "level": "C1",
+      "conceptIds": [
+        "ongoing-criticism"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "«¿Qué hace Luis últimamente?» Відповідайте, що він останнім часом усюди шукає спонсорів.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Anda buscando patrocinadores por todas partes."
+        },
+        {
+          "id": "b",
+          "text": "Acaba de renunciar a buscar patrocinadores."
+        },
+        {
+          "id": "c",
+          "text": "Ya tiene confirmados todos los patrocinios."
+        },
+        {
+          "id": "d",
+          "text": "No llegó a buscar patrocinadores."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Andar + gerundio змальовує діяльність, що триває чи повторюється протягом певного часу.",
+      "exampleEs": "Anda buscando patrocinadores por todas partes.",
+      "exampleUk": "Він усюди шукає спонсорів.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-02-Q19",
+      "topicId": "C1-02",
+      "level": "C1",
+      "conceptIds": [
+        "unfulfilled-plan"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "Прочитайте уривок. «En enero íbamos a cerrar el taller en abril y hasta llegamos a anunciar que no admitiríamos nuevos encargos. La noticia llevó a un cliente habitual a ofrecerse como socio. Se hizo cargo de los pedidos atrasados y pudimos mantener la actividad. Este verano solo aceptaremos arreglos pequeños, pero conservaremos el local y volveremos a abrir la agenda completa en septiembre.»\n\nЯка редакція для хронології передає роль конструкцій íbamos a cerrar та llegamos a anunciar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "У січні майстерню закрили, а після приходу партнера вперше оголосили про припинення приймання замовлень."
+        },
+        {
+          "id": "b",
+          "text": "У січні закриття планували й навіть оголосили про обмеження приймання замовлень, але поява партнера дала майстерні змогу продовжити роботу."
+        },
+        {
+          "id": "c",
+          "text": "Оголошення про обмеження замовлень свідчить, що у квітні закриття відбулося, а партнер улітку знову відкрив майстерню."
+        },
+        {
+          "id": "d",
+          "text": "Закриття припускали лише як віддалену можливість і жодних рішень клієнтам не повідомляли."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Íbamos a cerrar описує минулий намір, а llegamos a anunciar показує, що оголошення справді зробили. Повідомлення про ліміт замовлень і саме закриття — різні події.",
+      "exampleEs": "Íbamos a cancelar la feria y llegamos a avisar a los expositores.",
+      "exampleUk": "Ми збиралися скасувати ярмарок і навіть попередили учасників.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-02-Q20",
+      "topicId": "C1-02",
+      "level": "C1",
+      "conceptIds": [
+        "continuity-despite-obstacle"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "Прочитайте уривок. «El plazo venció el lunes. Con todo, siguen llegando solicitudes al buzón. La secretaría acusa recibo de cada mensaje mediante una respuesta automática, cuyo texto es idéntico al que se enviaba antes del cierre. La unidad que resuelve las incidencias examina por separado si un fallo informático justifica tramitar alguna solicitud tardía. En el balance, los mensajes recibidos y los expedientes admitidos figurarán en columnas distintas.»\n\nЯк варто прочитати твердження siguen llegando в підсумковому звіті?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Після закриття строку заявки отримують квитанцію лише тоді, коли підрозділ визнав технічний збій."
+        },
+        {
+          "id": "b",
+          "text": "Заявки, що надійшли після строку, завдяки незмінній автоматичній відповіді матимуть той самий статус, що й попередні."
+        },
+        {
+          "id": "c",
+          "text": "Повідомлення потрапляють до скриньки і після завершення строку. Їхнє надходження саме по собі не встановлює, чи відкрито справу."
+        },
+        {
+          "id": "d",
+          "text": "Запізнілі повідомлення рахуватимуть разом із прийнятими справами, якщо вони пройшли через той самий канал."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Seguir + герундій позначає продовження надходження. Автоматична відповідь підтверджує отримання, а рішення про оформлення справи належить іншому підрозділу. Звіт передбачає окремі показники.",
+      "exampleEs": "Seguimos recibiendo mensajes, aunque no todos dan lugar a un expediente.",
+      "exampleUk": "Ми й далі отримуємо повідомлення, хоча справи відкривають лише за частиною з них.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    }
+  ]
+}

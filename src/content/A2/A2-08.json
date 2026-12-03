@@ -1,0 +1,692 @@
+{
+  "id": "A2-08",
+  "title": "Плани й наміри з ir a",
+  "objectives": [
+    "Розповісти про плани",
+    "Утворити запитання про намір",
+    "Відрізнити намір від руху в певне місце"
+  ],
+  "theory": "У конструкції ir a + infinitivo змінюється лише ir: voy, vas, va, vamos, vais, van. Vamos a cenar fuera означає «Ми збираємося повечеряти поза домом». Після a вживайте інфінітив. Порівняйте Voy al mercado («Іду на ринок») і Voy a comprar fruta («Збираюся купити фрукти»). Заперечення ставимо перед особовою формою: No voy a salir.",
+  "questions": [
+    {
+      "id": "A2-08-Q01",
+      "topicId": "A2-08",
+      "level": "A2",
+      "conceptIds": [
+        "near-future-person"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Este viernes mis vecinos ___ a pintar la cocina.",
+      "options": [
+        {
+          "id": "a",
+          "text": "va"
+        },
+        {
+          "id": "b",
+          "text": "voy"
+        },
+        {
+          "id": "c",
+          "text": "vamos"
+        },
+        {
+          "id": "d",
+          "text": "van"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Mis vecinos — множинний підмет третьої особи. Van a pintar повідомляє про план.",
+      "exampleEs": "Este viernes mis vecinos van a pintar la cocina.",
+      "exampleUk": "Цієї п’ятниці мої сусіди збираються пофарбувати кухню.",
+      "curriculumReference": "PCIC A1-A2: Gramática, perífrasis verbales: ir a + infinitivo"
+    },
+    {
+      "id": "A2-08-Q02",
+      "topicId": "A2-08",
+      "level": "A2",
+      "conceptIds": [
+        "near-future-link"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "¿Vais ___ reservar una mesa para seis?",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "por"
+        },
+        {
+          "id": "c",
+          "text": "con"
+        },
+        {
+          "id": "d",
+          "text": "a"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "У конструкції близького майбутнього між vais та інфінітивом обов’язкове a.",
+      "exampleEs": "¿Vais a reservar una mesa para seis?",
+      "exampleUk": "Ви збираєтеся замовити столик на шістьох?",
+      "curriculumReference": "PCIC A1-A2: Gramática, perífrasis verbales: ir a + infinitivo"
+    },
+    {
+      "id": "A2-08-Q03",
+      "topicId": "A2-08",
+      "level": "A2",
+      "conceptIds": [
+        "near-future-infinitive"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Mañana voy a ___ el carné en comisaría.",
+      "options": [
+        {
+          "id": "a",
+          "text": "renuevo"
+        },
+        {
+          "id": "b",
+          "text": "renovado"
+        },
+        {
+          "id": "c",
+          "text": "renovando"
+        },
+        {
+          "id": "d",
+          "text": "renovar"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Особу й час уже виражає voy. Основна дія має форму інфінітива renovar.",
+      "exampleEs": "Mañana voy a renovar el carné en comisaría.",
+      "exampleUk": "Завтра я збираюся поновити посвідчення в поліцейському відділку.",
+      "curriculumReference": "PCIC A1-A2: Gramática, perífrasis verbales: ir a + infinitivo"
+    },
+    {
+      "id": "A2-08-Q04",
+      "topicId": "A2-08",
+      "level": "A2",
+      "conceptIds": [
+        "near-future-person"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "¿Tú ___ a venir con nosotros el sábado?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vas"
+        },
+        {
+          "id": "b",
+          "text": "van"
+        },
+        {
+          "id": "c",
+          "text": "vais"
+        },
+        {
+          "id": "d",
+          "text": "voy"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Tú вимагає vas. Venir залишається в інфінітиві.",
+      "exampleEs": "¿Tú vas a venir con nosotros el sábado?",
+      "exampleUk": "Ти збираєшся піти з нами в суботу?",
+      "curriculumReference": "PCIC A1-A2: Gramática, perífrasis verbales: ir a + infinitivo"
+    },
+    {
+      "id": "A2-08-Q05",
+      "topicId": "A2-08",
+      "level": "A2",
+      "conceptIds": [
+        "near-future-prediction"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Mira esas nubes negras. ___ a llover.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Voy"
+        },
+        {
+          "id": "b",
+          "text": "Vamos"
+        },
+        {
+          "id": "c",
+          "text": "Van"
+        },
+        {
+          "id": "d",
+          "text": "Va"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Ідеться про прогноз за видимими ознаками. З безособовим llover конструкція має третю особу однини va.",
+      "exampleEs": "Mira esas nubes negras. Va a llover.",
+      "exampleUk": "Поглянь на ті чорні хмари. Зараз буде дощ.",
+      "curriculumReference": "PCIC A1-A2: Gramática, perífrasis verbales: ir a + infinitivo"
+    },
+    {
+      "id": "A2-08-Q06",
+      "topicId": "A2-08",
+      "level": "A2",
+      "conceptIds": [
+        "near-future-person"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ми збираємося поділити рахунок.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vamos a dividir la cuenta."
+        },
+        {
+          "id": "b",
+          "text": "Vais a dividir la cuenta."
+        },
+        {
+          "id": "c",
+          "text": "Vamos a pedir otra cuenta."
+        },
+        {
+          "id": "d",
+          "text": "Acabamos de dividir la cuenta."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Vamos a передає намір групи, до якої належить мовець. Dividir la cuenta означає розділити рахунок.",
+      "exampleEs": "Vamos a dividir la cuenta.",
+      "exampleUk": "Ми збираємося поділити рахунок.",
+      "curriculumReference": "PCIC A1-A2: Gramática, perífrasis verbales: ir a + infinitivo"
+    },
+    {
+      "id": "A2-08-Q07",
+      "topicId": "A2-08",
+      "level": "A2",
+      "conceptIds": [
+        "near-future-negation"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Вона не збирається змінювати номер телефону.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Va a cambiar de número de teléfono."
+        },
+        {
+          "id": "b",
+          "text": "No va a cambiar de número de teléfono."
+        },
+        {
+          "id": "c",
+          "text": "No voy a cambiar de número de teléfono."
+        },
+        {
+          "id": "d",
+          "text": "No ha cambiado nunca de teléfono."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "No стоїть перед va та заперечує намір. Cambiar de número — змінити номер.",
+      "exampleEs": "No va a cambiar de número de teléfono.",
+      "exampleUk": "Вона не збирається змінювати номер телефону.",
+      "curriculumReference": "PCIC A1-A2: Gramática, perífrasis verbales: ir a + infinitivo"
+    },
+    {
+      "id": "A2-08-Q08",
+      "topicId": "A2-08",
+      "level": "A2",
+      "conceptIds": [
+        "near-future-vosotros"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ви двоє збираєтеся їхати потягом? Зверніться на vosotros.",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Vamos a viajar en tren?"
+        },
+        {
+          "id": "b",
+          "text": "¿Van ustedes a viajar en tren?"
+        },
+        {
+          "id": "c",
+          "text": "¿Vas a viajar en tren?"
+        },
+        {
+          "id": "d",
+          "text": "¿Vais a viajar en tren?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Для заданого неформального звертання до кількох осіб в Іспанії потрібне vais.",
+      "exampleEs": "¿Vais a viajar en tren?",
+      "exampleUk": "Ви двоє збираєтеся їхати потягом?",
+      "curriculumReference": "PCIC A1-A2: Gramática, perífrasis verbales: ir a + infinitivo"
+    },
+    {
+      "id": "A2-08-Q09",
+      "topicId": "A2-08",
+      "level": "A2",
+      "conceptIds": [
+        "near-future-clitic"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я збираюся написати їй листа.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me va a escribir una carta."
+        },
+        {
+          "id": "b",
+          "text": "Voy a leerle una carta."
+        },
+        {
+          "id": "c",
+          "text": "Voy a escribirle una carta."
+        },
+        {
+          "id": "d",
+          "text": "Voy a recibir una carta suya."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Voy називає мовця виконавцем. Le при escribir позначає адресатку.",
+      "exampleEs": "Voy a escribirle una carta.",
+      "exampleUk": "Я збираюся написати їй листа.",
+      "curriculumReference": "PCIC A1-A2: Gramática, perífrasis verbales: ir a + infinitivo"
+    },
+    {
+      "id": "A2-08-Q10",
+      "topicId": "A2-08",
+      "level": "A2",
+      "conceptIds": [
+        "near-future-question"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. ¿Qué va a preparar tu padre para la cena?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Що твій батько вже приготував на вечерю?"
+        },
+        {
+          "id": "b",
+          "text": "Що твій батько збирається приготувати на вечерю?"
+        },
+        {
+          "id": "c",
+          "text": "Коли твій батько закінчив вечеряти?"
+        },
+        {
+          "id": "d",
+          "text": "Хто збирається запросити твого батька на вечерю?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Qué запитує про страву, а va a preparar — про заплановане приготування.",
+      "exampleEs": "¿Qué va a preparar tu padre para la cena?",
+      "exampleUk": "Що твій батько збирається приготувати на вечерю?",
+      "curriculumReference": "PCIC A1-A2: Gramática, perífrasis verbales: ir a + infinitivo"
+    },
+    {
+      "id": "A2-08-Q11",
+      "topicId": "A2-08",
+      "level": "A2",
+      "conceptIds": [
+        "near-future-reflexive"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Voy a quedarme en casa esta noche.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Сьогодні ввечері я збираюся піти з дому."
+        },
+        {
+          "id": "b",
+          "text": "Учора ввечері я залишився вдома."
+        },
+        {
+          "id": "c",
+          "text": "Сьогодні ввечері я збираюся залишитися вдома."
+        },
+        {
+          "id": "d",
+          "text": "Сьогодні ввечері ми збираємося зустрітися біля дому."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Quedarse en casa означає залишитися вдома. Форма me стосується мовця.",
+      "exampleEs": "Voy a quedarme en casa esta noche.",
+      "exampleUk": "Сьогодні ввечері я збираюся залишитися вдома.",
+      "curriculumReference": "PCIC A1-A2: Gramática, perífrasis verbales: ir a + infinitivo"
+    },
+    {
+      "id": "A2-08-Q12",
+      "topicId": "A2-08",
+      "level": "A2",
+      "conceptIds": [
+        "near-future-prediction"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Se nos va a hacer tarde.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Схоже, ми запізнимося."
+        },
+        {
+          "id": "b",
+          "text": "Ми щойно прийшли вчасно."
+        },
+        {
+          "id": "c",
+          "text": "Вони домовилися зустрітися вдень."
+        },
+        {
+          "id": "d",
+          "text": "Ми спізнюємося щодня."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Hacérsele tarde a alguien означає, що для людини стає запізно. Nos указує на «нас».",
+      "exampleEs": "Se nos va a hacer tarde.",
+      "exampleUk": "Схоже, ми запізнимося.",
+      "curriculumReference": "PCIC A1-A2: Gramática, perífrasis verbales: ir a + infinitivo"
+    },
+    {
+      "id": "A2-08-Q13",
+      "topicId": "A2-08",
+      "level": "A2",
+      "conceptIds": [
+        "near-future-motion"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Де ir a + інфінітив передає намір, а не лише напрямок руху?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Voy a la biblioteca."
+        },
+        {
+          "id": "b",
+          "text": "Voy al centro."
+        },
+        {
+          "id": "c",
+          "text": "Voy a llamar a Julia."
+        },
+        {
+          "id": "d",
+          "text": "Voy a casa de Julia."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Лише в llamar після a стоїть інфінітив. Інші доповнення називають місце.",
+      "exampleEs": "Voy a llamar a Julia.",
+      "exampleUk": "Я збираюся зателефонувати Хулії.",
+      "curriculumReference": "PCIC A1-A2: Gramática, perífrasis verbales: ir a + infinitivo"
+    },
+    {
+      "id": "A2-08-Q14",
+      "topicId": "A2-08",
+      "level": "A2",
+      "conceptIds": [
+        "near-future-link"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Оберіть граматичне запитання до групи друзів на vosotros.",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Qué vais a hacer el domingo?"
+        },
+        {
+          "id": "b",
+          "text": "¿Qué vais hacer el domingo?"
+        },
+        {
+          "id": "c",
+          "text": "¿Qué vais a hacéis el domingo?"
+        },
+        {
+          "id": "d",
+          "text": "¿Qué vais de hacer el domingo?"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "У послідовності vais a hacer присутні особова форма ir, прийменник a та інфінітив.",
+      "exampleEs": "¿Qué vais a hacer el domingo?",
+      "exampleUk": "Що ви збираєтеся робити в неділю?",
+      "curriculumReference": "PCIC A1-A2: Gramática, perífrasis verbales: ir a + infinitivo"
+    },
+    {
+      "id": "A2-08-Q15",
+      "topicId": "A2-08",
+      "level": "A2",
+      "conceptIds": [
+        "near-future-clitic"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яке речення граматично передає план купити ці квитки, замінюючи los billetes займенником?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Voy los a comprar."
+        },
+        {
+          "id": "b",
+          "text": "Los voy a comprar."
+        },
+        {
+          "id": "c",
+          "text": "Voy a los comprar."
+        },
+        {
+          "id": "d",
+          "text": "Voy a comprarles los billetes."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Ненаголошений займенник можна розташувати перед voy або приєднати до інфінітива: voy a comprarlos.",
+      "exampleEs": "Los voy a comprar.",
+      "exampleUk": "Я збираюся їх купити.",
+      "curriculumReference": "PCIC A1-A2: Gramática, perífrasis verbales: ir a + infinitivo"
+    },
+    {
+      "id": "A2-08-Q16",
+      "topicId": "A2-08",
+      "level": "A2",
+      "conceptIds": [
+        "near-future-negation"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Оберіть заперечення до Ana va a salir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ana va no a salir."
+        },
+        {
+          "id": "b",
+          "text": "Ana no va a salir."
+        },
+        {
+          "id": "c",
+          "text": "Ana va a salir ayer."
+        },
+        {
+          "id": "d",
+          "text": "Ana no a salir va."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "У нейтральному заперечному реченні no стоїть перед особовою формою va.",
+      "exampleEs": "Ana no va a salir.",
+      "exampleUk": "Ана не збирається виходити.",
+      "curriculumReference": "PCIC A1-A2: Gramática, perífrasis verbales: ir a + infinitivo"
+    },
+    {
+      "id": "A2-08-Q17",
+      "topicId": "A2-08",
+      "level": "A2",
+      "conceptIds": [
+        "near-future-intention"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "Друг питає: «¿Tienes algún plan para mañana?». У вас запланована зустріч із двоюрідною сестрою.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quedé con mi prima anteayer."
+        },
+        {
+          "id": "b",
+          "text": "No conozco a tu prima."
+        },
+        {
+          "id": "c",
+          "text": "Voy a quedar con mi prima."
+        },
+        {
+          "id": "d",
+          "text": "Mi prima se acaba de ir."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Voy a quedar con передає заплановану зустріч. Anteayer стосується минулого.",
+      "exampleEs": "Voy a quedar con mi prima.",
+      "exampleUk": "Я збираюся зустрітися з двоюрідною сестрою.",
+      "curriculumReference": "PCIC A1-A2: Gramática, perífrasis verbales: ir a + infinitivo"
+    },
+    {
+      "id": "A2-08-Q18",
+      "topicId": "A2-08",
+      "level": "A2",
+      "conceptIds": [
+        "near-future-intention"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "У кафе офіціант запитує: «¿Qué van a tomar?». Ви з подругою обрали чай для обох.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quedan dos mesas libres."
+        },
+        {
+          "id": "b",
+          "text": "Vamos a tomar dos tés."
+        },
+        {
+          "id": "c",
+          "text": "Fuimos a tomar café ayer."
+        },
+        {
+          "id": "d",
+          "text": "Van a cerrar a las diez."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Офіціант уживає форму ustedes. Від імені двох клієнток доречна відповідь із vamos.",
+      "exampleEs": "Vamos a tomar dos tés.",
+      "exampleUk": "Ми візьмемо два чаї.",
+      "curriculumReference": "PCIC A1-A2: Gramática, perífrasis verbales: ir a + infinitivo"
+    },
+    {
+      "id": "A2-08-Q19",
+      "topicId": "A2-08",
+      "level": "A2",
+      "conceptIds": [
+        "near-future-plan"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "Mensaje de Leo: «Hoy voy a quedarme en casa. Mañana voy a visitar a mis tíos y el lunes vuelvo al trabajo». ¿Cuándo verá Leo a sus tíos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mañana."
+        },
+        {
+          "id": "b",
+          "text": "Hoy."
+        },
+        {
+          "id": "c",
+          "text": "El lunes en el trabajo."
+        },
+        {
+          "id": "d",
+          "text": "Ayer por la tarde."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Mañana безпосередньо пов’язане з voy a visitar. Сьогодні Лео залишиться вдома.",
+      "exampleEs": "Mañana va a visitar a sus tíos.",
+      "exampleUk": "Завтра він збирається відвідати своїх дядька й тітку.",
+      "curriculumReference": "PCIC A1-A2: Gramática, perífrasis verbales: ir a + infinitivo"
+    },
+    {
+      "id": "A2-08-Q20",
+      "topicId": "A2-08",
+      "level": "A2",
+      "conceptIds": [
+        "near-future-motion"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "Marta y yo vamos al polideportivo, pero no vamos a entrenar: vamos a recoger a Inés. Для чого друзі туди йдуть?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Щоб потренуватися."
+        },
+        {
+          "id": "b",
+          "text": "Щоб купити абонемент."
+        },
+        {
+          "id": "c",
+          "text": "Щоб забрати Інес."
+        },
+        {
+          "id": "d",
+          "text": "Щоб провести змагання."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Vamos al polideportivo називає місце. Намір передає vamos a recoger, а тренування прямо заперечено.",
+      "exampleEs": "Vamos a recoger a Inés.",
+      "exampleUk": "Ми збираємося забрати Інес.",
+      "curriculumReference": "PCIC A1-A2: Gramática, perífrasis verbales: ir a + infinitivo"
+    }
+  ]
+}

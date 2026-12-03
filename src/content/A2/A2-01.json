@@ -1,0 +1,692 @@
+{
+  "id": "A2-01",
+  "title": "Зворотні дієслова та розпорядок дня",
+  "objectives": [
+    "Добирати зворотні займенники.",
+    "Описувати догляд за собою.",
+    "Відрізняти дію над собою від дії над іншим."
+  ],
+  "theory": "Lavarse відмінюється разом із займенником: me lavo, te lavas, se lava, nos lavamos, os laváis, se lavan. Перед особовою формою займенник стоїть окремо, а з інфінітивом може писатися разом: Voy a ducharme. Частини тіла звичайно мають означений артикль: Me lavo las manos. Не кожна побутова дія зворотна: Lavo la camisa означає, що я перу сорочку.",
+  "questions": [
+    {
+      "id": "A2-01-Q01",
+      "topicId": "A2-01",
+      "level": "A2",
+      "conceptIds": [
+        "reflexive-person"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Antes de salir, vosotros ___ ponéis el abrigo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "se"
+        },
+        {
+          "id": "b",
+          "text": "nos"
+        },
+        {
+          "id": "c",
+          "text": "te"
+        },
+        {
+          "id": "d",
+          "text": "os"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Із vosotros потрібен займенник os. Ponerse el abrigo означає вдягнути пальто.",
+      "exampleEs": "Antes de salir, vosotros os ponéis el abrigo.",
+      "exampleUk": "Перед виходом ви вдягаєте пальто.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres reflexivos; nociones específicas, acciones cotidianas"
+    },
+    {
+      "id": "A2-01-Q02",
+      "topicId": "A2-01",
+      "level": "A2",
+      "conceptIds": [
+        "reflexive-person"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Mis hijas ___ despiertan con música. (Мої доньки самі прокидаються під музику.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "las"
+        },
+        {
+          "id": "b",
+          "text": "nos"
+        },
+        {
+          "id": "c",
+          "text": "se"
+        },
+        {
+          "id": "d",
+          "text": "os"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Despertarse описує пробудження самого діяча. До mis hijas належить se.",
+      "exampleEs": "Mis hijas se despiertan con música.",
+      "exampleUk": "Мої доньки прокидаються під музику.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres reflexivos; nociones específicas, acciones cotidianas"
+    },
+    {
+      "id": "A2-01-Q03",
+      "topicId": "A2-01",
+      "level": "A2",
+      "conceptIds": [
+        "reflexive-body"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Después de pintar, me lavo ___ manos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "las"
+        },
+        {
+          "id": "b",
+          "text": "los"
+        },
+        {
+          "id": "c",
+          "text": "la"
+        },
+        {
+          "id": "d",
+          "text": "el"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Manos — жіночий рід і множина. Займенник me уже пов’язує руки з мовцем.",
+      "exampleEs": "Después de pintar, me lavo las manos.",
+      "exampleUk": "Після малювання я мию руки.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres reflexivos; nociones específicas, acciones cotidianas"
+    },
+    {
+      "id": "A2-01-Q04",
+      "topicId": "A2-01",
+      "level": "A2",
+      "conceptIds": [
+        "reflexive-infinitive"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "No quiero ___ todavía; son solo las nueve. (лягати спати)",
+      "options": [
+        {
+          "id": "a",
+          "text": "acostarte"
+        },
+        {
+          "id": "b",
+          "text": "acostarse vosotros"
+        },
+        {
+          "id": "c",
+          "text": "acostarme"
+        },
+        {
+          "id": "d",
+          "text": "acostarnos"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Суб’єкт quiero — yo. Якщо цей самий мовець лягає спати, до інфінітива додаємо me.",
+      "exampleEs": "No quiero acostarme todavía.",
+      "exampleUk": "Я ще не хочу лягати спати.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres reflexivos; nociones específicas, acciones cotidianas"
+    },
+    {
+      "id": "A2-01-Q05",
+      "topicId": "A2-01",
+      "level": "A2",
+      "conceptIds": [
+        "reflexive-stem"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "¿A qué hora te ___ los domingos? (прокидаєшся)",
+      "options": [
+        {
+          "id": "a",
+          "text": "despiertas"
+        },
+        {
+          "id": "b",
+          "text": "despertáis"
+        },
+        {
+          "id": "c",
+          "text": "despiertan"
+        },
+        {
+          "id": "d",
+          "text": "despertamos"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "До tú потрібна форма despiertas зі зміною e на ie.",
+      "exampleEs": "¿A qué hora te despiertas los domingos?",
+      "exampleUk": "О котрій ти прокидаєшся по неділях?",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres reflexivos; nociones específicas, acciones cotidianas"
+    },
+    {
+      "id": "A2-01-Q06",
+      "topicId": "A2-01",
+      "level": "A2",
+      "conceptIds": [
+        "reflexive-person"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ми встаємо о шостій.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Os levantáis a las seis."
+        },
+        {
+          "id": "b",
+          "text": "Nos levantamos a las seis."
+        },
+        {
+          "id": "c",
+          "text": "Nos acostamos a las seis."
+        },
+        {
+          "id": "d",
+          "text": "Se levantan a las seis."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Levantarse означає вставати. Для першої особи множини потрібні nos та закінчення -amos.",
+      "exampleEs": "Nos levantamos a las seis.",
+      "exampleUk": "Ми встаємо о шостій.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres reflexivos; nociones específicas, acciones cotidianas"
+    },
+    {
+      "id": "A2-01-Q07",
+      "topicId": "A2-01",
+      "level": "A2",
+      "conceptIds": [
+        "reflexive-body"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я чищу зуби після сніданку.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me cepillo los dientes antes de desayunar."
+        },
+        {
+          "id": "b",
+          "text": "Te cepillas los dientes después de desayunar."
+        },
+        {
+          "id": "c",
+          "text": "Me lavo el pelo después de desayunar."
+        },
+        {
+          "id": "d",
+          "text": "Me cepillo los dientes después de desayunar."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Cepillarse los dientes — чистити зуби. Después de з інфінітивом означає «після того як».",
+      "exampleEs": "Me cepillo los dientes después de desayunar.",
+      "exampleUk": "Я чищу зуби після сніданку.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres reflexivos; nociones específicas, acciones cotidianas"
+    },
+    {
+      "id": "A2-01-Q08",
+      "topicId": "A2-01",
+      "level": "A2",
+      "conceptIds": [
+        "reflexive-routine"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ти приймаєш душ увечері?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Se ducha por la mañana?"
+        },
+        {
+          "id": "b",
+          "text": "¿Te vistes por la noche?"
+        },
+        {
+          "id": "c",
+          "text": "¿Os ducháis por la noche?"
+        },
+        {
+          "id": "d",
+          "text": "¿Te duchas por la noche?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Ducharse — приймати душ. Te duchas уживається у звертанні до однієї людини на «ти».",
+      "exampleEs": "¿Te duchas por la noche?",
+      "exampleUk": "Ти приймаєш душ увечері?",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres reflexivos; nociones específicas, acciones cotidianas"
+    },
+    {
+      "id": "A2-01-Q09",
+      "topicId": "A2-01",
+      "level": "A2",
+      "conceptIds": [
+        "reflexive-stem"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Діти одягаються самі.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los niños se desvisten solos."
+        },
+        {
+          "id": "b",
+          "text": "Los padres visten a los niños."
+        },
+        {
+          "id": "c",
+          "text": "El niño se viste solo."
+        },
+        {
+          "id": "d",
+          "text": "Los niños se visten solos."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Vestirse тут передає дію дітей над собою. Solos уточнює, що вони обходяться без допомоги.",
+      "exampleEs": "Los niños se visten solos.",
+      "exampleUk": "Діти одягаються самі.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres reflexivos; nociones específicas, acciones cotidianas"
+    },
+    {
+      "id": "A2-01-Q10",
+      "topicId": "A2-01",
+      "level": "A2",
+      "conceptIds": [
+        "reflexive-routine"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Як перекласти «Me quito los zapatos al llegar a casa.» українською?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я знімаю взуття, коли приходжу додому."
+        },
+        {
+          "id": "b",
+          "text": "Я взуваюся, коли приходжу додому."
+        },
+        {
+          "id": "c",
+          "text": "Я знімаю пальто перед виходом."
+        },
+        {
+          "id": "d",
+          "text": "Ми знімаємо взуття вдома."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Quitarse — знімати з себе. Al llegar a casa називає момент прибуття додому.",
+      "exampleEs": "Me quito los zapatos al llegar a casa.",
+      "exampleUk": "Я знімаю взуття, коли приходжу додому.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres reflexivos; nociones específicas, acciones cotidianas"
+    },
+    {
+      "id": "A2-01-Q11",
+      "topicId": "A2-01",
+      "level": "A2",
+      "conceptIds": [
+        "reflexive-nonreflexive"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Як перекласти «El padre peina a su hija.» українською?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Батько розчісується сам."
+        },
+        {
+          "id": "b",
+          "text": "Донька розчісує батька."
+        },
+        {
+          "id": "c",
+          "text": "Батько розчісує доньку."
+        },
+        {
+          "id": "d",
+          "text": "Батько й донька розчісуються."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "У peina a su hija дія спрямована на доньку. У реченні немає зворотного se.",
+      "exampleEs": "El padre peina a su hija.",
+      "exampleUk": "Батько розчісує доньку.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres reflexivos; nociones específicas, acciones cotidianas"
+    },
+    {
+      "id": "A2-01-Q12",
+      "topicId": "A2-01",
+      "level": "A2",
+      "conceptIds": [
+        "reflexive-person"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Як перекласти «Os sentáis cerca de la ventana.» українською?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Вони сідають біля вікна."
+        },
+        {
+          "id": "b",
+          "text": "Ви відходите від вікна."
+        },
+        {
+          "id": "c",
+          "text": "Ви сідаєте біля вікна."
+        },
+        {
+          "id": "d",
+          "text": "Ми сидимо біля дверей."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Os sentáis — друга особа множини від sentarse. Cerca de означає «біля».",
+      "exampleEs": "Os sentáis cerca de la ventana.",
+      "exampleUk": "Ви сідаєте біля вікна.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres reflexivos; nociones específicas, acciones cotidianas"
+    },
+    {
+      "id": "A2-01-Q13",
+      "topicId": "A2-01",
+      "level": "A2",
+      "conceptIds": [
+        "reflexive-clitic"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як правильно розташувати займенник у простому розповідному реченні?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yo afeito me por la mañana."
+        },
+        {
+          "id": "b",
+          "text": "Yo me afeito por la mañana."
+        },
+        {
+          "id": "c",
+          "text": "Yo se afeito por la mañana."
+        },
+        {
+          "id": "d",
+          "text": "Yo me afeita por la mañana."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Me стоїть перед особовою формою afeito й відповідає підмету yo.",
+      "exampleEs": "Yo me afeito por la mañana.",
+      "exampleUk": "Я голюся вранці.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres reflexivos; nociones específicas, acciones cotidianas"
+    },
+    {
+      "id": "A2-01-Q14",
+      "topicId": "A2-01",
+      "level": "A2",
+      "conceptIds": [
+        "reflexive-infinitive"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Ви дивитеся прогноз перед тим, як одягнутися. Який варіант правильно приєднує займенник до інфінітива?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Antes de me vestir, miro el pronóstico."
+        },
+        {
+          "id": "b",
+          "text": "Antes de vestirme, miro el pronóstico."
+        },
+        {
+          "id": "c",
+          "text": "Antes de vestir-me, miro el pronóstico."
+        },
+        {
+          "id": "d",
+          "text": "Antes de vestir me, miro el pronóstico."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "До інфінітива vestir приєднуємо me одним словом. Це та сама людина, що дивиться прогноз.",
+      "exampleEs": "Antes de vestirme, miro el pronóstico.",
+      "exampleUk": "Перш ніж одягтися, я дивлюся прогноз.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres reflexivos; nociones específicas, acciones cotidianas"
+    },
+    {
+      "id": "A2-01-Q15",
+      "topicId": "A2-01",
+      "level": "A2",
+      "conceptIds": [
+        "reflexive-person"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Ана і Соль разом роблять собі макіяж. Як правильно це сказати?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ana y Sol te maquillan juntas."
+        },
+        {
+          "id": "b",
+          "text": "Ana y Sol se maquilláis juntas."
+        },
+        {
+          "id": "c",
+          "text": "Ana y Sol se maquillan juntas."
+        },
+        {
+          "id": "d",
+          "text": "Ana y Sol se maquilla juntas."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "До двох подруг належать третя особа множини maquillan та зворотний займенник se.",
+      "exampleEs": "Ana y Sol se maquillan juntas.",
+      "exampleUk": "Ана і Соль разом роблять макіяж.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres reflexivos; nociones específicas, acciones cotidianas"
+    },
+    {
+      "id": "A2-01-Q16",
+      "topicId": "A2-01",
+      "level": "A2",
+      "conceptIds": [
+        "reflexive-body"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як найприродніше сказати «Ти миєш обличчя» з lavarse?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Te lavas la cara."
+        },
+        {
+          "id": "b",
+          "text": "Te lava la cara tú."
+        },
+        {
+          "id": "c",
+          "text": "Se lavas la cara."
+        },
+        {
+          "id": "d",
+          "text": "Te lavas el cara."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Форма tú — te lavas. Перед cara потрібен артикль la.",
+      "exampleEs": "Te lavas la cara.",
+      "exampleUk": "Ти миєш обличчя.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres reflexivos; nociones específicas, acciones cotidianas"
+    },
+    {
+      "id": "A2-01-Q17",
+      "topicId": "A2-01",
+      "level": "A2",
+      "conceptIds": [
+        "reflexive-routine"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "Друг питає «¿Qué haces nada más levantarte?». Яка відповідь називає дію одразу після підйому?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me acuesto a medianoche."
+        },
+        {
+          "id": "b",
+          "text": "Me pongo las zapatillas en cuanto salgo de la cama."
+        },
+        {
+          "id": "c",
+          "text": "Me duermo después de leer."
+        },
+        {
+          "id": "d",
+          "text": "Me despido antes de salir del trabajo."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Nada más levantarte означає «щойно ти встав». En cuanto salgo de la cama позначає саме цю мить.",
+      "exampleEs": "Me pongo las zapatillas.",
+      "exampleUk": "Я взуваю капці.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres reflexivos; nociones específicas, acciones cotidianas"
+    },
+    {
+      "id": "A2-01-Q18",
+      "topicId": "A2-01",
+      "level": "A2",
+      "conceptIds": [
+        "reflexive-infinitive"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "У роздягальні тренер запитує, чи ви готові. Вам ще треба перевдягнутися. Що скажете від свого імені?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aún tengo que cambiarme."
+        },
+        {
+          "id": "b",
+          "text": "Ya me he cambiado."
+        },
+        {
+          "id": "c",
+          "text": "Aún tienes que cambiarte."
+        },
+        {
+          "id": "d",
+          "text": "Ya se han cambiado."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Aún tengo que означає, що дія ще попереду. Cambiarme тут означає перевдягнутися самому.",
+      "exampleEs": "Aún tengo que cambiarme.",
+      "exampleUk": "Мені ще треба перевдягнутися.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres reflexivos; nociones específicas, acciones cotidianas"
+    },
+    {
+      "id": "A2-01-Q19",
+      "topicId": "A2-01",
+      "level": "A2",
+      "conceptIds": [
+        "reflexive-sequence"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«Marta se ducha antes de desayunar. Después del desayuno se peina y sale de casa». Яка дія відбувається між душем та розчісуванням?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Марта виходить із дому."
+        },
+        {
+          "id": "b",
+          "text": "Марта снідає."
+        },
+        {
+          "id": "c",
+          "text": "Марта лягає спати."
+        },
+        {
+          "id": "d",
+          "text": "Марта чистить зуби."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Antes de desayunar прив’язує душ до часу перед сніданком. Después del desayuno відносить розчісування до часу після нього.",
+      "exampleEs": "Después del desayuno se peina.",
+      "exampleUk": "Після сніданку вона розчісується.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres reflexivos; nociones específicas, acciones cotidianas"
+    },
+    {
+      "id": "A2-01-Q20",
+      "topicId": "A2-01",
+      "level": "A2",
+      "conceptIds": [
+        "reflexive-nonreflexive"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«Por la mañana, Luis viste al bebé. Luego se viste y prepara la bolsa». Кого Луїс одягає другим?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Дитину."
+        },
+        {
+          "id": "b",
+          "text": "Сусіда."
+        },
+        {
+          "id": "c",
+          "text": "Свого брата."
+        },
+        {
+          "id": "d",
+          "text": "Себе."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Viste al bebé стосується малюка. Потім se viste вказує, що дія повертається до самого Луїса.",
+      "exampleEs": "Primero viste al bebé y luego se viste.",
+      "exampleUk": "Спочатку він одягає малюка, а потім одягається сам.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres reflexivos; nociones específicas, acciones cotidianas"
+    }
+  ]
+}

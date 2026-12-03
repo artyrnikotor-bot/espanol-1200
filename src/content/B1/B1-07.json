@@ -1,0 +1,691 @@
+{
+  "id": "B1-07",
+  "title": "Стверджувальний і заперечний наказ",
+  "objectives": [
+    "Давати вказівки для tú, vosotros та usted",
+    "Розміщувати займенники при наказовій формі"
+  ],
+  "theory": "У стверджувальному наказі для tú є неправильні форми ven, di, sal, haz, ten, ve, pon, sé. Для vosotros змініть кінцеве -r інфінітива на -d: abrid. Заперечний наказ утворюється з no та субхунтивом: no abras, no abráis. Займенник пишемо разом після стверджувальної форми (míralo), а перед заперечною формою — окремо (no lo mires).",
+  "questions": [
+    {
+      "id": "B1-07-Q01",
+      "topicId": "B1-07",
+      "level": "B1",
+      "conceptIds": [
+        "imperative-tu"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Наказ для tú — ___ la mochila en el suelo, por favor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ponga"
+        },
+        {
+          "id": "b",
+          "text": "Poned"
+        },
+        {
+          "id": "c",
+          "text": "Pon"
+        },
+        {
+          "id": "d",
+          "text": "Pones"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Стверджувальний наказ від poner для tú — pon.",
+      "exampleEs": "Pon la mochila en el suelo, por favor.",
+      "exampleUk": "Поклади рюкзак на підлогу, будь ласка.",
+      "curriculumReference": "PCIC B1-B2: Gramática, imperativo afirmativo y negativo"
+    },
+    {
+      "id": "B1-07-Q02",
+      "topicId": "B1-07",
+      "level": "B1",
+      "conceptIds": [
+        "imperative-negation"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Застереження для tú — No ___ el enchufe con las manos mojadas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tocad"
+        },
+        {
+          "id": "b",
+          "text": "toques"
+        },
+        {
+          "id": "c",
+          "text": "toca"
+        },
+        {
+          "id": "d",
+          "text": "tocas"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Заперечення спонукає вжити subjuntivo. У toques пишемо qu перед e.",
+      "exampleEs": "No toques el enchufe con las manos mojadas.",
+      "exampleUk": "Не чіпай штепсель мокрими руками.",
+      "curriculumReference": "PCIC B1-B2: Gramática, imperativo afirmativo y negativo"
+    },
+    {
+      "id": "B1-07-Q03",
+      "topicId": "B1-07",
+      "level": "B1",
+      "conceptIds": [
+        "imperative-vosotros"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Наказ двом друзям, форма vosotros — Chicos, ___ la dirección antes de salir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "apuntáis"
+        },
+        {
+          "id": "b",
+          "text": "apunte"
+        },
+        {
+          "id": "c",
+          "text": "apunto"
+        },
+        {
+          "id": "d",
+          "text": "apuntad"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "У стверджувальному наказі від apuntar кінцеве -r замінюємо на -d.",
+      "exampleEs": "Chicos, apuntad la dirección antes de salir.",
+      "exampleUk": "Друзі, запишіть адресу перед виходом.",
+      "curriculumReference": "PCIC B1-B2: Gramática, imperativo afirmativo y negativo"
+    },
+    {
+      "id": "B1-07-Q04",
+      "topicId": "B1-07",
+      "level": "B1",
+      "conceptIds": [
+        "imperative-usted"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Вказівка для usted — Señor Vega, ___ aquí su firma.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ponéis"
+        },
+        {
+          "id": "b",
+          "text": "ponga"
+        },
+        {
+          "id": "c",
+          "text": "pongan"
+        },
+        {
+          "id": "d",
+          "text": "pon"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "До одного адресата на usted звертаємося формою ponga.",
+      "exampleEs": "Señor Vega, ponga aquí su firma.",
+      "exampleUk": "Сеньйоре Вега, поставте тут свій підпис.",
+      "curriculumReference": "PCIC B1-B2: Gramática, imperativo afirmativo y negativo"
+    },
+    {
+      "id": "B1-07-Q05",
+      "topicId": "B1-07",
+      "level": "B1",
+      "conceptIds": [
+        "imperative-nosotros"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Заклик до спільної дії — ___ todos con calma antes de decidir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hablemos"
+        },
+        {
+          "id": "b",
+          "text": "Hablarías"
+        },
+        {
+          "id": "c",
+          "text": "Habláis"
+        },
+        {
+          "id": "d",
+          "text": "Hablaron"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Hablemos включає мовця і співрозмовників; ця форма виражає пропозицію поговорити.",
+      "exampleEs": "Hablemos todos con calma antes de decidir.",
+      "exampleUk": "Поговорімо всі спокійно, перш ніж вирішувати.",
+      "curriculumReference": "PCIC B1-B2: Gramática, imperativo afirmativo y negativo"
+    },
+    {
+      "id": "B1-07-Q06",
+      "topicId": "B1-07",
+      "level": "B1",
+      "conceptIds": [
+        "imperative-pronoun"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Поясни мені це ще раз.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Explícamelo otra vez."
+        },
+        {
+          "id": "b",
+          "text": "No me lo expliques otra vez."
+        },
+        {
+          "id": "c",
+          "text": "Me lo explicaste otra vez."
+        },
+        {
+          "id": "d",
+          "text": "Explicaré otra cosa."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "У стверджувальному наказі explica займенники me та lo приєднуються ззаду. Наголос зберігає вимову.",
+      "exampleEs": "Explícamelo otra vez.",
+      "exampleUk": "Поясни мені це ще раз.",
+      "curriculumReference": "PCIC B1-B2: Gramática, imperativo afirmativo y negativo"
+    },
+    {
+      "id": "B1-07-Q07",
+      "topicId": "B1-07",
+      "level": "B1",
+      "conceptIds": [
+        "imperative-negation"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Не забудьте квитки, друзі. Використайте vosotros.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Amigos, olvidad las entradas."
+        },
+        {
+          "id": "b",
+          "text": "Amigos, no olvides la entrada."
+        },
+        {
+          "id": "c",
+          "text": "Amigos, no olvidamos vender entradas."
+        },
+        {
+          "id": "d",
+          "text": "Amigos, no olvidéis las entradas."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Заперечний наказ для vosotros утворено як no + olvidéis.",
+      "exampleEs": "Amigos, no olvidéis las entradas.",
+      "exampleUk": "Друзі, не забудьте квитки.",
+      "curriculumReference": "PCIC B1-B2: Gramática, imperativo afirmativo y negativo"
+    },
+    {
+      "id": "B1-07-Q08",
+      "topicId": "B1-07",
+      "level": "B1",
+      "conceptIds": [
+        "imperative-usted"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Сідайте, будь ласка. Зверніться до однієї клієнтки на usted.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nos sentamos, por favor."
+        },
+        {
+          "id": "b",
+          "text": "Siéntese, por favor."
+        },
+        {
+          "id": "c",
+          "text": "Siéntate, por favor."
+        },
+        {
+          "id": "d",
+          "text": "Sentaos, por favor."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Форма usted — siente. У стверджувальному наказі до неї приєднується se; отримуємо siéntese.",
+      "exampleEs": "Siéntese, por favor.",
+      "exampleUk": "Сідайте, будь ласка.",
+      "curriculumReference": "PCIC B1-B2: Gramática, imperativo afirmativo y negativo"
+    },
+    {
+      "id": "B1-07-Q09",
+      "topicId": "B1-07",
+      "level": "B1",
+      "conceptIds": [
+        "imperative-tu"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Іди прямо до світлофора.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fui directo al semáforo."
+        },
+        {
+          "id": "b",
+          "text": "Vuelve desde el semáforo."
+        },
+        {
+          "id": "c",
+          "text": "Ve recto hasta el semáforo."
+        },
+        {
+          "id": "d",
+          "text": "Veo el semáforo de frente."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Стверджувальний наказ ir для tú — ve. Hasta вказує кінцеву точку.",
+      "exampleEs": "Ve recto hasta el semáforo.",
+      "exampleUk": "Іди прямо до світлофора.",
+      "curriculumReference": "PCIC B1-B2: Gramática, imperativo afirmativo y negativo"
+    },
+    {
+      "id": "B1-07-Q10",
+      "topicId": "B1-07",
+      "level": "B1",
+      "conceptIds": [
+        "imperative-pronoun"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. No se la enseñes a nadie.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Не проси нікого тебе навчити."
+        },
+        {
+          "id": "b",
+          "text": "Покажи її всім."
+        },
+        {
+          "id": "c",
+          "text": "Ніхто тобі її не показав."
+        },
+        {
+          "id": "d",
+          "text": "Нікому її не показуй."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "No enseñes забороняє дію. Se замінює le перед la, а a nadie уточнює адресата.",
+      "exampleEs": "No se la enseñes a nadie.",
+      "exampleUk": "Нікому її не показуй.",
+      "curriculumReference": "PCIC B1-B2: Gramática, imperativo afirmativo y negativo"
+    },
+    {
+      "id": "B1-07-Q11",
+      "topicId": "B1-07",
+      "level": "B1",
+      "conceptIds": [
+        "imperative-vosotros"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Salid por la puerta lateral.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Вийдіть через бічні двері."
+        },
+        {
+          "id": "b",
+          "text": "Вони зайшли через центральний вхід."
+        },
+        {
+          "id": "c",
+          "text": "Не виходьте через бічні двері."
+        },
+        {
+          "id": "d",
+          "text": "Я вийшов через бічні двері."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Salid — стверджувальний наказ для vosotros від salir, а lateral позначає бічний вихід.",
+      "exampleEs": "Salid por la puerta lateral.",
+      "exampleUk": "Вийдіть через бічні двері.",
+      "curriculumReference": "PCIC B1-B2: Gramática, imperativo afirmativo y negativo"
+    },
+    {
+      "id": "B1-07-Q12",
+      "topicId": "B1-07",
+      "level": "B1",
+      "conceptIds": [
+        "imperative-usted"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. No se acerque al borde del andén.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Підійдіть до краю платформи."
+        },
+        {
+          "id": "b",
+          "text": "Не підходьте до краю платформи."
+        },
+        {
+          "id": "c",
+          "text": "Вони не можуть перейти колії."
+        },
+        {
+          "id": "d",
+          "text": "Я не підходив до входу на станцію."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "No se acerque — заперечне звертання до однієї особи на usted.",
+      "exampleEs": "No se acerque al borde del andén.",
+      "exampleUk": "Не підходьте до краю платформи.",
+      "curriculumReference": "PCIC B1-B2: Gramática, imperativo afirmativo y negativo"
+    },
+    {
+      "id": "B1-07-Q13",
+      "topicId": "B1-07",
+      "level": "B1",
+      "conceptIds": [
+        "imperative-pronoun"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "У якому реченні правильно розміщено займенник у заперечному наказі?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No ábrela todavía."
+        },
+        {
+          "id": "b",
+          "text": "No la abras todavía."
+        },
+        {
+          "id": "c",
+          "text": "La no abras todavía."
+        },
+        {
+          "id": "d",
+          "text": "No abrasla todavía."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Перед заперечною формою abras займенник la розміщується між no та дієсловом.",
+      "exampleEs": "No la abras todavía.",
+      "exampleUk": "Ще не відкривай її.",
+      "curriculumReference": "PCIC B1-B2: Gramática, imperativo afirmativo y negativo"
+    },
+    {
+      "id": "B1-07-Q14",
+      "topicId": "B1-07",
+      "level": "B1",
+      "conceptIds": [
+        "imperative-vosotros"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Який стверджувальний наказ для vosotros нормативно утворено від sentarse?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sentados en la primera fila, por favor."
+        },
+        {
+          "id": "b",
+          "text": "Os sentad en la primera fila."
+        },
+        {
+          "id": "c",
+          "text": "Sentaos en la primera fila."
+        },
+        {
+          "id": "d",
+          "text": "Sentáos en la primera fila."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Перед зворотним os у sentad відпадає -d, тому утворюється sentaos.",
+      "exampleEs": "Sentaos junto a la ventana.",
+      "exampleUk": "Сідайте біля вікна.",
+      "curriculumReference": "PCIC B1-B2: Gramática, imperativo afirmativo y negativo"
+    },
+    {
+      "id": "B1-07-Q15",
+      "topicId": "B1-07",
+      "level": "B1",
+      "conceptIds": [
+        "imperative-tu"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Виберіть граматичне звертання до tú із наказом бути терплячим.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sea tú paciente con ella."
+        },
+        {
+          "id": "b",
+          "text": "Eres tú que paciente con ella."
+        },
+        {
+          "id": "c",
+          "text": "Sé paciente con ella."
+        },
+        {
+          "id": "d",
+          "text": "Se paciente con ella."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Стверджувальний наказ ser — sé. Графічний наголос відрізняє його від займенника se.",
+      "exampleEs": "Sé paciente con ella.",
+      "exampleUk": "Будь терплячим з нею.",
+      "curriculumReference": "PCIC B1-B2: Gramática, imperativo afirmativo y negativo"
+    },
+    {
+      "id": "B1-07-Q16",
+      "topicId": "B1-07",
+      "level": "B1",
+      "conceptIds": [
+        "imperative-negation"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Яке речення правильно закликає кількох адресатів на vosotros не йти?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No os id todavía."
+        },
+        {
+          "id": "b",
+          "text": "No os vayas vosotros todavía."
+        },
+        {
+          "id": "c",
+          "text": "No os vais todavía."
+        },
+        {
+          "id": "d",
+          "text": "No os vayáis todavía."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "У заперечному наказі irse для vosotros отримуємо no + os + vayáis.",
+      "exampleEs": "No os vayáis todavía.",
+      "exampleUk": "Ще не йдіть.",
+      "curriculumReference": "PCIC B1-B2: Gramática, imperativo afirmativo y negativo"
+    },
+    {
+      "id": "B1-07-Q17",
+      "topicId": "B1-07",
+      "level": "B1",
+      "conceptIds": [
+        "imperative-tu"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "Ваш друг вагається, чи говорити правду. Ви прямо спонукаєте його сказати її, звертаючись на tú.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Decías la verdad."
+        },
+        {
+          "id": "b",
+          "text": "Dijo la verdad."
+        },
+        {
+          "id": "c",
+          "text": "Digo la verdad."
+        },
+        {
+          "id": "d",
+          "text": "Di la verdad."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Di — коротка неправильна наказова форма decir для tú.",
+      "exampleEs": "Di la verdad.",
+      "exampleUk": "Скажи правду.",
+      "curriculumReference": "PCIC B1-B2: Gramática, imperativo afirmativo y negativo"
+    },
+    {
+      "id": "B1-07-Q18",
+      "topicId": "B1-07",
+      "level": "B1",
+      "conceptIds": [
+        "imperative-usted"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "«¿Dónde dejo el coche, agente?» Поліцейська ввічливо забороняє паркуватися саме тут. Що вона каже водієві на usted?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No aparque aquí."
+        },
+        {
+          "id": "b",
+          "text": "¿Aparcó aquí?"
+        },
+        {
+          "id": "c",
+          "text": "Aparqué allí."
+        },
+        {
+          "id": "d",
+          "text": "No aparco aquí."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "No aparque використовує субхунтив для заборони й зберігає ввічливе звертання в однині.",
+      "exampleEs": "No aparque aquí.",
+      "exampleUk": "Тут не паркуйтеся.",
+      "curriculumReference": "PCIC B1-B2: Gramática, imperativo afirmativo y negativo"
+    },
+    {
+      "id": "B1-07-Q19",
+      "topicId": "B1-07",
+      "level": "B1",
+      "conceptIds": [
+        "imperative-sequence"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«Antes de encender el horno, retirad la bandeja de plástico. No la metáis de nuevo mientras esté caliente». Що слід зробити до ввімкнення духовки?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Вийняти пластиковий піддон."
+        },
+        {
+          "id": "b",
+          "text": "Поставити піддон на найгарячішу полицю."
+        },
+        {
+          "id": "c",
+          "text": "Знову вставити піддон і зачинити дверцята."
+        },
+        {
+          "id": "d",
+          "text": "Помити гарячий піддон усередині духовки."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Retirad — пряма вказівка вийняти піддон; antes de означає, що це слід зробити першим.",
+      "exampleEs": "Retirad la bandeja de plástico.",
+      "exampleUk": "Вийміть пластиковий піддон.",
+      "curriculumReference": "PCIC B1-B2: Gramática, imperativo afirmativo y negativo"
+    },
+    {
+      "id": "B1-07-Q20",
+      "topicId": "B1-07",
+      "level": "B1",
+      "conceptIds": [
+        "imperative-pronoun"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«Escanee el código. Si aparece un justificante, guárdelo; si aparece un error, avise al personal». Що треба зробити саме в разі появи підтвердження?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Відсканувати код підтвердження вдруге."
+        },
+        {
+          "id": "b",
+          "text": "Повідомити про помилку."
+        },
+        {
+          "id": "c",
+          "text": "Зберегти його."
+        },
+        {
+          "id": "d",
+          "text": "Стерти повідомлення."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "У guárdelo займенник lo замінює justificante. Наступна вказівка належить до іншої умови.",
+      "exampleEs": "Si aparece un justificante, guárdelo.",
+      "exampleUk": "Якщо з’явиться підтвердження, збережіть його.",
+      "curriculumReference": "PCIC B1-B2: Gramática, imperativo afirmativo y negativo"
+    }
+  ]
+}

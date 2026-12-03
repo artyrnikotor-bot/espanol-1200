@@ -1,0 +1,692 @@
+{
+  "id": "A2-03",
+  "title": "Займенники прямого й непрямого додатка",
+  "objectives": [
+    "Відрізняти предмет дії від одержувача.",
+    "Підбирати lo, la, los, las та le, les.",
+    "Розміщувати займенники перед особовою формою."
+  ],
+  "theory": "У Leo la carta → La leo займенник замінює те, що читають. Для прямого додатка в третій особі займенник добирають за родом і числом названого предмета: lo, la, los, las. У Le escribo a Ana займенник le вказує на адресата, а les — на кількох адресатів. Займенник ставлять перед відмінюваним дієсловом або приєднують до інфінітива: Quiero leerla. В Іспанії le також уживають для чоловіка в однині як прямого додатка. Тому визначайте роль за значенням усього речення.",
+  "questions": [
+    {
+      "id": "A2-03-Q01",
+      "topicId": "A2-03",
+      "level": "A2",
+      "conceptIds": [
+        "direct-object-gender"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "¿Ves la luna? — Sí, ___ veo desde aquí.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lo"
+        },
+        {
+          "id": "b",
+          "text": "las"
+        },
+        {
+          "id": "c",
+          "text": "los"
+        },
+        {
+          "id": "d",
+          "text": "la"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Прямий додаток la luna жіночого роду й в однині, тому його замінює la.",
+      "exampleEs": "Sí, la veo desde aquí.",
+      "exampleUk": "Так, я бачу її звідси.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres personales de objeto"
+    },
+    {
+      "id": "A2-03-Q02",
+      "topicId": "A2-03",
+      "level": "A2",
+      "conceptIds": [
+        "indirect-object-number"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Siempre ___ escribo postales a mis abuelos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "le"
+        },
+        {
+          "id": "b",
+          "text": "les"
+        },
+        {
+          "id": "c",
+          "text": "los"
+        },
+        {
+          "id": "d",
+          "text": "las"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Одержувачі листівок — a mis abuelos. У непрямому додатку множини потрібне les.",
+      "exampleEs": "Siempre les escribo postales a mis abuelos.",
+      "exampleUk": "Я завжди пишу листівки своїм дідусеві та бабусі.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres personales de objeto"
+    },
+    {
+      "id": "A2-03-Q03",
+      "topicId": "A2-03",
+      "level": "A2",
+      "conceptIds": [
+        "direct-object-number"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "El dependiente guarda los recibos y ___ ordena por fecha.",
+      "options": [
+        {
+          "id": "a",
+          "text": "las"
+        },
+        {
+          "id": "b",
+          "text": "les"
+        },
+        {
+          "id": "c",
+          "text": "lo"
+        },
+        {
+          "id": "d",
+          "text": "los"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Ordenar щось — упорядковувати предмети. Los recibos замінюємо прямим додатком los.",
+      "exampleEs": "El dependiente los ordena por fecha.",
+      "exampleUk": "Продавець упорядковує їх за датою.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres personales de objeto"
+    },
+    {
+      "id": "A2-03-Q04",
+      "topicId": "A2-03",
+      "level": "A2",
+      "conceptIds": [
+        "indirect-object-person"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "A ti ___ mando la dirección por mensaje.",
+      "options": [
+        {
+          "id": "a",
+          "text": "te"
+        },
+        {
+          "id": "b",
+          "text": "me"
+        },
+        {
+          "id": "c",
+          "text": "os"
+        },
+        {
+          "id": "d",
+          "text": "le"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Адресат a ti відповідає займеннику te. Сама адреса є прямим додатком.",
+      "exampleEs": "A ti te mando la dirección por mensaje.",
+      "exampleUk": "Я надсилаю тобі адресу в повідомленні.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres personales de objeto"
+    },
+    {
+      "id": "A2-03-Q05",
+      "topicId": "A2-03",
+      "level": "A2",
+      "conceptIds": [
+        "direct-object-infinitive"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Esta serie me interesa. Quiero ___ este verano. (подивитися її)",
+      "options": [
+        {
+          "id": "a",
+          "text": "verlo"
+        },
+        {
+          "id": "b",
+          "text": "verlas"
+        },
+        {
+          "id": "c",
+          "text": "verlos"
+        },
+        {
+          "id": "d",
+          "text": "verla"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Займенник la замінює la serie і приєднується до інфінітива ver без пробілу.",
+      "exampleEs": "Quiero verla este verano.",
+      "exampleUk": "Хочу подивитися її цього літа.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres personales de objeto"
+    },
+    {
+      "id": "A2-03-Q06",
+      "topicId": "A2-03",
+      "level": "A2",
+      "conceptIds": [
+        "direct-object-gender"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я його заряджаю. (Про телефон, el móvil.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "La cargo."
+        },
+        {
+          "id": "b",
+          "text": "Los cargo."
+        },
+        {
+          "id": "c",
+          "text": "Lo descargo."
+        },
+        {
+          "id": "d",
+          "text": "Lo cargo."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Для el móvil потрібне lo. Cargar телефон означає заряджати його.",
+      "exampleEs": "Lo cargo.",
+      "exampleUk": "Я його заряджаю.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres personales de objeto"
+    },
+    {
+      "id": "A2-03-Q07",
+      "topicId": "A2-03",
+      "level": "A2",
+      "conceptIds": [
+        "indirect-object-number"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я даю дітям воду.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me dan agua los niños."
+        },
+        {
+          "id": "b",
+          "text": "Les doy agua a los niños."
+        },
+        {
+          "id": "c",
+          "text": "Los niños me piden agua."
+        },
+        {
+          "id": "d",
+          "text": "Los niños beben mi agua."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Agua — те, що дають, а los niños — одержувачі. Їх позначає les.",
+      "exampleEs": "Les doy agua a los niños.",
+      "exampleUk": "Я даю дітям воду.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres personales de objeto"
+    },
+    {
+      "id": "A2-03-Q08",
+      "topicId": "A2-03",
+      "level": "A2",
+      "conceptIds": [
+        "direct-object-number"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я їх купую. (Про квитки, las entradas.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las compro."
+        },
+        {
+          "id": "b",
+          "text": "Los compro."
+        },
+        {
+          "id": "c",
+          "text": "Las vendo."
+        },
+        {
+          "id": "d",
+          "text": "La compro."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Entradas — іменник жіночого роду у множині, тому потрібне las. Comprar означає купувати.",
+      "exampleEs": "Las compro.",
+      "exampleUk": "Я їх купую.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres personales de objeto"
+    },
+    {
+      "id": "A2-03-Q09",
+      "topicId": "A2-03",
+      "level": "A2",
+      "conceptIds": [
+        "indirect-object-person"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Вона показує нам фотографії.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Os enseña las fotos."
+        },
+        {
+          "id": "b",
+          "text": "Le enseñamos las fotos."
+        },
+        {
+          "id": "c",
+          "text": "Nos esconde las fotos."
+        },
+        {
+          "id": "d",
+          "text": "Nos enseña las fotos."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Nos позначає «нам», а enseña — дію однієї особи, яка показує фотографії.",
+      "exampleEs": "Nos enseña las fotos.",
+      "exampleUk": "Вона показує нам фотографії.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres personales de objeto"
+    },
+    {
+      "id": "A2-03-Q10",
+      "topicId": "A2-03",
+      "level": "A2",
+      "conceptIds": [
+        "direct-object-person"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Як перекласти «¿Me oyes bien?» українською?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я тебе добре чую?"
+        },
+        {
+          "id": "b",
+          "text": "Ти добре мене бачиш?"
+        },
+        {
+          "id": "c",
+          "text": "Ти мене добре чуєш?"
+        },
+        {
+          "id": "d",
+          "text": "Ви добре нас чуєте?"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Oyes — форма tú від oír. Me називає того, кого чують.",
+      "exampleEs": "¿Me oyes bien?",
+      "exampleUk": "Ти мене добре чуєш?",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres personales de objeto"
+    },
+    {
+      "id": "A2-03-Q11",
+      "topicId": "A2-03",
+      "level": "A2",
+      "conceptIds": [
+        "indirect-object-person"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Як перекласти «Os dejo la llave en recepción.» українською?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я залишаю вам ключ на рецепції."
+        },
+        {
+          "id": "b",
+          "text": "Ви залишаєте мені ключ на рецепції."
+        },
+        {
+          "id": "c",
+          "text": "Я залишаю вас на рецепції."
+        },
+        {
+          "id": "d",
+          "text": "Ми віддаємо ключі охоронцю."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Os означає «вам» при звертанні до vosotros. Те, що залишають, — la llave.",
+      "exampleEs": "Os dejo la llave en recepción.",
+      "exampleUk": "Я залишаю вам ключ на рецепції.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres personales de objeto"
+    },
+    {
+      "id": "A2-03-Q12",
+      "topicId": "A2-03",
+      "level": "A2",
+      "conceptIds": [
+        "direct-object-number"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Як перекласти «Busca las gafas, pero no las encuentra.» українською?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Він або вона знаходить окуляри, але не шукає їх."
+        },
+        {
+          "id": "b",
+          "text": "Вони шукають його окуляри."
+        },
+        {
+          "id": "c",
+          "text": "Він або вона шукає окуляри, але не знаходить їх."
+        },
+        {
+          "id": "d",
+          "text": "Він або вона шукає окуляри й знаходить їх."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Las повторно позначає gafas. Підмет не названо, а no перед encuentra заперечує знаходження.",
+      "exampleEs": "Busca las gafas, pero no las encuentra.",
+      "exampleUk": "Він або вона шукає окуляри, але не знаходить їх.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres personales de objeto"
+    },
+    {
+      "id": "A2-03-Q13",
+      "topicId": "A2-03",
+      "level": "A2",
+      "conceptIds": [
+        "direct-object-position"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Ви говорите про картку (la tarjeta). Оберіть стандартний порядок слів з її займенником і особовою формою tengo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tengo la en el bolso."
+        },
+        {
+          "id": "b",
+          "text": "Tengo en el bolso la."
+        },
+        {
+          "id": "c",
+          "text": "La tengo en el bolso."
+        },
+        {
+          "id": "d",
+          "text": "Tengo en el bolso lo."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Ненаголошений займенник перед особовою формою стоїть окремо: la tengo.",
+      "exampleEs": "La tengo en el bolso.",
+      "exampleUk": "Вона в мене в сумці.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres personales de objeto"
+    },
+    {
+      "id": "A2-03-Q14",
+      "topicId": "A2-03",
+      "level": "A2",
+      "conceptIds": [
+        "indirect-object-number"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яке речення правильно описує передачу одного листа двом адресатам?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les entrego una carta a los dos vecinos."
+        },
+        {
+          "id": "b",
+          "text": "Le entregan dos cartas al vecino."
+        },
+        {
+          "id": "c",
+          "text": "Lo entrego a una carta."
+        },
+        {
+          "id": "d",
+          "text": "Me entregan dos cartas los vecinos."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Les відсилає до двох сусідів, а una carta називає переданий предмет.",
+      "exampleEs": "Les entrego una carta a los dos vecinos.",
+      "exampleUk": "Я вручаю листа двом сусідам.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres personales de objeto"
+    },
+    {
+      "id": "A2-03-Q15",
+      "topicId": "A2-03",
+      "level": "A2",
+      "conceptIds": [
+        "direct-object-infinitive"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "У якому реченні las правильно приєднано до інфінітива зі значенням «Я хочу їх приміряти»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quiero probar las."
+        },
+        {
+          "id": "b",
+          "text": "Quiero probarlas."
+        },
+        {
+          "id": "c",
+          "text": "Quiero las probar."
+        },
+        {
+          "id": "d",
+          "text": "Quiero probárlas."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Коли las належить до інфінітива probar і стоїть після нього, пишемо probarlas разом, без наголосу.",
+      "exampleEs": "Quiero probarlas.",
+      "exampleUk": "Я хочу їх приміряти.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres personales de objeto"
+    },
+    {
+      "id": "A2-03-Q16",
+      "topicId": "A2-03",
+      "level": "A2",
+      "conceptIds": [
+        "direct-object-person"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як правильно запитати групу з vosotros «Ви нас бачите»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Nos veis?"
+        },
+        {
+          "id": "b",
+          "text": "¿Os vemos?"
+        },
+        {
+          "id": "c",
+          "text": "¿Nos ven ellos?"
+        },
+        {
+          "id": "d",
+          "text": "¿Me ves?"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Veis передає дію групи співрозмовників, а nos указує на людей, яких бачать.",
+      "exampleEs": "¿Nos veis?",
+      "exampleUk": "Ви нас бачите?",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres personales de objeto"
+    },
+    {
+      "id": "A2-03-Q17",
+      "topicId": "A2-03",
+      "level": "A2",
+      "conceptIds": [
+        "direct-object-gender"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "У крамниці приміряли спідницю. Як сказати продавчині, що берете її?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me lo llevo."
+        },
+        {
+          "id": "b",
+          "text": "Me los llevo."
+        },
+        {
+          "id": "c",
+          "text": "Me la llevo."
+        },
+        {
+          "id": "d",
+          "text": "Me las llevo."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "La falda жіночого роду й в однині. У me la llevo частина la позначає саме цю покупку.",
+      "exampleEs": "Me la llevo.",
+      "exampleUk": "Я її беру.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres personales de objeto"
+    },
+    {
+      "id": "A2-03-Q18",
+      "topicId": "A2-03",
+      "level": "A2",
+      "conceptIds": [
+        "indirect-object-person"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "Ви питаєте подругу, чи надіслати їй посилання. Яку репліку обрати?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Me mandas el enlace?"
+        },
+        {
+          "id": "b",
+          "text": "¿Te mando el enlace?"
+        },
+        {
+          "id": "c",
+          "text": "¿Nos mandan el enlace?"
+        },
+        {
+          "id": "d",
+          "text": "¿Les mandas el enlace a tus padres?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Mando вказує на мовця як відправника. Te вказує на подругу як адресатку.",
+      "exampleEs": "¿Te mando el enlace?",
+      "exampleUk": "Надіслати тобі посилання?",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres personales de objeto"
+    },
+    {
+      "id": "A2-03-Q19",
+      "topicId": "A2-03",
+      "level": "A2",
+      "conceptIds": [
+        "direct-object-gender"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«Clara abre el sobre. Saca una invitación y la lee en voz alta». Що вона читає вголос?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Конверт."
+        },
+        {
+          "id": "b",
+          "text": "Листівки."
+        },
+        {
+          "id": "c",
+          "text": "Запрошення."
+        },
+        {
+          "id": "d",
+          "text": "Ім’я на конверті."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "La узгоджується з invitación у жіночому роді. Sobre має чоловічий рід.",
+      "exampleEs": "Clara la lee en voz alta.",
+      "exampleUk": "Клара читає його вголос.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres personales de objeto"
+    },
+    {
+      "id": "A2-03-Q20",
+      "topicId": "A2-03",
+      "level": "A2",
+      "conceptIds": [
+        "indirect-object-number"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«Los turistas piden un mapa. La guía les da dos y les explica el camino». Кому гід пояснює дорогу?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Двом гідам."
+        },
+        {
+          "id": "b",
+          "text": "Туристам."
+        },
+        {
+          "id": "c",
+          "text": "Водієві."
+        },
+        {
+          "id": "d",
+          "text": "Власниці карти."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Обидва les мають той самий відповідник: los turistas. Це люди, які отримали карти й пояснення.",
+      "exampleEs": "La guía les explica el camino.",
+      "exampleUk": "Гід пояснює їм дорогу.",
+      "curriculumReference": "PCIC A1-A2: Gramática, pronombres personales de objeto"
+    }
+  ]
+}

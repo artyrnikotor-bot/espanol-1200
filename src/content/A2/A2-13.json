@@ -1,0 +1,692 @@
+{
+  "id": "A2-13",
+  "title": "Покупки, транспорт і подорожі",
+  "objectives": [
+    "Уточнити ціну, розмір та умови обміну",
+    "Зрозуміти оголошення на вокзалі",
+    "Забронювати житло і спланувати пересадку"
+  ],
+  "theory": "У магазині talla — розмір одягу, probador — примірочна, а tique de compra — документ, що підтверджує покупку. Щоб дізнатися ціну кількох речей, запитайте «¿Cuánto cuestan?». На вокзалі розрізняйте ida (поїздка в один бік) та ida y vuelta (туди й назад). Hacer transbordo означає пересісти на інший транспорт. У готелі habitación individual призначена для однієї особи, а desayuno incluido означає, що сніданок уже входить у ціну. Типова помилка — вживати cuesta із назвою кількох товарів: «¿Cuánto cuestan las sandalias?».",
+  "questions": [
+    {
+      "id": "A2-13-Q01",
+      "topicId": "A2-13",
+      "level": "A2",
+      "conceptIds": [
+        "clothing-size"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Me queda pequeña esta camisa. ¿Tiene una ___ más grande?",
+      "options": [
+        {
+          "id": "a",
+          "text": "caja"
+        },
+        {
+          "id": "b",
+          "text": "rebaja"
+        },
+        {
+          "id": "c",
+          "text": "etiqueta"
+        },
+        {
+          "id": "d",
+          "text": "talla"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Розмір одягу називають talla. Покупець хоче приміряти таку саму сорочку більшого розміру.",
+      "exampleEs": "Me queda pequeña esta camisa. ¿Tiene una talla más grande?",
+      "exampleUk": "Ця сорочка на мене замала. У вас є на розмір більша?",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, compras, tiendas y establecimientos; viajes, alojamiento y transporte"
+    },
+    {
+      "id": "A2-13-Q02",
+      "topicId": "A2-13",
+      "level": "A2",
+      "conceptIds": [
+        "transport-transfer"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "El tren no es directo. Para llegar a León hay que hacer ___ en Palencia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "equipaje"
+        },
+        {
+          "id": "b",
+          "text": "alojamiento"
+        },
+        {
+          "id": "c",
+          "text": "cola de facturación"
+        },
+        {
+          "id": "d",
+          "text": "transbordo"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Hacer transbordo означає змінити поїзд або інший транспорт під час поїздки.",
+      "exampleEs": "El tren no es directo. Para llegar a León hay que hacer transbordo en Palencia.",
+      "exampleUk": "Поїзд не прямий. Щоб дістатися Леона, у Паленсії потрібно зробити пересадку.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, compras, tiendas y establecimientos; viajes, alojamiento y transporte"
+    },
+    {
+      "id": "A2-13-Q03",
+      "topicId": "A2-13",
+      "level": "A2",
+      "conceptIds": [
+        "hotel-inclusions"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "En este albergue el desayuno está ___ en el precio: no se paga aparte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "agotado"
+        },
+        {
+          "id": "b",
+          "text": "incluido"
+        },
+        {
+          "id": "c",
+          "text": "cerrado"
+        },
+        {
+          "id": "d",
+          "text": "reservado para mañana"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Estar incluido en el precio означає «входити у вартість». Про це також свідчить уточнення про оплату.",
+      "exampleEs": "En este albergue el desayuno está incluido en el precio: no se paga aparte.",
+      "exampleUk": "У цьому хостелі сніданок входить у вартість. Окремо за нього не платять.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, compras, tiendas y establecimientos; viajes, alojamiento y transporte"
+    },
+    {
+      "id": "A2-13-Q04",
+      "topicId": "A2-13",
+      "level": "A2",
+      "conceptIds": [
+        "airport-arrivals"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "El vuelo aterriza a las diez. Podéis esperarme en la zona de ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "llegadas"
+        },
+        {
+          "id": "b",
+          "text": "despegue"
+        },
+        {
+          "id": "c",
+          "text": "salidas internacionales"
+        },
+        {
+          "id": "d",
+          "text": "embarque"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Llegadas — зона прибуття, де зустрічають пасажирів після посадки літака.",
+      "exampleEs": "El vuelo aterriza a las diez. Podéis esperarme en la zona de llegadas.",
+      "exampleUk": "Літак приземляється о десятій. Ви можете почекати на мене в зоні прибуття.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, compras, tiendas y establecimientos; viajes, alojamiento y transporte"
+    },
+    {
+      "id": "A2-13-Q05",
+      "topicId": "A2-13",
+      "level": "A2",
+      "conceptIds": [
+        "purchase-receipt"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Guarde el ___ de compra: lo necesitará si quiere devolver el jersey.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cartel"
+        },
+        {
+          "id": "b",
+          "text": "catálogo"
+        },
+        {
+          "id": "c",
+          "text": "tique"
+        },
+        {
+          "id": "d",
+          "text": "precio"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Tique de compra підтверджує покупку. Його можуть попросити під час повернення товару.",
+      "exampleEs": "Guarde el tique de compra: lo necesitará si quiere devolver el jersey.",
+      "exampleUk": "Збережіть чек. Він вам знадобиться, якщо захочете повернути светр.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, compras, tiendas y establecimientos; viajes, alojamiento y transporte"
+    },
+    {
+      "id": "A2-13-Q06",
+      "topicId": "A2-13",
+      "level": "A2",
+      "conceptIds": [
+        "ticket-type"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Два квитки до Кадіса в один бік, будь ласка.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dos billetes de ida y vuelta a Cádiz, por favor."
+        },
+        {
+          "id": "b",
+          "text": "Dos billetes de vuelta desde Cádiz, por favor."
+        },
+        {
+          "id": "c",
+          "text": "Dos billetes de ida a Cádiz, por favor."
+        },
+        {
+          "id": "d",
+          "text": "Un billete de ida a Cádiz para una persona, por favor."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "De ida означає «в один бік», a Cádiz указує пункт призначення, а dos billetes — кількість квитків.",
+      "exampleEs": "Dos billetes de ida a Cádiz, por favor.",
+      "exampleUk": "Два квитки до Кадіса в один бік, будь ласка.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, compras, tiendas y establecimientos; viajes, alojamiento y transporte"
+    },
+    {
+      "id": "A2-13-Q07",
+      "topicId": "A2-13",
+      "level": "A2",
+      "conceptIds": [
+        "try-on-clothes"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я хотіла б приміряти ці чоботи.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me gustaría vender estas botas."
+        },
+        {
+          "id": "b",
+          "text": "Me gustaría cambiar estas botas por un abrigo."
+        },
+        {
+          "id": "c",
+          "text": "Me gustaría probarme estas botas."
+        },
+        {
+          "id": "d",
+          "text": "Me gustaría probarme estos guantes."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Probarse вживають, коли приміряють одяг чи взуття. Botas — чоботи.",
+      "exampleEs": "Me gustaría probarme estas botas.",
+      "exampleUk": "Я хотіла б приміряти ці чоботи.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, compras, tiendas y establecimientos; viajes, alojamiento y transporte"
+    },
+    {
+      "id": "A2-13-Q08",
+      "topicId": "A2-13",
+      "level": "A2",
+      "conceptIds": [
+        "hotel-booking"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ми забронювали двомісний номер на дві ночі.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hemos reservado una habitación doble para dos noches."
+        },
+        {
+          "id": "b",
+          "text": "Hemos reservado dos habitaciones individuales para una noche."
+        },
+        {
+          "id": "c",
+          "text": "Hemos reservado una habitación doble para dos meses."
+        },
+        {
+          "id": "d",
+          "text": "Hemos reservado una mesa para dos esta noche."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Habitación doble — двомісний номер. Para dos noches визначає тривалість бронювання.",
+      "exampleEs": "Hemos reservado una habitación doble para dos noches.",
+      "exampleUk": "Ми забронювали двомісний номер на дві ночі.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, compras, tiendas y establecimientos; viajes, alojamiento y transporte"
+    },
+    {
+      "id": "A2-13-Q09",
+      "topicId": "A2-13",
+      "level": "A2",
+      "conceptIds": [
+        "transport-card"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Де я можу поповнити транспортну картку?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Dónde puedo recargar la tarjeta de transporte?"
+        },
+        {
+          "id": "b",
+          "text": "¿Cuándo caduca la tarjeta de transporte?"
+        },
+        {
+          "id": "c",
+          "text": "¿Dónde puedo devolver el billete de tren?"
+        },
+        {
+          "id": "d",
+          "text": "¿Cuánto pesa la tarjeta de transporte?"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Recargar una tarjeta означає поповнити картку, а dónde запитує про місце.",
+      "exampleEs": "¿Dónde puedo recargar la tarjeta de transporte?",
+      "exampleUk": "Де я можу поповнити транспортну картку?",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, compras, tiendas y establecimientos; viajes, alojamiento y transporte"
+    },
+    {
+      "id": "A2-13-Q10",
+      "topicId": "A2-13",
+      "level": "A2",
+      "conceptIds": [
+        "transport-frequency"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. El autobús pasa cada cuarto de hora.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Автобус їде чотири години."
+        },
+        {
+          "id": "b",
+          "text": "Автобус від’їжджає о четвертій."
+        },
+        {
+          "id": "c",
+          "text": "Автобус робить чотири зупинки за годину."
+        },
+        {
+          "id": "d",
+          "text": "Автобус ходить кожні п’ятнадцять хвилин."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Cuarto de hora — чверть години. Cada описує регулярність руху.",
+      "exampleEs": "El autobús pasa cada cuarto de hora.",
+      "exampleUk": "Автобус ходить кожні п’ятнадцять хвилин.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, compras, tiendas y establecimientos; viajes, alojamiento y transporte"
+    },
+    {
+      "id": "A2-13-Q11",
+      "topicId": "A2-13",
+      "level": "A2",
+      "conceptIds": [
+        "purchase-price"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. El importe total es de treinta euros, IVA incluido.",
+      "options": [
+        {
+          "id": "a",
+          "text": "До тридцяти євро ще додадуть ПДВ."
+        },
+        {
+          "id": "b",
+          "text": "Знижка становить тридцять євро без ПДВ."
+        },
+        {
+          "id": "c",
+          "text": "З тридцяти євро повернуть ПДВ."
+        },
+        {
+          "id": "d",
+          "text": "Загальна сума становить тридцять євро разом із ПДВ."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Importe total — загальна сума. IVA incluido повідомляє, що податок уже входить у неї.",
+      "exampleEs": "El importe total es de treinta euros, IVA incluido.",
+      "exampleUk": "Загальна сума становить тридцять євро разом із ПДВ.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, compras, tiendas y establecimientos; viajes, alojamiento y transporte"
+    },
+    {
+      "id": "A2-13-Q12",
+      "topicId": "A2-13",
+      "level": "A2",
+      "conceptIds": [
+        "station-facilities"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. La consigna está al lado de la taquilla.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Каса розташована всередині поїзда."
+        },
+        {
+          "id": "b",
+          "text": "Камера схову розташована поруч із квитковою касою."
+        },
+        {
+          "id": "c",
+          "text": "Камера схову розташована навпроти готелю."
+        },
+        {
+          "id": "d",
+          "text": "Інформаційне бюро розташоване між двома касами."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "На вокзалі consigna — камера схову, taquilla — каса. Al lado de означає «поруч із».",
+      "exampleEs": "La consigna está al lado de la taquilla.",
+      "exampleUk": "Камера схову розташована поруч із квитковою касою.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, compras, tiendas y establecimientos; viajes, alojamiento y transporte"
+    },
+    {
+      "id": "A2-13-Q13",
+      "topicId": "A2-13",
+      "level": "A2",
+      "conceptIds": [
+        "purchase-price"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яке запитання правильно узгоджене з назвою товару в множині?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Cuánto cuesta las sandalias?"
+        },
+        {
+          "id": "b",
+          "text": "¿Cuánto cuestan las sandalias?"
+        },
+        {
+          "id": "c",
+          "text": "¿Cuántas cuesta las sandalias?"
+        },
+        {
+          "id": "d",
+          "text": "¿Cuántos cuestan las sandalias?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Las sandalias — підмет у множині, тому дієслово має форму cuestan. Питальне cuánto про ціну незмінне.",
+      "exampleEs": "¿Cuánto cuestan las sandalias?",
+      "exampleUk": "Скільки коштують сандалі?",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, compras, tiendas y establecimientos; viajes, alojamiento y transporte"
+    },
+    {
+      "id": "A2-13-Q14",
+      "topicId": "A2-13",
+      "level": "A2",
+      "conceptIds": [
+        "payment-method"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Оберіть граматично правильне запитання про спосіб оплати.",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Se puede pago con tarjeta?"
+        },
+        {
+          "id": "b",
+          "text": "¿Se puede pagar con tarjeta?"
+        },
+        {
+          "id": "c",
+          "text": "¿Se puede pagamos con tarjeta?"
+        },
+        {
+          "id": "d",
+          "text": "¿Se poder pagar con tarjeta?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Після особової форми puede потрібен інфінітив pagar. Con tarjeta означає «карткою».",
+      "exampleEs": "¿Se puede pagar con tarjeta?",
+      "exampleUk": "Чи можна розрахуватися карткою?",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, compras, tiendas y establecimientos; viajes, alojamiento y transporte"
+    },
+    {
+      "id": "A2-13-Q15",
+      "topicId": "A2-13",
+      "level": "A2",
+      "conceptIds": [
+        "transport-stops"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Ви розповідаєте, де сідаєте в метро і де виходите. Оберіть правильне речення з двома дієсловами в першій особі однини.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sube en Sol y bajo en Gran Vía."
+        },
+        {
+          "id": "b",
+          "text": "Subir en Sol y bajar en Gran Vía."
+        },
+        {
+          "id": "c",
+          "text": "Subo en Sol y bajo en Gran Vía."
+        },
+        {
+          "id": "d",
+          "text": "Subo en Sol y bajas en Gran Vía."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Форми першої особи однини теперішнього часу — subo та bajo. En указує станцію.",
+      "exampleEs": "Subo en Sol y bajo en Gran Vía.",
+      "exampleUk": "Я сідаю на станції Соль і виходжу на Гран-Віа.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, compras, tiendas y establecimientos; viajes, alojamiento y transporte"
+    },
+    {
+      "id": "A2-13-Q16",
+      "topicId": "A2-13",
+      "level": "A2",
+      "conceptIds": [
+        "ticket-availability"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яка фраза правильно описує квитки, яких уже немає в продажу?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las entradas está agotada."
+        },
+        {
+          "id": "b",
+          "text": "Las entradas están agotados."
+        },
+        {
+          "id": "c",
+          "text": "Las entradas es agotadas."
+        },
+        {
+          "id": "d",
+          "text": "Las entradas están agotadas."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Стан передає estar. Las entradas — жіночий рід і множина, тому вжито están agotadas.",
+      "exampleEs": "Las entradas están agotadas.",
+      "exampleUk": "Квитки розпродані.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, compras, tiendas y establecimientos; viajes, alojamiento y transporte"
+    },
+    {
+      "id": "A2-13-Q17",
+      "topicId": "A2-13",
+      "level": "A2",
+      "conceptIds": [
+        "ticket-type"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "У касі питають «¿De ida o de ida y vuelta?». Ви повернетеся тим самим маршрутом і хочете одразу купити обидві поїздки. Що відповісти?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De ida y vuelta, por favor."
+        },
+        {
+          "id": "b",
+          "text": "Solo de ida, por favor."
+        },
+        {
+          "id": "c",
+          "text": "Un viaje de ida sin regreso, por favor."
+        },
+        {
+          "id": "d",
+          "text": "Todavía no quiero comprar la vuelta."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Вислів de ida y vuelta охоплює обидві поїздки одним квитком.",
+      "exampleEs": "De ida y vuelta, por favor.",
+      "exampleUk": "Туди й назад, будь ласка.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, compras, tiendas y establecimientos; viajes, alojamiento y transporte"
+    },
+    {
+      "id": "A2-13-Q18",
+      "topicId": "A2-13",
+      "level": "A2",
+      "conceptIds": [
+        "purchase-exchange"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "Ви хочете обміняти покупку на таку саму модель синього кольору. Як попросити про це?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Puedo devolverla y recuperar el dinero?"
+        },
+        {
+          "id": "b",
+          "text": "¿Puedo cambiarla por otra igual en azul?"
+        },
+        {
+          "id": "c",
+          "text": "¿Me la puede envolver para regalo?"
+        },
+        {
+          "id": "d",
+          "text": "¿Puedo pagarla en efectivo?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Cambiar una prenda por otra означає обміняти річ на іншу. Igual en azul уточнює, що потрібна та сама модель синього кольору.",
+      "exampleEs": "¿Puedo cambiarla por otra igual en azul?",
+      "exampleUk": "Чи можу обміняти її на таку саму синього кольору?",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, compras, tiendas y establecimientos; viajes, alojamiento y transporte"
+    },
+    {
+      "id": "A2-13-Q19",
+      "topicId": "A2-13",
+      "level": "A2",
+      "conceptIds": [
+        "train-delay"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "На табло написано «Tren 402 a Lugo. Salida prevista: 11:10. Nueva hora de salida: 11:35. Vía 3». Що змінилося порівняно з розкладом?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Поїзд вирушить на 25 хвилин пізніше."
+        },
+        {
+          "id": "b",
+          "text": "Поїзд вирушить на 25 хвилин раніше."
+        },
+        {
+          "id": "c",
+          "text": "Поїзд прибуде до Луго об 11:10."
+        },
+        {
+          "id": "d",
+          "text": "Поїзд скасовано й замінено автобусом."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Від 11:10 до нового часу відправлення 11:35 минає 25 хвилин. У повідомленні йдеться про пізніше відправлення.",
+      "exampleEs": "El tren sale con veinticinco minutos de retraso.",
+      "exampleUk": "Поїзд відправляється із запізненням на двадцять п’ять хвилин.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, compras, tiendas y establecimientos; viajes, alojamiento y transporte"
+    },
+    {
+      "id": "A2-13-Q20",
+      "topicId": "A2-13",
+      "level": "A2",
+      "conceptIds": [
+        "visitor-information"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "Прочитайте умови «Visita al museo: entrada general 8 €. Menores de 12 años, gratis. Los lunes, cerrado». Мати приходить у суботу з десятирічним сином. Скільки заплатять за двох?",
+      "options": [
+        {
+          "id": "a",
+          "text": "16 євро"
+        },
+        {
+          "id": "b",
+          "text": "4 євро"
+        },
+        {
+          "id": "c",
+          "text": "8 євро"
+        },
+        {
+          "id": "d",
+          "text": "0 євро"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Для одного дорослого діє загальна ціна 8 євро. Дитина молодша за дванадцять років заходить безплатно.",
+      "exampleEs": "El niño de diez años entra gratis.",
+      "exampleUk": "Десятирічний хлопчик заходить безплатно.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, compras, tiendas y establecimientos; viajes, alojamiento y transporte"
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+{
+  "id": "A2-14",
+  "title": "Здоров’я, робота й повсякденні послуги",
+  "objectives": [
+    "Попросити про запис і пояснити симптом",
+    "Зрозуміти оголошення про вакансію",
+    "Погодити час і місце отримання послуги"
+  ],
+  "theory": "«Me duele la garganta» означає «У мене болить горло». Форму duele або duelen обираємо за тим, що болить: «Me duelen los pies». Cita previa — попередній запис, а receta — рецепт лікаря в контексті аптеки. У вакансії jornada completa означає повну зайнятість, media jornada — половину робочого дня. Щоб попросити перенести час прийому, можна сказати: «¿Podemos cambiar la cita al viernes?». Типова помилка — узгоджувати doler з особою, яка відчуває біль. У «Me duelen los pies» форму duelen визначає підмет los pies.",
+  "questions": [
+    {
+      "id": "A2-14-Q01",
+      "topicId": "A2-14",
+      "level": "A2",
+      "conceptIds": [
+        "body-pain"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Me ___ los oídos desde anoche.",
+      "options": [
+        {
+          "id": "a",
+          "text": "duele"
+        },
+        {
+          "id": "b",
+          "text": "duelo"
+        },
+        {
+          "id": "c",
+          "text": "duelen"
+        },
+        {
+          "id": "d",
+          "text": "doléis"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "У конструкції з doler підмет — los oídos. Множині відповідає duelen, а me вказує, хто відчуває біль.",
+      "exampleEs": "Me duelen los oídos desde anoche.",
+      "exampleUk": "У мене з учорашнього вечора болять вуха.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, salud e higiene; trabajo; servicios"
+    },
+    {
+      "id": "A2-14-Q02",
+      "topicId": "A2-14",
+      "level": "A2",
+      "conceptIds": [
+        "pharmacy-prescription"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Para comprar este medicamento necesito presentar la ___ que me dio la médica.",
+      "options": [
+        {
+          "id": "a",
+          "text": "receta"
+        },
+        {
+          "id": "b",
+          "text": "tarjeta de la cita"
+        },
+        {
+          "id": "c",
+          "text": "radiografía"
+        },
+        {
+          "id": "d",
+          "text": "hoja de alta"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Документ від лікарки, за яким аптека видає призначені ліки, називається receta.",
+      "exampleEs": "Para comprar este medicamento necesito presentar la receta que me dio la médica.",
+      "exampleUk": "Щоб купити ці ліки, мені треба показати рецепт, який дала лікарка.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, salud e higiene; trabajo; servicios"
+    },
+    {
+      "id": "A2-14-Q03",
+      "topicId": "A2-14",
+      "level": "A2",
+      "conceptIds": [
+        "work-shift"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "La empresa busca una persona para el ___ de noche, de diez de la noche a seis de la mañana.",
+      "options": [
+        {
+          "id": "a",
+          "text": "título"
+        },
+        {
+          "id": "b",
+          "text": "sueldo"
+        },
+        {
+          "id": "c",
+          "text": "descanso"
+        },
+        {
+          "id": "d",
+          "text": "turno"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Turno de noche — нічна робоча зміна. У фразі наведено години цієї зміни.",
+      "exampleEs": "La empresa busca una persona para el turno de noche, de diez de la noche a seis de la mañana.",
+      "exampleUk": "Підприємство шукає людину на нічну зміну з десятої вечора до шостої ранку.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, salud e higiene; trabajo; servicios"
+    },
+    {
+      "id": "A2-14-Q04",
+      "topicId": "A2-14",
+      "level": "A2",
+      "conceptIds": [
+        "job-application"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Para solicitar el puesto, envíe su ___ con sus estudios y su experiencia laboral.",
+      "options": [
+        {
+          "id": "a",
+          "text": "horario de trabajo"
+        },
+        {
+          "id": "b",
+          "text": "contrato anterior"
+        },
+        {
+          "id": "c",
+          "text": "currículum"
+        },
+        {
+          "id": "d",
+          "text": "certificado de residencia"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "У currículum кандидат зазначає освіту й досвід роботи. Envíe — ввічливе звертання до кандидата.",
+      "exampleEs": "Para solicitar el puesto, envíe su currículum con sus estudios y su experiencia laboral.",
+      "exampleUk": "Щоб подати заявку на посаду, надішліть резюме з інформацією про освіту й досвід роботи.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, salud e higiene; trabajo; servicios"
+    },
+    {
+      "id": "A2-14-Q05",
+      "topicId": "A2-14",
+      "level": "A2",
+      "conceptIds": [
+        "on-duty-pharmacy"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "La farmacia de la esquina ya ha cerrado. ¿Qué farmacia está hoy de ___ y atiende esta noche?",
+      "options": [
+        {
+          "id": "a",
+          "text": "guardia"
+        },
+        {
+          "id": "b",
+          "text": "vacaciones"
+        },
+        {
+          "id": "c",
+          "text": "viaje"
+        },
+        {
+          "id": "d",
+          "text": "baja"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Farmacia de guardia — чергова аптека. Уточнення про ніч пояснює, чому запитують саме про чергування.",
+      "exampleEs": "La farmacia de la esquina ya ha cerrado. ¿Qué farmacia está hoy de guardia y atiende esta noche?",
+      "exampleUk": "Аптека на розі вже зачинилася. Яка аптека сьогодні чергує й приймає відвідувачів цієї ночі?",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, salud e higiene; trabajo; servicios"
+    },
+    {
+      "id": "A2-14-Q06",
+      "topicId": "A2-14",
+      "level": "A2",
+      "conceptIds": [
+        "medical-appointment"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Хочу записатися на прийом до сімейного лікаря.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quiero cancelar la cita con mi médico de familia."
+        },
+        {
+          "id": "b",
+          "text": "Quiero pedir cita con mi médico de familia."
+        },
+        {
+          "id": "c",
+          "text": "Quiero cambiar de médico de familia."
+        },
+        {
+          "id": "d",
+          "text": "Quiero pedir un informe a mi médico de familia."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Pedir cita — записатися на прийом. Уточнення con mi médico de familia називає фахівця.",
+      "exampleEs": "Quiero pedir cita con mi médico de familia.",
+      "exampleUk": "Хочу записатися на прийом до сімейного лікаря.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, salud e higiene; trabajo; servicios"
+    },
+    {
+      "id": "A2-14-Q07",
+      "topicId": "A2-14",
+      "level": "A2",
+      "conceptIds": [
+        "allergy-information"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. У мене алергія на пеніцилін.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tengo alergia a la penicilina."
+        },
+        {
+          "id": "b",
+          "text": "Me han recetado penicilina."
+        },
+        {
+          "id": "c",
+          "text": "Necesito comprar penicilina."
+        },
+        {
+          "id": "d",
+          "text": "Antes tomaba penicilina."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Tener alergia a позначає алергію на певну речовину. У цій фразі речовину називає la penicilina.",
+      "exampleEs": "Tengo alergia a la penicilina.",
+      "exampleUk": "У мене алергія на пеніцилін.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, salud e higiene; trabajo; servicios"
+    },
+    {
+      "id": "A2-14-Q08",
+      "topicId": "A2-14",
+      "level": "A2",
+      "conceptIds": [
+        "work-hours"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я шукаю роботу на пів дня.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Busco un trabajo a jornada completa."
+        },
+        {
+          "id": "b",
+          "text": "Busco trabajo solo los domingos."
+        },
+        {
+          "id": "c",
+          "text": "Busco un trabajo de dos días."
+        },
+        {
+          "id": "d",
+          "text": "Busco un trabajo a media jornada."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "A media jornada означає роботу на половину звичайного робочого дня.",
+      "exampleEs": "Busco un trabajo a media jornada.",
+      "exampleUk": "Я шукаю роботу на пів дня.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, salud e higiene; trabajo; servicios"
+    },
+    {
+      "id": "A2-14-Q09",
+      "topicId": "A2-14",
+      "level": "A2",
+      "conceptIds": [
+        "reschedule-appointment"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Чи можна перенести зустріч із вівторка на четвер?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Podemos cambiar la cita del martes al jueves?"
+        },
+        {
+          "id": "b",
+          "text": "¿Podemos cambiar la cita del jueves al martes?"
+        },
+        {
+          "id": "c",
+          "text": "¿Podemos mantener la cita del martes?"
+        },
+        {
+          "id": "d",
+          "text": "¿Podemos cancelar las citas del martes y del jueves?"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "У виразі del martes al jueves перший день — початковий, а другий — новий день зустрічі.",
+      "exampleEs": "¿Podemos cambiar la cita del martes al jueves?",
+      "exampleUk": "Чи можна перенести зустріч із вівторка на четвер?",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, salud e higiene; trabajo; servicios"
+    },
+    {
+      "id": "A2-14-Q10",
+      "topicId": "A2-14",
+      "level": "A2",
+      "conceptIds": [
+        "document-requirements"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Debe traer el original y una fotocopia del documento.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Вам потрібно принести оригінал або одну фотокопію документа."
+        },
+        {
+          "id": "b",
+          "text": "Вам потрібно принести оригінал документа й одну його фотокопію."
+        },
+        {
+          "id": "c",
+          "text": "Вам потрібно надіслати дві копії електронною поштою."
+        },
+        {
+          "id": "d",
+          "text": "Ви отримаєте документ і фотокопію поштою."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Debe traer виражає вимогу принести, а сполучник y з’єднує обидві потрібні речі.",
+      "exampleEs": "Debe traer el original y una fotocopia del documento.",
+      "exampleUk": "Вам потрібно принести оригінал документа й одну його фотокопію.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, salud e higiene; trabajo; servicios"
+    },
+    {
+      "id": "A2-14-Q11",
+      "topicId": "A2-14",
+      "level": "A2",
+      "conceptIds": [
+        "sick-leave"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Mi compañera está de baja desde el lunes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Моя колега звільнилася в понеділок."
+        },
+        {
+          "id": "b",
+          "text": "Моя колега з понеділка у відпустці."
+        },
+        {
+          "id": "c",
+          "text": "Моя колега з понеділка на лікарняному."
+        },
+        {
+          "id": "d",
+          "text": "Моя колега виходить на роботу в понеділок."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "У контексті роботи estar de baja означає тимчасово не працювати за станом здоров’я. Desde el lunes називає початок цього періоду.",
+      "exampleEs": "Mi compañera está de baja desde el lunes.",
+      "exampleUk": "Моя колега з понеділка на лікарняному.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, salud e higiene; trabajo; servicios"
+    },
+    {
+      "id": "A2-14-Q12",
+      "topicId": "A2-14",
+      "level": "A2",
+      "conceptIds": [
+        "service-notification"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Le llamaremos cuando esté listo su pedido.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Зателефонуйте нам, коли отримаєте замовлення."
+        },
+        {
+          "id": "b",
+          "text": "Ми вам зателефонуємо, коли ваше замовлення буде готове."
+        },
+        {
+          "id": "c",
+          "text": "Ваше замовлення вже готове, заберіть його зараз."
+        },
+        {
+          "id": "d",
+          "text": "Ми приймемо замовлення після вашого дзвінка."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Le llamaremos — «ми вам зателефонуємо». Готовність замовлення визначає момент майбутнього дзвінка.",
+      "exampleEs": "Le llamaremos cuando esté listo su pedido.",
+      "exampleUk": "Ми вам зателефонуємо, коли ваше замовлення буде готове.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, salud e higiene; trabajo; servicios"
+    },
+    {
+      "id": "A2-14-Q13",
+      "topicId": "A2-14",
+      "level": "A2",
+      "conceptIds": [
+        "medical-appointment"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Оберіть запитання з правильним прийменником перед назвою спеціаліста після cita.",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Tiene cita hacia la enfermera?"
+        },
+        {
+          "id": "b",
+          "text": "¿Tiene cita desde la enfermera?"
+        },
+        {
+          "id": "c",
+          "text": "¿Tiene cita durante la enfermera?"
+        },
+        {
+          "id": "d",
+          "text": "¿Tiene cita con la enfermera?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Con вказує особу, з якою домовилися про прийом. Tiene тут є формою ввічливого звертання.",
+      "exampleEs": "¿Tiene cita con la enfermera?",
+      "exampleUk": "Ви записані на прийом до медсестри?",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, salud e higiene; trabajo; servicios"
+    },
+    {
+      "id": "A2-14-Q14",
+      "topicId": "A2-14",
+      "level": "A2",
+      "conceptIds": [
+        "work-duration"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як граматично правильно сказати про тривалість роботи, що почалася три місяці тому й триває досі?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trabajo aquí desde tres meses hace."
+        },
+        {
+          "id": "b",
+          "text": "Trabajo aquí hace desde tres meses."
+        },
+        {
+          "id": "c",
+          "text": "Trabajo aquí desde hace tres mes."
+        },
+        {
+          "id": "d",
+          "text": "Trabajo aquí desde hace tres meses."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "У конструкції з теперішнім часом desde hace вводить тривалість. Після tres іменник має форму множини meses.",
+      "exampleEs": "Trabajo aquí desde hace tres meses.",
+      "exampleUk": "Я працюю тут уже три місяці.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, salud e higiene; trabajo; servicios"
+    },
+    {
+      "id": "A2-14-Q15",
+      "topicId": "A2-14",
+      "level": "A2",
+      "conceptIds": [
+        "request-certificate"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Ви просите лікарку видати довідку саме вам. Оберіть граматично правильне прохання з podría.",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Podría me da un justificante?"
+        },
+        {
+          "id": "b",
+          "text": "¿Podría dar yo un justificante?"
+        },
+        {
+          "id": "c",
+          "text": "¿Podría darme un justificante?"
+        },
+        {
+          "id": "d",
+          "text": "¿Podría dándome un justificante?"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Після podría вживаємо інфінітив dar. Ненаголошений займенник me можна приєднати до нього, утворивши darme.",
+      "exampleEs": "¿Podría darme un justificante?",
+      "exampleUk": "Ви могли б дати мені довідку?",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, salud e higiene; trabajo; servicios"
+    },
+    {
+      "id": "A2-14-Q16",
+      "topicId": "A2-14",
+      "level": "A2",
+      "conceptIds": [
+        "cancel-appointment"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яка фраза граматично правильно пояснює, чому відвідувач не може прийти сьогодні?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No puedo ir hoy porque tener fiebre."
+        },
+        {
+          "id": "b",
+          "text": "No puedo ir hoy porque tengo fiebre."
+        },
+        {
+          "id": "c",
+          "text": "No puedo voy hoy porque tengo fiebre."
+        },
+        {
+          "id": "d",
+          "text": "No poder ir hoy porque tengo fiebre."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Після puedo потрібен інфінітив ir, а в підрядній частині з porque вживаємо особову форму tengo.",
+      "exampleEs": "No puedo ir hoy porque tengo fiebre.",
+      "exampleUk": "Я не можу прийти сьогодні, бо в мене підвищена температура.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, salud e higiene; trabajo; servicios"
+    },
+    {
+      "id": "A2-14-Q17",
+      "topicId": "A2-14",
+      "level": "A2",
+      "conceptIds": [
+        "work-availability"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "На співбесіді запитують «¿Qué disponibilidad horaria tiene?». Ваша мета — уточнити, що можете працювати лише вранці. Оберіть відповідь.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Solo puedo trabajar por las mañanas."
+        },
+        {
+          "id": "b",
+          "text": "Puedo empezar el mes que viene."
+        },
+        {
+          "id": "c",
+          "text": "Tengo experiencia en una tienda."
+        },
+        {
+          "id": "d",
+          "text": "Busco un puesto cerca de casa."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Disponibilidad horaria стосується годин, коли людина може працювати. Solo обмежує час ранком.",
+      "exampleEs": "Solo puedo trabajar por las mañanas.",
+      "exampleUk": "Я можу працювати лише вранці.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, salud e higiene; trabajo; servicios"
+    },
+    {
+      "id": "A2-14-Q18",
+      "topicId": "A2-14",
+      "level": "A2",
+      "conceptIds": [
+        "household-repair"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "Ви телефонуєте сантехніку через протікання під кухонною раковиною. Що найточніше описує проблему?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La bombilla de la cocina no se enciende."
+        },
+        {
+          "id": "b",
+          "text": "Hay una fuga de agua debajo del fregadero."
+        },
+        {
+          "id": "c",
+          "text": "Se ha roto el cristal de la ventana."
+        },
+        {
+          "id": "d",
+          "text": "La llave de la puerta no gira."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Fuga de agua — витік води, а fregadero — кухонна мийка. Debajo de вказує точне місце.",
+      "exampleEs": "Hay una fuga de agua debajo del fregadero.",
+      "exampleUk": "Під кухонною мийкою тече вода.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, salud e higiene; trabajo; servicios"
+    },
+    {
+      "id": "A2-14-Q19",
+      "topicId": "A2-14",
+      "level": "A2",
+      "conceptIds": [
+        "job-application"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "Прочитайте оголошення «Se busca dependiente para los sábados. Horario: de 9 a 14 h. No se necesita experiencia. Entregar el currículum en la tienda». Що потрібно зробити кандидату?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Надіслати резюме лише поштою."
+        },
+        {
+          "id": "b",
+          "text": "Підтвердити щонайменше рік досвіду."
+        },
+        {
+          "id": "c",
+          "text": "Принести резюме до магазину."
+        },
+        {
+          "id": "d",
+          "text": "Погодитися працювати всі будні."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Інструкція Entregar el currículum en la tienda вказує, який документ потрібен і де його подати.",
+      "exampleEs": "Hay que entregar el currículum en la tienda.",
+      "exampleUk": "Резюме потрібно подати в магазині.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, salud e higiene; trabajo; servicios"
+    },
+    {
+      "id": "A2-14-Q20",
+      "topicId": "A2-14",
+      "level": "A2",
+      "conceptIds": [
+        "reschedule-appointment"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "Прочитайте записку «Su dentista no estará el miércoles. La nueva cita es el viernes a las 12:30. Si puede venir, no hace falta llamar». У вас є можливість прийти в новий час. Як діяти?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Зателефонувати перед прийомом у середу."
+        },
+        {
+          "id": "b",
+          "text": "Прийти в п’ятницю о 12:00 і перенести прийом."
+        },
+        {
+          "id": "c",
+          "text": "Скасувати зустріч телефоном до середи."
+        },
+        {
+          "id": "d",
+          "text": "Прийти в п’ятницю о 12:30 без додаткового дзвінка."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Нова дата — п’ятниця о 12:30. Умова si puede venir означає, що тим, кому час підходить, телефонувати необов’язково.",
+      "exampleEs": "La nueva cita es el viernes a las doce y media.",
+      "exampleUk": "Новий час прийому — п’ятниця о пів на першу.",
+      "curriculumReference": "PCIC A1-A2: Nociones específicas, salud e higiene; trabajo; servicios"
+    }
+  ]
+}

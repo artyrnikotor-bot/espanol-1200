@@ -1,0 +1,692 @@
+{
+  "id": "C2-04",
+  "title": "Редагування складних текстів і мовна точність",
+  "objectives": [
+    "Уточнювати, до якого фрагмента належить вставка або займенник.",
+    "Зберігати межі узагальнення, часові відношення та силу твердження під час редагування.",
+    "Розрізняти граматичну помилку, регістровий вибір і стилістичне поліпшення."
+  ],
+  "theory": "Перед редагуванням визначте, що саме має залишитися істинним. Коми змінюють обсяг відносного речення: Las solicitudes que llegaron ayer se archivaron стосується лише вчорашніх заяв, а Las solicitudes, que llegaron ayer, se archivaron додає відомість про всі згадані заяви. У звіті tres de los cinco proyectos se ejecutaron повідомляє результат для конкретної групи. Los proyectos se ejecutaron без уточнення може навіювати висновок про всю групу. За наявності двох можливих антецедентів повторіть потрібний іменник: El museo avisó al ayuntamiento de que el horario del museo cambiaría en verano. Типова помилка — прибрати обмеження en los centros encuestados чи замінити apunta a на demuestra: коротша фраза тоді передає сильнішу тезу.",
+  "questions": [
+    {
+      "id": "C2-04-Q01",
+      "topicId": "C2-04",
+      "level": "C2",
+      "conceptIds": [
+        "restrictive-relative-edit"
+      ],
+      "difficulty": 5,
+      "type": "fill-in-the-blank",
+      "prompt": "За умовою повідомлення отримають лише компанії, у яких у квітні спливають строки дії договорів. Доповніть: El aviso se enviará ___ antes del día 30.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a las empresas, cuyos contratos vencen en abril,"
+        },
+        {
+          "id": "b",
+          "text": "a las empresas cuyos contratos vencen en abril"
+        },
+        {
+          "id": "c",
+          "text": "a los contratos cuyas empresas vencen en abril"
+        },
+        {
+          "id": "d",
+          "text": "a las empresas, que revisan los contratos en abril,"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Відносна конструкція без ком звужує коло компаній. Cuyos відсилає до empresas, а форму чоловічого роду множини визначає іменник contratos.",
+      "exampleEs": "Antes del día 30 se enviará el aviso a las empresas cuyos contratos vencen en abril.",
+      "exampleUk": "Повідомлення надішлють до 30 числа компаніям, чиї договори закінчуються у квітні.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C2-04-Q02",
+      "topicId": "C2-04",
+      "level": "C2",
+      "conceptIds": [
+        "contrastive-reformulation-edit"
+      ],
+      "difficulty": 5,
+      "type": "fill-in-the-blank",
+      "prompt": "У звіті спростовують припущення про скасування проєкту й через протиставлення називають, що зробили натомість. Доповніть: El proyecto no se ha cancelado, ___ hasta que se resuelva el recurso.",
+      "options": [
+        {
+          "id": "a",
+          "text": "además se ha aplazado"
+        },
+        {
+          "id": "b",
+          "text": "ya que se ha aplazado"
+        },
+        {
+          "id": "c",
+          "text": "es decir, se ha aplazado"
+        },
+        {
+          "id": "d",
+          "text": "sino que se ha aplazado"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Після заперечення sino que вводить правдиву дію, якою замінюють раніше припущену. Es decir подавало б відкладення як переформулювання заперечення.",
+      "exampleEs": "El proyecto no se ha cancelado, sino que se ha aplazado hasta que se resuelva el recurso.",
+      "exampleUk": "Проєкт відклали до рішення за скаргою, про його скасування не йдеться.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C2-04-Q03",
+      "topicId": "C2-04",
+      "level": "C2",
+      "conceptIds": [
+        "denominator-precision-edit"
+      ],
+      "difficulty": 5,
+      "type": "fill-in-the-blank",
+      "prompt": "Заповніть пропуск. Участь підтвердили 40 зі 100 запрошених бібліотек, а анкети повернули 32 із цих 40. El 80 % de las bibliotecas ___ devolvió el cuestionario.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a las que se invitó"
+        },
+        {
+          "id": "b",
+          "text": "que devolvieron el cuestionario"
+        },
+        {
+          "id": "c",
+          "text": "a las que no se invitó"
+        },
+        {
+          "id": "d",
+          "text": "que confirmaron su participación"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Знаменник становить 40 бібліотек, які підтвердили участь. 32/40 дорівнює 80 %, а 32/100 — 32 %.",
+      "exampleEs": "El 80 % de las bibliotecas que confirmaron su participación devolvió el cuestionario.",
+      "exampleUk": "80 % бібліотек, які підтвердили участь, повернули анкету.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C2-04-Q04",
+      "topicId": "C2-04",
+      "level": "C2",
+      "conceptIds": [
+        "referential-precision-edit"
+      ],
+      "difficulty": 5,
+      "type": "fill-in-the-blank",
+      "prompt": "Йдеться про бюджет міської ради. Замість двозначного su поставте точне означення: El ayuntamiento informó a la asociación de que ___ se había reducido.",
+      "options": [
+        {
+          "id": "a",
+          "text": "el presupuesto de la asociación"
+        },
+        {
+          "id": "b",
+          "text": "el presupuesto conjunto"
+        },
+        {
+          "id": "c",
+          "text": "el presupuesto municipal"
+        },
+        {
+          "id": "d",
+          "text": "la cuota de la asociación"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Municipal прямо пов’язує бюджет із міською радою. Присвійне su могло б відсилати до обох учасників.",
+      "exampleEs": "El ayuntamiento informó a la asociación de que el presupuesto municipal se había reducido.",
+      "exampleUk": "Міська рада повідомила об’єднанню, що міський бюджет скоротився.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C2-04-Q05",
+      "topicId": "C2-04",
+      "level": "C2",
+      "conceptIds": [
+        "evidential-mitigation-edit"
+      ],
+      "difficulty": 5,
+      "type": "fill-in-the-blank",
+      "prompt": "Редактор має назвати лише ознаку можливого зв’язку. Оберіть формулу, що залишає питання відкритим: El análisis ___ una posible relación entre ambos fenómenos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "apunta a"
+        },
+        {
+          "id": "b",
+          "text": "demuestra la ausencia de"
+        },
+        {
+          "id": "c",
+          "text": "confirma que existe"
+        },
+        {
+          "id": "d",
+          "text": "descarta"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Apunta a виражає попередню доказову підтримку. Confirma й descarta повідомляли б про остаточний висновок.",
+      "exampleEs": "El análisis apunta a una posible relación entre ambos fenómenos.",
+      "exampleUk": "Аналіз вказує на можливий зв’язок між двома явищами.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C2-04-Q06",
+      "topicId": "C2-04",
+      "level": "C2",
+      "conceptIds": [
+        "unless-restriction-edit"
+      ],
+      "difficulty": 5,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Доступ відкритий, крім випадків, коли архів тимчасово закрито на інвентаризацію.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "El acceso está permitido solo cuando el archivo cierra temporalmente por inventario."
+        },
+        {
+          "id": "b",
+          "text": "El acceso está permitido aunque el archivo cierre temporalmente por inventario."
+        },
+        {
+          "id": "c",
+          "text": "El acceso está permitido salvo cuando el archivo cierra temporalmente por inventario."
+        },
+        {
+          "id": "d",
+          "text": "El acceso está prohibido salvo cuando el archivo cierra temporalmente por inventario."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Salvo cuando вводить виняток із дозволу. Solo cuando дозволяло б доступ саме за умови закриття.",
+      "exampleEs": "El acceso está permitido salvo cuando el archivo cierra temporalmente por inventario.",
+      "exampleUk": "Доступ відкритий, крім випадків, коли архів тимчасово закрито на інвентаризацію.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C2-04-Q07",
+      "topicId": "C2-04",
+      "level": "C2",
+      "conceptIds": [
+        "official-scope-edit"
+      ],
+      "difficulty": 5,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «У цій постанові під надбавкою розуміють лише суму, яку виплачують за роботу вночі.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "A raíz de esta resolución, se pagará un complemento por cualquier turno de trabajo."
+        },
+        {
+          "id": "b",
+          "text": "A efectos de esta resolución, el complemento incluirá todos los gastos ocasionados durante la noche."
+        },
+        {
+          "id": "c",
+          "text": "A propuesta de esta resolución, se abonará el complemento siempre que haya turnos disponibles."
+        },
+        {
+          "id": "d",
+          "text": "A efectos de esta resolución, se entiende por complemento únicamente la cantidad que se abona por el trabajo nocturno."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "A efectos de обмежує визначення цим документом. Se entiende por вводить термін, а únicamente фіксує межу поняття.",
+      "exampleEs": "A efectos de esta resolución, se entiende por complemento únicamente la cantidad que se abona por el trabajo nocturno.",
+      "exampleUk": "У цій постанові під надбавкою розуміють лише суму, яку виплачують за роботу вночі.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C2-04-Q08",
+      "topicId": "C2-04",
+      "level": "C2",
+      "conceptIds": [
+        "joint-approval-edit"
+      ],
+      "difficulty": 5,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Рішення набирає чинності лише після того, як його схвалять обидві комісії.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "La decisión entrará en vigor únicamente después de que la aprueben ambas comisiones."
+        },
+        {
+          "id": "b",
+          "text": "La decisión entrará en vigor en cuanto la apruebe alguna de las comisiones."
+        },
+        {
+          "id": "c",
+          "text": "La decisión entrará en vigor antes de que la aprueben ambas comisiones."
+        },
+        {
+          "id": "d",
+          "text": "La decisión entrará en vigor a menos que la aprueben ambas comisiones."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Ambas означає «обидві». Únicamente después de que встановлює необхідний часовий порядок, а майбутнє схвалення виражено субхунтивом aprueben.",
+      "exampleEs": "La decisión entrará en vigor únicamente después de que la aprueben ambas comisiones.",
+      "exampleUk": "Рішення набирає чинності лише після того, як його схвалять обидві комісії.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C2-04-Q09",
+      "topicId": "C2-04",
+      "level": "C2",
+      "conceptIds": [
+        "concession-with-scope-edit"
+      ],
+      "difficulty": 5,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Навіть якщо результати вдасться відтворити, їхня застосовність за межами вибірки залишиться невизначеною.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si se consiguen reproducir los resultados, quedará demostrada su aplicabilidad fuera de la muestra."
+        },
+        {
+          "id": "b",
+          "text": "Dado que se han reproducido los resultados, su aplicabilidad a toda la población es incuestionable."
+        },
+        {
+          "id": "c",
+          "text": "Aun cuando no se reproduzcan los resultados, su aplicabilidad dentro de la muestra quedará acreditada."
+        },
+        {
+          "id": "d",
+          "text": "Aun si se consiguen reproducir los resultados, su aplicabilidad fuera de la muestra seguirá siendo incierta."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Aun si вводить допущення. Seguirá siendo incierta передає, що невизначеність поза вибіркою збережеться навіть у разі успішного відтворення.",
+      "exampleEs": "Aun si se consiguen reproducir los resultados, su aplicabilidad fuera de la muestra seguirá siendo incierta.",
+      "exampleUk": "Навіть якщо результати вдасться відтворити, їхня застосовність за межами вибірки залишиться невизначеною.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C2-04-Q10",
+      "topicId": "C2-04",
+      "level": "C2",
+      "conceptIds": [
+        "attribution-of-judgment-edit"
+      ],
+      "difficulty": 5,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «El informe recoge la estimación del sindicato sin hacerla suya.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "У звіті висловлено згоду з оцінкою профспілки."
+        },
+        {
+          "id": "b",
+          "text": "У звіті оприлюднено власну оцінку профспілки як організації."
+        },
+        {
+          "id": "c",
+          "text": "У звіті наведено оцінку профспілки. Автори не приєднуються до цієї оцінки."
+        },
+        {
+          "id": "d",
+          "text": "У звіті спростовано оцінку профспілки."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Recoger una estimación означає зафіксувати чи навести оцінку. Sin hacerla suya уточнює, що автори звіту не приєдналися до неї.",
+      "exampleEs": "El informe recoge la estimación del sindicato sin hacerla suya.",
+      "exampleUk": "У звіті наведено оцінку профспілки. Автори не приєднуються до цієї оцінки.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C2-04-Q11",
+      "topicId": "C2-04",
+      "level": "C2",
+      "conceptIds": [
+        "inclusive-deadline-edit"
+      ],
+      "difficulty": 5,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Las alegaciones podrán presentarse hasta el 15 de mayo inclusive.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Заперечення можна подати з 15 травня включно."
+        },
+        {
+          "id": "b",
+          "text": "Заперечення можна подати до 14 травня включно."
+        },
+        {
+          "id": "c",
+          "text": "Заперечення можна подати лише 15 травня."
+        },
+        {
+          "id": "d",
+          "text": "Заперечення можна подати до 15 травня включно."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Hasta позначає кінцеву межу, а inclusive прямо включає зазначений день у період подання.",
+      "exampleEs": "Las alegaciones podrán presentarse hasta el 15 de mayo inclusive.",
+      "exampleUk": "Заперечення можна подати до 15 травня включно.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C2-04-Q12",
+      "topicId": "C2-04",
+      "level": "C2",
+      "conceptIds": [
+        "pending-review-edit"
+      ],
+      "difficulty": 5,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською речення про тендер. «La adjudicación queda supeditada a que se resuelvan las impugnaciones pendientes».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Визначення переможця тендера залежить від вирішення скарг, за якими ще немає рішення."
+        },
+        {
+          "id": "b",
+          "text": "Рішення про переможця тендера автоматично скасують, щойно відкличуть усі скарги."
+        },
+        {
+          "id": "c",
+          "text": "Рішення про переможця тендера вже набрало чинності, попри нерозглянуті скарги."
+        },
+        {
+          "id": "d",
+          "text": "Вибір переможця тендера оскаржать після того, як усі договори виконають."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Quedar supeditado a виражає залежність від умови. Pendientes указує, що питання щодо цих скарг ще відкрите.",
+      "exampleEs": "La adjudicación del contrato queda supeditada a que se resuelvan las impugnaciones pendientes.",
+      "exampleUk": "Визначення переможця тендера залежить від вирішення скарг, за якими ще немає рішення.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C2-04-Q13",
+      "topicId": "C2-04",
+      "level": "C2",
+      "conceptIds": [
+        "complement-preposition-edit"
+      ],
+      "difficulty": 5,
+      "type": "grammar",
+      "prompt": "Редагуєте речення для офіційного листа. У якому варіанті прийменникове керування обох дієслів відповідає літературній нормі?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La dirección se dio cuenta que faltaba un anexo y confirmó que lo incorporaría."
+        },
+        {
+          "id": "b",
+          "text": "La dirección se dio cuenta de que faltaba un anexo y confirmó de que lo incorporaría."
+        },
+        {
+          "id": "c",
+          "text": "La dirección se dio cuenta de que faltaba un anexo y confirmó que lo incorporaría."
+        },
+        {
+          "id": "d",
+          "text": "La dirección se dio cuenta que faltaba un anexo y confirmó de que lo incorporaría."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Darse cuenta de вимагає de навіть перед підрядним реченням. Confirmar у цьому значенні приєднує об’єктне речення без de.",
+      "exampleEs": "La dirección se dio cuenta de que faltaba un anexo y confirmó que lo incorporaría.",
+      "exampleUk": "Керівництво помітило, що бракує додатка, і підтвердило, що долучить його.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C2-04-Q14",
+      "topicId": "C2-04",
+      "level": "C2",
+      "conceptIds": [
+        "adjunct-attachment-edit"
+      ],
+      "difficulty": 5,
+      "type": "grammar",
+      "prompt": "У чернетці «Tras consultar a los vecinos, la propuesta fue modificada» виконавець консультацій прихований. Хто консультувався і хто змінив пропозицію, якщо обидві дії виконала робоча група? Оберіть однозначну редакцію.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tras consultar al grupo de trabajo, los vecinos modificaron la propuesta."
+        },
+        {
+          "id": "b",
+          "text": "Tras consultar a los vecinos, el grupo de trabajo modificó la propuesta."
+        },
+        {
+          "id": "c",
+          "text": "El grupo de trabajo consultó a los vecinos después de modificar la propuesta."
+        },
+        {
+          "id": "d",
+          "text": "Los vecinos modificaron la propuesta sin consultar al grupo de trabajo."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "За спільного виконавця початкового інфінітива й особової форми активне el grupo de trabajo робить обидва зв’язки явними.",
+      "exampleEs": "Tras consultar a los vecinos, el grupo de trabajo modificó la propuesta.",
+      "exampleUk": "Порадившись із мешканцями, робоча група змінила пропозицію.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C2-04-Q15",
+      "topicId": "C2-04",
+      "level": "C2",
+      "conceptIds": [
+        "temporal-gerund-edit"
+      ],
+      "difficulty": 5,
+      "type": "grammar",
+      "prompt": "У чернетці написано «El acta se firmó el lunes, publicándose dos días después». Оберіть редакцію без герундія, яка точно передає, що протокол підписали в понеділок і опублікували в середу.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El acta se firmó el lunes y se publicó dos días antes."
+        },
+        {
+          "id": "b",
+          "text": "El acta se firmó el lunes y se publicó dos días después."
+        },
+        {
+          "id": "c",
+          "text": "El acta se firmó dos días después de su publicación."
+        },
+        {
+          "id": "d",
+          "text": "El acta se firmó y se publicó el lunes."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Дві окремі особові форми з dos días después однозначно ставлять публікацію після підписання.",
+      "exampleEs": "El acta se firmó el lunes y se publicó dos días después.",
+      "exampleUk": "Протокол підписали в понеділок, а опублікували через два дні.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C2-04-Q16",
+      "topicId": "C2-04",
+      "level": "C2",
+      "conceptIds": [
+        "quantifier-scope-edit"
+      ],
+      "difficulty": 5,
+      "type": "grammar",
+      "prompt": "Оберіть редакцію з точним значенням: серед усіх учасників дехто не заповнив анкету, при цьому лишається відкритим, скільки людей її заповнили.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Algunos de los participantes no cumplimentaron el cuestionario."
+        },
+        {
+          "id": "b",
+          "text": "Ninguno de los participantes cumplimentó el cuestionario."
+        },
+        {
+          "id": "c",
+          "text": "Solo uno de los participantes cumplimentó el cuestionario."
+        },
+        {
+          "id": "d",
+          "text": "Todos los participantes cumplimentaron el cuestionario."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Algunos із запереченим присудком називає частину учасників, які не заповнили анкету, і не дає числа тих, хто її заповнив.",
+      "exampleEs": "Algunos de los participantes no cumplimentaron el cuestionario.",
+      "exampleUk": "Дехто з учасників не заповнив анкету.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C2-04-Q17",
+      "topicId": "C2-04",
+      "level": "C2",
+      "conceptIds": [
+        "causal-overstatement-edit"
+      ],
+      "difficulty": 5,
+      "type": "dialogue",
+      "prompt": "Редакторка: «En la muestra, los ingresos subieron tras la reforma. Tenemos fechas, pero no hemos estudiado las causas». Автор має уточнити тезу у звіті. Яка версія зберігає висновок?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La reforma elevó los ingresos de toda la población."
+        },
+        {
+          "id": "b",
+          "text": "Los ingresos ya habían subido cuando empezó la reforma."
+        },
+        {
+          "id": "c",
+          "text": "En la muestra, los ingresos subieron después de la reforma. El análisis no establece qué causó el aumento."
+        },
+        {
+          "id": "d",
+          "text": "El análisis prueba que la reforma no influyó en los ingresos."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Después de фіксує послідовність подій. Друге речення обмежує висновок наявними спостереженнями.",
+      "exampleEs": "En la muestra, los ingresos subieron después de la reforma.",
+      "exampleUk": "У вибірці доходи зросли після реформи.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C2-04-Q18",
+      "topicId": "C2-04",
+      "level": "C2",
+      "conceptIds": [
+        "consistent-terminology-edit"
+      ],
+      "difficulty": 5,
+      "type": "dialogue",
+      "prompt": "Редактор: «En el contrato, la persona arrendataria es quien paga la renta y la persona arrendadora es quien cede el uso. Queremos que quien ocupa el local en virtud de este contrato avise a la otra parte». Яке речення відповідає визначенням?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La persona arrendadora deberá avisar a la arrendataria."
+        },
+        {
+          "id": "b",
+          "text": "La persona arrendataria deberá avisar a la arrendadora."
+        },
+        {
+          "id": "c",
+          "text": "Ambas partes deberán avisarse mutuamente."
+        },
+        {
+          "id": "d",
+          "text": "La persona arrendataria deberá avisar a la agencia inmobiliaria."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "За визначеннями договору приміщення використовує орендар. Він має повідомити орендодавця, який надав право користування.",
+      "exampleEs": "La persona arrendataria deberá avisar a la arrendadora.",
+      "exampleUk": "Орендар має повідомити орендодавця.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C2-04-Q19",
+      "topicId": "C2-04",
+      "level": "C2",
+      "conceptIds": [
+        "textual-chronology-edit"
+      ],
+      "difficulty": 5,
+      "type": "reading",
+      "prompt": "Прочитайте уривок. «El comité recibió veinticuatro solicitudes. Antes de decidir, pidió documentación adicional a siete solicitantes. Seis presentaron los justificantes a tiempo y una desistió. El comité aprobó después dieciocho de las veintitrés solicitudes que seguían en trámite». Яка редакція для короткої довідки зберігає і порядок дій, і межі висновку?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tras solicitar documentación adicional a siete solicitantes y registrarse un desistimiento, el comité aprobó dieciocho de las veintitrés solicitudes en trámite."
+        },
+        {
+          "id": "b",
+          "text": "Tras aprobar dieciocho solicitudes, el comité pidió documentación a las siete personas rechazadas."
+        },
+        {
+          "id": "c",
+          "text": "El comité aprobó las seis solicitudes que aportaron justificantes y archivó las otras dieciocho."
+        },
+        {
+          "id": "d",
+          "text": "El comité aprobó las veintitrés solicitudes que seguían en trámite, aunque exigió justificantes a dieciocho personas."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "У тексті спочатку запитують документи, далі одна особа відкликає заяву й тоді схвалюють 18 з 23. Уривок не уточнює, які рішення отримали ті, хто подав документи.",
+      "exampleEs": "El comité aprobó dieciocho de las veintitrés solicitudes en trámite.",
+      "exampleUk": "Комітет схвалив 18 із 23 заяв, що залишалися на розгляді.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C2-04-Q20",
+      "topicId": "C2-04",
+      "level": "C2",
+      "conceptIds": [
+        "quotation-attribution-edit"
+      ],
+      "difficulty": 5,
+      "type": "reading",
+      "prompt": "Прочитайте уривок. «El informe municipal reproduce dos declaraciones. La asociación vecinal sostiene que el nuevo recorrido reduce las esperas. La empresa que opera el autobús afirma que aún no dispone de datos comparables. Los redactores solo comprueban que el recorrido se modificó en septiembre». Яке формулювання точно передає статус твердження про час очікування?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los redactores verifican que las esperas se redujeron en septiembre."
+        },
+        {
+          "id": "b",
+          "text": "La asociación vecinal atribuye al nuevo recorrido una reducción de las esperas. El informe verifica el mes del cambio de recorrido."
+        },
+        {
+          "id": "c",
+          "text": "La empresa concluye que el cambio de recorrido aumentó las esperas."
+        },
+        {
+          "id": "d",
+          "text": "El informe comprueba que las esperas no variaron tras la modificación."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Покращення приписують маршруту представники мешканців. Автори звіту підтверджують місяць зміни маршруту, а даних для висновку про скорочення очікування в уривку немає.",
+      "exampleEs": "La asociación vecinal atribuye al nuevo recorrido una reducción de las esperas.",
+      "exampleUk": "Об’єднання мешканців пов’язує скорочення очікування з новим маршрутом.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    }
+  ]
+}

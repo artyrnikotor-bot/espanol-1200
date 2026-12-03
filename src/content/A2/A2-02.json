@@ -1,0 +1,692 @@
+{
+  "id": "A2-02",
+  "title": "Присвійні та вказівні слова",
+  "objectives": [
+    "Узгоджувати форми з назвою предмета.",
+    "Розрізняти este, ese, aquel за контекстом.",
+    "Уточнювати власника за допомогою de."
+  ],
+  "theory": "У mi libro та mis llaves число визначає назва речі. Nuestro/nuestra узгоджуються також у роді: nuestra casa, nuestros libros. Su може означати «його», «її», «їхній» або «Ваш», тому власника уточнюють: el bolso de Elena. Este зазвичай указує на предмет біля мовця, ese — ближче до співрозмовника, aquel — віддалений від обох. Esto, eso, aquello не супроводжують іменник.",
+  "questions": [
+    {
+      "id": "A2-02-Q01",
+      "topicId": "A2-02",
+      "level": "A2",
+      "conceptIds": [
+        "possessive-number"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "No encuentro ___ gafas. Son las que uso yo para leer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mi"
+        },
+        {
+          "id": "b",
+          "text": "mío"
+        },
+        {
+          "id": "c",
+          "text": "mis"
+        },
+        {
+          "id": "d",
+          "text": "mía"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Перед множиною gafas потрібен присвійний прикметник mis. Він указує на мовця як власника.",
+      "exampleEs": "No encuentro mis gafas.",
+      "exampleUk": "Я не можу знайти свої окуляри.",
+      "curriculumReference": "PCIC A1-A2: Gramática, posesivos y demostrativos"
+    },
+    {
+      "id": "A2-02-Q02",
+      "topicId": "A2-02",
+      "level": "A2",
+      "conceptIds": [
+        "possessive-agreement"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Este es ___ nuevo barrio. Aquí vivimos mi pareja y yo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nuestra"
+        },
+        {
+          "id": "b",
+          "text": "nuestras"
+        },
+        {
+          "id": "c",
+          "text": "nuestro"
+        },
+        {
+          "id": "d",
+          "text": "nuestros"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Barrio — чоловічий рід, однина. Для групи з мовцем потрібне nuestro.",
+      "exampleEs": "Este es nuestro nuevo barrio.",
+      "exampleUk": "Це наш новий район.",
+      "curriculumReference": "PCIC A1-A2: Gramática, posesivos y demostrativos"
+    },
+    {
+      "id": "A2-02-Q03",
+      "topicId": "A2-02",
+      "level": "A2",
+      "conceptIds": [
+        "demonstrative-near"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "___ bufanda que llevo en la mano es de lana. (ця)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estos"
+        },
+        {
+          "id": "b",
+          "text": "Este"
+        },
+        {
+          "id": "c",
+          "text": "Esto"
+        },
+        {
+          "id": "d",
+          "text": "Esta"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Bufanda — жіночий рід. Для предмета в руці мовця підходить esta.",
+      "exampleEs": "Esta bufanda que llevo en la mano es de lana.",
+      "exampleUk": "Цей шарф у мене в руці вовняний.",
+      "curriculumReference": "PCIC A1-A2: Gramática, posesivos y demostrativos"
+    },
+    {
+      "id": "A2-02-Q04",
+      "topicId": "A2-02",
+      "level": "A2",
+      "conceptIds": [
+        "demonstrative-far"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Mira ___ montañas de allí, lejos de los dos. (он ті)",
+      "options": [
+        {
+          "id": "a",
+          "text": "aquellas"
+        },
+        {
+          "id": "b",
+          "text": "aquellos"
+        },
+        {
+          "id": "c",
+          "text": "aquella"
+        },
+        {
+          "id": "d",
+          "text": "aquello"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Для явно віддалених montañas потрібне вказівне слово жіночого роду множини aquellas.",
+      "exampleEs": "Mira aquellas montañas de allí, lejos de los dos.",
+      "exampleUk": "Поглянь на он ті далекі гори.",
+      "curriculumReference": "PCIC A1-A2: Gramática, posesivos y demostrativos"
+    },
+    {
+      "id": "A2-02-Q05",
+      "topicId": "A2-02",
+      "level": "A2",
+      "conceptIds": [
+        "possessive-tonic"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "¿Es tuyo este cuaderno? — Sí, es ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mío"
+        },
+        {
+          "id": "b",
+          "text": "mi"
+        },
+        {
+          "id": "c",
+          "text": "mía"
+        },
+        {
+          "id": "d",
+          "text": "mis"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Після es вживаємо наголошену форму mío, узгоджену з cuaderno в чоловічому роді однини.",
+      "exampleEs": "Sí, el cuaderno es mío.",
+      "exampleUk": "Так, зошит мій.",
+      "curriculumReference": "PCIC A1-A2: Gramática, posesivos y demostrativos"
+    },
+    {
+      "id": "A2-02-Q06",
+      "topicId": "A2-02",
+      "level": "A2",
+      "conceptIds": [
+        "possessive-agreement"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Наші двоюрідні сестри живуть у Більбао.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nuestros primos viven en Bilbao."
+        },
+        {
+          "id": "b",
+          "text": "Vuestras primas viven en Bilbao."
+        },
+        {
+          "id": "c",
+          "text": "Nuestras primas viven en Bilbao."
+        },
+        {
+          "id": "d",
+          "text": "Nuestra prima vive en Bilbao."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Primas — жіночий рід і множина, тому «наші» має форму nuestras.",
+      "exampleEs": "Nuestras primas viven en Bilbao.",
+      "exampleUk": "Наші двоюрідні сестри живуть у Більбао.",
+      "curriculumReference": "PCIC A1-A2: Gramática, posesivos y demostrativos"
+    },
+    {
+      "id": "A2-02-Q07",
+      "topicId": "A2-02",
+      "level": "A2",
+      "conceptIds": [
+        "demonstrative-near"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ці ключі тут, у мене в руці, від гаража.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Esa llave que tienes ahí es del garaje."
+        },
+        {
+          "id": "b",
+          "text": "Estos libros que tengo aquí son del garaje."
+        },
+        {
+          "id": "c",
+          "text": "Estas llaves que tengo en la mano son del garaje."
+        },
+        {
+          "id": "d",
+          "text": "Aquellas llaves de allí son del garaje."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Estas llaves позначає предмети жіночого роду в множині поряд із мовцем. Del garaje уточнює призначення ключів.",
+      "exampleEs": "Estas llaves que tengo en la mano son del garaje.",
+      "exampleUk": "Ці ключі тут, у мене в руці, від гаража.",
+      "curriculumReference": "PCIC A1-A2: Gramática, posesivos y demostrativos"
+    },
+    {
+      "id": "A2-02-Q08",
+      "topicId": "A2-02",
+      "level": "A2",
+      "conceptIds": [
+        "possessive-tonic"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ця куртка моя.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Esta chaqueta es suya."
+        },
+        {
+          "id": "b",
+          "text": "Esta chaqueta es mía."
+        },
+        {
+          "id": "c",
+          "text": "Estas chaquetas son mías."
+        },
+        {
+          "id": "d",
+          "text": "Este abrigo es tuyo."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Наголошена присвійна форма mía узгоджується з chaqueta.",
+      "exampleEs": "Esta chaqueta es mía.",
+      "exampleUk": "Ця куртка моя.",
+      "curriculumReference": "PCIC A1-A2: Gramática, posesivos y demostrativos"
+    },
+    {
+      "id": "A2-02-Q09",
+      "topicId": "A2-02",
+      "level": "A2",
+      "conceptIds": [
+        "possessive-explicit"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Це велосипед Маркоса.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Marcos va en mi bicicleta."
+        },
+        {
+          "id": "b",
+          "text": "Es la bicicleta para Marcos."
+        },
+        {
+          "id": "c",
+          "text": "Es la bicicleta de Marcos."
+        },
+        {
+          "id": "d",
+          "text": "Marcos quiere una bicicleta."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Конструкція de Marcos називає власника. Para Marcos означало б призначення, а не обов’язково власність.",
+      "exampleEs": "Es la bicicleta de Marcos.",
+      "exampleUk": "Це велосипед Маркоса.",
+      "curriculumReference": "PCIC A1-A2: Gramática, posesivos y demostrativos"
+    },
+    {
+      "id": "A2-02-Q10",
+      "topicId": "A2-02",
+      "level": "A2",
+      "conceptIds": [
+        "demonstrative-neutral"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Як перекласти «¿Qué es eso que tienes ahí?» українською?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Що то в тебе там?"
+        },
+        {
+          "id": "b",
+          "text": "Хто в тебе там?"
+        },
+        {
+          "id": "c",
+          "text": "Що це в мене тут?"
+        },
+        {
+          "id": "d",
+          "text": "Де твоя річ?"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Eso самостійно вказує на щось, що ще не названо. Tienes ahí відносить це до співрозмовника.",
+      "exampleEs": "¿Qué es eso que tienes ahí?",
+      "exampleUk": "Що то в тебе там?",
+      "curriculumReference": "PCIC A1-A2: Gramática, posesivos y demostrativos"
+    },
+    {
+      "id": "A2-02-Q11",
+      "topicId": "A2-02",
+      "level": "A2",
+      "conceptIds": [
+        "possessive-person"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Як перекласти «Vuestro tren sale a las cinco.» українською?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ваш потяг відправляється о п’ятій."
+        },
+        {
+          "id": "b",
+          "text": "Наш потяг відправляється о п’ятій."
+        },
+        {
+          "id": "c",
+          "text": "Їхні потяги прибувають о п’ятій."
+        },
+        {
+          "id": "d",
+          "text": "Твій потяг відправляється о п’ятнадцятій."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Vuestro відповідає vosotros і означає, що мовець звертається до кількох людей. Sale — відправляється.",
+      "exampleEs": "Vuestro tren sale a las cinco.",
+      "exampleUk": "Ваш потяг відправляється о п’ятій.",
+      "curriculumReference": "PCIC A1-A2: Gramática, posesivos y demostrativos"
+    },
+    {
+      "id": "A2-02-Q12",
+      "topicId": "A2-02",
+      "level": "A2",
+      "conceptIds": [
+        "possessive-tonic"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Як перекласти «La bicicleta roja es suya, de Clara.» українською?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Червоний велосипед належить мені."
+        },
+        {
+          "id": "b",
+          "text": "Червоний велосипед належить Кларі."
+        },
+        {
+          "id": "c",
+          "text": "Клара позичила мені червоний велосипед."
+        },
+        {
+          "id": "d",
+          "text": "Клара хоче купити червоний велосипед."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Suya виражає належність. Додане de Clara точно називає власницю.",
+      "exampleEs": "La bicicleta roja es suya, de Clara.",
+      "exampleUk": "Червоний велосипед належить Кларі.",
+      "curriculumReference": "PCIC A1-A2: Gramática, posesivos y demostrativos"
+    },
+    {
+      "id": "A2-02-Q13",
+      "topicId": "A2-02",
+      "level": "A2",
+      "conceptIds": [
+        "demonstrative-neutral"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яке речення правильно вживає нейтральне esto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Esto paquete es para ti."
+        },
+        {
+          "id": "b",
+          "text": "Esto es para ti."
+        },
+        {
+          "id": "c",
+          "text": "Estos es para ti."
+        },
+        {
+          "id": "d",
+          "text": "Esto son para ti."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Esto вживається самостійно, коли мовець указує на річ без назви.",
+      "exampleEs": "Esto es para ti.",
+      "exampleUk": "Це для тебе.",
+      "curriculumReference": "PCIC A1-A2: Gramática, posesivos y demostrativos"
+    },
+    {
+      "id": "A2-02-Q14",
+      "topicId": "A2-02",
+      "level": "A2",
+      "conceptIds": [
+        "possessive-person"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яка фраза означає «ваш будинок» при звертанні до vosotros?",
+      "options": [
+        {
+          "id": "a",
+          "text": "nuestro casa"
+        },
+        {
+          "id": "b",
+          "text": "vuestras casa"
+        },
+        {
+          "id": "c",
+          "text": "vuestro casa"
+        },
+        {
+          "id": "d",
+          "text": "vuestra casa"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Із vosotros обираємо vuestro, а до жіночого роду casa потрібна форма vuestra.",
+      "exampleEs": "Vuestra casa tiene patio.",
+      "exampleUk": "У вашому будинку є подвір’я.",
+      "curriculumReference": "PCIC A1-A2: Gramática, posesivos y demostrativos"
+    },
+    {
+      "id": "A2-02-Q15",
+      "topicId": "A2-02",
+      "level": "A2",
+      "conceptIds": [
+        "demonstrative-agreement"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "У якому питанні вказівне слово узгоджене з pantalones?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Cuánto cuestan esas pantalones?"
+        },
+        {
+          "id": "b",
+          "text": "¿Cuánto cuestan esos pantalones?"
+        },
+        {
+          "id": "c",
+          "text": "¿Cuánto cuestan ese pantalones?"
+        },
+        {
+          "id": "d",
+          "text": "¿Cuánto cuestan eso pantalones?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Pantalones — чоловічий рід і множина. Відповідна форма — esos.",
+      "exampleEs": "¿Cuánto cuestan esos pantalones?",
+      "exampleUk": "Скільки коштують ті штани?",
+      "curriculumReference": "PCIC A1-A2: Gramática, posesivos y demostrativos"
+    },
+    {
+      "id": "A2-02-Q16",
+      "topicId": "A2-02",
+      "level": "A2",
+      "conceptIds": [
+        "possessive-number"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Який напис правильно позначає «її валізи»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "su maletas"
+        },
+        {
+          "id": "b",
+          "text": "suyos maletas"
+        },
+        {
+          "id": "c",
+          "text": "suya maletas"
+        },
+        {
+          "id": "d",
+          "text": "sus maletas"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Перед іменником у множині ставимо sus, незалежно від кількості власників.",
+      "exampleEs": "Sus maletas pesan mucho.",
+      "exampleUk": "Її валізи дуже важкі.",
+      "curriculumReference": "PCIC A1-A2: Gramática, posesivos y demostrativos"
+    },
+    {
+      "id": "A2-02-Q17",
+      "topicId": "A2-02",
+      "level": "A2",
+      "conceptIds": [
+        "demonstrative-listener"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "У крамниці синій шалик у руках продавця. Як попросити саме той шалик біля співрозмовника, вживши ese?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Esa bufanda que tiene usted en la mano, por favor."
+        },
+        {
+          "id": "b",
+          "text": "Este gorro que tengo aquí, por favor."
+        },
+        {
+          "id": "c",
+          "text": "Aquellos guantes de allí, por favor."
+        },
+        {
+          "id": "d",
+          "text": "Estos zapatos de aquí, por favor."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Esa — жіноча форма від ese. Слова que tiene usted en la mano точно визначають потрібний шалик.",
+      "exampleEs": "Esa bufanda que tiene usted en la mano, por favor.",
+      "exampleUk": "Той шалик, який у вас у руці, будь ласка.",
+      "curriculumReference": "PCIC A1-A2: Gramática, posesivos y demostrativos"
+    },
+    {
+      "id": "A2-02-Q18",
+      "topicId": "A2-02",
+      "level": "A2",
+      "conceptIds": [
+        "possessive-tonic"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "Колега запитує «¿De quién son estas botas?». Обидва чоботи ваші. Як відповісти?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son míos."
+        },
+        {
+          "id": "b",
+          "text": "Son mía."
+        },
+        {
+          "id": "c",
+          "text": "Son de ti."
+        },
+        {
+          "id": "d",
+          "text": "Son mías."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Botas жіночого роду і в множині, тому після son потрібне mías.",
+      "exampleEs": "Son mías.",
+      "exampleUk": "Вони мої.",
+      "curriculumReference": "PCIC A1-A2: Gramática, posesivos y demostrativos"
+    },
+    {
+      "id": "A2-02-Q19",
+      "topicId": "A2-02",
+      "level": "A2",
+      "conceptIds": [
+        "possessive-explicit"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«Hay dos cargadores. El de Luis está en la mesa. Pilar guarda el suyo en su propia mochila». Де зарядний пристрій Пілар?",
+      "options": [
+        {
+          "id": "a",
+          "text": "На столі."
+        },
+        {
+          "id": "b",
+          "text": "У рюкзаку Луїса."
+        },
+        {
+          "id": "c",
+          "text": "Біля розетки."
+        },
+        {
+          "id": "d",
+          "text": "У її рюкзаку."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "El suyo замінює el cargador de Pilar. Пілар кладе його у свій рюкзак, а зарядний пристрій Луїса лежить на столі.",
+      "exampleEs": "El cargador de Pilar está en su mochila.",
+      "exampleUk": "Зарядний пристрій Пілар у її рюкзаку.",
+      "curriculumReference": "PCIC A1-A2: Gramática, posesivos y demostrativos"
+    },
+    {
+      "id": "A2-02-Q20",
+      "topicId": "A2-02",
+      "level": "A2",
+      "conceptIds": [
+        "demonstrative-far"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«Esta foto de aquí es de mi calle. Aquella del fondo es de la plaza». Яке зображення площі має на увазі мовець?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ближнє фото вулиці."
+        },
+        {
+          "id": "b",
+          "text": "Далеке фото на задньому плані."
+        },
+        {
+          "id": "c",
+          "text": "Обидва фото."
+        },
+        {
+          "id": "d",
+          "text": "Фото в кишені мовця."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Aquella del fondo протиставляє далеке фото ближньому, позначеному як esta de aquí.",
+      "exampleEs": "Aquella foto es de la plaza.",
+      "exampleUk": "На он тій фотографії площа.",
+      "curriculumReference": "PCIC A1-A2: Gramática, posesivos y demostrativos"
+    }
+  ]
+}

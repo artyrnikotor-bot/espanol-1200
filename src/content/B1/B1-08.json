@@ -1,0 +1,692 @@
+{
+  "id": "B1-08",
+  "title": "Поєднання ненаголошених займенників",
+  "objectives": [
+    "Замінювати предмет і адресата двома займенниками",
+    "Визначати, до чого відсилають se, lo, la, los і las",
+    "Приєднувати займенники до наказової форми та інфінітива"
+  ],
+  "theory": "Назвіть спершу адресата (me, te, nos, os), потім предмет (lo, la, los, las). Перед lo, la, los, las форми le й les переходять у se. Doy las entradas a Ana → Se las doy. Число las залежить від кількості квитків. У Se lo envío a mis padres форма lo може замінювати один документ. Зі стверджувальним наказом займенники пишуть разом: Dámelo. Із заперечним наказом їх ставлять перед дієсловом: No me lo des. Перед відмінюваною формою або після інфінітива можна сказати Me lo puedes contar або Puedes contármelo.",
+  "questions": [
+    {
+      "id": "B1-08-Q01",
+      "topicId": "B1-08",
+      "level": "B1",
+      "conceptIds": [
+        "clitic-recipient"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "У відповіді замініть додатки la foto та a Pablo займенниками. — ¿Le has enseñado la foto a Pablo? Sí, ___ he enseñado.",
+      "options": [
+        {
+          "id": "a",
+          "text": "se la"
+        },
+        {
+          "id": "b",
+          "text": "le la"
+        },
+        {
+          "id": "c",
+          "text": "se lo"
+        },
+        {
+          "id": "d",
+          "text": "la se"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Адресат Pablo дає le, що перед la переходить у se. Foto має жіночий рід і стоїть в однині.",
+      "exampleEs": "¿Le has enseñado la foto a Pablo? Sí, se la he enseñado.",
+      "exampleUk": "Ти показав Пабло фото? Так, я йому його показав.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pronombres personales átonos"
+    },
+    {
+      "id": "B1-08-Q02",
+      "topicId": "B1-08",
+      "level": "B1",
+      "conceptIds": [
+        "clitic-order"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Йдеться про два аркуші, які передали нам. — Los dos planos, Marta ___ entregó ayer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "los nos"
+        },
+        {
+          "id": "b",
+          "text": "nos las"
+        },
+        {
+          "id": "c",
+          "text": "nos lo"
+        },
+        {
+          "id": "d",
+          "text": "nos los"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Nos позначає отримувача, los замінює planos. Займенник адресата передує прямому додатку.",
+      "exampleEs": "Los dos planos, Marta nos los entregó ayer.",
+      "exampleUk": "Марта передала нам обидва плани вчора.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pronombres personales átonos"
+    },
+    {
+      "id": "B1-08-Q03",
+      "topicId": "B1-08",
+      "level": "B1",
+      "conceptIds": [
+        "clitic-attachment"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Стверджувальний наказ одній подрузі. — Es mi bufanda. Por favor, ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "devuélvemelo"
+        },
+        {
+          "id": "b",
+          "text": "devolvédmela"
+        },
+        {
+          "id": "c",
+          "text": "devuélvemela"
+        },
+        {
+          "id": "d",
+          "text": "me la devuelve"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Наказ для tú — devuelve. Приєднуємо me та la, бо bufanda жіночого роду. Для збереження наголосу пишемо devuélvemela.",
+      "exampleEs": "Es mi bufanda. Por favor, devuélvemela.",
+      "exampleUk": "Це мій шарф. Будь ласка, поверни його мені.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pronombres personales átonos"
+    },
+    {
+      "id": "B1-08-Q04",
+      "topicId": "B1-08",
+      "level": "B1",
+      "conceptIds": [
+        "clitic-negative"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Ви з подругою домовилися поки приховати від сестри новину. — A mi hermana, la noticia todavía no ___ cuentes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "se lo"
+        },
+        {
+          "id": "b",
+          "text": "le la"
+        },
+        {
+          "id": "c",
+          "text": "la se"
+        },
+        {
+          "id": "d",
+          "text": "se la"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Перед cuentes потрібні se (сестрі) та la (новину). Перед la форма le переходить у se.",
+      "exampleEs": "A mi hermana, la noticia todavía no se la cuentes.",
+      "exampleUk": "Моїй сестрі поки не розповідай цю новину.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pronombres personales átonos"
+    },
+    {
+      "id": "B1-08-Q05",
+      "topicId": "B1-08",
+      "level": "B1",
+      "conceptIds": [
+        "clitic-vosotros"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Господар пропонує гостям на vosotros показати свій сад. — ¿Mi jardín? Si queréis, ___ enseño ahora.",
+      "options": [
+        {
+          "id": "a",
+          "text": "os la"
+        },
+        {
+          "id": "b",
+          "text": "se os"
+        },
+        {
+          "id": "c",
+          "text": "os lo"
+        },
+        {
+          "id": "d",
+          "text": "te lo"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Os означає «вам» при звертанні на vosotros. Слово jardín замінюємо чоловічим lo.",
+      "exampleEs": "¿Mi jardín? Si queréis, os lo enseño ahora.",
+      "exampleUk": "Мій сад? Якщо хочете, я вам його зараз покажу.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pronombres personales átonos"
+    },
+    {
+      "id": "B1-08-Q06",
+      "topicId": "B1-08",
+      "level": "B1",
+      "conceptIds": [
+        "clitic-recipient"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я надішлю їй їх завтра. Йдеться про листівки (las postales).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se la enviaré mañana."
+        },
+        {
+          "id": "b",
+          "text": "Se los enviaré mañana."
+        },
+        {
+          "id": "c",
+          "text": "Me las enviará mañana."
+        },
+        {
+          "id": "d",
+          "text": "Se las enviaré mañana."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Жіночий рід і множина postales вимагають las. Se перед las передає «їй», а enviaré означає «я надішлю».",
+      "exampleEs": "Se las enviaré mañana.",
+      "exampleUk": "Я надішлю їй їх завтра.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pronombres personales átonos"
+    },
+    {
+      "id": "B1-08-Q07",
+      "topicId": "B1-08",
+      "level": "B1",
+      "conceptIds": [
+        "clitic-negative"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Не продавай його нам. Йдеться про самокат (el patinete).",
+      "options": [
+        {
+          "id": "a",
+          "text": "No os lo vendas."
+        },
+        {
+          "id": "b",
+          "text": "No nos lo vendas."
+        },
+        {
+          "id": "c",
+          "text": "No nos lo vendes."
+        },
+        {
+          "id": "d",
+          "text": "No nos la vendas."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Заперечне прохання до однієї людини вимагає no vendas. Nos позначає адресатів, lo — предмет чоловічого роду.",
+      "exampleEs": "No nos lo vendas.",
+      "exampleUk": "Не продавай нам цей самокат.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pronombres personales átonos"
+    },
+    {
+      "id": "B1-08-Q08",
+      "topicId": "B1-08",
+      "level": "B1",
+      "conceptIds": [
+        "clitic-reflexive"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Цю куртку я вдягаю на себе вранці.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Esta chaqueta me lo pongo por la mañana."
+        },
+        {
+          "id": "b",
+          "text": "Esta chaqueta me la pone por la mañana."
+        },
+        {
+          "id": "c",
+          "text": "Esta chaqueta me la pongo por la mañana."
+        },
+        {
+          "id": "d",
+          "text": "Esta chaqueta te la pongo por la mañana."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Me з pongo показує дію на себе. La повторює винесений на початок прямий додаток esta chaqueta.",
+      "exampleEs": "Esta chaqueta me la pongo por la mañana.",
+      "exampleUk": "Цю куртку я вдягаю на себе вранці.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pronombres personales átonos"
+    },
+    {
+      "id": "B1-08-Q09",
+      "topicId": "B1-08",
+      "level": "B1",
+      "conceptIds": [
+        "clitic-infinitive"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Можеш їх мені прочитати? Йдеться про повідомлення (los mensajes).",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Puedes leértelos?"
+        },
+        {
+          "id": "b",
+          "text": "¿Puedes leérmelas?"
+        },
+        {
+          "id": "c",
+          "text": "¿Puedo leértelos?"
+        },
+        {
+          "id": "d",
+          "text": "¿Puedes leérmelos?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "В інфінітиві leérmelos поєднано leer, me та los. Puedes звернено до співрозмовника.",
+      "exampleEs": "¿Puedes leérmelos?",
+      "exampleUk": "Можеш їх мені прочитати?",
+      "curriculumReference": "PCIC B1-B2: Gramática, pronombres personales átonos"
+    },
+    {
+      "id": "B1-08-Q10",
+      "topicId": "B1-08",
+      "level": "B1",
+      "conceptIds": [
+        "clitic-number"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. A los vecinos les faltaba un sello, así que se lo regalé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Сусідові бракувало марок, тож я йому їх подарував."
+        },
+        {
+          "id": "b",
+          "text": "Мені бракувало марки, тож сусіди мені її подарували."
+        },
+        {
+          "id": "c",
+          "text": "Сусідам бракувало однієї марки, тож я їм її подарував."
+        },
+        {
+          "id": "d",
+          "text": "Сусідам бракувало марок, тож я попросив їх подарувати мені одну."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Se стосується сусідів, а lo — однієї марки, un sello. Regalé передає дію мовця.",
+      "exampleEs": "A los vecinos les faltaba un sello, así que se lo regalé.",
+      "exampleUk": "Сусідам бракувало однієї марки, тож я їм її подарував.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pronombres personales átonos"
+    },
+    {
+      "id": "B1-08-Q11",
+      "topicId": "B1-08",
+      "level": "B1",
+      "conceptIds": [
+        "clitic-order"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Las recetas, mi abuela nos las dictó por teléfono.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ми продиктували бабусі рецепти телефоном."
+        },
+        {
+          "id": "b",
+          "text": "Рецепти бабуся продиктувала нам телефоном."
+        },
+        {
+          "id": "c",
+          "text": "Бабуся продиктувала їм рецепти телефоном."
+        },
+        {
+          "id": "d",
+          "text": "Бабуся попросила нас продиктувати рецепти телефоном."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Підмет — mi abuela. Nos вказує, кому вона диктувала, а las повторює recetas.",
+      "exampleEs": "Las recetas, mi abuela nos las dictó por teléfono.",
+      "exampleUk": "Рецепти бабуся продиктувала нам телефоном.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pronombres personales átonos"
+    },
+    {
+      "id": "B1-08-Q12",
+      "topicId": "B1-08",
+      "level": "B1",
+      "conceptIds": [
+        "clitic-infinitive"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. El código es secreto. No puedo decírtelo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Код таємний. Я не можу тобі його сказати."
+        },
+        {
+          "id": "b",
+          "text": "Код таємний. Я вже сказав його тобі."
+        },
+        {
+          "id": "c",
+          "text": "Код таємний. Ти не можеш мені його сказати."
+        },
+        {
+          "id": "d",
+          "text": "Код таємний. Я не хочу, щоб ти його змінив."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "У decírtelo займенник te називає адресата. No puedo стосується можливості мовця.",
+      "exampleEs": "El código es secreto. No puedo decírtelo.",
+      "exampleUk": "Код таємний. Я не можу тобі його сказати.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pronombres personales átonos"
+    },
+    {
+      "id": "B1-08-Q13",
+      "topicId": "B1-08",
+      "level": "B1",
+      "conceptIds": [
+        "clitic-number"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Оберіть речення про один ключ (una llave), який ви повернули трьом подругам.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A mis tres amigas se la devolví."
+        },
+        {
+          "id": "b",
+          "text": "A mis tres amigas se las devolví."
+        },
+        {
+          "id": "c",
+          "text": "A mis tres amigas les la devolví."
+        },
+        {
+          "id": "d",
+          "text": "A mis tres amigas se lo devolví."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "La позначає один ключ жіночого роду. Кількість адресаток не змінює числа цього займенника.",
+      "exampleEs": "A mis tres amigas se la devolví.",
+      "exampleUk": "Я повернув моїм трьом подругам ключ.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pronombres personales átonos"
+    },
+    {
+      "id": "B1-08-Q14",
+      "topicId": "B1-08",
+      "level": "B1",
+      "conceptIds": [
+        "clitic-attachment"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Виберіть правильно написаний наказ до tú зі значенням «передай мені його» щодо el cuaderno.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me lo pasas ayer."
+        },
+        {
+          "id": "b",
+          "text": "Pásamelo."
+        },
+        {
+          "id": "c",
+          "text": "Pásamélo."
+        },
+        {
+          "id": "d",
+          "text": "Pása me lo."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "До наказової форми pasa приєднуємо me та lo. Наголос зберігається на першому складі слова pásamelo.",
+      "exampleEs": "Pásamelo.",
+      "exampleUk": "Передай мені зошит.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pronombres personales átonos"
+    },
+    {
+      "id": "B1-08-Q15",
+      "topicId": "B1-08",
+      "level": "B1",
+      "conceptIds": [
+        "clitic-infinitive"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Знайдіть граматично правильне речення з двома займенниками перед puedes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me puedes las guardar."
+        },
+        {
+          "id": "b",
+          "text": "Me las puedes guardar."
+        },
+        {
+          "id": "c",
+          "text": "Me las puedes guardarlas."
+        },
+        {
+          "id": "d",
+          "text": "Las me puedes guardar."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Обидва ненаголошені займенники утворюють групу me las. Якщо вона стоїть перед puedes, повторно приєднувати las до guardar не слід.",
+      "exampleEs": "Me las puedes guardar.",
+      "exampleUk": "Можеш зберегти їх для мене?",
+      "curriculumReference": "PCIC B1-B2: Gramática, pronombres personales átonos"
+    },
+    {
+      "id": "B1-08-Q16",
+      "topicId": "B1-08",
+      "level": "B1",
+      "conceptIds": [
+        "clitic-negative"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Оберіть прохання до групи друзів на vosotros, щоб мені не показували квитанції (los recibos).",
+      "options": [
+        {
+          "id": "a",
+          "text": "No os los enseñéis."
+        },
+        {
+          "id": "b",
+          "text": "No enseñádmelos."
+        },
+        {
+          "id": "c",
+          "text": "No me las enseñéis."
+        },
+        {
+          "id": "d",
+          "text": "No me los enseñéis."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Для vosotros заперечний наказ — no enseñéis. Me los стоїть перед дієсловом.",
+      "exampleEs": "No me los enseñéis.",
+      "exampleUk": "Не показуйте мені квитанції.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pronombres personales átonos"
+    },
+    {
+      "id": "B1-08-Q17",
+      "topicId": "B1-08",
+      "level": "B1",
+      "conceptIds": [
+        "clitic-recipient"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "У бібліотеці. «Necesito el diccionario esta tarde. ¿Me lo prestas?» Ви погоджуєтесь позичити його співрозмовниці. Що скажете?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Claro, te lo presto."
+        },
+        {
+          "id": "b",
+          "text": "Claro, me prestas dos."
+        },
+        {
+          "id": "c",
+          "text": "Claro, me lo prestas."
+        },
+        {
+          "id": "d",
+          "text": "Claro, te la presto."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "У відповіді адресат змінився: te звернено до людини, яка просить. Lo замінює el diccionario.",
+      "exampleEs": "Te lo presto hasta mañana.",
+      "exampleUk": "Позичаю його тобі до завтра.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pronombres personales átonos"
+    },
+    {
+      "id": "B1-08-Q18",
+      "topicId": "B1-08",
+      "level": "B1",
+      "conceptIds": [
+        "clitic-order"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "Сусід питає: «¿Quién os ha dejado estas sillas?» Ви говорите від імені своєї родини та називаєте Інес. Як відповісти?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se las hemos dejado a Inés."
+        },
+        {
+          "id": "b",
+          "text": "Nos las ha dejado Inés."
+        },
+        {
+          "id": "c",
+          "text": "Os las ha dejado Inés."
+        },
+        {
+          "id": "d",
+          "text": "Nos los ha dejado Inés."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "У запитанні os позначає вас. У відповіді від імені групи вживаємо nos. Sillas замінює las.",
+      "exampleEs": "Inés nos las ha dejado para la fiesta.",
+      "exampleUk": "Інес позичила їх нам для свята.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pronombres personales átonos"
+    },
+    {
+      "id": "B1-08-Q19",
+      "topicId": "B1-08",
+      "level": "B1",
+      "conceptIds": [
+        "clitic-reference"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "Прочитайте повідомлення. «Le pedí a Leo el cargador. Me dijo que estaba en su mochila y que me lo traería al salir de clase». Що Лео збирався зробити?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Принести оповідачеві зарядний пристрій після занять."
+        },
+        {
+          "id": "b",
+          "text": "Залишити зарядний пристрій в аудиторії."
+        },
+        {
+          "id": "c",
+          "text": "Віддати свій рюкзак викладачеві перед заняттями."
+        },
+        {
+          "id": "d",
+          "text": "Попросити оповідача принести рюкзак."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "У me lo traería займенник me стосується оповідача, lo замінює el cargador. Al salir de clase задає час.",
+      "exampleEs": "Leo me lo traería al salir de clase.",
+      "exampleUk": "Лео збирався принести мені його після занять.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pronombres personales átonos"
+    },
+    {
+      "id": "B1-08-Q20",
+      "topicId": "B1-08",
+      "level": "B1",
+      "conceptIds": [
+        "clitic-reference"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "Прочитайте записку. «Hay una carpeta para Ana y unos sobres para Luis. La carpeta ya está en la mesa de Ana. Los sobres se los daré en persona». Що передадуть особисто?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Теку й конверти Ані."
+        },
+        {
+          "id": "b",
+          "text": "Конверти Ані."
+        },
+        {
+          "id": "c",
+          "text": "Конверти Луїсові."
+        },
+        {
+          "id": "d",
+          "text": "Теку Луїсові."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Los відсилає до los sobres, а se — до їхнього адресата Luis. Тека вже на столі Ани.",
+      "exampleEs": "Los sobres se los daré a Luis.",
+      "exampleUk": "Конверти я віддам Луїсові.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pronombres personales átonos"
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+{
+  "id": "A2-09",
+  "title": "Основні форми наказового способу",
+  "objectives": [
+    "Дати інструкцію на tú",
+    "Звернутися до групи на vosotros",
+    "Упізнати ввічливе прохання"
+  ],
+  "theory": "У стверджувальному наказі для tú вживаємо habla, come, abre. Серед частих винятків — ven, di, sal, haz, ten, ve, pon, sé. Для vosotros замініть кінцеве -r інфінітива на -d: pasad. Займенник приєднується до стверджувального наказу: dime, siéntate. Для ввічливого звертання до однієї особи вживають, наприклад, pase або firme. Не плутайте ven («підійди») з ve («іди»).",
+  "questions": [
+    {
+      "id": "A2-09-Q01",
+      "topicId": "A2-09",
+      "level": "A2",
+      "conceptIds": [
+        "imperative-tu"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Lucía, ___ la puerta, por favor. Попросіть одну подругу відчинити двері.",
+      "options": [
+        {
+          "id": "a",
+          "text": "abrid"
+        },
+        {
+          "id": "b",
+          "text": "abren"
+        },
+        {
+          "id": "c",
+          "text": "abro"
+        },
+        {
+          "id": "d",
+          "text": "abre"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Стверджувальний наказ від abrir для tú — abre. Ім’я перед комою позначає адресатку.",
+      "exampleEs": "Lucía, abre la puerta, por favor.",
+      "exampleUk": "Лусіє, відчини двері, будь ласка.",
+      "curriculumReference": "PCIC A1-A2: Gramática, imperativo afirmativo"
+    },
+    {
+      "id": "A2-09-Q02",
+      "topicId": "A2-09",
+      "level": "A2",
+      "conceptIds": [
+        "imperative-vosotros"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Chicos, ___ aquí un momento. Зверніться на vosotros.",
+      "options": [
+        {
+          "id": "a",
+          "text": "venid"
+        },
+        {
+          "id": "b",
+          "text": "ven"
+        },
+        {
+          "id": "c",
+          "text": "venga"
+        },
+        {
+          "id": "d",
+          "text": "vengo"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Venir для vosotros дає venid. Ven адресоване одній людині на tú.",
+      "exampleEs": "Chicos, venid aquí un momento.",
+      "exampleUk": "Хлопці, підійдіть сюди на хвилинку.",
+      "curriculumReference": "PCIC A1-A2: Gramática, imperativo afirmativo"
+    },
+    {
+      "id": "A2-09-Q03",
+      "topicId": "A2-09",
+      "level": "A2",
+      "conceptIds": [
+        "imperative-usted"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Señora Ruiz, ___ aquí, por favor. Попросіть пані поставити підпис.",
+      "options": [
+        {
+          "id": "a",
+          "text": "firma tú"
+        },
+        {
+          "id": "b",
+          "text": "firmad"
+        },
+        {
+          "id": "c",
+          "text": "firmamos"
+        },
+        {
+          "id": "d",
+          "text": "firme"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Ввічливий наказ для usted від firmar — firme.",
+      "exampleEs": "Señora Ruiz, firme aquí, por favor.",
+      "exampleUk": "Пані Руїс, підпишіться тут, будь ласка.",
+      "curriculumReference": "PCIC A1-A2: Gramática, imperativo afirmativo"
+    },
+    {
+      "id": "A2-09-Q04",
+      "topicId": "A2-09",
+      "level": "A2",
+      "conceptIds": [
+        "imperative-irregular"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Pablo, ___ cuidado con ese vaso. Звернення на tú.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tienes que"
+        },
+        {
+          "id": "b",
+          "text": "tengan"
+        },
+        {
+          "id": "c",
+          "text": "ten"
+        },
+        {
+          "id": "d",
+          "text": "tened"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "У вислові tener cuidado («бути обережним») стверджувальний наказ для tú має форму ten.",
+      "exampleEs": "Pablo, ten cuidado con ese vaso.",
+      "exampleUk": "Пабло, обережно з тією склянкою.",
+      "curriculumReference": "PCIC A1-A2: Gramática, imperativo afirmativo"
+    },
+    {
+      "id": "A2-09-Q05",
+      "topicId": "A2-09",
+      "level": "A2",
+      "conceptIds": [
+        "imperative-irregular"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Marta, ___ la mesa antes de cenar. Звернення на tú.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pongo"
+        },
+        {
+          "id": "b",
+          "text": "pon"
+        },
+        {
+          "id": "c",
+          "text": "ponéis"
+        },
+        {
+          "id": "d",
+          "text": "puesto"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Наказова форма poner для tú — pon. Poner la mesa означає накривати на стіл.",
+      "exampleEs": "Marta, pon la mesa antes de cenar.",
+      "exampleUk": "Марто, накрий на стіл перед вечерею.",
+      "curriculumReference": "PCIC A1-A2: Gramática, imperativo afirmativo"
+    },
+    {
+      "id": "A2-09-Q06",
+      "topicId": "A2-09",
+      "level": "A2",
+      "conceptIds": [
+        "imperative-clitic"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Скажи мені правду. Звернися до одного друга на tú.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Decidme la verdad."
+        },
+        {
+          "id": "b",
+          "text": "Dime la verdad."
+        },
+        {
+          "id": "c",
+          "text": "Dígame la verdad."
+        },
+        {
+          "id": "d",
+          "text": "Te digo la verdad."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Di — наказ від decir; приєднане me вказує, кому сказати. Dime пишемо без графічного наголосу.",
+      "exampleEs": "Dime la verdad.",
+      "exampleUk": "Скажи мені правду.",
+      "curriculumReference": "PCIC A1-A2: Gramática, imperativo afirmativo"
+    },
+    {
+      "id": "A2-09-Q07",
+      "topicId": "A2-09",
+      "level": "A2",
+      "conceptIds": [
+        "imperative-vosotros"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Друзі, слухайте уважно. Зверніться на vosotros.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Amigos, escuchad con atención."
+        },
+        {
+          "id": "b",
+          "text": "Amigos, escuchan con atención."
+        },
+        {
+          "id": "c",
+          "text": "Amigos, escucha con atención."
+        },
+        {
+          "id": "d",
+          "text": "Amigos, escuchamos con atención."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Для vosotros від escuchar утворюється escuchad. Закінчення -d сигналізує стверджувальний наказ.",
+      "exampleEs": "Amigos, escuchad con atención.",
+      "exampleUk": "Друзі, слухайте уважно.",
+      "curriculumReference": "PCIC A1-A2: Gramática, imperativo afirmativo"
+    },
+    {
+      "id": "A2-09-Q08",
+      "topicId": "A2-09",
+      "level": "A2",
+      "conceptIds": [
+        "imperative-usted"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Будь ласка, проходьте, пане Лопес.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pasa, por favor, hijo."
+        },
+        {
+          "id": "b",
+          "text": "Pasad, por favor, amigos."
+        },
+        {
+          "id": "c",
+          "text": "Pase, por favor, señor López."
+        },
+        {
+          "id": "d",
+          "text": "Paso, señor López."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "До одного пана при шанобливому звертанні вживаємо usted та форму pase.",
+      "exampleEs": "Pase, por favor, señor López.",
+      "exampleUk": "Будь ласка, проходьте, пане Лопес.",
+      "curriculumReference": "PCIC A1-A2: Gramática, imperativo afirmativo"
+    },
+    {
+      "id": "A2-09-Q09",
+      "topicId": "A2-09",
+      "level": "A2",
+      "conceptIds": [
+        "imperative-irregular"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Зроби копію цього документа. Звернися на tú.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hago una copia de este documento."
+        },
+        {
+          "id": "b",
+          "text": "Haced una copia de este documento."
+        },
+        {
+          "id": "c",
+          "text": "Haz una copia de este documento."
+        },
+        {
+          "id": "d",
+          "text": "Hacen una copia de este documento."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "У наказовому способі hacer має неправильну коротку форму haz для tú.",
+      "exampleEs": "Haz una copia de este documento.",
+      "exampleUk": "Зроби копію цього документа.",
+      "curriculumReference": "PCIC A1-A2: Gramática, imperativo afirmativo"
+    },
+    {
+      "id": "A2-09-Q10",
+      "topicId": "A2-09",
+      "level": "A2",
+      "conceptIds": [
+        "imperative-irregular"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Sal por la puerta de atrás.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Замкни задні двері."
+        },
+        {
+          "id": "b",
+          "text": "Повернися до передніх дверей."
+        },
+        {
+          "id": "c",
+          "text": "Вийди через задні двері."
+        },
+        {
+          "id": "d",
+          "text": "Поклади сіль за дверима."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Sal перед por la puerta є наказом від salir. Por указує на шлях.",
+      "exampleEs": "Sal por la puerta de atrás.",
+      "exampleUk": "Вийди через задні двері.",
+      "curriculumReference": "PCIC A1-A2: Gramática, imperativo afirmativo"
+    },
+    {
+      "id": "A2-09-Q11",
+      "topicId": "A2-09",
+      "level": "A2",
+      "conceptIds": [
+        "imperative-reflexive"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Sentaos en la primera fila.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Встаньте з першого ряду."
+        },
+        {
+          "id": "b",
+          "text": "Посадіть мене в першому ряду."
+        },
+        {
+          "id": "c",
+          "text": "Знайдіть перший ряд."
+        },
+        {
+          "id": "d",
+          "text": "Сядьте в першому ряду."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Sentaos — стверджувальний наказ до vosotros від sentarse. Перед os у цій формі випадає -d.",
+      "exampleEs": "Sentaos en la primera fila.",
+      "exampleUk": "Сядьте в першому ряду.",
+      "curriculumReference": "PCIC A1-A2: Gramática, imperativo afirmativo"
+    },
+    {
+      "id": "A2-09-Q12",
+      "topicId": "A2-09",
+      "level": "A2",
+      "conceptIds": [
+        "imperative-usted"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Coja el segundo autobús, por favor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Вийдіть із другого автобуса, будь ласка."
+        },
+        {
+          "id": "b",
+          "text": "Почекайте дві хвилини в автобусі, будь ласка."
+        },
+        {
+          "id": "c",
+          "text": "Ведіть другий автобус обережно."
+        },
+        {
+          "id": "d",
+          "text": "Сідайте на другий автобус, будь ласка."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Coger el autobús в Іспанії означає скористатися автобусом; coja є формою usted.",
+      "exampleEs": "Coja el segundo autobús, por favor.",
+      "exampleUk": "Сідайте на другий автобус, будь ласка.",
+      "curriculumReference": "PCIC A1-A2: Gramática, imperativo afirmativo"
+    },
+    {
+      "id": "A2-09-Q13",
+      "topicId": "A2-09",
+      "level": "A2",
+      "conceptIds": [
+        "imperative-reflexive"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як попросити одну подругу на tú сісти поруч із вами?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sentaos a mi lado."
+        },
+        {
+          "id": "b",
+          "text": "Siéntate a mi lado."
+        },
+        {
+          "id": "c",
+          "text": "Siéntese a mi lado."
+        },
+        {
+          "id": "d",
+          "text": "Siéntame a tu lado."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "У siéntate наголошене é, а te прикріплено до дієслова. Просять сісти саму адресатку.",
+      "exampleEs": "Siéntate a mi lado.",
+      "exampleUk": "Сідай біля мене.",
+      "curriculumReference": "PCIC A1-A2: Gramática, imperativo afirmativo"
+    },
+    {
+      "id": "A2-09-Q14",
+      "topicId": "A2-09",
+      "level": "A2",
+      "conceptIds": [
+        "imperative-vosotros"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Оберіть стверджувальну інструкцію для vosotros від escribir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Escribe tu nombre."
+        },
+        {
+          "id": "b",
+          "text": "Escribo mi nombre."
+        },
+        {
+          "id": "c",
+          "text": "Escribid vuestro nombre."
+        },
+        {
+          "id": "d",
+          "text": "Escriban su nombre."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Escribid походить від escribir із заміною -r на -d. Vuestro відповідає vosotros.",
+      "exampleEs": "Escribid vuestro nombre.",
+      "exampleUk": "Напишіть своє ім’я.",
+      "curriculumReference": "PCIC A1-A2: Gramática, imperativo afirmativo"
+    },
+    {
+      "id": "A2-09-Q15",
+      "topicId": "A2-09",
+      "level": "A2",
+      "conceptIds": [
+        "imperative-irregular"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як наказати одному другові піти до аптеки, вживаючи ir?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ven de la farmacia."
+        },
+        {
+          "id": "b",
+          "text": "Ve a la farmacia."
+        },
+        {
+          "id": "c",
+          "text": "Voy a la farmacia."
+        },
+        {
+          "id": "d",
+          "text": "Vais a la farmacia."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Ve — наказ від ir для tú. Ven означає рух до мовця.",
+      "exampleEs": "Ve a la farmacia.",
+      "exampleUk": "Іди до аптеки.",
+      "curriculumReference": "PCIC A1-A2: Gramática, imperativo afirmativo"
+    },
+    {
+      "id": "A2-09-Q16",
+      "topicId": "A2-09",
+      "level": "A2",
+      "conceptIds": [
+        "imperative-usted"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Який варіант є ввічливим проханням зачекати, адресованим одній людині на usted?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Espere un momento."
+        },
+        {
+          "id": "b",
+          "text": "Espera tú un momento."
+        },
+        {
+          "id": "c",
+          "text": "Esperamos un momento."
+        },
+        {
+          "id": "d",
+          "text": "Esperad un momento."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Espere використовують із usted. Esperad стосується групи, до якої звертаються на vosotros.",
+      "exampleEs": "Espere un momento.",
+      "exampleUk": "Зачекайте хвилинку.",
+      "curriculumReference": "PCIC A1-A2: Gramática, imperativo afirmativo"
+    },
+    {
+      "id": "A2-09-Q17",
+      "topicId": "A2-09",
+      "level": "A2",
+      "conceptIds": [
+        "imperative-clitic"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "Диспетчер каже вам: «Dígame su dirección». Що він від вас просить?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Назвати свою адресу."
+        },
+        {
+          "id": "b",
+          "text": "Записати його адресу."
+        },
+        {
+          "id": "c",
+          "text": "Повторити номер поїзда."
+        },
+        {
+          "id": "d",
+          "text": "Чекати на лист удома."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Dígame — ввічливе «скажіть мені». Su dirección у звертанні до слухача — його адреса.",
+      "exampleEs": "Dígame su dirección, por favor.",
+      "exampleUk": "Назвіть мені свою адресу, будь ласка.",
+      "curriculumReference": "PCIC A1-A2: Gramática, imperativo afirmativo"
+    },
+    {
+      "id": "A2-09-Q18",
+      "topicId": "A2-09",
+      "level": "A2",
+      "conceptIds": [
+        "imperative-tu"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "Ви готуєте з приятелем. Якою фразою на tú ви просите його скуштувати суп?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sirvo la sopa."
+        },
+        {
+          "id": "b",
+          "text": "Huele a sopa."
+        },
+        {
+          "id": "c",
+          "text": "Probad la sopa."
+        },
+        {
+          "id": "d",
+          "text": "Prueba la sopa."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Probar у значенні «куштувати» має чергування o → ue у формі prueba для tú.",
+      "exampleEs": "Prueba la sopa.",
+      "exampleUk": "Скуштуй суп.",
+      "curriculumReference": "PCIC A1-A2: Gramática, imperativo afirmativo"
+    },
+    {
+      "id": "A2-09-Q19",
+      "topicId": "A2-09",
+      "level": "A2",
+      "conceptIds": [
+        "imperative-practical"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "Nota para Iván: «Deja las llaves en el cajón y cierra la ventana antes de salir». ¿Dónde debe poner las llaves?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En la ventana."
+        },
+        {
+          "id": "b",
+          "text": "En el cajón."
+        },
+        {
+          "id": "c",
+          "text": "En la puerta."
+        },
+        {
+          "id": "d",
+          "text": "En su bolsillo."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Deja вказує, що зробити з ключами. En el cajón позначає місце — у шухляді.",
+      "exampleEs": "Deja las llaves en el cajón.",
+      "exampleUk": "Залиш ключі в шухляді.",
+      "curriculumReference": "PCIC A1-A2: Gramática, imperativo afirmativo"
+    },
+    {
+      "id": "A2-09-Q20",
+      "topicId": "A2-09",
+      "level": "A2",
+      "conceptIds": [
+        "imperative-vosotros"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "Cartel de la excursión: «Traed agua. Poneos una gorra. Llegad al punto de encuentro a las ocho». Яку річ учасників просять одягнути?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Кепку."
+        },
+        {
+          "id": "b",
+          "text": "Дощовик."
+        },
+        {
+          "id": "c",
+          "text": "Рюкзак."
+        },
+        {
+          "id": "d",
+          "text": "Рукавички."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Poneos від ponerse означає «надягніть на себе». Gorra — кепка.",
+      "exampleEs": "Poneos una gorra.",
+      "exampleUk": "Надягніть кепку.",
+      "curriculumReference": "PCIC A1-A2: Gramática, imperativo afirmativo"
+    }
+  ]
+}

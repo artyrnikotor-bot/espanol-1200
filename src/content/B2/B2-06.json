@@ -1,0 +1,691 @@
+{
+  "id": "B2-06",
+  "title": "Пасивний стан і конструкції із se",
+  "objectives": [
+    "Узгоджувати дієслово з підметом у пасивних реченнях.",
+    "Розрізняти дію, її результат і безособову конструкцію."
+  ],
+  "theory": "У пасиві з ser дієприкметник узгоджується з підметом: Las actas fueron firmadas. Виконавця можна назвати через por. З estar описують стан: La sala está cerrada. У пасиві із se підмет керує числом дієслова: Se alquilan habitaciones. У безособовій конструкції з особовим додатком після a дієслово стоїть в однині: Se recibió a los invitados. Спершу знайдіть підмет, а вже тоді обирайте форму дієслова.",
+  "questions": [
+    {
+      "id": "B2-06-Q01",
+      "topicId": "B2-06",
+      "level": "B2",
+      "conceptIds": [
+        "pasiva-refleja"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Оголошення про продаж. En esta tienda se ___ bicicletas de segunda mano. Ужийте пасив із se у теперішньому часі.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vende"
+        },
+        {
+          "id": "b",
+          "text": "vended"
+        },
+        {
+          "id": "c",
+          "text": "vendéis"
+        },
+        {
+          "id": "d",
+          "text": "venden"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "У цьому пасивному реченні bicicletas є підметом у множині, тому потрібне venden.",
+      "exampleEs": "En ese taller se reparan instrumentos antiguos.",
+      "exampleUk": "У тій майстерні ремонтують старовинні інструменти.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones pasivas e impersonales"
+    },
+    {
+      "id": "B2-06-Q02",
+      "topicId": "B2-06",
+      "level": "B2",
+      "conceptIds": [
+        "se-impersonal"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Учора на церемонії привітали переможців. Durante la ceremonia se ___ a los ganadores.",
+      "options": [
+        {
+          "id": "a",
+          "text": "felicitaron"
+        },
+        {
+          "id": "b",
+          "text": "felicitados"
+        },
+        {
+          "id": "c",
+          "text": "felicitó"
+        },
+        {
+          "id": "d",
+          "text": "felicitando"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "A los ganadores — особовий прямий додаток. Безособове se вимагає третьої особи однини.",
+      "exampleEs": "Se avisó a las familias por correo.",
+      "exampleUk": "Родини повідомили листами.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones pasivas e impersonales"
+    },
+    {
+      "id": "B2-06-Q03",
+      "topicId": "B2-06",
+      "level": "B2",
+      "conceptIds": [
+        "passive-agreement"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Las becas fueron ___ en marzo. Йдеться про те, що стипендії присудили.",
+      "options": [
+        {
+          "id": "a",
+          "text": "concedidos"
+        },
+        {
+          "id": "b",
+          "text": "concedidas"
+        },
+        {
+          "id": "c",
+          "text": "concediendo"
+        },
+        {
+          "id": "d",
+          "text": "concedida"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Після fueron дієприкметник узгоджується з las becas у жіночому роді та множині.",
+      "exampleEs": "Las cuentas fueron revisadas por dos auditoras.",
+      "exampleUk": "Рахунки перевірили дві аудиторки.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones pasivas e impersonales"
+    },
+    {
+      "id": "B2-06-Q04",
+      "topicId": "B2-06",
+      "level": "B2",
+      "conceptIds": [
+        "passive-agent"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Укажіть виконавця реставрації. El mural fue restaurado ___ las alumnas del taller.",
+      "options": [
+        {
+          "id": "a",
+          "text": "para"
+        },
+        {
+          "id": "b",
+          "text": "hacia"
+        },
+        {
+          "id": "c",
+          "text": "por"
+        },
+        {
+          "id": "d",
+          "text": "hasta"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "У пасивній конструкції por вводить виконавця дії. Para позначало б адресата або мету.",
+      "exampleEs": "El mosaico fue restaurado por un equipo de Sevilla.",
+      "exampleUk": "Мозаїку відновила команда із Севільї.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones pasivas e impersonales"
+    },
+    {
+      "id": "B2-06-Q05",
+      "topicId": "B2-06",
+      "level": "B2",
+      "conceptIds": [
+        "result-state"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Двері зачинили раніше. Доповніть опис їхнього теперішнього стану. Las dos puertas ya ___ cerradas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "están"
+        },
+        {
+          "id": "b",
+          "text": "estamos"
+        },
+        {
+          "id": "c",
+          "text": "estáis"
+        },
+        {
+          "id": "d",
+          "text": "estoy"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Стан після дії виражає estar. Las dos puertas — третя особа множини.",
+      "exampleEs": "La caja ya está precintada.",
+      "exampleUk": "Коробка вже опечатана.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones pasivas e impersonales"
+    },
+    {
+      "id": "B2-06-Q06",
+      "topicId": "B2-06",
+      "level": "B2",
+      "conceptIds": [
+        "passive-agreement"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ці дві вежі були зведені в XVI столітті.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estas dos torres construyeron el siglo XVI."
+        },
+        {
+          "id": "b",
+          "text": "Estas dos torres fueron construidas en el siglo XVI."
+        },
+        {
+          "id": "c",
+          "text": "Estas dos torres serán construidas en el siglo XVI."
+        },
+        {
+          "id": "d",
+          "text": "Estas dos torres fueron construido en el siglo XVI."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Fueron construidas передає завершену дію в минулому й узгоджується з torres.",
+      "exampleEs": "Estas dos torres fueron construidas en el siglo XVI.",
+      "exampleUk": "Ці дві вежі були зведені в XVI столітті.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones pasivas e impersonales"
+    },
+    {
+      "id": "B2-06-Q07",
+      "topicId": "B2-06",
+      "level": "B2",
+      "conceptIds": [
+        "se-impersonal"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Перед матчем усіх гравців зважили.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Después del partido se pesó a todos los jugadores."
+        },
+        {
+          "id": "b",
+          "text": "Antes del partido se pesaron las maletas de los jugadores."
+        },
+        {
+          "id": "c",
+          "text": "Antes del partido todos los jugadores se pesarán."
+        },
+        {
+          "id": "d",
+          "text": "Antes del partido se pesó a todos los jugadores."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Se pesó a передає дію щодо людей без називання виконавця. Antes del partido означає «перед матчем».",
+      "exampleEs": "Antes del partido se pesó a todos los jugadores.",
+      "exampleUk": "Перед матчем усіх гравців зважили.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones pasivas e impersonales"
+    },
+    {
+      "id": "B2-06-Q08",
+      "topicId": "B2-06",
+      "level": "B2",
+      "conceptIds": [
+        "pasiva-refleja"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Заяви приймають лише до п’ятниці включно.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se envían solicitudes a partir del viernes."
+        },
+        {
+          "id": "b",
+          "text": "Se admiten solicitudes solo hasta el viernes inclusive."
+        },
+        {
+          "id": "c",
+          "text": "Las solicitudes se admitirán únicamente el sábado."
+        },
+        {
+          "id": "d",
+          "text": "El viernes se rechazan todas las solicitudes."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Se admiten узгоджено із solicitudes. Hasta el viernes inclusive встановлює останній день прийому.",
+      "exampleEs": "Se admiten solicitudes solo hasta el viernes inclusive.",
+      "exampleUk": "Заяви приймають лише до п’ятниці включно.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones pasivas e impersonales"
+    },
+    {
+      "id": "B2-06-Q09",
+      "topicId": "B2-06",
+      "level": "B2",
+      "conceptIds": [
+        "result-state"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Після огляду обидва ліфти вже дозволено використовувати.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tras la revisión, los dos ascensores ya están habilitados para su uso."
+        },
+        {
+          "id": "b",
+          "text": "Tras la revisión, los dos ascensores siguen fuera de servicio."
+        },
+        {
+          "id": "c",
+          "text": "Antes de la revisión, los dos ascensores ya estaban habilitados para su uso."
+        },
+        {
+          "id": "d",
+          "text": "Tras la revisión, se habilitará un solo ascensor."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Están habilitados описує теперішній стан двох ліфтів. Ya означає, що обидва вже можна використовувати.",
+      "exampleEs": "Tras la revisión, los dos ascensores ya están habilitados para su uso.",
+      "exampleUk": "Після огляду обидва ліфти вже дозволено використовувати.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones pasivas e impersonales"
+    },
+    {
+      "id": "B2-06-Q10",
+      "topicId": "B2-06",
+      "level": "B2",
+      "conceptIds": [
+        "passive-agent"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. El aviso fue retirado por la directora antes del recreo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Директорка зняла оголошення перед перервою."
+        },
+        {
+          "id": "b",
+          "text": "Директорка вивісила оголошення перед перервою."
+        },
+        {
+          "id": "c",
+          "text": "Оголошення зняли для директорки після перерви."
+        },
+        {
+          "id": "d",
+          "text": "Директорка попросила зняти оголошення після перерви."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Por la directora називає виконавицю, а retirar un aviso тут означає зняти оголошення.",
+      "exampleEs": "El aviso fue retirado por la directora antes del recreo.",
+      "exampleUk": "Директорка зняла оголошення перед перервою.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones pasivas e impersonales"
+    },
+    {
+      "id": "B2-06-Q11",
+      "topicId": "B2-06",
+      "level": "B2",
+      "conceptIds": [
+        "se-impersonal"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. En aquel albergue se dormía mal por el ruido.",
+      "options": [
+        {
+          "id": "a",
+          "text": "У тому хостелі шуміли лише ті, хто погано спав."
+        },
+        {
+          "id": "b",
+          "text": "Через шум той хостел зачинили на ніч."
+        },
+        {
+          "id": "c",
+          "text": "У тому хостелі навчилися спати попри шум."
+        },
+        {
+          "id": "d",
+          "text": "У тому хостелі через шум погано спалося."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Безособове se dormía передає загальний досвід мешканців. Por el ruido пояснює причину.",
+      "exampleEs": "En aquel albergue se dormía mal por el ruido.",
+      "exampleUk": "У тому хостелі через шум погано спалося.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones pasivas e impersonales"
+    },
+    {
+      "id": "B2-06-Q12",
+      "topicId": "B2-06",
+      "level": "B2",
+      "conceptIds": [
+        "pasiva-refleja"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Solo se devolverán las entradas compradas en taquilla.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Лише в касі продаватимуть квитки, які хтось повернув."
+        },
+        {
+          "id": "b",
+          "text": "Повернути можна буде будь-який квиток, окрім придбаного в касі."
+        },
+        {
+          "id": "c",
+          "text": "Поверненню підлягатимуть лише квитки, придбані в касі."
+        },
+        {
+          "id": "d",
+          "text": "Усі квитки обміняли в касі."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Solo обмежує набір квитків, а майбутнє se devolverán означає, що їх можна буде повернути.",
+      "exampleEs": "Solo se devolverán las entradas compradas en taquilla.",
+      "exampleUk": "Поверненню підлягатимуть лише квитки, придбані в касі.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones pasivas e impersonales"
+    },
+    {
+      "id": "B2-06-Q13",
+      "topicId": "B2-06",
+      "level": "B2",
+      "conceptIds": [
+        "passive-agreement"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яке речення в пасиві точно відповідає «Varias familias donaron estas fotografías al archivo»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estas fotografías donaron al archivo varias familias."
+        },
+        {
+          "id": "b",
+          "text": "Varias familias fueron donadas al archivo por estas fotografías."
+        },
+        {
+          "id": "c",
+          "text": "Estas fotografías fueron donadas al archivo por varias familias."
+        },
+        {
+          "id": "d",
+          "text": "El archivo fue donado a estas fotografías por varias familias."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Колишній прямий додаток estas fotografías стає підметом пасивного речення. Виконавці стоять після por.",
+      "exampleEs": "El fondo documental fue cedido al museo por la familia.",
+      "exampleUk": "Родина передала документальний фонд музею.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones pasivas e impersonales"
+    },
+    {
+      "id": "B2-06-Q14",
+      "topicId": "B2-06",
+      "level": "B2",
+      "conceptIds": [
+        "se-impersonal"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Оберіть нормативну безособову конструкцію із se зі значенням «Запросили трьох інженерок».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se invitó a tres ingenieras."
+        },
+        {
+          "id": "b",
+          "text": "Se invitada a tres ingenieras."
+        },
+        {
+          "id": "c",
+          "text": "Se invitaron a tres ingenieras."
+        },
+        {
+          "id": "d",
+          "text": "Se invitar a tres ingenieras."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "A tres ingenieras — особовий прямий додаток. Безособове дієслово invitó має форму третьої особи однини.",
+      "exampleEs": "Se contrató a dos intérpretes para las jornadas.",
+      "exampleUk": "Для участі в заході найняли двох усних перекладачів.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones pasivas e impersonales"
+    },
+    {
+      "id": "B2-06-Q15",
+      "topicId": "B2-06",
+      "level": "B2",
+      "conceptIds": [
+        "result-state"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яке речення описує стан споруди в момент огляду?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cuando llegamos, el puente ya estaba cerrado al tráfico."
+        },
+        {
+          "id": "b",
+          "text": "Durante la inspección, el alcalde ordenó cerrar el puente."
+        },
+        {
+          "id": "c",
+          "text": "A las once un operario cerró el puente al tráfico."
+        },
+        {
+          "id": "d",
+          "text": "La policía decidió cortar el tráfico en el puente."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Estaba cerrado фіксує стан мосту, який уже тривав на момент прибуття.",
+      "exampleEs": "Cuando llegó la inspección, los accesos estaban bloqueados.",
+      "exampleUk": "Коли прибула інспекція, доступ до входів був заблокований.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones pasivas e impersonales"
+    },
+    {
+      "id": "B2-06-Q16",
+      "topicId": "B2-06",
+      "level": "B2",
+      "conceptIds": [
+        "pasiva-refleja"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "У якому реченні libros є підметом пасивної конструкції із se?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Clara se llevó los libros a casa."
+        },
+        {
+          "id": "b",
+          "text": "Aquí se encuadernan libros a mano."
+        },
+        {
+          "id": "c",
+          "text": "Los niños se prestan libros entre sí."
+        },
+        {
+          "id": "d",
+          "text": "Elena se compró tres libros ayer."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Los libros зазнають дії encuadernar. Множина encuadernan узгоджується з підметом.",
+      "exampleEs": "En esta imprenta se encuadernan tesis y catálogos.",
+      "exampleUk": "У цій друкарні оправляють дисертації й каталоги.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones pasivas e impersonales"
+    },
+    {
+      "id": "B2-06-Q17",
+      "topicId": "B2-06",
+      "level": "B2",
+      "conceptIds": [
+        "passive-agent"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "Журналіст питає «¿Por quién fue diseñado el jardín?». Яка відповідь називає виконавицю?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Para los vecinos del barrio."
+        },
+        {
+          "id": "b",
+          "text": "Durante el pasado invierno."
+        },
+        {
+          "id": "c",
+          "text": "Con piedras del río."
+        },
+        {
+          "id": "d",
+          "text": "Por una arquitecta de Murcia."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Por quién у пасивному реченні запитує саме про автора роботи.",
+      "exampleEs": "El mirador fue diseñado por una arquitecta de Murcia.",
+      "exampleUk": "Оглядовий майданчик спроєктувала архітекторка з Мурсії.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones pasivas e impersonales"
+    },
+    {
+      "id": "B2-06-Q18",
+      "topicId": "B2-06",
+      "level": "B2",
+      "conceptIds": [
+        "se-impersonal"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "Організатор питає, чи вже перевірили документи всіх відвідувачів. Яка відповідь підтверджує перевірку кожної людини?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sí, se identificarán mañana las puertas de entrada."
+        },
+        {
+          "id": "b",
+          "text": "Sí, ya se ha identificado a todas las personas que han entrado mediante la comprobación de sus documentos."
+        },
+        {
+          "id": "c",
+          "text": "No, solo se ha identificado a la primera persona."
+        },
+        {
+          "id": "d",
+          "text": "Todavía no se sabe cuántas personas entrarán."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Ya se ha identificado a todas las personas означає завершену ідентифікацію кожного. Через mediante названо спосіб перевірки — за документами.",
+      "exampleEs": "Ya se ha identificado a los visitantes mediante sus documentos.",
+      "exampleUk": "Особу відвідувачів уже встановили за документами.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones pasivas e impersonales"
+    },
+    {
+      "id": "B2-06-Q19",
+      "topicId": "B2-06",
+      "level": "B2",
+      "conceptIds": [
+        "result-state"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "«El lunes la biblioteca fue cerrada por los bomberos. El martes seguía cerrada, aunque ya no había humo.» Що відбулося у вівторок?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Пожежники вперше зачинили бібліотеку."
+        },
+        {
+          "id": "b",
+          "text": "Через дим бібліотеку знову відкрили."
+        },
+        {
+          "id": "c",
+          "text": "Бібліотека все ще була зачинена."
+        },
+        {
+          "id": "d",
+          "text": "Бібліотека відкрилася тільки для пожежників."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Fue cerrada позначає дію в понеділок. Seguía cerrada продовжує стан у вівторок.",
+      "exampleEs": "El lunes cerraron la sala. El martes seguía cerrada.",
+      "exampleUk": "У понеділок залу зачинили. У вівторок вона залишалася зачиненою.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones pasivas e impersonales"
+    },
+    {
+      "id": "B2-06-Q20",
+      "topicId": "B2-06",
+      "level": "B2",
+      "conceptIds": [
+        "pasiva-refleja"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "«En el primer turno se revisaron las mochilas. En el segundo se entrevistó a sus dueños. No se hallaron objetos peligrosos.» Що зробили під час другої зміни?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Перевірили рюкзаки вдруге."
+        },
+        {
+          "id": "b",
+          "text": "Знайшли небезпечні предмети."
+        },
+        {
+          "id": "c",
+          "text": "Доручили власникам опитати одне одного."
+        },
+        {
+          "id": "d",
+          "text": "Опитали власників рюкзаків."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Se entrevistó a sus dueños — безособова конструкція. Опитування стосується власників, а перевірка рюкзаків — першої зміни.",
+      "exampleEs": "Se revisaron las acreditaciones y se entrevistó a sus titulares.",
+      "exampleUk": "Посвідчення перевірили, а їхніх власників опитали.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones pasivas e impersonales"
+    }
+  ]
+}

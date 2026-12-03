@@ -1,0 +1,692 @@
+{
+  "id": "B1-09",
+  "title": "Відносні займенники",
+  "objectives": [
+    "Поєднувати речення за допомогою que, quien і lo que",
+    "Уживати прийменники перед відносними займенниками",
+    "Визначати, яке слово або думку уточнює підрядна частина"
+  ],
+  "theory": "Que може стосуватися людини чи предмета. La mochila que compré es ligera — рюкзак, який я купив, легкий. Якщо дієслово вимагає прийменника, збережіть його: La amiga con la que viajo vive aquí. Після прийменника для людини також можливе quien. Lo que вказує на зміст без названого іменника: No entiendo lo que dices. Без ком у Los socios que pagan hoy recibirán un recibo підрядна частина обмежує коло членів клубу. Коми виділяють додаткове пояснення. Не додавайте до відносного займенника ще один займенник, що дублює його як підмет.",
+  "questions": [
+    {
+      "id": "B1-09-Q01",
+      "topicId": "B1-09",
+      "level": "B1",
+      "conceptIds": [
+        "relative-antecedent"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Йдеться про пісню, яку щойно передавали по радіо. — Me encanta la canción ___ acaba de sonar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "quien"
+        },
+        {
+          "id": "b",
+          "text": "lo que"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        },
+        {
+          "id": "d",
+          "text": "quienes"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Підмет підрядної частини відсилає до la canción. Для предмета в такій конструкції підходить que.",
+      "exampleEs": "Me encanta la canción que acaba de sonar.",
+      "exampleUk": "Мені дуже подобається пісня, яка щойно прозвучала.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oraciones subordinadas adjetivas"
+    },
+    {
+      "id": "B1-09-Q02",
+      "topicId": "B1-09",
+      "level": "B1",
+      "conceptIds": [
+        "relative-preposition"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Назвіть людину, З ЯКОЮ ви обговорили проєкт. — Esta es la técnica ___ hablé del proyecto.",
+      "options": [
+        {
+          "id": "a",
+          "text": "por donde"
+        },
+        {
+          "id": "b",
+          "text": "a la cual se"
+        },
+        {
+          "id": "c",
+          "text": "con quien"
+        },
+        {
+          "id": "d",
+          "text": "lo que"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Hablé con alguien означає «я поговорив з кимось». Перед quien зберігаємо con.",
+      "exampleEs": "Esta es la técnica con quien hablé del proyecto.",
+      "exampleUk": "Це фахівчиня, з якою я говорив про проєкт.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oraciones subordinadas adjetivas"
+    },
+    {
+      "id": "B1-09-Q03",
+      "topicId": "B1-09",
+      "level": "B1",
+      "conceptIds": [
+        "relative-free"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Немає названого іменника. — Escribe en esta hoja ___ necesitas para el taller.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en el que"
+        },
+        {
+          "id": "b",
+          "text": "la cual"
+        },
+        {
+          "id": "c",
+          "text": "lo que"
+        },
+        {
+          "id": "d",
+          "text": "quienes"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Lo que передає «те, що» й охоплює весь потрібний набір без названого предмета.",
+      "exampleEs": "Escribe en esta hoja lo que necesitas para el taller.",
+      "exampleUk": "Напиши на цьому аркуші, що тобі потрібно для майстерні.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oraciones subordinadas adjetivas"
+    },
+    {
+      "id": "B1-09-Q04",
+      "topicId": "B1-09",
+      "level": "B1",
+      "conceptIds": [
+        "relative-place"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Назвіть місце, де відбулася зустріч. — Volvimos al parque ___ nos conocimos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "donde"
+        },
+        {
+          "id": "b",
+          "text": "lo cual"
+        },
+        {
+          "id": "c",
+          "text": "adónde vamos"
+        },
+        {
+          "id": "d",
+          "text": "quien"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Donde вказує на місце дії conocimos і стосується слова parque.",
+      "exampleEs": "Volvimos al parque donde nos conocimos.",
+      "exampleUk": "Ми повернулися до парку, де познайомилися.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oraciones subordinadas adjetivas"
+    },
+    {
+      "id": "B1-09-Q05",
+      "topicId": "B1-09",
+      "level": "B1",
+      "conceptIds": [
+        "relative-preposition"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Говоримо про засіб письма. — Este es el bolígrafo ___ firmé el contrato.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lo que"
+        },
+        {
+          "id": "b",
+          "text": "con el que"
+        },
+        {
+          "id": "c",
+          "text": "a quien"
+        },
+        {
+          "id": "d",
+          "text": "por donde"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Firmar con un bolígrafo означає підписати ручкою. Con зберігається у відносній конструкції.",
+      "exampleEs": "Este es el bolígrafo con el que firmé el contrato.",
+      "exampleUk": "Це ручка, якою я підписав договір.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oraciones subordinadas adjetivas"
+    },
+    {
+      "id": "B1-09-Q06",
+      "topicId": "B1-09",
+      "level": "B1",
+      "conceptIds": [
+        "relative-antecedent"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Страва, яку ти приготувала вчора, була смачна.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El plato que prepararás mañana estará rico."
+        },
+        {
+          "id": "b",
+          "text": "El plato que preparé ayer estaba rico."
+        },
+        {
+          "id": "c",
+          "text": "El plato que preparaste ayer estaba frío."
+        },
+        {
+          "id": "d",
+          "text": "El plato que preparaste ayer estaba rico."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Que замінює el plato у підрядній частині. Preparaste передає «ти приготувала», а rico описує смак.",
+      "exampleEs": "El plato que preparaste ayer estaba rico.",
+      "exampleUk": "Страва, яку ти приготувала вчора, була смачна.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oraciones subordinadas adjetivas"
+    },
+    {
+      "id": "B1-09-Q07",
+      "topicId": "B1-09",
+      "level": "B1",
+      "conceptIds": [
+        "relative-preposition"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Фотограф, для якого я працюю, живе в Севільї.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El fotógrafo para el que trabajo viene de Sevilla."
+        },
+        {
+          "id": "b",
+          "text": "El fotógrafo para el que trabajas vive en Sevilla."
+        },
+        {
+          "id": "c",
+          "text": "El fotógrafo que trabaja para mí vive en Sevilla."
+        },
+        {
+          "id": "d",
+          "text": "El fotógrafo para el que trabajo vive en Sevilla."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Trabajo para alguien означає працювати для когось. Para el que відсилає до фотографа, а закінчення trabajo вказує на мовця.",
+      "exampleEs": "El fotógrafo para el que trabajo vive en Sevilla.",
+      "exampleUk": "Фотограф, для якого я працюю, живе в Севільї.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oraciones subordinadas adjetivas"
+    },
+    {
+      "id": "B1-09-Q08",
+      "topicId": "B1-09",
+      "level": "B1",
+      "conceptIds": [
+        "relative-free"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я записав те, що ви сказали. Звернення до однієї клієнтки на usted.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Anoté lo que dijo usted."
+        },
+        {
+          "id": "b",
+          "text": "Anotó lo que dije."
+        },
+        {
+          "id": "c",
+          "text": "Anoté lo que dirá."
+        },
+        {
+          "id": "d",
+          "text": "Anotaste lo que dije."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Lo que охоплює весь зміст сказаного. Anoté називає дію мовця, dijo узгоджується з usted.",
+      "exampleEs": "Anoté lo que dijo usted.",
+      "exampleUk": "Я записав те, що ви сказали.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oraciones subordinadas adjetivas"
+    },
+    {
+      "id": "B1-09-Q09",
+      "topicId": "B1-09",
+      "level": "B1",
+      "conceptIds": [
+        "relative-place"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Це село, де народилася моя мама.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Este es el pueblo donde vive mi abuela."
+        },
+        {
+          "id": "b",
+          "text": "Este es el pueblo donde nació mi madre."
+        },
+        {
+          "id": "c",
+          "text": "Este es el pueblo donde conocí a mi madre."
+        },
+        {
+          "id": "d",
+          "text": "Esta es la ciudad donde nació mi madre."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Donde поєднує el pueblo з місцем народження. Nació означає «народилася».",
+      "exampleEs": "Este es el pueblo donde nació mi madre.",
+      "exampleUk": "Це село, де народилася моя мама.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oraciones subordinadas adjetivas"
+    },
+    {
+      "id": "B1-09-Q10",
+      "topicId": "B1-09",
+      "level": "B1",
+      "conceptIds": [
+        "relative-restriction"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Los viajeros que llevan bicicleta deben usar la puerta trasera.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Пасажири без велосипеда повинні заходити через задні двері."
+        },
+        {
+          "id": "b",
+          "text": "Усі пасажири зобов’язані залишити велосипеди за задніми дверима."
+        },
+        {
+          "id": "c",
+          "text": "Пасажири, які везуть велосипед, мають скористатися задніми дверима."
+        },
+        {
+          "id": "d",
+          "text": "Пасажири з велосипедами вийшли через задні двері."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Que llevan bicicleta звужує групу пасажирів. Deben виражає вимогу.",
+      "exampleEs": "Los viajeros que llevan bicicleta deben usar la puerta trasera.",
+      "exampleUk": "Пасажири, які везуть велосипед, мають скористатися задніми дверима.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oraciones subordinadas adjetivas"
+    },
+    {
+      "id": "B1-09-Q11",
+      "topicId": "B1-09",
+      "level": "B1",
+      "conceptIds": [
+        "relative-preposition"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. La mujer a la que ayudaste es mi tía.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Жінка, якій ти допоміг, — моя тітка."
+        },
+        {
+          "id": "b",
+          "text": "Моя тітка допомогла тобі знайти цю жінку."
+        },
+        {
+          "id": "c",
+          "text": "Моя тітка — жінка, з якою ти працюєш."
+        },
+        {
+          "id": "d",
+          "text": "Жінка, яка тобі допомогла, — моя тітка."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Минула форма ayudaste має підмет tú. A la que відсилає до жінки, яка отримала допомогу.",
+      "exampleEs": "La mujer a la que ayudaste es mi tía.",
+      "exampleUk": "Жінка, якій ти допоміг, — моя тітка.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oraciones subordinadas adjetivas"
+    },
+    {
+      "id": "B1-09-Q12",
+      "topicId": "B1-09",
+      "level": "B1",
+      "conceptIds": [
+        "relative-free"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Lo que más me preocupa es el horario de vuelta.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Найбільше мене непокоїть розклад зворотної поїздки."
+        },
+        {
+          "id": "b",
+          "text": "Я найбільше боюся пропустити першу поїздку."
+        },
+        {
+          "id": "c",
+          "text": "Мене цікавить лише ціна квитка назад."
+        },
+        {
+          "id": "d",
+          "text": "Найбільше мене тішить розклад зворотної поїздки."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Lo que más me preocupa вводить те, що викликає найбільше занепокоєння. De vuelta стосується повернення.",
+      "exampleEs": "Lo que más me preocupa es el horario de vuelta.",
+      "exampleUk": "Найбільше мене непокоїть розклад зворотної поїздки.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oraciones subordinadas adjetivas"
+    },
+    {
+      "id": "B1-09-Q13",
+      "topicId": "B1-09",
+      "level": "B1",
+      "conceptIds": [
+        "relative-preposition"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Виберіть граматично правильне речення про компанію, від якої залежить послуга.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Esta es la empresa de los que depende el servicio."
+        },
+        {
+          "id": "b",
+          "text": "Esta es la empresa de la que depende el servicio."
+        },
+        {
+          "id": "c",
+          "text": "Esta es la empresa a quien de depende el servicio."
+        },
+        {
+          "id": "d",
+          "text": "Esta es la empresa lo que depende el servicio."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Depender вимагає de. La у de la que відповідає жіночому роду іменника empresa.",
+      "exampleEs": "Esta es la empresa de la que depende el servicio.",
+      "exampleUk": "Це компанія, від якої залежить послуга.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oraciones subordinadas adjetivas"
+    },
+    {
+      "id": "B1-09-Q14",
+      "topicId": "B1-09",
+      "level": "B1",
+      "conceptIds": [
+        "relative-number"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Яка форма узгоджується з las vecinas після para?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las vecinas para quienes cocino llegan a las dos."
+        },
+        {
+          "id": "b",
+          "text": "Las vecinas para lo que cocino llegan a las dos."
+        },
+        {
+          "id": "c",
+          "text": "Las vecinas para quien cocino llegan a las dos."
+        },
+        {
+          "id": "d",
+          "text": "Las vecinas para el cual cocino llegan a las dos."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Quienes має форму множини, оскільки йдеться про кількох сусідок. Para позначає, для кого готують їжу.",
+      "exampleEs": "Las vecinas para quienes cocino llegan a las dos.",
+      "exampleUk": "Сусідки, для яких я готую, приходять о другій.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oraciones subordinadas adjetivas"
+    },
+    {
+      "id": "B1-09-Q15",
+      "topicId": "B1-09",
+      "level": "B1",
+      "conceptIds": [
+        "relative-free"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Оберіть речення зі значенням «те, що сталося, мене здивувало».",
+      "options": [
+        {
+          "id": "a",
+          "text": "El que pasó me saludó."
+        },
+        {
+          "id": "b",
+          "text": "Lo que pasó me sorprendió."
+        },
+        {
+          "id": "c",
+          "text": "Los que pasaron me saludaron."
+        },
+        {
+          "id": "d",
+          "text": "La que pasó me sorprendió."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Нейтральне lo que позначає подію. Форми el que, los que, la que в наведених реченнях указують на осіб.",
+      "exampleEs": "Lo que pasó me sorprendió.",
+      "exampleUk": "Те, що трапилося, мене здивувало.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oraciones subordinadas adjetivas"
+    },
+    {
+      "id": "B1-09-Q16",
+      "topicId": "B1-09",
+      "level": "B1",
+      "conceptIds": [
+        "relative-agreement"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Знайдіть речення, у якому que є підметом підрядної частини та відсилає до множини notas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Guarda las notas que explicaste ayer."
+        },
+        {
+          "id": "b",
+          "text": "Guarda las notas que explicamos en clase."
+        },
+        {
+          "id": "c",
+          "text": "Guarda las notas que explica el profesor."
+        },
+        {
+          "id": "d",
+          "text": "Guarda las notas que explican el cambio."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Que не змінюється за числом. Дієслово explican має форму множини за іменником notas.",
+      "exampleEs": "Guarda las notas que explican el cambio.",
+      "exampleUk": "Збережи нотатки, які пояснюють зміну.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oraciones subordinadas adjetivas"
+    },
+    {
+      "id": "B1-09-Q17",
+      "topicId": "B1-09",
+      "level": "B1",
+      "conceptIds": [
+        "relative-antecedent"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "Ви шукаєте конкретний автобус. Диспетчер питає: «¿Cuál buscas?» Скажіть, що вам потрібен той, що їде до лікарні.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El que viene del hospital y va al centro."
+        },
+        {
+          "id": "b",
+          "text": "El que va al hospital."
+        },
+        {
+          "id": "c",
+          "text": "Al que he perdido de vista."
+        },
+        {
+          "id": "d",
+          "text": "El que no pasa por el hospital."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "El que замінює el autobús que, а va al hospital називає потрібний напрямок.",
+      "exampleEs": "Busco el que va al hospital.",
+      "exampleUk": "Шукаю той, що їде до лікарні.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oraciones subordinadas adjetivas"
+    },
+    {
+      "id": "B1-09-Q18",
+      "topicId": "B1-09",
+      "level": "B1",
+      "conceptIds": [
+        "relative-preposition"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "Вам треба пояснити другові, що Марта є саме тією людиною, якій ви надіслали листа. Як це сказати?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Marta es la persona de la que trata la carta."
+        },
+        {
+          "id": "b",
+          "text": "Marta es la persona con la que escribí la carta."
+        },
+        {
+          "id": "c",
+          "text": "Marta es la persona a la que envié la carta."
+        },
+        {
+          "id": "d",
+          "text": "Marta es la persona que me envió la carta."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Enviar algo a alguien вимагає a перед отримувачем. A la que називає отримувачку листа.",
+      "exampleEs": "Marta es la persona a la que envié la carta.",
+      "exampleUk": "Марта — людина, якій я надіслав листа.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oraciones subordinadas adjetivas"
+    },
+    {
+      "id": "B1-09-Q19",
+      "topicId": "B1-09",
+      "level": "B1",
+      "conceptIds": [
+        "relative-restriction"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "Оголошення. «Los comercios que abren los domingos llevarán una pegatina azul. Los demás conservarán su horario de lunes a sábado». Які крамниці матимуть синю наліпку?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Тільки ті, що відчиняються вперше в понеділок."
+        },
+        {
+          "id": "b",
+          "text": "Тільки ті, що зачинені в неділю."
+        },
+        {
+          "id": "c",
+          "text": "Усі крамниці без винятку."
+        },
+        {
+          "id": "d",
+          "text": "Ті, що працюють у неділю."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Частина que abren los domingos визначає, яким саме крамницям дадуть наліпку. Los demás — решта.",
+      "exampleEs": "Los comercios que abren los domingos llevarán una pegatina azul.",
+      "exampleUk": "Крамниці, що працюють у неділю, матимуть синю наліпку.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oraciones subordinadas adjetivas"
+    },
+    {
+      "id": "B1-09-Q20",
+      "topicId": "B1-09",
+      "level": "B1",
+      "conceptIds": [
+        "relative-reference"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "Прочитайте лист. «Hablé con Julia del piso que vimos el lunes. La dueña, que vive en otro barrio, nos dejará las llaves mañana». Хто живе в іншому районі?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Хулія."
+        },
+        {
+          "id": "b",
+          "text": "Усі, хто оглядав квартиру."
+        },
+        {
+          "id": "c",
+          "text": "Автор листа."
+        },
+        {
+          "id": "d",
+          "text": "Власниця квартири."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Вставна частина que vive en otro barrio стоїть після la dueña й додає відомість про власницю.",
+      "exampleEs": "La dueña, que vive en otro barrio, nos dejará las llaves mañana.",
+      "exampleUk": "Власниця, яка живе в іншому районі, завтра залишить нам ключі.",
+      "curriculumReference": "PCIC B1-B2: Gramática, oraciones subordinadas adjetivas"
+    }
+  ]
+}

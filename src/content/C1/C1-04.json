@@ -1,0 +1,691 @@
+{
+  "id": "C1-04",
+  "title": "Офіційний та академічний регістри",
+  "objectives": [
+    "Формулювати висновок відповідно до доказів",
+    "Добирати ввічливі формули й точні посилання"
+  ],
+  "theory": "В академічному тексті розрізняйте спостереження й висновок. Los datos apuntan a una asociación допускає альтернативні пояснення. Як офіційне прохання Le agradecería que adjuntara el recibo пом’якшує вимогу. В адміністративному листі називайте документ, дію та строк. Un resultado significativo у статистиці сам собою не визначає практичної користі.",
+  "questions": [
+    {
+      "id": "C1-04-Q01",
+      "topicId": "C1-04",
+      "level": "C1",
+      "conceptIds": [
+        "academic-caution"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Con solo seis entrevistas, conviene interpretar los resultados con ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "rotundidad"
+        },
+        {
+          "id": "b",
+          "text": "premura"
+        },
+        {
+          "id": "c",
+          "text": "cautela"
+        },
+        {
+          "id": "d",
+          "text": "certeza absoluta"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Interpretar con cautela означає обережно оцінювати результати. Мала вибірка обмежує узагальнення.",
+      "exampleEs": "Con solo seis entrevistas, conviene interpretar los resultados con cautela.",
+      "exampleUk": "За наявності лише шести інтерв’ю результати варто тлумачити обережно.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C1-04-Q02",
+      "topicId": "C1-04",
+      "level": "C1",
+      "conceptIds": [
+        "formal-remission"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "En respuesta ___ su escrito del día 14, adjuntamos la certificación.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "por"
+        },
+        {
+          "id": "c",
+          "text": "desde"
+        },
+        {
+          "id": "d",
+          "text": "hacia"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Формула en respuesta a вводить документ або повідомлення, на яке відповідають.",
+      "exampleEs": "En respuesta a su escrito del día 14, adjuntamos la certificación.",
+      "exampleUk": "У відповідь на Ваш лист від 14 числа додаємо довідку.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C1-04-Q03",
+      "topicId": "C1-04",
+      "level": "C1",
+      "conceptIds": [
+        "academic-evidence"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "La hipótesis carece ___ respaldo empírico.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "para"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "bajo"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Carecer de називає те, чого бракує. Respaldo empírico — підтвердження на підставі даних.",
+      "exampleEs": "La hipótesis carece de respaldo empírico.",
+      "exampleUk": "Гіпотезі бракує емпіричного підтвердження.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C1-04-Q04",
+      "topicId": "C1-04",
+      "level": "C1",
+      "conceptIds": [
+        "formal-compliance"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "De conformidad ___ el artículo 8, procede abrir un nuevo plazo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sobre"
+        },
+        {
+          "id": "b",
+          "text": "hacia"
+        },
+        {
+          "id": "c",
+          "text": "con"
+        },
+        {
+          "id": "d",
+          "text": "ante"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "De conformidad con вводить норму, відповідно до якої здійснюється дія.",
+      "exampleEs": "De conformidad con el artículo 8, procede abrir un nuevo plazo.",
+      "exampleUk": "Відповідно до статті 8 слід установити новий строк.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C1-04-Q05",
+      "topicId": "C1-04",
+      "level": "C1",
+      "conceptIds": [
+        "academic-scope"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Los porcentajes se refieren exclusivamente ___ la población encuestada.",
+      "options": [
+        {
+          "id": "a",
+          "text": "con"
+        },
+        {
+          "id": "b",
+          "text": "desde"
+        },
+        {
+          "id": "c",
+          "text": "según"
+        },
+        {
+          "id": "d",
+          "text": "a"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Referirse a вказує, кого охоплює твердження. Exclusivamente обмежує його опитаною групою.",
+      "exampleEs": "Los porcentajes se refieren exclusivamente a la población encuestada.",
+      "exampleUk": "Відсотки стосуються виключно опитаного населення.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C1-04-Q06",
+      "topicId": "C1-04",
+      "level": "C1",
+      "conceptIds": [
+        "formal-request"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Буду вдячна, якщо Ви підтвердите отримання листа.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le agradezco haber redactado la carta."
+        },
+        {
+          "id": "b",
+          "text": "Le agradecería que confirmara la recepción de la carta."
+        },
+        {
+          "id": "c",
+          "text": "Confirmo que retiré su carta."
+        },
+        {
+          "id": "d",
+          "text": "Le exijo que devuelva la carta."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Condicional із que confirmara оформлює ввічливе прохання про майбутню дію адресата.",
+      "exampleEs": "Le agradecería que confirmara la recepción de la carta.",
+      "exampleUk": "Буду вдячна, якщо Ви підтвердите отримання листа.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C1-04-Q07",
+      "topicId": "C1-04",
+      "level": "C1",
+      "conceptIds": [
+        "academic-noncausality"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Ця кореляція сама собою не доводить причинного зв’язку.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Esta correlación descarta cualquier relación causal."
+        },
+        {
+          "id": "b",
+          "text": "Esta correlación confirma una causa única."
+        },
+        {
+          "id": "c",
+          "text": "Esta correlación no demuestra por sí sola una relación causal."
+        },
+        {
+          "id": "d",
+          "text": "Esta relación causal invalida la correlación."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Por sí sola обмежує доказову силу кореляції, залишаючи питання причинності відкритим.",
+      "exampleEs": "Esta correlación no demuestra por sí sola una relación causal.",
+      "exampleUk": "Ця кореляція сама собою не доводить причинного зв’язку.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C1-04-Q08",
+      "topicId": "C1-04",
+      "level": "C1",
+      "conceptIds": [
+        "formal-record"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Просимо внести цю поправку до протоколу.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Solicitamos que se retire esta enmienda del acta."
+        },
+        {
+          "id": "b",
+          "text": "Solicitamos que esta enmienda conste en acta."
+        },
+        {
+          "id": "c",
+          "text": "Declaramos que el acta fue aprobada sin enmiendas."
+        },
+        {
+          "id": "d",
+          "text": "Rogamos que se destruya el acta anterior."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Constar en acta означає бути офіційно зафіксованим у протоколі.",
+      "exampleEs": "Solicitamos que esta enmienda conste en acta.",
+      "exampleUk": "Просимо внести цю поправку до протоколу.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C1-04-Q09",
+      "topicId": "C1-04",
+      "level": "C1",
+      "conceptIds": [
+        "academic-limitation"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Висновки застосовні лише до дослідженого періоду.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las conclusiones abarcan todos los periodos posteriores."
+        },
+        {
+          "id": "b",
+          "text": "El periodo estudiado impide extraer conclusión alguna."
+        },
+        {
+          "id": "c",
+          "text": "Las conclusiones se aplican antes del periodo estudiado."
+        },
+        {
+          "id": "d",
+          "text": "Las conclusiones solo son aplicables al periodo estudiado."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Solo обмежує сферу застосування висновків. Слова al periodo estudiado вказують, до якого саме періоду вони застосовні.",
+      "exampleEs": "Las conclusiones solo son aplicables al periodo estudiado.",
+      "exampleUk": "Висновки застосовні лише до дослідженого періоду.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C1-04-Q10",
+      "topicId": "C1-04",
+      "level": "C1",
+      "conceptIds": [
+        "formal-notification"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Se ruega a las personas interesadas que conserven el justificante.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Зацікавлених осіб просять зберегти підтвердний документ."
+        },
+        {
+          "id": "b",
+          "text": "Зацікавленим особам уже видали дублікати."
+        },
+        {
+          "id": "c",
+          "text": "Зацікавленим особам заборонено зберігати квитанції."
+        },
+        {
+          "id": "d",
+          "text": "Зацікавлені особи вимагають відшкодування."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Se ruega ... que — безособова формула прохання. Conserven — дія адресатів.",
+      "exampleEs": "Se ruega a las personas interesadas que conserven el justificante.",
+      "exampleUk": "Зацікавлених осіб просять зберегти підтвердний документ.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C1-04-Q11",
+      "topicId": "C1-04",
+      "level": "C1",
+      "conceptIds": [
+        "academic-scope"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Quedan fuera del alcance del informe los costes indirectos.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Непрямі витрати виходять за межі цього звіту."
+        },
+        {
+          "id": "b",
+          "text": "У звіті доведено відсутність непрямих витрат."
+        },
+        {
+          "id": "c",
+          "text": "У звіті розглянуто лише непрямі витрати."
+        },
+        {
+          "id": "d",
+          "text": "Після звіту непрямі витрати скасовано."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Fuera del alcance вказує на межі аналізу, без твердження про існування чи величину витрат.",
+      "exampleEs": "Quedan fuera del alcance del informe los costes indirectos.",
+      "exampleUk": "Непрямі витрати виходять за межі цього звіту.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C1-04-Q12",
+      "topicId": "C1-04",
+      "level": "C1",
+      "conceptIds": [
+        "formal-reservation"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «La autorización se concede sin perjuicio de los derechos de terceros.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Дозвіл надається без обмеження прав третіх осіб."
+        },
+        {
+          "id": "b",
+          "text": "Дозвіл замінює всі права третіх осіб."
+        },
+        {
+          "id": "c",
+          "text": "Треті особи зобов’язані надати дозвіл."
+        },
+        {
+          "id": "d",
+          "text": "Дозвіл скасовано через скаргу третіх осіб."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Формула sin perjuicio de зберігає чинність інших прав або норм.",
+      "exampleEs": "La autorización se concede sin perjuicio de los derechos de terceros.",
+      "exampleUk": "Дозвіл надається без обмеження прав третіх осіб.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C1-04-Q13",
+      "topicId": "C1-04",
+      "level": "C1",
+      "conceptIds": [
+        "academic-association"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "В обсерваційному дослідженні виявлено статистичний зв’язок. Яке речення обмежується цим результатом?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Una variable causó necesariamente la otra."
+        },
+        {
+          "id": "b",
+          "text": "La intervención curará a toda la población."
+        },
+        {
+          "id": "c",
+          "text": "La relación se cumple sin excepción en cada individuo."
+        },
+        {
+          "id": "d",
+          "text": "Se observó una asociación entre las dos variables."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Se observó una asociación описує спостереження без додаткового причинного чи універсального висновку.",
+      "exampleEs": "Se observó una asociación entre las dos variables.",
+      "exampleUk": "Між двома змінними спостерігався зв’язок.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C1-04-Q14",
+      "topicId": "C1-04",
+      "level": "C1",
+      "conceptIds": [
+        "formal-annex"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яка формула прямо відсилає читача до таблиці в додатку II?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Véase la tabla del anexo II."
+        },
+        {
+          "id": "b",
+          "text": "Omítase la tabla del anexo II."
+        },
+        {
+          "id": "c",
+          "text": "Rectifíquese la tabla del anexo II."
+        },
+        {
+          "id": "d",
+          "text": "Suprímase el anexo II."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Véase слугує вказівкою звернутися до іншої частини документа.",
+      "exampleEs": "Véase la tabla del anexo II.",
+      "exampleUk": "Див. таблицю в додатку II.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C1-04-Q15",
+      "topicId": "C1-04",
+      "level": "C1",
+      "conceptIds": [
+        "formal-deadline"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яке речення встановлює обов’язковий максимальний строк у десять робочих днів?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se recomienda presentar la solicitud en diez días naturales."
+        },
+        {
+          "id": "b",
+          "text": "La solicitud podrá retirarse después de diez meses."
+        },
+        {
+          "id": "c",
+          "text": "La solicitud se estudió durante diez horas."
+        },
+        {
+          "id": "d",
+          "text": "La solicitud deberá presentarse en un plazo máximo de diez días hábiles."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Deberá задає обов’язок, plazo máximo — верхню межу, días hábiles — робочі дні.",
+      "exampleEs": "La solicitud deberá presentarse en un plazo máximo de diez días hábiles.",
+      "exampleUk": "Заяву належить подати протягом щонайбільше десяти робочих днів.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C1-04-Q16",
+      "topicId": "C1-04",
+      "level": "C1",
+      "conceptIds": [
+        "academic-quotation"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "У якій фразі авторка явно приписує тезу джерелу?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A mi juicio, la muestra resulta insuficiente."
+        },
+        {
+          "id": "b",
+          "text": "Queda por medir el tamaño de la muestra."
+        },
+        {
+          "id": "c",
+          "text": "Según Molina, la muestra resulta insuficiente."
+        },
+        {
+          "id": "d",
+          "text": "Ampliaremos la muestra el próximo curso."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Según із прізвищем позначає джерело оцінки.",
+      "exampleEs": "Según Molina, la muestra resulta insuficiente.",
+      "exampleUk": "На думку Моліни, вибірка недостатня.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C1-04-Q17",
+      "topicId": "C1-04",
+      "level": "C1",
+      "conceptIds": [
+        "formal-objection"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "На семінарі потрібно ввічливо оскаржити обсяг узагальнення, зберігши згоду щодо даних. Оберіть репліку.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sus cifras son falsas y su conclusión también."
+        },
+        {
+          "id": "b",
+          "text": "Acepto los datos expuestos, aunque cuestiono el alcance de la conclusión."
+        },
+        {
+          "id": "c",
+          "text": "Suscribo sin reservas toda la conclusión."
+        },
+        {
+          "id": "d",
+          "text": "Prefiero no pronunciarme sobre sus datos ni su conclusión."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Acepto los datos прямо виражає згоду щодо даних. Після aunque мовець уточнює, що його заперечення стосується лише меж узагальнення.",
+      "exampleEs": "Acepto los datos expuestos, aunque cuestiono el alcance de la conclusión.",
+      "exampleUk": "Я визнаю наведені дані, хоча ставлю під сумнів широту висновку.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C1-04-Q18",
+      "topicId": "C1-04",
+      "level": "C1",
+      "conceptIds": [
+        "formal-acknowledgment"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "Редакція отримала статтю, але рецензування ще не почалося. Який лист точно повідомляє статус?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nos complace confirmar la aceptación definitiva del artículo."
+        },
+        {
+          "id": "b",
+          "text": "Le comunicamos el rechazo tras la evaluación."
+        },
+        {
+          "id": "c",
+          "text": "Adjuntamos la versión impresa ya publicada."
+        },
+        {
+          "id": "d",
+          "text": "Acusamos recibo del manuscrito, pendiente de evaluación."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Acusar recibo підтверджує отримання. Pendiente de evaluación указує на наступний етап.",
+      "exampleEs": "Acusamos recibo del manuscrito, pendiente de evaluación.",
+      "exampleUk": "Підтверджуємо отримання рукопису, який очікує на оцінювання.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C1-04-Q19",
+      "topicId": "C1-04",
+      "level": "C1",
+      "conceptIds": [
+        "academic-qualification"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "Прочитайте уривок. «El grupo experimental mostró una mejora al cabo de seis meses. Ahora bien, casi un tercio de sus integrantes abandonó el estudio antes de la última visita. Los datos de quienes permanecieron son consistentes entre sí y figuran en la tabla 3. No sabemos si quienes se retiraron habrían seguido la misma evolución. A la vista de esta limitación, la magnitud del efecto debe considerarse provisional.»\n\nЯкий висновок зберігає академічне застереження з останнього речення?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Стійкість показників у таблиці доводить, що учасники, які вибули, також отримали користь."
+        },
+        {
+          "id": "b",
+          "text": "Дані учасників, яких спостерігали до кінця, свідчать про поліпшення, а величина ефекту для всієї початкової групи залишається невизначеною."
+        },
+        {
+          "id": "c",
+          "text": "Через вибуття автори визнали помилкою саме спостереження поліпшення в учасників, які залишилися."
+        },
+        {
+          "id": "d",
+          "text": "Причину вибуття майже третини учасників установлено, а ефект для всієї групи залежить лише від підрахунку таблиці."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Вибуття майже третини учасників обмежує можливість поширити отриманий результат на всю групу. Оцінка величини ефекту умовна, хоча доступні результати учасників, які завершили спостереження, узгоджуються.",
+      "exampleEs": "La pérdida de participantes limita el alcance de la estimación.",
+      "exampleUk": "Вибуття учасників обмежує сферу застосовності оцінки.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    },
+    {
+      "id": "C1-04-Q20",
+      "topicId": "C1-04",
+      "level": "C1",
+      "conceptIds": [
+        "formal-admissibility"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "Прочитайте уривок. «Examinada la documentación, la solicitud se admite a trámite. Esta comunicación no prejuzga la resolución que finalmente se dicte. La unidad instructora podrá recabar informes adicionales antes de elevar una propuesta al órgano competente. El plazo para presentar alegaciones se abrirá con la notificación de dicha propuesta, si procede, y no con el mero acuse de recibo de este escrito.»\n\nЯку дію вже здійснено і що далі залежить від окремого повідомлення?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Заяву частково задовольнили. Строк подання заперечень автоматично починається після підтвердження отримання листа."
+        },
+        {
+          "id": "b",
+          "text": "Заява перейшла до розгляду. Якщо надішлють повідомлення про проєкт рішення, з нього почнеться строк подання заперечень."
+        },
+        {
+          "id": "c",
+          "text": "Прийняття заяви залежить від додаткових висновків. Остаточне рішення вже направлено компетентному органу."
+        },
+        {
+          "id": "d",
+          "text": "Додаткові висновки обов’язкові. До їх подання заявник уже може оскаржити остаточне рішення."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Admitir a trámite означає прийняти до розгляду. No prejuzga залишає остаточне рішення відкритим. Dicha propuesta відсилає до попередньо названого проєкту, повідомлення про який відкриє строк, якщо це передбачено.",
+      "exampleEs": "La admisión a trámite no prejuzga el sentido de la resolución.",
+      "exampleUk": "Прийняття до розгляду не визначає наперед зміст рішення.",
+      "curriculumReference": "PCIC C1–C2 · Géneros discursivos y productos textuales"
+    }
+  ]
+}

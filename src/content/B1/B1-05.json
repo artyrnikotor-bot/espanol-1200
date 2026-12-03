@@ -1,0 +1,691 @@
+{
+  "id": "B1-05",
+  "title": "Давноминулий час",
+  "objectives": [
+    "Утворювати pluscuamperfecto",
+    "Відновлювати послідовність подій відносно минулого моменту"
+  ],
+  "theory": "Había, habías, había, habíamos, habíais, habían + дієприкметник позначають дію, завершену до іншого моменту в минулому. Al llegar, el tren ya había salido означає, що потяг вирушив до прибуття пасажира. Дієприкметник після haber не узгоджується з предметом: las había visto. Часті неправильні форми — hecho, escrito, vuelto, puesto.",
+  "questions": [
+    {
+      "id": "B1-05-Q01",
+      "topicId": "B1-05",
+      "level": "B1",
+      "conceptIds": [
+        "pluperfect-auxiliary"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Раніше за перевірку — Cuando revisé el formulario, mis compañeros ya lo ___ firmado.",
+      "options": [
+        {
+          "id": "a",
+          "text": "había"
+        },
+        {
+          "id": "b",
+          "text": "habían"
+        },
+        {
+          "id": "c",
+          "text": "habíamos"
+        },
+        {
+          "id": "d",
+          "text": "habíais"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Підмет mis compañeros вимагає habían; підписання передувало моїй перевірці.",
+      "exampleEs": "Cuando revisé el formulario, mis compañeros ya lo habían firmado.",
+      "exampleUk": "Коли я перевірив бланк, мої колеги вже його підписали.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pretérito pluscuamperfecto"
+    },
+    {
+      "id": "B1-05-Q02",
+      "topicId": "B1-05",
+      "level": "B1",
+      "conceptIds": [
+        "pluperfect-participle"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Al abrir el correo, vi que Ana me había ___ una carta larguísima.",
+      "options": [
+        {
+          "id": "a",
+          "text": "escrito"
+        },
+        {
+          "id": "b",
+          "text": "escribió"
+        },
+        {
+          "id": "c",
+          "text": "escrita"
+        },
+        {
+          "id": "d",
+          "text": "escribido"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Дієприкметник escribir — escrito. Після haber він незмінний навіть перед carta.",
+      "exampleEs": "Al abrir el correo, vi que Ana me había escrito una carta larguísima.",
+      "exampleUk": "Відкривши пошту, я побачив, що Ана написала мені довжелезного листа.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pretérito pluscuamperfecto"
+    },
+    {
+      "id": "B1-05-Q03",
+      "topicId": "B1-05",
+      "level": "B1",
+      "conceptIds": [
+        "pluperfect-vosotros"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Доповніть pluscuamperfecto — Vosotros nunca ___ probado las migas antes de aquel viaje.",
+      "options": [
+        {
+          "id": "a",
+          "text": "habéis"
+        },
+        {
+          "id": "b",
+          "text": "habían"
+        },
+        {
+          "id": "c",
+          "text": "habíais"
+        },
+        {
+          "id": "d",
+          "text": "habían de"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Для vosotros у давноминулому часі вживаємо habíais. До зазначеної подорожі такого досвіду не було.",
+      "exampleEs": "Vosotros nunca habíais probado las migas antes de aquel viaje.",
+      "exampleUk": "До тієї подорожі ви ще ніколи не куштували мігас.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pretérito pluscuamperfecto"
+    },
+    {
+      "id": "B1-05-Q04",
+      "topicId": "B1-05",
+      "level": "B1",
+      "conceptIds": [
+        "pluperfect-negative"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Коли гості прийшли, пиріг іще був сирим — Cuando llegaron los invitados, el bizcocho todavía no se ___ cocido.",
+      "options": [
+        {
+          "id": "a",
+          "text": "habían"
+        },
+        {
+          "id": "b",
+          "text": "habría de"
+        },
+        {
+          "id": "c",
+          "text": "ha de"
+        },
+        {
+          "id": "d",
+          "text": "había"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Подія ще не завершилася до приходу гостей. El bizcocho — однина, тому se había cocido.",
+      "exampleEs": "Cuando llegaron los invitados, el bizcocho todavía no se había cocido.",
+      "exampleUk": "Коли прийшли гості, пиріг іще не пропікся.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pretérito pluscuamperfecto"
+    },
+    {
+      "id": "B1-05-Q05",
+      "topicId": "B1-05",
+      "level": "B1",
+      "conceptIds": [
+        "pluperfect-irregular"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Доповніть pluscuamperfecto — Al entrar, noté que alguien había ___ la calefacción.",
+      "options": [
+        {
+          "id": "a",
+          "text": "puesto"
+        },
+        {
+          "id": "b",
+          "text": "ponía"
+        },
+        {
+          "id": "c",
+          "text": "ponido"
+        },
+        {
+          "id": "d",
+          "text": "puesta"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Poner має дієприкметник puesto. La calefacción не змінює його роду.",
+      "exampleEs": "Al entrar, noté que alguien había puesto la calefacción.",
+      "exampleUk": "Увійшовши, я помітив, що хтось увімкнув опалення.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pretérito pluscuamperfecto"
+    },
+    {
+      "id": "B1-05-Q06",
+      "topicId": "B1-05",
+      "level": "B1",
+      "conceptIds": [
+        "pluperfect-anterior"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Коли ми прийшли, фільм уже почався.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La película empezó mucho después de nuestra llegada."
+        },
+        {
+          "id": "b",
+          "text": "Cuando empezó la película, ya nos habíamos ido."
+        },
+        {
+          "id": "c",
+          "text": "Llegaremos cuando termine la película."
+        },
+        {
+          "id": "d",
+          "text": "Cuando llegamos, la película ya había empezado."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Había empezado розташовує початок фільму раніше за наше прибуття.",
+      "exampleEs": "Cuando llegamos, la película ya había empezado.",
+      "exampleUk": "Коли ми прийшли, фільм уже почався.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pretérito pluscuamperfecto"
+    },
+    {
+      "id": "B1-05-Q07",
+      "topicId": "B1-05",
+      "level": "B1",
+      "conceptIds": [
+        "pluperfect-negative"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. До того дня я ніколи не бачив моря.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aquel día decidí alejarme del mar."
+        },
+        {
+          "id": "b",
+          "text": "Nunca volveré a ver el mar."
+        },
+        {
+          "id": "c",
+          "text": "Hasta aquel día, nunca había visto el mar."
+        },
+        {
+          "id": "d",
+          "text": "Desde aquel día, veía el mar cada tarde."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Hasta aquel día задає минулу межу досвіду. Для попереднього періоду вжито había visto.",
+      "exampleEs": "Hasta aquel día, nunca había visto el mar.",
+      "exampleUk": "До того дня я ніколи не бачив моря.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pretérito pluscuamperfecto"
+    },
+    {
+      "id": "B1-05-Q08",
+      "topicId": "B1-05",
+      "level": "B1",
+      "conceptIds": [
+        "pluperfect-cause"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я не зміг відімкнути двері, бо забув ключі вдома.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No dejé las llaves en casa porque la puerta estaba abierta."
+        },
+        {
+          "id": "b",
+          "text": "No pude abrir la puerta porque me había dejado las llaves en casa."
+        },
+        {
+          "id": "c",
+          "text": "Pude abrir la puerta porque había encontrado las llaves."
+        },
+        {
+          "id": "d",
+          "text": "Cerré la puerta y después perdí las llaves."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Me había dejado las llaves називає ранішу дію, яка пояснює пізнішу невдачу.",
+      "exampleEs": "No pude abrir la puerta porque me había dejado las llaves en casa.",
+      "exampleUk": "Я не зміг відімкнути двері, бо забув ключі вдома.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pretérito pluscuamperfecto"
+    },
+    {
+      "id": "B1-05-Q09",
+      "topicId": "B1-05",
+      "level": "B1",
+      "conceptIds": [
+        "pluperfect-pronouns"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Вони вже прочитали роман, коли я запитав про нього.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ya les había leído la novela cuando preguntaron por mí."
+        },
+        {
+          "id": "b",
+          "text": "Ya la habían leído cuando pregunté por la novela."
+        },
+        {
+          "id": "c",
+          "text": "Ya me habían escrito cuando compré la novela."
+        },
+        {
+          "id": "d",
+          "text": "La leyeron mucho después de mi pregunta."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "La замінює la novela, а habían leído стосується кількох читачів.",
+      "exampleEs": "Ya la habían leído cuando pregunté por la novela.",
+      "exampleUk": "Вони вже прочитали роман, коли я запитав про нього.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pretérito pluscuamperfecto"
+    },
+    {
+      "id": "B1-05-Q10",
+      "topicId": "B1-05",
+      "level": "B1",
+      "conceptIds": [
+        "pluperfect-experience"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Antes de mudarnos, habíamos visitado el barrio dos veces.",
+      "options": [
+        {
+          "id": "a",
+          "text": "До переїзду ми двічі відвідали цей район."
+        },
+        {
+          "id": "b",
+          "text": "Після переїзду ми ще не відвідали район."
+        },
+        {
+          "id": "c",
+          "text": "Ми переїхали двічі, перш ніж побачити район."
+        },
+        {
+          "id": "d",
+          "text": "Під час переїзду ми запросили двох сусідів."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Habíamos visitado ставить обидва відвідування перед переїздом у минулому.",
+      "exampleEs": "Antes de mudarnos, habíamos visitado el barrio dos veces.",
+      "exampleUk": "До переїзду ми двічі відвідали цей район.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pretérito pluscuamperfecto"
+    },
+    {
+      "id": "B1-05-Q11",
+      "topicId": "B1-05",
+      "level": "B1",
+      "conceptIds": [
+        "pluperfect-irregular"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. El repartidor volvió porque había roto una botella.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Кур’єр повернув порожню пляшку продавцеві."
+        },
+        {
+          "id": "b",
+          "text": "Кур’єр повернувся, бо розбив пляшку."
+        },
+        {
+          "id": "c",
+          "text": "Пляшка впала, поки кур’єр її ніс назад."
+        },
+        {
+          "id": "d",
+          "text": "Кур’єр розбив пляшку після повернення."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Había roto від romper подає розбиття пляшки як причину повернення.",
+      "exampleEs": "El repartidor volvió porque había roto una botella.",
+      "exampleUk": "Кур’єр повернувся, бо розбив пляшку.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pretérito pluscuamperfecto"
+    },
+    {
+      "id": "B1-05-Q12",
+      "topicId": "B1-05",
+      "level": "B1",
+      "conceptIds": [
+        "pluperfect-result"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Cuando desperté, ya se había derretido la nieve.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Коли я прокинувся, сніг уже розтанув."
+        },
+        {
+          "id": "b",
+          "text": "Коли падав сніг, я саме засинав."
+        },
+        {
+          "id": "c",
+          "text": "Сніг так і не розтанув до мого пробудження."
+        },
+        {
+          "id": "d",
+          "text": "Сніг почав танути тільки після мого пробудження."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Ya se había derretido позначає отриманий на момент пробудження результат.",
+      "exampleEs": "Cuando desperté, ya se había derretido la nieve.",
+      "exampleUk": "Коли я прокинувся, сніг уже розтанув.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pretérito pluscuamperfecto"
+    },
+    {
+      "id": "B1-05-Q13",
+      "topicId": "B1-05",
+      "level": "B1",
+      "conceptIds": [
+        "pluperfect-invariable"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Яке речення відповідає нормі щодо дієприкметника після haber?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las entradas ya las había compradas Eva."
+        },
+        {
+          "id": "b",
+          "text": "Las entradas ya las había comprados Eva."
+        },
+        {
+          "id": "c",
+          "text": "Las entradas ya las había comprada Eva."
+        },
+        {
+          "id": "d",
+          "text": "Las entradas ya las había comprado Eva."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "У складеному часі comprado не змінюється відповідно до entradas.",
+      "exampleEs": "Las entradas ya las había comprado Eva.",
+      "exampleUk": "Квитки Ева вже купила.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pretérito pluscuamperfecto"
+    },
+    {
+      "id": "B1-05-Q14",
+      "topicId": "B1-05",
+      "level": "B1",
+      "conceptIds": [
+        "pluperfect-pronouns"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Де правильно розміщено займенник у pluscuamperfecto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mi vecino lo había me contado."
+        },
+        {
+          "id": "b",
+          "text": "Mi vecino había me lo contado."
+        },
+        {
+          "id": "c",
+          "text": "Mi vecino me lo había contado."
+        },
+        {
+          "id": "d",
+          "text": "Mi vecino había contádome lo."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Обидва ненаголошені займенники стоять перед особовою формою haber у порядку me lo.",
+      "exampleEs": "Mi vecino me lo había contado.",
+      "exampleUk": "Мій сусід мені це розповів.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pretérito pluscuamperfecto"
+    },
+    {
+      "id": "B1-05-Q15",
+      "topicId": "B1-05",
+      "level": "B1",
+      "conceptIds": [
+        "pluperfect-irregular"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Яка форма правильно завершує думку про попереднє повернення?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A medianoche mis padres ya habían vueltos."
+        },
+        {
+          "id": "b",
+          "text": "A medianoche mis padres ya habían vuelto."
+        },
+        {
+          "id": "c",
+          "text": "A medianoche mis padres ya habían volvido."
+        },
+        {
+          "id": "d",
+          "text": "A medianoche mis padres ya había vuelto."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Volver має неправильний дієприкметник vuelto, який поєднується з habían для множини.",
+      "exampleEs": "A medianoche mis padres ya habían vuelto.",
+      "exampleUk": "Опівночі мої батьки вже повернулися.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pretérito pluscuamperfecto"
+    },
+    {
+      "id": "B1-05-Q16",
+      "topicId": "B1-05",
+      "level": "B1",
+      "conceptIds": [
+        "pluperfect-anterior"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Яка фраза означає, що крамницю закрили ДО появи клієнта?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cerraron la tienda al día siguiente de la visita."
+        },
+        {
+          "id": "b",
+          "text": "La tienda seguía abierta al llegar el cliente."
+        },
+        {
+          "id": "c",
+          "text": "El cliente esperó dentro hasta el cierre."
+        },
+        {
+          "id": "d",
+          "text": "Cuando llegó el cliente, ya habían cerrado la tienda."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Ya habían cerrado ставить закриття раніше за llegó.",
+      "exampleEs": "Cuando llegó el cliente, ya habían cerrado la tienda.",
+      "exampleUk": "Коли прибув клієнт, крамницю вже закрили.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pretérito pluscuamperfecto"
+    },
+    {
+      "id": "B1-05-Q17",
+      "topicId": "B1-05",
+      "level": "B1",
+      "conceptIds": [
+        "pluperfect-cause"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "«¿Por qué no saliste en el vuelo de las seis?» Оберіть пояснення, що літак вилетів ще до вашого прибуття.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Despegaremos juntos a las seis."
+        },
+        {
+          "id": "b",
+          "text": "Llegué dos horas antes del despegue."
+        },
+        {
+          "id": "c",
+          "text": "Cuando llegué al aeropuerto, ya había despegado."
+        },
+        {
+          "id": "d",
+          "text": "Todavía no han anunciado ese vuelo."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Había despegado повідомляє про зліт до минулої опорної події llegué.",
+      "exampleEs": "Cuando llegué al aeropuerto, ya había despegado.",
+      "exampleUk": "Коли я прибув до аеропорту, літак уже злетів.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pretérito pluscuamperfecto"
+    },
+    {
+      "id": "B1-05-Q18",
+      "topicId": "B1-05",
+      "level": "B1",
+      "conceptIds": [
+        "pluperfect-experience"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "«¿Cómo reconociste a Pilar en la estación?» Ви раніше бачили її на світлині. Як пояснити?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La había visto en una foto."
+        },
+        {
+          "id": "b",
+          "text": "Nunca la había visto en ninguna foto."
+        },
+        {
+          "id": "c",
+          "text": "Me verá en una foto mañana."
+        },
+        {
+          "id": "d",
+          "text": "La fotografié después del encuentro."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "La había visto пояснює впізнавання ранішим зоровим досвідом.",
+      "exampleEs": "La había visto en una foto.",
+      "exampleUk": "Я раніше бачив її на світлині.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pretérito pluscuamperfecto"
+    },
+    {
+      "id": "B1-05-Q19",
+      "topicId": "B1-05",
+      "level": "B1",
+      "conceptIds": [
+        "pluperfect-sequence"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«A las once llegó el técnico. Yo ya había reiniciado el ordenador, pero seguía sin funcionar. El técnico cambió un cable». Що сталося першим?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Технік замінив кабель."
+        },
+        {
+          "id": "b",
+          "text": "Технік перевірив новий кабель."
+        },
+        {
+          "id": "c",
+          "text": "Мовець перезавантажив комп’ютер."
+        },
+        {
+          "id": "d",
+          "text": "Прийшов технік."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Ya había reiniciado ставить перезавантаження перед приходом техніка; кабель той замінив пізніше.",
+      "exampleEs": "Yo ya había reiniciado el ordenador.",
+      "exampleUk": "Я вже перезавантажив комп’ютер.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pretérito pluscuamperfecto"
+    },
+    {
+      "id": "B1-05-Q20",
+      "topicId": "B1-05",
+      "level": "B1",
+      "conceptIds": [
+        "pluperfect-negative"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«Hasta que vio el aviso en la puerta, Nuria no se había enterado del cambio de aula. Fue directamente al aula nueva». Звідки Нурія дізналася про зміну?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Від одногрупниці в новій аудиторії."
+        },
+        {
+          "id": "b",
+          "text": "З попереднього дзвінка викладача."
+        },
+        {
+          "id": "c",
+          "text": "Із запису у старому зошиті."
+        },
+        {
+          "id": "d",
+          "text": "З оголошення на дверях."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "No se había enterado означає, що до моменту, позначеного hasta que, новина до неї не дійшла.",
+      "exampleEs": "Nuria vio el aviso en la puerta.",
+      "exampleUk": "Нурія побачила оголошення на дверях.",
+      "curriculumReference": "PCIC B1-B2: Gramática, pretérito pluscuamperfecto"
+    }
+  ]
+}

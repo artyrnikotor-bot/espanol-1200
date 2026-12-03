@@ -1,0 +1,692 @@
+{
+  "id": "C2-02",
+  "title": "Метафора, багатозначність і фразеологія",
+  "objectives": [
+    "Відновлювати переносне значення з контексту.",
+    "Розрізняти сталі сполуки зі схожими образами.",
+    "Добирати український відповідник за функцією вислову."
+  ],
+  "theory": "У фразеологізмах образ часто зберігається лише в одній мові. Llevar agua a su molino означає спрямовувати справу собі на користь. Слово calado у вислові una reforma de gran calado описує масштаб наслідків, хоча в мореплавстві йдеться про осадку судна. Зважайте і на оцінку мовця: poner el dedo en la llaga підкреслює влучне виявлення болючого місця. Типова помилка — переносити буквальний переклад окремого слова на всю сполуку.",
+  "questions": [
+    {
+      "id": "C2-02-Q01",
+      "topicId": "C2-02",
+      "level": "C2",
+      "conceptIds": [
+        "poner-coto"
+      ],
+      "difficulty": 5,
+      "type": "fill-in-the-blank",
+      "prompt": "Para frenar los abusos, la reforma pretende poner ___ a las comisiones ocultas. Відновіть сталу сполуку зі значенням «обмежити небажану практику».",
+      "options": [
+        {
+          "id": "a",
+          "text": "cupo"
+        },
+        {
+          "id": "b",
+          "text": "coto"
+        },
+        {
+          "id": "c",
+          "text": "cuenta"
+        },
+        {
+          "id": "d",
+          "text": "cauce"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Poner coto a означає обмежити небажану практику. Cauce — русло або механізм реалізації.",
+      "exampleEs": "Para frenar los abusos, la reforma pretende poner coto a las comisiones ocultas.",
+      "exampleUk": "Щоб стримати зловживання, реформа має обмежити практику прихованих комісій.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C2-02-Q02",
+      "topicId": "C2-02",
+      "level": "C2",
+      "conceptIds": [
+        "hilo-conductor"
+      ],
+      "difficulty": 5,
+      "type": "fill-in-the-blank",
+      "prompt": "Sin un ___ conductor, las escenas parecían anécdotas sueltas. Який іменник у сталому вислові позначає смисловий зв’язок частин?",
+      "options": [
+        {
+          "id": "a",
+          "text": "nudo"
+        },
+        {
+          "id": "b",
+          "text": "cabo"
+        },
+        {
+          "id": "c",
+          "text": "telar"
+        },
+        {
+          "id": "d",
+          "text": "hilo"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Hilo conductor поєднує сцени чи ідеї у послідовне ціле. Інші слова також пов’язані з ниткою, але не утворюють цієї сполуки.",
+      "exampleEs": "Sin un hilo conductor, las escenas parecían anécdotas sueltas.",
+      "exampleUk": "Без наскрізної лінії сцени здавалися окремими історіями.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C2-02-Q03",
+      "topicId": "C2-02",
+      "level": "C2",
+      "conceptIds": [
+        "dar-carpetazo"
+      ],
+      "difficulty": 5,
+      "type": "fill-in-the-blank",
+      "prompt": "La presidencia dio ___ al asunto: lo archivó sin debatirlo. Доповніть ідіому, яка передає раптове припинення розгляду без обговорення.",
+      "options": [
+        {
+          "id": "a",
+          "text": "crédito"
+        },
+        {
+          "id": "b",
+          "text": "salida"
+        },
+        {
+          "id": "c",
+          "text": "prioridad"
+        },
+        {
+          "id": "d",
+          "text": "carpetazo"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Dar carpetazo a un asunto означає закрити чи згорнути його, часто не розглянувши як слід.",
+      "exampleEs": "La presidencia dio carpetazo al asunto.",
+      "exampleUk": "Керівництво згорнуло розгляд справи.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C2-02-Q04",
+      "topicId": "C2-02",
+      "level": "C2",
+      "conceptIds": [
+        "hacer-mella"
+      ],
+      "difficulty": 5,
+      "type": "fill-in-the-blank",
+      "prompt": "Pese a las críticas, nada hizo ___ en su prestigio. Який іменник утворює вислів про помітну шкоду?",
+      "options": [
+        {
+          "id": "a",
+          "text": "malla"
+        },
+        {
+          "id": "b",
+          "text": "muelle"
+        },
+        {
+          "id": "c",
+          "text": "mole"
+        },
+        {
+          "id": "d",
+          "text": "mella"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Hacer mella en переносить образ вищербини на втрату стійкості чи престижу. Malla означає сітку.",
+      "exampleEs": "Pese a las críticas, nada hizo mella en su prestigio.",
+      "exampleUk": "Попри критику, його престиж не похитнувся.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C2-02-Q05",
+      "topicId": "C2-02",
+      "level": "C2",
+      "conceptIds": [
+        "saco-roto"
+      ],
+      "difficulty": 5,
+      "type": "fill-in-the-blank",
+      "prompt": "Tememos que las recomendaciones caigan en saco ___. Який прикметник передає ризик, що до порад не дослухаються?",
+      "options": [
+        {
+          "id": "a",
+          "text": "roto"
+        },
+        {
+          "id": "b",
+          "text": "lleno"
+        },
+        {
+          "id": "c",
+          "text": "ciego"
+        },
+        {
+          "id": "d",
+          "text": "estrecho"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Caer en saco roto означає залишитися без практичного наслідку, ніби вміст випав із дірявого мішка.",
+      "exampleEs": "Tememos que las recomendaciones caigan en saco roto.",
+      "exampleUk": "Ми побоюємося, що рекомендації проігнорують.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C2-02-Q06",
+      "topicId": "C2-02",
+      "level": "C2",
+      "conceptIds": [
+        "coger-testigo"
+      ],
+      "difficulty": 5,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Молодша редакторка підхопила естафету від попередниці й продовжила серію.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "La editora más joven tomó el testigo de su predecesora y continuó la serie."
+        },
+        {
+          "id": "b",
+          "text": "La editora más joven citó como testigo a su predecesora y suspendió la serie."
+        },
+        {
+          "id": "c",
+          "text": "La editora más joven prestó testimonio contra su predecesora al cerrar la serie."
+        },
+        {
+          "id": "d",
+          "text": "La editora más joven cedió el testigo a su predecesora y abandonó la serie."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Tomar el testigo походить з естафетного бігу й означає перейняти справу. Ceder el testigo змінює напрям передачі.",
+      "exampleEs": "La editora más joven tomó el testigo de su predecesora y continuó la serie.",
+      "exampleUk": "Молодша редакторка підхопила естафету від попередниці й продовжила серію.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C2-02-Q07",
+      "topicId": "C2-02",
+      "level": "C2",
+      "conceptIds": [
+        "idiom-stir-up-trouble"
+      ],
+      "difficulty": 5,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Щоб не збурювати колектив перед голосуванням, голова вирішила поки не порушувати питання премій».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Para zanjar la polémica antes de la votación, la presidenta decidió suprimir definitivamente las primas."
+        },
+        {
+          "id": "b",
+          "text": "Para sondear los ánimos antes de la votación, la presidenta abrió el debate sobre las primas."
+        },
+        {
+          "id": "c",
+          "text": "Para no agitar el avispero antes de la votación, la presidenta decidió posponer el debate sobre las primas."
+        },
+        {
+          "id": "d",
+          "text": "Para avivar la discusión antes de la votación, la presidenta decidió sacar a relucir el tema de las primas."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Agitar el avispero буквально означає «розворушити осине гніздо». У переносному значенні йдеться про дію, яка може загострити приховані суперечності. Posponer означає відкласти питання.",
+      "exampleEs": "Para no agitar el avispero antes de la votación, la presidenta decidió posponer el debate sobre las primas.",
+      "exampleUk": "Щоб не збурювати колектив перед голосуванням, голова вирішила поки не порушувати питання премій.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C2-02-Q08",
+      "topicId": "C2-02",
+      "level": "C2",
+      "conceptIds": [
+        "dar-vuelta-tortilla"
+      ],
+      "difficulty": 5,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Відставши на два очки, команда переломила хід матчу й перемогла.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tras sacar dos puntos de ventaja, el equipo tiró la toalla y perdió."
+        },
+        {
+          "id": "b",
+          "text": "Tras ir dos puntos por detrás, el equipo dio la vuelta a la tortilla y ganó."
+        },
+        {
+          "id": "c",
+          "text": "El equipo se quedó a dos puntos de remontar y cayó derrotado."
+        },
+        {
+          "id": "d",
+          "text": "Con dos puntos de ventaja, el equipo dejó que el partido se le escapara."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Dar la vuelta a la tortilla описує цілковиту зміну перебігу ситуації. Tirar la toalla означає здатися.",
+      "exampleEs": "Tras ir dos puntos por detrás, el equipo dio la vuelta a la tortilla y ganó.",
+      "exampleUk": "Відставши на два очки, команда переломила хід матчу й перемогла.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C2-02-Q09",
+      "topicId": "C2-02",
+      "level": "C2",
+      "conceptIds": [
+        "hilar-fino"
+      ],
+      "difficulty": 5,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Щоб розрізнити ці відтінки, треба дуже тонко аналізувати.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Para distinguir esos matices hay que hilar muy fino."
+        },
+        {
+          "id": "b",
+          "text": "Para eliminar esos matices hay que cortar por lo sano."
+        },
+        {
+          "id": "c",
+          "text": "Para pasar por alto esos matices hay que perder el hilo."
+        },
+        {
+          "id": "d",
+          "text": "Para ocultar esos matices hay que tirar de la manta."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Hilar fino означає точно міркувати й проводити тонкі розрізнення. Perder el hilo означає згубити хід думки.",
+      "exampleEs": "Para distinguir esos matices hay que hilar muy fino.",
+      "exampleUk": "Щоб розрізнити ці відтінки, треба дуже тонко аналізувати.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C2-02-Q10",
+      "topicId": "C2-02",
+      "level": "C2",
+      "conceptIds": [
+        "poner-parche"
+      ],
+      "difficulty": 5,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «La ayuda puso un parche, pero dejó intacto el problema de fondo.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Допомога усунула першопричину, хоча результат проявиться згодом."
+        },
+        {
+          "id": "b",
+          "text": "Допомога створила проблему, якої до того не існувало."
+        },
+        {
+          "id": "c",
+          "text": "Допомога тимчасово полегшила ситуацію, але не усунула основної проблеми."
+        },
+        {
+          "id": "d",
+          "text": "Допомогу відклали до повного розв’язання проблеми."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Parche — латка. У переносному сенсі це тимчасовий засіб, обмеженість якого підтверджує друга частина речення.",
+      "exampleEs": "La ayuda puso un parche, pero dejó intacto el problema de fondo.",
+      "exampleUk": "Допомога тимчасово полегшила ситуацію, але не усунула основної проблеми.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C2-02-Q11",
+      "topicId": "C2-02",
+      "level": "C2",
+      "conceptIds": [
+        "poner-tierra-medio"
+      ],
+      "difficulty": 5,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Tras la disputa, decidió poner tierra de por medio y mudarse a otra ciudad.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Після суперечки він вирішив поділити земельну ділянку з опонентом."
+        },
+        {
+          "id": "b",
+          "text": "Після суперечки він вирішив виступити посередником у своїй громаді."
+        },
+        {
+          "id": "c",
+          "text": "Після суперечки він вирішив дистанціюватися й переїхати до іншого міста."
+        },
+        {
+          "id": "d",
+          "text": "Після суперечки він вирішив будь-що залишитися на місці."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Poner tierra de por medio означає віддалитися. Переїзд конкретизує фізичний характер дистанції.",
+      "exampleEs": "Tras la disputa, decidió poner tierra de por medio y mudarse a otra ciudad.",
+      "exampleUk": "Після суперечки він вирішив дистанціюватися й переїхати до іншого міста.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C2-02-Q12",
+      "topicId": "C2-02",
+      "level": "C2",
+      "conceptIds": [
+        "lastre-metaphor"
+      ],
+      "difficulty": 5,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «La deuda seguía siendo un lastre para la cooperativa.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Борг і далі був тягарем для кооперативу."
+        },
+        {
+          "id": "b",
+          "text": "Борг слугував кооперативу фінансовою гарантією."
+        },
+        {
+          "id": "c",
+          "text": "Кооператив уже позбувся боргового тягаря."
+        },
+        {
+          "id": "d",
+          "text": "Борг лишався головним джерелом прибутку кооперативу."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Lastre — баласт. У такому контексті слово позначає обтяження, яке стримує розвиток.",
+      "exampleEs": "La deuda seguía siendo un lastre para la cooperativa.",
+      "exampleUk": "Борг і далі був тягарем для кооперативу.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C2-02-Q13",
+      "topicId": "C2-02",
+      "level": "C2",
+      "conceptIds": [
+        "meter-baza"
+      ],
+      "difficulty": 5,
+      "type": "grammar",
+      "prompt": "Яке речення передає, що через швидкий темп розмови слухачам не вдавалося вставити й слова?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hablaban tan deprisa que al público le costaba seguir el hilo."
+        },
+        {
+          "id": "b",
+          "text": "Hablaban tan deprisa que el moderador decidió tomar cartas en el asunto."
+        },
+        {
+          "id": "c",
+          "text": "Hablaban tan deprisa que varios oyentes acabaron tirando la toalla."
+        },
+        {
+          "id": "d",
+          "text": "Hablaban tan deprisa que nadie conseguía meter baza."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Meter baza означає вставити слово в розмову. Seguir el hilo стосується розуміння перебігу розмови. Tomar cartas en el asunto — втрутитися у справу, а tirar la toalla — здатися.",
+      "exampleEs": "Apenas pude meter baza en la tertulia.",
+      "exampleUk": "Я ледве зміг вставити слово в обговорення.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C2-02-Q14",
+      "topicId": "C2-02",
+      "level": "C2",
+      "conceptIds": [
+        "armas-doble-filo"
+      ],
+      "difficulty": 5,
+      "type": "grammar",
+      "prompt": "У якому реченні образ ужито зі значенням можливих протилежних наслідків для самого користувача?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La publicidad es un arma de doble filo: atrae clientes, pero también imitadores."
+        },
+        {
+          "id": "b",
+          "text": "La publicidad tiene doble fondo: los carteles esconden una caja."
+        },
+        {
+          "id": "c",
+          "text": "La publicidad es un arma sin filo porque no afecta a nadie."
+        },
+        {
+          "id": "d",
+          "text": "La publicidad tiene dos caras impresas con la misma imagen."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Arma de doble filo підкреслює поєднання вигоди й ризику. У реченні обидва наслідки названо прямо.",
+      "exampleEs": "El anonimato puede ser un arma de doble filo.",
+      "exampleUk": "Анонімність може бути палицею з двома кінцями.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C2-02-Q15",
+      "topicId": "C2-02",
+      "level": "C2",
+      "conceptIds": [
+        "salir-tiro-culata"
+      ],
+      "difficulty": 5,
+      "type": "grammar",
+      "prompt": "Який приклад природно реалізує вислів salir el tiro por la culata?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quiso posponer el debate y lo pospuso sin consecuencias."
+        },
+        {
+          "id": "b",
+          "text": "Convocó un debate y recibió exactamente las respuestas que esperaba."
+        },
+        {
+          "id": "c",
+          "text": "Quiso silenciar el debate y le salió el tiro por la culata: todos empezaron a hablar de él."
+        },
+        {
+          "id": "d",
+          "text": "No tenía ningún plan para el debate y decidió quedarse en casa."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Ідіома позначає наслідок, протилежний задуманому. Спроба замовчування тут посилила розголос.",
+      "exampleEs": "Le salió el tiro por la culata.",
+      "exampleUk": "Його задум обернувся проти нього.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C2-02-Q16",
+      "topicId": "C2-02",
+      "level": "C2",
+      "conceptIds": [
+        "dar-pie"
+      ],
+      "difficulty": 5,
+      "type": "grammar",
+      "prompt": "Яка конструкція нормативно передає, що заголовок став приводом для домислів?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El titular dio pie de todo tipo de conjeturas."
+        },
+        {
+          "id": "b",
+          "text": "El titular dio pie a todo tipo de conjeturas."
+        },
+        {
+          "id": "c",
+          "text": "El titular hizo pie por todo tipo de conjeturas."
+        },
+        {
+          "id": "d",
+          "text": "El titular dio pies sobre todo tipo de conjeturas."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Dar pie a вводить наслідок через a. Hacer pie означає, зокрема, діставати ногами дна.",
+      "exampleEs": "La foto dio pie a una discusión.",
+      "exampleUk": "Світлина дала привід для суперечки.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C2-02-Q17",
+      "topicId": "C2-02",
+      "level": "C2",
+      "conceptIds": [
+        "tirar-manta"
+      ],
+      "difficulty": 5,
+      "type": "dialogue",
+      "prompt": "«Si siguen ocultando las cuentas, tiraré de la manta». Яку дію обіцяє співрозмовник у суперечці про приховані виплати?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Покрити збитки з власної кишені."
+        },
+        {
+          "id": "b",
+          "text": "Припинити будь-який розгляд виплат."
+        },
+        {
+          "id": "c",
+          "text": "Тимчасово прихистити відповідальних осіб."
+        },
+        {
+          "id": "d",
+          "text": "Викрити приховані факти."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Tirar de la manta — розголосити те, що намагалися приховати, нерідко викриваючи інших причетних.",
+      "exampleEs": "Amenazó con tirar de la manta.",
+      "exampleUk": "Він пригрозив викрити всю справу.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C2-02-Q18",
+      "topicId": "C2-02",
+      "level": "C2",
+      "conceptIds": [
+        "poner-puertas-campo"
+      ],
+      "difficulty": 5,
+      "type": "dialogue",
+      "prompt": "Співрозмовниця вважає спробу цілковито зупинити поширення оприлюдненого файла марною. Яка репліка найточніше виражає її оцінку?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eso es dejar la puerta entreabierta a un pacto."
+        },
+        {
+          "id": "b",
+          "text": "Eso es poner puertas al campo."
+        },
+        {
+          "id": "c",
+          "text": "Eso es llamar a la puerta adecuada."
+        },
+        {
+          "id": "d",
+          "text": "Eso es entrar por la puerta grande."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Poner puertas al campo означає намагатися обмежити те, що практично не піддається обмеженню.",
+      "exampleEs": "Intentar controlar cada copia es poner puertas al campo.",
+      "exampleUk": "Спроба проконтролювати кожну копію марна.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C2-02-Q19",
+      "topicId": "C2-02",
+      "level": "C2",
+      "conceptIds": [
+        "resorte-polysemy"
+      ],
+      "difficulty": 5,
+      "type": "reading",
+      "prompt": "Прочитайте уривок. «Los promotores habían insistido durante meses en que el proyecto permitiría ahorrar un doce por ciento. El dato era conocido y apenas provocaba conversación. Cuando difundieron los testimonios de quienes habían visto cerrar las escuelas de sus pueblos, la campaña activó un resorte que las cifras por sí solas no habían tocado. El debate se reanudó en seguida, aunque el cálculo del ahorro seguía siendo el mismo.»\n\nНа що вказує образ resorte і навіщо автор зіставляє його з cifras?",
+      "options": [
+        {
+          "id": "a",
+          "text": "На приховану бюджетну умову, яка дала змогу зарахувати фінансування закритих шкіл до загальної економії."
+        },
+        {
+          "id": "b",
+          "text": "На повторне обчислення показника, яке змінило точки відліку і тому переконало аудиторію."
+        },
+        {
+          "id": "c",
+          "text": "На емоційний механізм, який викликав відгук завдяки розповідям очевидців. Зміна реакції відбулася за тієї самої оцінки економії."
+        },
+        {
+          "id": "d",
+          "text": "На сумнів у достовірності спогадів. Посилання на цифри показує, що громадськість відмовилася довіряти свідченням."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Resorte переносить образ пружини на внутрішній механізм реакції. Свідчення про закриття шкіл викликають емоційну реакцію, а проголошена величина економії залишається сталою.",
+      "exampleEs": "El recuerdo del cierre activó un resorte que el dato económico no había tocado.",
+      "exampleUk": "Спогад про закриття викликав відгук, якого не спричинили економічні дані.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C2-02-Q20",
+      "topicId": "C2-02",
+      "level": "C2",
+      "conceptIds": [
+        "echar-balones-fuera"
+      ],
+      "difficulty": 5,
+      "type": "reading",
+      "prompt": "Прочитайте уривок. «En el pleno le preguntaron al concejal si había leído el informe que desaconsejaba autorizar las obras. Respondió que aquel mes llovió más de lo habitual y leyó un artículo de una ordenanza anterior. Su portavoz sostuvo después que había contextualizado el problema. La oposición replicó que estaba echando balones fuera: ni la lluvia ni aquella norma aclaraban quién había revisado el informe antes de firmar.»\n\nЯку оцінку передає опозиція фразеологізмом echar balones fuera? Врахуйте також відмінність від заяви речника.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Опозиція визнає, що відомості про опади розв’язують питання відповідальності, тоді як речник вважає їх недостатніми."
+        },
+        {
+          "id": "b",
+          "text": "Опозиція вважає посилання на тло способом ухилитися від запитання про відповідальність. Речник описує ті самі згадки як пояснення контексту."
+        },
+        {
+          "id": "c",
+          "text": "Опозиція стверджує, що міський радник прямо звинуватив людей, які підписали дозвіл, а речник достеменно встановив їхні імена."
+        },
+        {
+          "id": "d",
+          "text": "Опозиція тлумачить відповідь як відкладення самого засідання до з’ясування обставин, а речник називає нову дату."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Echar balones fuera означає ухилятися від прямої відповіді або від відповідальності. Речник подає слова радника як контекстуалізацію, тоді як опозиція вказує, що вони не відповідають на головне запитання.",
+      "exampleEs": "Cuando le preguntaron por la firma del permiso, echó balones fuera.",
+      "exampleUk": "Коли його запитали про підпис під дозволом, він ухилився від відповіді.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    }
+  ]
+}

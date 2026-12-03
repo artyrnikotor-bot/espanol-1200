@@ -1,0 +1,691 @@
+{
+  "id": "B1-12",
+  "title": "Практичне спілкування й розуміння повідомлень",
+  "objectives": [
+    "Розуміти умови послуг, оголошення та короткі ділові листи.",
+    "Уточнювати домовленості та ввічливо просити про допомогу."
+  ],
+  "theory": "У повідомленнях розрізняйте строки й обмеження. A partir del lunes означає «починаючи з понеділка», а antes del lunes — «до понеділка». Salvo позначає виняток. Solicitar cita previa означає заздалегідь записатися на прийом. У ввічливому звертанні до однієї незнайомої людини використовуйте форми usted, наприклад ¿Podría indicarme la salida? — Чи могли б ви показати мені вихід?",
+  "questions": [
+    {
+      "id": "B1-12-Q01",
+      "topicId": "B1-12",
+      "level": "B1",
+      "conceptIds": [
+        "appointments"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Para que le atiendan a una hora concreta, pida ___ previa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "alta"
+        },
+        {
+          "id": "b",
+          "text": "factura"
+        },
+        {
+          "id": "c",
+          "text": "cita"
+        },
+        {
+          "id": "d",
+          "text": "devolución"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Cita previa — заздалегідь узгоджений час прийому.",
+      "exampleEs": "¿Podría cambiar mi cita al martes?",
+      "exampleUk": "Чи можна перенести мій запис на вівторок?",
+      "curriculumReference": "PCIC B1-B2 · Funciones, pedir información y realizar transacciones"
+    },
+    {
+      "id": "B1-12-Q02",
+      "topicId": "B1-12",
+      "level": "B1",
+      "conceptIds": [
+        "service-conditions"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "«Entrada libre ___ completar el aforo». Вхід дозволено, доки є місця.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hasta"
+        },
+        {
+          "id": "b",
+          "text": "desde"
+        },
+        {
+          "id": "c",
+          "text": "salvo"
+        },
+        {
+          "id": "d",
+          "text": "contra"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Hasta позначає межу, тут — заповнення приміщення.",
+      "exampleEs": "La visita es gratuita hasta completar el aforo.",
+      "exampleUk": "Відвідування безкоштовне, доки є вільні місця.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, pedir información y realizar transacciones"
+    },
+    {
+      "id": "B1-12-Q03",
+      "topicId": "B1-12",
+      "level": "B1",
+      "conceptIds": [
+        "deadlines"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "El abono será válido ___ partir del día 15.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "por"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Сталий зворот a partir de визначає початок чинності.",
+      "exampleEs": "Se admiten solicitudes a partir del jueves.",
+      "exampleUk": "Заяви приймають починаючи з четверга.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, pedir información y realizar transacciones"
+    },
+    {
+      "id": "B1-12-Q04",
+      "topicId": "B1-12",
+      "level": "B1",
+      "conceptIds": [
+        "complaints"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "El cliente quiere dejar constancia escrita de su queja. Pide una hoja de ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "horarios"
+        },
+        {
+          "id": "b",
+          "text": "reclamaciones"
+        },
+        {
+          "id": "c",
+          "text": "encargos"
+        },
+        {
+          "id": "d",
+          "text": "asistencia"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Hoja de reclamaciones — бланк для офіційної письмової скарги.",
+      "exampleEs": "Quisiera presentar una reclamación.",
+      "exampleUk": "Я хотів би подати скаргу.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, pedir información y realizar transacciones"
+    },
+    {
+      "id": "B1-12-Q05",
+      "topicId": "B1-12",
+      "level": "B1",
+      "conceptIds": [
+        "service-conditions"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "«Servicio diario ___ festivos». Вкажіть, що у святкові дні послуги немає.",
+      "options": [
+        {
+          "id": "a",
+          "text": "excepto"
+        },
+        {
+          "id": "b",
+          "text": "incluso"
+        },
+        {
+          "id": "c",
+          "text": "también en"
+        },
+        {
+          "id": "d",
+          "text": "además de los"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Excepto вводить виняток із загального розкладу.",
+      "exampleEs": "El mostrador abre a diario, excepto los festivos.",
+      "exampleUk": "Стійка обслуговування працює щодня, крім святкових днів.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, pedir información y realizar transacciones"
+    },
+    {
+      "id": "B1-12-Q06",
+      "topicId": "B1-12",
+      "level": "B1",
+      "conceptIds": [
+        "appointments"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я хотіла б скасувати свій запис на завтра.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quisiera confirmar mi cita de mañana."
+        },
+        {
+          "id": "b",
+          "text": "Necesito otra cita además de la de mañana."
+        },
+        {
+          "id": "c",
+          "text": "Me gustaría adelantar la cita a mañana."
+        },
+        {
+          "id": "d",
+          "text": "Quisiera anular mi cita de mañana."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Anular означає скасувати. Quisiera пом’якшує прохання.",
+      "exampleEs": "Quisiera anular mi cita de mañana.",
+      "exampleUk": "Я хотіла б скасувати свій запис на завтра.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, pedir información y realizar transacciones"
+    },
+    {
+      "id": "B1-12-Q07",
+      "topicId": "B1-12",
+      "level": "B1",
+      "conceptIds": [
+        "service-conditions"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Чи входить сніданок у вартість?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Está incluido el desayuno en el precio?"
+        },
+        {
+          "id": "b",
+          "text": "¿A qué hora sirven el desayuno?"
+        },
+        {
+          "id": "c",
+          "text": "¿Cuánto ha subido el precio del desayuno?"
+        },
+        {
+          "id": "d",
+          "text": "¿Dónde se paga el desayuno?"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Estar incluido en el precio запитує, чи покриває вартість послугу.",
+      "exampleEs": "¿Está incluido el desayuno en el precio?",
+      "exampleUk": "Чи входить сніданок у вартість?",
+      "curriculumReference": "PCIC B1-B2 · Funciones, pedir información y realizar transacciones"
+    },
+    {
+      "id": "B1-12-Q08",
+      "topicId": "B1-12",
+      "level": "B1",
+      "conceptIds": [
+        "deadlines"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Можна здати бланк найпізніше в четвер.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se entrega el impreso a partir del viernes."
+        },
+        {
+          "id": "b",
+          "text": "El jueves es el primer día para retirar el impreso."
+        },
+        {
+          "id": "c",
+          "text": "Se puede entregar el impreso el jueves como muy tarde."
+        },
+        {
+          "id": "d",
+          "text": "Hay que recoger el impreso antes del jueves."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Como muy tarde задає останній допустимий момент, entregar — здати.",
+      "exampleEs": "Se puede entregar el impreso el jueves como muy tarde.",
+      "exampleUk": "Можна здати бланк найпізніше в четвер.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, pedir información y realizar transacciones"
+    },
+    {
+      "id": "B1-12-Q09",
+      "topicId": "B1-12",
+      "level": "B1",
+      "conceptIds": [
+        "complaints"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я замовив синю куртку, а отримав зелену.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pedí una chaqueta verde, pero recibí una azul."
+        },
+        {
+          "id": "b",
+          "text": "Cambié la chaqueta azul por otra azul."
+        },
+        {
+          "id": "c",
+          "text": "Pedí una chaqueta azul, pero recibí una verde."
+        },
+        {
+          "id": "d",
+          "text": "Recibí la chaqueta azul que pedí."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Pedí означає «замовив», recibí — «отримав». Порядок кольорів суттєвий для скарги.",
+      "exampleEs": "Pedí una chaqueta azul, pero recibí una verde.",
+      "exampleUk": "Я замовив синю куртку, а отримав зелену.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, pedir información y realizar transacciones"
+    },
+    {
+      "id": "B1-12-Q10",
+      "topicId": "B1-12",
+      "level": "B1",
+      "conceptIds": [
+        "service-conditions"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Se ruega conservar el billete hasta la salida.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Просимо купити квиток біля виходу."
+        },
+        {
+          "id": "b",
+          "text": "Квиток чинний лише після виходу."
+        },
+        {
+          "id": "c",
+          "text": "На виході видадуть новий квиток."
+        },
+        {
+          "id": "d",
+          "text": "Просимо зберігати квиток до виходу."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Se ruega — безособове ввічливе прохання, conservar — зберігати.",
+      "exampleEs": "Se ruega conservar el billete hasta la salida.",
+      "exampleUk": "Просимо зберігати квиток до виходу.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, pedir información y realizar transacciones"
+    },
+    {
+      "id": "B1-12-Q11",
+      "topicId": "B1-12",
+      "level": "B1",
+      "conceptIds": [
+        "appointments"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Me han adelantado la consulta dos días.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Мій прийом відклали на два дні."
+        },
+        {
+          "id": "b",
+          "text": "Прийом триватиме два дні."
+        },
+        {
+          "id": "c",
+          "text": "Я записався через два дні."
+        },
+        {
+          "id": "d",
+          "text": "Мій прийом перенесли на два дні раніше."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Adelantar una consulta — перенести прийом на раніший час.",
+      "exampleEs": "Me han adelantado la consulta dos días.",
+      "exampleUk": "Мій прийом перенесли на два дні раніше.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, pedir información y realizar transacciones"
+    },
+    {
+      "id": "B1-12-Q12",
+      "topicId": "B1-12",
+      "level": "B1",
+      "conceptIds": [
+        "deadlines"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. El descuento ya no está vigente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Знижка ще не почала діяти."
+        },
+        {
+          "id": "b",
+          "text": "Знижку щойно підвищили."
+        },
+        {
+          "id": "c",
+          "text": "Знижка діятиме безстроково."
+        },
+        {
+          "id": "d",
+          "text": "Знижка вже не діє."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Ya no означає припинення попереднього стану, vigente — чинний.",
+      "exampleEs": "El descuento ya no está vigente.",
+      "exampleUk": "Знижка вже не діє.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, pedir información y realizar transacciones"
+    },
+    {
+      "id": "B1-12-Q13",
+      "topicId": "B1-12",
+      "level": "B1",
+      "conceptIds": [
+        "appointments"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Яке прохання адресовано одній людині у формі usted?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Podrías usted indicarme el mostrador?"
+        },
+        {
+          "id": "b",
+          "text": "¿Podríais usted indicarme el mostrador?"
+        },
+        {
+          "id": "c",
+          "text": "¿Podrían usted indicarme el mostrador?"
+        },
+        {
+          "id": "d",
+          "text": "¿Podría usted indicarme el mostrador?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Usted узгоджується з третьою особою однини, podría.",
+      "exampleEs": "¿Podría usted indicar dónde está la salida de emergencia?",
+      "exampleUk": "Чи могли б ви сказати, де аварійний вихід?",
+      "curriculumReference": "PCIC B1-B2 · Funciones, pedir información y realizar transacciones"
+    },
+    {
+      "id": "B1-12-Q14",
+      "topicId": "B1-12",
+      "level": "B1",
+      "conceptIds": [
+        "service-conditions"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Оберіть граматично узгоджене оголошення про зачинені каси.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las taquillas permanecerán cerradas."
+        },
+        {
+          "id": "b",
+          "text": "Las taquillas permanecerá cerradas."
+        },
+        {
+          "id": "c",
+          "text": "Las taquillas permanecerán cerrado."
+        },
+        {
+          "id": "d",
+          "text": "Las taquillas permanecerán cerrados."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Підмет las taquillas вимагає множини дієслова й жіночого роду множини прикметника.",
+      "exampleEs": "Las ventanillas seguirán cerradas durante la pausa.",
+      "exampleUk": "Віконця залишаться зачиненими під час перерви.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, pedir información y realizar transacciones"
+    },
+    {
+      "id": "B1-12-Q15",
+      "topicId": "B1-12",
+      "level": "B1",
+      "conceptIds": [
+        "deadlines"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Який напис дозволяє повернення протягом 30 днів після покупки?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Devoluciones solo el día anterior a la compra."
+        },
+        {
+          "id": "b",
+          "text": "Prohibido devolver artículos durante treinta días."
+        },
+        {
+          "id": "c",
+          "text": "Devoluciones en un plazo de treinta días desde la compra."
+        },
+        {
+          "id": "d",
+          "text": "Solo se admiten devoluciones pasados treinta días."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "En un plazo de позначає строк, а desde la compra визначає, від якого моменту його рахувати.",
+      "exampleEs": "Puede devolver el abrigo en un plazo de treinta días.",
+      "exampleUk": "Ви можете повернути пальто протягом тридцяти днів.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, pedir información y realizar transacciones"
+    },
+    {
+      "id": "B1-12-Q16",
+      "topicId": "B1-12",
+      "level": "B1",
+      "conceptIds": [
+        "complaints"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Як правильно попросити надіслати копію рахунку, звертаючись на usted?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le agradecería que me enviar una copia."
+        },
+        {
+          "id": "b",
+          "text": "Le agradecería que me enviara una copia."
+        },
+        {
+          "id": "c",
+          "text": "Le agradecería que me enviando una copia."
+        },
+        {
+          "id": "d",
+          "text": "Le agradecería que me envía una copia."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Ввічливе le agradecería que поєднується з imperfecto de subjuntivo, тут enviara.",
+      "exampleEs": "Le agradecería que adjuntara el recibo.",
+      "exampleUk": "Буду вдячний, якщо ви прикріпите квитанцію.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, pedir información y realizar transacciones"
+    },
+    {
+      "id": "B1-12-Q17",
+      "topicId": "B1-12",
+      "level": "B1",
+      "conceptIds": [
+        "complaints"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "Куплений чайник не вмикається. Продавець питає, у чому річ. Яка відповідь точно описує несправність?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quisiera saber si hay otro color."
+        },
+        {
+          "id": "b",
+          "text": "Todavía no he abierto la caja."
+        },
+        {
+          "id": "c",
+          "text": "Lo he enchufado, pero no se enciende."
+        },
+        {
+          "id": "d",
+          "text": "No recuerdo cuánto costó."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Enchufar означає підключити до розетки, а no se enciende — не вмикається.",
+      "exampleEs": "Al pulsar el botón, la cafetera no se enciende.",
+      "exampleUk": "Коли натискаю кнопку, кавоварка не вмикається.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, pedir información y realizar transacciones"
+    },
+    {
+      "id": "B1-12-Q18",
+      "topicId": "B1-12",
+      "level": "B1",
+      "conceptIds": [
+        "appointments"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "—La doctora tiene un hueco el martes a las nueve. Ви хочете погодитися та підтвердити час. Що скажете?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Podemos dejarlo para otro día?"
+        },
+        {
+          "id": "b",
+          "text": "Perfecto, entonces nos vemos el martes a las nueve."
+        },
+        {
+          "id": "c",
+          "text": "Lo siento, ese martes trabajo."
+        },
+        {
+          "id": "d",
+          "text": "¿Tiene algo por la tarde?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Tiene un hueco означає, що є вільний час. Perfecto приймає пропозицію, а el martes a las nueve повторює домовленість.",
+      "exampleEs": "Perfecto, entonces confirmo mi cita para el martes a las nueve.",
+      "exampleUk": "Чудово, тоді підтверджую свій запис на вівторок на дев’яту.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, pedir información y realizar transacciones"
+    },
+    {
+      "id": "B1-12-Q19",
+      "topicId": "B1-12",
+      "level": "B1",
+      "conceptIds": [
+        "service-conditions"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«El museo abre de martes a domingo. La última entrada se permite media hora antes del cierre, a las seis. El edificio cierra a las seis y media». О котрій найпізніше можна зайти в суботу?",
+      "options": [
+        {
+          "id": "a",
+          "text": "О 18:30."
+        },
+        {
+          "id": "b",
+          "text": "О 18:00."
+        },
+        {
+          "id": "c",
+          "text": "О 17:30."
+        },
+        {
+          "id": "d",
+          "text": "У суботу музей зачинено."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "A las seis стосується останнього входу. Будівля зачиняється через пів години.",
+      "exampleEs": "La última entrada a la exposición es a las siete menos cuarto.",
+      "exampleUk": "На виставку можна зайти найпізніше о 18:45.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, pedir información y realizar transacciones"
+    },
+    {
+      "id": "B1-12-Q20",
+      "topicId": "B1-12",
+      "level": "B1",
+      "conceptIds": [
+        "deadlines"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«Su paquete estará disponible desde el miércoles. Dispone de cinco días naturales, incluido el miércoles, para recogerlo. El punto de entrega abre todos los días». Який останній день отримання?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Неділя."
+        },
+        {
+          "id": "b",
+          "text": "Понеділок."
+        },
+        {
+          "id": "c",
+          "text": "Вівторок."
+        },
+        {
+          "id": "d",
+          "text": "Субота."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "До días naturales зараховують вихідні. Середа є першим днем, тому п’ятий день — неділя.",
+      "exampleEs": "El plazo de tres días naturales incluye el fin de semana.",
+      "exampleUk": "Триденний строк у календарних днях охоплює вихідні.",
+      "curriculumReference": "PCIC B1-B2 · Funciones, pedir información y realizar transacciones"
+    }
+  ]
+}

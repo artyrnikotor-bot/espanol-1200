@@ -1,0 +1,692 @@
+{
+  "id": "A1-06",
+  "title": "Означені й неозначені артиклі",
+  "objectives": [
+    "Обирати артикль за родом, числом і контекстом.",
+    "Розрізняти новий та вже відомий предмет.",
+    "Утворювати скорочення al і del."
+  ],
+  "theory": "Неозначені un, una, unos, unas представляють предмет або групу. Означені el, la, los, las допомагають указати на відомий предмет: Veo una casa. La casa es blanca. Прийменники a та de з el дають al і del. У назвах професій після ser артикль часто пропускають: Soy médica. Перед присвійним mi артикля немає: mi libro.",
+  "questions": [
+    {
+      "id": "A1-06-Q01",
+      "topicId": "A1-06",
+      "level": "A1",
+      "conceptIds": [
+        "indefinite-article"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Можна будь-яку вільну ручку: ¿Me prestas ___ bolígrafo? Оберіть неозначений артикль.",
+      "options": [
+        {
+          "id": "a",
+          "text": "unos"
+        },
+        {
+          "id": "b",
+          "text": "unas"
+        },
+        {
+          "id": "c",
+          "text": "una"
+        },
+        {
+          "id": "d",
+          "text": "un"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Bolígrafo — чоловічий рід, однина. Потребі в одному неконкретному предметі відповідає un.",
+      "exampleEs": "Necesito un bolígrafo.",
+      "exampleUk": "Мені потрібна ручка.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el artículo"
+    },
+    {
+      "id": "A1-06-Q02",
+      "topicId": "A1-06",
+      "level": "A1",
+      "conceptIds": [
+        "definite-anaphora"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Hay una lámpara en mi cuarto. ___ lámpara tiene luz azul. Ідеться про ту саму лампу.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La"
+        },
+        {
+          "id": "b",
+          "text": "Los"
+        },
+        {
+          "id": "c",
+          "text": "El"
+        },
+        {
+          "id": "d",
+          "text": "Las"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "У другому реченні лампа вже відома, тому перед жіночим lámpara ставимо la.",
+      "exampleEs": "La lámpara funciona.",
+      "exampleUk": "Лампа працює.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el artículo"
+    },
+    {
+      "id": "A1-06-Q03",
+      "topicId": "A1-06",
+      "level": "A1",
+      "conceptIds": [
+        "article-contraction"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Salgo ___ edificio de Correos. Утворіть de + el.",
+      "options": [
+        {
+          "id": "a",
+          "text": "al"
+        },
+        {
+          "id": "b",
+          "text": "de los"
+        },
+        {
+          "id": "c",
+          "text": "dela"
+        },
+        {
+          "id": "d",
+          "text": "del"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "De та означений артикль el об’єднуються в del перед одниною edificio.",
+      "exampleEs": "Salgo del edificio principal.",
+      "exampleUk": "Я виходжу з головної будівлі.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el artículo"
+    },
+    {
+      "id": "A1-06-Q04",
+      "topicId": "A1-06",
+      "level": "A1",
+      "conceptIds": [
+        "definite-plural"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "___ tijeras que buscas están aquí. Оберіть означений артикль.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las"
+        },
+        {
+          "id": "b",
+          "text": "El"
+        },
+        {
+          "id": "c",
+          "text": "Los"
+        },
+        {
+          "id": "d",
+          "text": "La"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Tijeras — жіноча множина. Означений артикль має форму las.",
+      "exampleEs": "Las tijeras están aquí.",
+      "exampleUk": "Ножиці тут.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el artículo"
+    },
+    {
+      "id": "A1-06-Q05",
+      "topicId": "A1-06",
+      "level": "A1",
+      "conceptIds": [
+        "article-contraction"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Voy ___ mercado. Вставте форму a + el.",
+      "options": [
+        {
+          "id": "a",
+          "text": "del"
+        },
+        {
+          "id": "b",
+          "text": "a la"
+        },
+        {
+          "id": "c",
+          "text": "al"
+        },
+        {
+          "id": "d",
+          "text": "a los"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Прийменник a та артикль el перед mercado утворюють al.",
+      "exampleEs": "Voy al mercado a pie.",
+      "exampleUk": "Я йду на ринок пішки.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el artículo"
+    },
+    {
+      "id": "A1-06-Q06",
+      "topicId": "A1-06",
+      "level": "A1",
+      "conceptIds": [
+        "indefinite-article"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Це один апельсин».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es una naranja."
+        },
+        {
+          "id": "b",
+          "text": "Son unas naranjas."
+        },
+        {
+          "id": "c",
+          "text": "Es un naranjo."
+        },
+        {
+          "id": "d",
+          "text": "Es la naranja de Eva."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Один плід називають una naranja. Naranjo — апельсинове дерево.",
+      "exampleEs": "Es una naranja.",
+      "exampleUk": "Це один апельсин.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el artículo"
+    },
+    {
+      "id": "A1-06-Q07",
+      "topicId": "A1-06",
+      "level": "A1",
+      "conceptIds": [
+        "definite-plural"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Книжки, які ти шукаєш, тут».",
+      "options": [
+        {
+          "id": "a",
+          "text": "El libro que buscas está aquí."
+        },
+        {
+          "id": "b",
+          "text": "Los libros que buscas están aquí."
+        },
+        {
+          "id": "c",
+          "text": "Las revistas que buscas están aquí."
+        },
+        {
+          "id": "d",
+          "text": "Un libro está allí."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Уточнення que buscas визначає конкретні книжки. Перед libros потрібен los.",
+      "exampleEs": "Los libros que buscas están aquí.",
+      "exampleUk": "Книжки, які ти шукаєш, тут.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el artículo"
+    },
+    {
+      "id": "A1-06-Q08",
+      "topicId": "A1-06",
+      "level": "A1",
+      "conceptIds": [
+        "indefinite-plural"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Я купую кілька листівок».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Compro un póster."
+        },
+        {
+          "id": "b",
+          "text": "Compro unas postales."
+        },
+        {
+          "id": "c",
+          "text": "Compro la postal."
+        },
+        {
+          "id": "d",
+          "text": "Vendo unas postales."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Unas перед postales жіночого роду вказує на приблизну, невизначену кількість.",
+      "exampleEs": "Compro unas postales.",
+      "exampleUk": "Я купую кілька листівок.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el artículo"
+    },
+    {
+      "id": "A1-06-Q09",
+      "topicId": "A1-06",
+      "level": "A1",
+      "conceptIds": [
+        "article-contraction"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Я йду до кінотеатру».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vuelvo del cine."
+        },
+        {
+          "id": "b",
+          "text": "Voy al cine."
+        },
+        {
+          "id": "c",
+          "text": "Voy a la piscina."
+        },
+        {
+          "id": "d",
+          "text": "Salgo del cine."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Для напрямку до кінотеатру вживають a + el cine, що дає al cine.",
+      "exampleEs": "Voy al cine.",
+      "exampleUk": "Я йду до кінотеатру.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el artículo"
+    },
+    {
+      "id": "A1-06-Q10",
+      "topicId": "A1-06",
+      "level": "A1",
+      "conceptIds": [
+        "definite-anaphora"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Dame la llave de la entrada».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Вхід зачинений."
+        },
+        {
+          "id": "b",
+          "text": "Дай мені будь-який ключ."
+        },
+        {
+          "id": "c",
+          "text": "Дай мені ключ від входу."
+        },
+        {
+          "id": "d",
+          "text": "У мене є ключ від входу."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "La llave de la entrada позначає конкретний ключ, а dame — прохання дати.",
+      "exampleEs": "Dame la llave de la entrada.",
+      "exampleUk": "Дай мені ключ від входу.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el artículo"
+    },
+    {
+      "id": "A1-06-Q11",
+      "topicId": "A1-06",
+      "level": "A1",
+      "conceptIds": [
+        "indefinite-article"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Veo un gato junto al banco del parque».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я бачу собаку біля лавки в парку."
+        },
+        {
+          "id": "b",
+          "text": "Я бачу кота біля лавки в парку."
+        },
+        {
+          "id": "c",
+          "text": "Я бачу двох котів біля лавки в парку."
+        },
+        {
+          "id": "d",
+          "text": "Я бачу кота під деревом у парку."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Un gato — один кіт. У парку banco називає лавку, а junto al означає «біля».",
+      "exampleEs": "Veo un gato junto al banco del parque.",
+      "exampleUk": "Я бачу кота біля лавки в парку.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el artículo"
+    },
+    {
+      "id": "A1-06-Q12",
+      "topicId": "A1-06",
+      "level": "A1",
+      "conceptIds": [
+        "profession-article"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Mi hermana es panadera».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Моя сестра — пекарка."
+        },
+        {
+          "id": "b",
+          "text": "Моя сестра купує хліб."
+        },
+        {
+          "id": "c",
+          "text": "Моя пекарка — її сестра."
+        },
+        {
+          "id": "d",
+          "text": "Моя сестра в пекарні."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Після es назва професії без додаткового означення може стояти без артикля.",
+      "exampleEs": "Mi hermana es panadera.",
+      "exampleUk": "Моя сестра — пекарка.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el artículo"
+    },
+    {
+      "id": "A1-06-Q13",
+      "topicId": "A1-06",
+      "level": "A1",
+      "conceptIds": [
+        "possessive-determiner"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як граматично позначити належність одного зошита мовцеві у стандартній іспанській Іспанії?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es mis cuaderno."
+        },
+        {
+          "id": "b",
+          "text": "Es el mi cuaderno."
+        },
+        {
+          "id": "c",
+          "text": "Es mi cuaderno."
+        },
+        {
+          "id": "d",
+          "text": "Es la mi cuaderno."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Ненаголошений присвійний прикметник mi стоїть перед іменником без артикля.",
+      "exampleEs": "Mi cuaderno es nuevo.",
+      "exampleUk": "Мій зошит новий.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el artículo"
+    },
+    {
+      "id": "A1-06-Q14",
+      "topicId": "A1-06",
+      "level": "A1",
+      "conceptIds": [
+        "definite-article"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "У якому реченні перед problema та solución стоять правильні означені артиклі?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conozco el problema y el solución."
+        },
+        {
+          "id": "b",
+          "text": "Conozco la problema y el solución."
+        },
+        {
+          "id": "c",
+          "text": "Conozco la problema y la solución."
+        },
+        {
+          "id": "d",
+          "text": "Conozco el problema y la solución."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Problema — чоловічого роду попри -a. Solución — жіночого, як багато слів на -ción.",
+      "exampleEs": "La solución del problema es sencilla.",
+      "exampleUk": "Розв’язання проблеми просте.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el artículo"
+    },
+    {
+      "id": "A1-06-Q15",
+      "topicId": "A1-06",
+      "level": "A1",
+      "conceptIds": [
+        "article-contraction"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яке речення нормативно поєднує прийменник de та означений артикль перед hotel?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Espero junto a la puerta del hotel."
+        },
+        {
+          "id": "b",
+          "text": "Espero junto a la puerta de lo hotel."
+        },
+        {
+          "id": "c",
+          "text": "Espero junto a la puerta de el hotel."
+        },
+        {
+          "id": "d",
+          "text": "Espero junto a la puerta de la hotel."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Перед звичайним іменником hotel сполука de el обов’язково скорочується до del.",
+      "exampleEs": "Espero junto a la puerta del hotel.",
+      "exampleUk": "Я чекаю біля дверей готелю.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el artículo"
+    },
+    {
+      "id": "A1-06-Q16",
+      "topicId": "A1-06",
+      "level": "A1",
+      "conceptIds": [
+        "indefinite-plural"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яке речення правильно повідомляє про відвідини кількох островів?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Visitamos unos islas."
+        },
+        {
+          "id": "b",
+          "text": "Visitamos un islas."
+        },
+        {
+          "id": "c",
+          "text": "Visitamos unas isla."
+        },
+        {
+          "id": "d",
+          "text": "Visitamos unas islas."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Isla — жіночого роду, а у множині islas потребує форми unas.",
+      "exampleEs": "Visitamos unas islas pequeñas.",
+      "exampleUk": "Ми відвідуємо кілька маленьких островів.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el artículo"
+    },
+    {
+      "id": "A1-06-Q17",
+      "topicId": "A1-06",
+      "level": "A1",
+      "conceptIds": [
+        "definite-anaphora"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "На столі одна синя та одна червона чашка. Вам потрібна саме синя. Що сказати?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dame la taza roja, por favor."
+        },
+        {
+          "id": "b",
+          "text": "Dame la taza azul, por favor."
+        },
+        {
+          "id": "c",
+          "text": "Dame las dos tazas, por favor."
+        },
+        {
+          "id": "d",
+          "text": "Dame cualquier taza, por favor."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "La taza azul описує однозначно визначену синю чашку в цій ситуації.",
+      "exampleEs": "¿Me pasas la taza azul?",
+      "exampleUk": "Передаси мені синю чашку?",
+      "curriculumReference": "PCIC A1-A2: Gramática: el artículo"
+    },
+    {
+      "id": "A1-06-Q18",
+      "topicId": "A1-06",
+      "level": "A1",
+      "conceptIds": [
+        "profession-article"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "На співбесіді вас запитують «¿A qué te dedicas?». Як відповісти, що ви працюєте журналістом?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estudio periodismo."
+        },
+        {
+          "id": "b",
+          "text": "La periodista es mi hermana."
+        },
+        {
+          "id": "c",
+          "text": "Soy periodista."
+        },
+        {
+          "id": "d",
+          "text": "Leo un periódico."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Soy periodista називає професію мовця. Після ser саму назву професії зазвичай уживають без артикля. Estudio periodismo означає, що людина вивчає журналістику.",
+      "exampleEs": "Soy periodista en Madrid.",
+      "exampleUk": "Я працюю журналістом у Мадриді.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el artículo"
+    },
+    {
+      "id": "A1-06-Q19",
+      "topicId": "A1-06",
+      "level": "A1",
+      "conceptIds": [
+        "definite-anaphora"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Hay un museo y una tienda en esta plaza. La tienda abre a las diez y el museo, a las once». Який заклад відкривається раніше?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Згаданий музей."
+        },
+        {
+          "id": "b",
+          "text": "Інша крамниця на сусідній площі."
+        },
+        {
+          "id": "c",
+          "text": "Згадана крамниця."
+        },
+        {
+          "id": "d",
+          "text": "Інший музей за містом."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "La tienda відсилає до попереднього una tienda. Її час відкриття — десята година.",
+      "exampleEs": "La tienda abre primero.",
+      "exampleUk": "Крамниця відкривається першою.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el artículo"
+    },
+    {
+      "id": "A1-06-Q20",
+      "topicId": "A1-06",
+      "level": "A1",
+      "conceptIds": [
+        "article-contraction"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Vamos a la estación y después al teatro. El teatro está cerca del río». Куди група піде після вокзалу?",
+      "options": [
+        {
+          "id": "a",
+          "text": "З театру додому."
+        },
+        {
+          "id": "b",
+          "text": "На вокзал."
+        },
+        {
+          "id": "c",
+          "text": "До річки."
+        },
+        {
+          "id": "d",
+          "text": "До театру."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Después al teatro вказує на наступний пункт. Del río описує розташування театру.",
+      "exampleEs": "Después vamos al teatro.",
+      "exampleUk": "Потім ми йдемо до театру.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el artículo"
+    }
+  ]
+}

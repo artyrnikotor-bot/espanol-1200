@@ -1,0 +1,692 @@
+{
+  "id": "A1-08",
+  "title": "Прикметники й узгодження",
+  "objectives": [
+    "Узгоджувати ознаку з іменником у роді й числі.",
+    "Уживати прикметники на -e та на приголосний.",
+    "Описувати кілька предметів однією ознакою."
+  ],
+  "theory": "Прикметник узгоджується з іменником і поруч із ним, і після ser або estar: una calle estrecha, las calles son estrechas. Форми на -e зазвичай спільні для двох родів: un chico amable, una chica amable. Деякі прикметники походження додають -a: español → española. Якщо ознака стосується чоловіка й жінки разом, у звичайному узгодженні вживають чоловічий рід множини: Ana y Leo están listos.",
+  "questions": [
+    {
+      "id": "A1-08-Q01",
+      "topicId": "A1-08",
+      "level": "A1",
+      "conceptIds": [
+        "adjective-gender"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "La falda es demasiado ___ (довга).",
+      "options": [
+        {
+          "id": "a",
+          "text": "largos"
+        },
+        {
+          "id": "b",
+          "text": "largo"
+        },
+        {
+          "id": "c",
+          "text": "larga"
+        },
+        {
+          "id": "d",
+          "text": "largas"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Falda жіночого роду в однині, тому ознака має форму larga.",
+      "exampleEs": "Busco una falda larga.",
+      "exampleUk": "Я шукаю довгу спідницю.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el adjetivo"
+    },
+    {
+      "id": "A1-08-Q02",
+      "topicId": "A1-08",
+      "level": "A1",
+      "conceptIds": [
+        "adjective-plural"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Estos ejercicios son ___ (легкі).",
+      "options": [
+        {
+          "id": "a",
+          "text": "fácil"
+        },
+        {
+          "id": "b",
+          "text": "fáciles"
+        },
+        {
+          "id": "c",
+          "text": "facilas"
+        },
+        {
+          "id": "d",
+          "text": "fácils"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Fácil додає -es, утворюючи множину fáciles зі збереженням наголосу.",
+      "exampleEs": "Los ejercicios son fáciles.",
+      "exampleUk": "Вправи легкі.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el adjetivo"
+    },
+    {
+      "id": "A1-08-Q03",
+      "topicId": "A1-08",
+      "level": "A1",
+      "conceptIds": [
+        "nationality"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Mi vecina es ___ (іспанка).",
+      "options": [
+        {
+          "id": "a",
+          "text": "español"
+        },
+        {
+          "id": "b",
+          "text": "españoles"
+        },
+        {
+          "id": "c",
+          "text": "españolas"
+        },
+        {
+          "id": "d",
+          "text": "española"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Прикметник походження español має жіночу форму española для однієї сусідки.",
+      "exampleEs": "Mi vecina española vive en el piso de arriba.",
+      "exampleUk": "Моя сусідка з Іспанії живе поверхом вище.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el adjetivo"
+    },
+    {
+      "id": "A1-08-Q04",
+      "topicId": "A1-08",
+      "level": "A1",
+      "conceptIds": [
+        "adjective-common"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Elena es muy ___ (терпляча).",
+      "options": [
+        {
+          "id": "a",
+          "text": "pacienta"
+        },
+        {
+          "id": "b",
+          "text": "paciente"
+        },
+        {
+          "id": "c",
+          "text": "paciento"
+        },
+        {
+          "id": "d",
+          "text": "pacientes"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Прикметник paciente не змінює закінчення за родом.",
+      "exampleEs": "Elena es una profesora paciente.",
+      "exampleUk": "Елена — терпляча викладачка.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el adjetivo"
+    },
+    {
+      "id": "A1-08-Q05",
+      "topicId": "A1-08",
+      "level": "A1",
+      "conceptIds": [
+        "mixed-plural"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Andrés y su hermana están ___ para salir (готові).",
+      "options": [
+        {
+          "id": "a",
+          "text": "preparada"
+        },
+        {
+          "id": "b",
+          "text": "preparadas"
+        },
+        {
+          "id": "c",
+          "text": "preparados"
+        },
+        {
+          "id": "d",
+          "text": "preparado"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Для брата й сестри разом у стандартному узгодженні вживають чоловічу множину preparados.",
+      "exampleEs": "Los dos están preparados.",
+      "exampleUk": "Обоє готові.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el adjetivo"
+    },
+    {
+      "id": "A1-08-Q06",
+      "topicId": "A1-08",
+      "level": "A1",
+      "conceptIds": [
+        "adjective-gender"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Чиста кімната».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Una habitación limpio."
+        },
+        {
+          "id": "b",
+          "text": "Una habitación sucia."
+        },
+        {
+          "id": "c",
+          "text": "Un habitación limpio."
+        },
+        {
+          "id": "d",
+          "text": "Una habitación limpia."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Habitación жіночого роду, а limpia означає «чиста».",
+      "exampleEs": "Una habitación limpia.",
+      "exampleUk": "Чиста кімната.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el adjetivo"
+    },
+    {
+      "id": "A1-08-Q07",
+      "topicId": "A1-08",
+      "level": "A1",
+      "conceptIds": [
+        "adjective-plural"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Ці вулиці вузькі».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estas calles son anchas."
+        },
+        {
+          "id": "b",
+          "text": "Estos caminos son largos."
+        },
+        {
+          "id": "c",
+          "text": "Esta calle es estrecha."
+        },
+        {
+          "id": "d",
+          "text": "Estas calles son estrechas."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Calles — жіноча множина. Назва ознаки estrecho набуває форми estrechas.",
+      "exampleEs": "Estas calles son estrechas.",
+      "exampleUk": "Ці вулиці вузькі.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el adjetivo"
+    },
+    {
+      "id": "A1-08-Q08",
+      "topicId": "A1-08",
+      "level": "A1",
+      "conceptIds": [
+        "nationality"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Два французькі фільми».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dos películas franceses."
+        },
+        {
+          "id": "b",
+          "text": "Dos películas francesas."
+        },
+        {
+          "id": "c",
+          "text": "Dos películas italianas."
+        },
+        {
+          "id": "d",
+          "text": "Dos novelas francesas."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Для películas потрібна жіноча множина francesas від francés.",
+      "exampleEs": "Dos películas francesas.",
+      "exampleUk": "Два французькі фільми.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el adjetivo"
+    },
+    {
+      "id": "A1-08-Q09",
+      "topicId": "A1-08",
+      "level": "A1",
+      "conceptIds": [
+        "adjective-common"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Цікава книжка».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un libro interesante."
+        },
+        {
+          "id": "b",
+          "text": "Un libro interesado."
+        },
+        {
+          "id": "c",
+          "text": "Una libra interesante."
+        },
+        {
+          "id": "d",
+          "text": "Un libro aburrido."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Interesante означає «цікавий, який викликає інтерес». Interesado описує зацікавленого.",
+      "exampleEs": "Un libro interesante.",
+      "exampleUk": "Цікава книжка.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el adjetivo"
+    },
+    {
+      "id": "A1-08-Q10",
+      "topicId": "A1-08",
+      "level": "A1",
+      "conceptIds": [
+        "adjective-plural"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Las sábanas están secas».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Простирадла сухі."
+        },
+        {
+          "id": "b",
+          "text": "Простирадла мокрі."
+        },
+        {
+          "id": "c",
+          "text": "Рушники сухі."
+        },
+        {
+          "id": "d",
+          "text": "Ковдра суха."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Secas — «сухі» у жіночій множині, відповідно до sábanas.",
+      "exampleEs": "Las sábanas están secas.",
+      "exampleUk": "Простирадла сухі.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el adjetivo"
+    },
+    {
+      "id": "A1-08-Q11",
+      "topicId": "A1-08",
+      "level": "A1",
+      "conceptIds": [
+        "adjective-gender"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «El pasillo es oscuro».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Коридор широкий."
+        },
+        {
+          "id": "b",
+          "text": "Коридор світлий."
+        },
+        {
+          "id": "c",
+          "text": "Коридор темний."
+        },
+        {
+          "id": "d",
+          "text": "Кімната темна."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Oscuro описує брак світла, а pasillo називає коридор.",
+      "exampleEs": "El pasillo es oscuro.",
+      "exampleUk": "Коридор темний.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el adjetivo"
+    },
+    {
+      "id": "A1-08-Q12",
+      "topicId": "A1-08",
+      "level": "A1",
+      "conceptIds": [
+        "nationality"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Son dos médicas italianas».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Це два іспанські лікарі."
+        },
+        {
+          "id": "b",
+          "text": "Це дві італійські викладачки."
+        },
+        {
+          "id": "c",
+          "text": "Це дві італійські лікарки."
+        },
+        {
+          "id": "d",
+          "text": "Це одна італійська лікарка."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Médicas і italianas — форми жіночого роду множини.",
+      "exampleEs": "Son dos médicas italianas.",
+      "exampleUk": "Це дві італійські лікарки.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el adjetivo"
+    },
+    {
+      "id": "A1-08-Q13",
+      "topicId": "A1-08",
+      "level": "A1",
+      "conceptIds": [
+        "adjective-common"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яке речення правильно описує приємну людину жіночої статі прикметником amable?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mi prima es amable."
+        },
+        {
+          "id": "b",
+          "text": "Mi prima es amabla."
+        },
+        {
+          "id": "c",
+          "text": "Mi prima es amables."
+        },
+        {
+          "id": "d",
+          "text": "Mi prima es amablo."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Amable має однакову форму для обох родів в однині.",
+      "exampleEs": "Mi prima siempre es amable conmigo.",
+      "exampleUk": "Моя двоюрідна сестра завжди привітна зі мною.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el adjetivo"
+    },
+    {
+      "id": "A1-08-Q14",
+      "topicId": "A1-08",
+      "level": "A1",
+      "conceptIds": [
+        "adjective-plural"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Оберіть граматичний опис кількох великих садів.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los jardines son grandas."
+        },
+        {
+          "id": "b",
+          "text": "Los jardines es grandes."
+        },
+        {
+          "id": "c",
+          "text": "Los jardines son grandes."
+        },
+        {
+          "id": "d",
+          "text": "Los jardines son grande."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Для множини jardines потрібні son та множинна форма grandes.",
+      "exampleEs": "Visitamos unos jardines grandes.",
+      "exampleUk": "Ми відвідуємо великі сади.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el adjetivo"
+    },
+    {
+      "id": "A1-08-Q15",
+      "topicId": "A1-08",
+      "level": "A1",
+      "conceptIds": [
+        "short-adjective"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "У якому реченні правильно вжито коротку форму bueno перед іменником чоловічого роду в однині?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es un buen amigo."
+        },
+        {
+          "id": "b",
+          "text": "Es un bueno amigo."
+        },
+        {
+          "id": "c",
+          "text": "Es un buenos amigo."
+        },
+        {
+          "id": "d",
+          "text": "Es un buena amigo."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Безпосередньо перед іменником чоловічого роду однини bueno скорочується до buen.",
+      "exampleEs": "Es un buen amigo.",
+      "exampleUk": "Він хороший друг.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el adjetivo"
+    },
+    {
+      "id": "A1-08-Q16",
+      "topicId": "A1-08",
+      "level": "A1",
+      "conceptIds": [
+        "nationality"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яка форма прикметника portugués узгоджується з familia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es una familia portuguesa."
+        },
+        {
+          "id": "b",
+          "text": "Es una familia portugueses."
+        },
+        {
+          "id": "c",
+          "text": "Es una familia portugués."
+        },
+        {
+          "id": "d",
+          "text": "Es una familia portuguésa."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "У жіночому роді portuguesa закінчується на -a. Наголос тепер передостанній і не потребує графічного знака.",
+      "exampleEs": "Conozco a una familia portuguesa.",
+      "exampleUk": "Я знаю одну португальську родину.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el adjetivo"
+    },
+    {
+      "id": "A1-08-Q17",
+      "topicId": "A1-08",
+      "level": "A1",
+      "conceptIds": [
+        "adjective-gender"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "— ¿Qué tal está la sopa? Ви хочете сказати, що суп холодний. Яка відповідь узгоджена?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Está frío."
+        },
+        {
+          "id": "b",
+          "text": "Está calientes."
+        },
+        {
+          "id": "c",
+          "text": "Están frías."
+        },
+        {
+          "id": "d",
+          "text": "Está fría."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Іменник sopa жіночого роду в однині, отже, потрібні está та fría.",
+      "exampleEs": "La sopa está fría.",
+      "exampleUk": "Суп холодний.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el adjetivo"
+    },
+    {
+      "id": "A1-08-Q18",
+      "topicId": "A1-08",
+      "level": "A1",
+      "conceptIds": [
+        "mixed-plural"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "Вас питають про Росу й Даніеля після довгої дороги: «¿Cómo están?». Обоє стомлені. Що відповісти?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Está cansada."
+        },
+        {
+          "id": "b",
+          "text": "Están cansados."
+        },
+        {
+          "id": "c",
+          "text": "Están cansada."
+        },
+        {
+          "id": "d",
+          "text": "Está cansados."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Для двох осіб різної статі дієслово та прикметник стоять у множині: están cansados.",
+      "exampleEs": "Rosa y Daniel están cansados.",
+      "exampleUk": "Роса й Даніель стомлені.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el adjetivo"
+    },
+    {
+      "id": "A1-08-Q19",
+      "topicId": "A1-08",
+      "level": "A1",
+      "conceptIds": [
+        "adjective-context"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«La habitación pequeña está ocupada. La grande está libre y tiene balcón». Яку кімнату можна зараз зайняти?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Малу кімнату з балконом."
+        },
+        {
+          "id": "b",
+          "text": "Велику кімнату з балконом."
+        },
+        {
+          "id": "c",
+          "text": "Обидві кімнати."
+        },
+        {
+          "id": "d",
+          "text": "Малу зайняту кімнату."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "La grande замінює la habitación grande. Libre у цьому контексті означає «вільна».",
+      "exampleEs": "La habitación grande tiene balcón.",
+      "exampleUk": "Велика кімната має балкон.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el adjetivo"
+    },
+    {
+      "id": "A1-08-Q20",
+      "topicId": "A1-08",
+      "level": "A1",
+      "conceptIds": [
+        "adjective-context"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Tengo una mochila vieja y dos bolsos nuevos. Uso la mochila para ir al campo». Які речі нові?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Рюкзак і дві сумки."
+        },
+        {
+          "id": "b",
+          "text": "Один рюкзак."
+        },
+        {
+          "id": "c",
+          "text": "Лише одна сумка."
+        },
+        {
+          "id": "d",
+          "text": "Дві сумки."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Nuevos граматично пов’язано з dos bolsos. Для mochila вказано протилежну ознаку vieja.",
+      "exampleEs": "Mis dos bolsos son nuevos.",
+      "exampleUk": "Обидві мої сумки нові.",
+      "curriculumReference": "PCIC A1-A2: Gramática: el adjetivo"
+    }
+  ]
+}

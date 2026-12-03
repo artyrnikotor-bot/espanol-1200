@@ -1,0 +1,692 @@
+{
+  "id": "A1-04",
+  "title": "Кольори й опис предметів",
+  "objectives": [
+    "Називати колір, форму й розмір.",
+    "Погоджувати назву кольору з предметом.",
+    "Знаходити предмет за кількома ознаками."
+  ],
+  "theory": "Назва кольору зазвичай іде після іменника: un bolso negro. Прикметники на -o змінюються за родом: una falda negra. Azul і verde зберігають одну форму для обох родів, але змінюються за числом: ojos azules, hojas verdes. Щоб запитати про колір, скажіть ¿De qué color es?",
+  "questions": [
+    {
+      "id": "A1-04-Q01",
+      "topicId": "A1-04",
+      "level": "A1",
+      "conceptIds": [
+        "color-agreement"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "La mochila es ___ (червона).",
+      "options": [
+        {
+          "id": "a",
+          "text": "roja"
+        },
+        {
+          "id": "b",
+          "text": "rojo"
+        },
+        {
+          "id": "c",
+          "text": "rojos"
+        },
+        {
+          "id": "d",
+          "text": "rojas"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Mochila — жіночий рід, однина. Прикметник rojo набуває закінчення -a.",
+      "exampleEs": "Llevo una mochila roja.",
+      "exampleUk": "Я ношу червоний рюкзак.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cualidad"
+    },
+    {
+      "id": "A1-04-Q02",
+      "topicId": "A1-04",
+      "level": "A1",
+      "conceptIds": [
+        "color-plural"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Las botas son ___ (зелені).",
+      "options": [
+        {
+          "id": "a",
+          "text": "verdas"
+        },
+        {
+          "id": "b",
+          "text": "verde"
+        },
+        {
+          "id": "c",
+          "text": "verdos"
+        },
+        {
+          "id": "d",
+          "text": "verdes"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Verde має спільну форму для обох родів, а в множині приймає -s.",
+      "exampleEs": "Mis botas son verdes.",
+      "exampleUk": "Мої чоботи зелені.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cualidad"
+    },
+    {
+      "id": "A1-04-Q03",
+      "topicId": "A1-04",
+      "level": "A1",
+      "conceptIds": [
+        "shape"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "La pelota tiene forma de esfera: es ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cuadrada"
+        },
+        {
+          "id": "b",
+          "text": "redonda"
+        },
+        {
+          "id": "c",
+          "text": "rectangular"
+        },
+        {
+          "id": "d",
+          "text": "plana"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Redonda означає «кругла». Форма жіночого роду узгоджується з pelota.",
+      "exampleEs": "Busco una pelota redonda.",
+      "exampleUk": "Я шукаю круглий м’яч.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cualidad"
+    },
+    {
+      "id": "A1-04-Q04",
+      "topicId": "A1-04",
+      "level": "A1",
+      "conceptIds": [
+        "color-plural"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Los sobres son ___ (сині).",
+      "options": [
+        {
+          "id": "a",
+          "text": "azul"
+        },
+        {
+          "id": "b",
+          "text": "azulas"
+        },
+        {
+          "id": "c",
+          "text": "azules"
+        },
+        {
+          "id": "d",
+          "text": "azuls"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Колір azul після кінцевого l утворює множину за допомогою -es.",
+      "exampleEs": "Compro sobres azules.",
+      "exampleUk": "Я купую сині конверти.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cualidad"
+    },
+    {
+      "id": "A1-04-Q05",
+      "topicId": "A1-04",
+      "level": "A1",
+      "conceptIds": [
+        "material"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "La mesa es de ___ (дерево як матеріал).",
+      "options": [
+        {
+          "id": "a",
+          "text": "árbol"
+        },
+        {
+          "id": "b",
+          "text": "bosque"
+        },
+        {
+          "id": "c",
+          "text": "mesa"
+        },
+        {
+          "id": "d",
+          "text": "madera"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Матеріал деревина іспанською madera. Árbol називає живе дерево.",
+      "exampleEs": "La silla es de madera.",
+      "exampleUk": "Стілець дерев’яний.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cualidad"
+    },
+    {
+      "id": "A1-04-Q06",
+      "topicId": "A1-04",
+      "level": "A1",
+      "conceptIds": [
+        "color-vocab"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Жовта парасоля».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un paraguas morado."
+        },
+        {
+          "id": "b",
+          "text": "Un paraguas blanco."
+        },
+        {
+          "id": "c",
+          "text": "Un paraguas amarillo."
+        },
+        {
+          "id": "d",
+          "text": "Una bolsa amarilla."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Paraguas в однині має чоловічий рід, тому amarillo.",
+      "exampleEs": "Un paraguas amarillo.",
+      "exampleUk": "Жовта парасоля.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cualidad"
+    },
+    {
+      "id": "A1-04-Q07",
+      "topicId": "A1-04",
+      "level": "A1",
+      "conceptIds": [
+        "size"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Велика коробка».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Una caja grande."
+        },
+        {
+          "id": "b",
+          "text": "Una casa grande."
+        },
+        {
+          "id": "c",
+          "text": "Una caja pequeña."
+        },
+        {
+          "id": "d",
+          "text": "Una caja gris."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Caja означає «коробка», а grande позначає великий розмір.",
+      "exampleEs": "Una caja grande.",
+      "exampleUk": "Велика коробка.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cualidad"
+    },
+    {
+      "id": "A1-04-Q08",
+      "topicId": "A1-04",
+      "level": "A1",
+      "conceptIds": [
+        "color-vocab"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «У мене білі рукавички».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tengo guantes negros."
+        },
+        {
+          "id": "b",
+          "text": "Tengo gafas blancas."
+        },
+        {
+          "id": "c",
+          "text": "Tengo guantes grises."
+        },
+        {
+          "id": "d",
+          "text": "Tengo guantes blancos."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Guantes означає «рукавички». Із цим іменником чоловічого роду в множині узгоджується форма blancos.",
+      "exampleEs": "Tengo guantes blancos.",
+      "exampleUk": "У мене білі рукавички.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cualidad"
+    },
+    {
+      "id": "A1-04-Q09",
+      "topicId": "A1-04",
+      "level": "A1",
+      "conceptIds": [
+        "shape"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Квадратне вікно».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un espejo rectangular."
+        },
+        {
+          "id": "b",
+          "text": "Una ventana redonda."
+        },
+        {
+          "id": "c",
+          "text": "Una ventana cuadrada."
+        },
+        {
+          "id": "d",
+          "text": "Una puerta cuadrada."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Ventana — вікно, а cuadrada вказує на квадратну форму.",
+      "exampleEs": "Una ventana cuadrada.",
+      "exampleUk": "Квадратне вікно.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cualidad"
+    },
+    {
+      "id": "A1-04-Q10",
+      "topicId": "A1-04",
+      "level": "A1",
+      "conceptIds": [
+        "color-vocab"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «La bicicleta es negra».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Велосипед чорний."
+        },
+        {
+          "id": "b",
+          "text": "Велосипед червоний."
+        },
+        {
+          "id": "c",
+          "text": "Автомобіль чорний."
+        },
+        {
+          "id": "d",
+          "text": "Велосипед новий."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Negra — жіноча форма negro, тобто «чорний».",
+      "exampleEs": "La bicicleta es negra.",
+      "exampleUk": "Велосипед чорний.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cualidad"
+    },
+    {
+      "id": "A1-04-Q11",
+      "topicId": "A1-04",
+      "level": "A1",
+      "conceptIds": [
+        "size"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «El cable es muy largo».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Кабель дуже короткий."
+        },
+        {
+          "id": "b",
+          "text": "Кабель дуже довгий."
+        },
+        {
+          "id": "c",
+          "text": "Кабель дуже широкий."
+        },
+        {
+          "id": "d",
+          "text": "Кабель дуже легкий."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Largo стосується довжини, а muy підсилює ознаку.",
+      "exampleEs": "El cable es muy largo.",
+      "exampleUk": "Кабель дуже довгий.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cualidad"
+    },
+    {
+      "id": "A1-04-Q12",
+      "topicId": "A1-04",
+      "level": "A1",
+      "conceptIds": [
+        "material"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Es una botella de vidrio».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Це скляна тарілка."
+        },
+        {
+          "id": "b",
+          "text": "Це скляна пляшка."
+        },
+        {
+          "id": "c",
+          "text": "Це порожня пляшка."
+        },
+        {
+          "id": "d",
+          "text": "Це пластикова пляшка."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "De vidrio вказує, що матеріалом пляшки є скло.",
+      "exampleEs": "Es una botella de vidrio.",
+      "exampleUk": "Це скляна пляшка.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cualidad"
+    },
+    {
+      "id": "A1-04-Q13",
+      "topicId": "A1-04",
+      "level": "A1",
+      "conceptIds": [
+        "color-agreement"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яке речення граматично описує два чорні олівці?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los dos lápices son negros."
+        },
+        {
+          "id": "b",
+          "text": "Los dos lápices son negras."
+        },
+        {
+          "id": "c",
+          "text": "Los dos lápices son negro."
+        },
+        {
+          "id": "d",
+          "text": "Los dos lápices es negros."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Lápices має чоловічий рід і множину, тому присудок — son negros.",
+      "exampleEs": "Dibujo con dos lápices negros.",
+      "exampleUk": "Я малюю двома чорними олівцями.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cualidad"
+    },
+    {
+      "id": "A1-04-Q14",
+      "topicId": "A1-04",
+      "level": "A1",
+      "conceptIds": [
+        "color-question"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як правильно запитати про колір одного пальта?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿De qué color son el abrigo?"
+        },
+        {
+          "id": "b",
+          "text": "¿De qué color es el abrigo?"
+        },
+        {
+          "id": "c",
+          "text": "¿De cuáles color es el abrigo?"
+        },
+        {
+          "id": "d",
+          "text": "¿Qué de es color el abrigo?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "У питанні про колір уживають de qué color, а для одного предмета — es.",
+      "exampleEs": "¿De qué color es tu abrigo?",
+      "exampleUk": "Якого кольору твоє пальто?",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cualidad"
+    },
+    {
+      "id": "A1-04-Q15",
+      "topicId": "A1-04",
+      "level": "A1",
+      "conceptIds": [
+        "color-agreement"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "У якому реченні артикль і прикметник правильно узгоджені з cinturón?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Necesito una cinturón blanca."
+        },
+        {
+          "id": "b",
+          "text": "Necesito un cinturón blancos."
+        },
+        {
+          "id": "c",
+          "text": "Necesito un cinturón blanca."
+        },
+        {
+          "id": "d",
+          "text": "Necesito un cinturón blanco."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Cinturón — іменник чоловічого роду в однині. Це визначає артикль і закінчення прикметника.",
+      "exampleEs": "Necesito un cinturón blanco.",
+      "exampleUk": "Мені потрібен білий ремінь.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cualidad"
+    },
+    {
+      "id": "A1-04-Q16",
+      "topicId": "A1-04",
+      "level": "A1",
+      "conceptIds": [
+        "size"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Оберіть узгоджене речення про важкі валізи.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las maletas son pesado."
+        },
+        {
+          "id": "b",
+          "text": "Las maletas son pesados."
+        },
+        {
+          "id": "c",
+          "text": "Las maletas son pesadas."
+        },
+        {
+          "id": "d",
+          "text": "Las maletas es pesadas."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Прикметник pesadas узгоджується з іменником maletas у жіночому роді та множині. Дієслово також стоїть у множині — son.",
+      "exampleEs": "Estas maletas son pesadas.",
+      "exampleUk": "Ці валізи важкі.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cualidad"
+    },
+    {
+      "id": "A1-04-Q17",
+      "topicId": "A1-04",
+      "level": "A1",
+      "conceptIds": [
+        "color-context"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "У бюро знахідок вас питають: «¿De qué color es su bolso?». На вашій сумці немає візерунка, вона вся сіра. Що відповісти?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es de piel."
+        },
+        {
+          "id": "b",
+          "text": "Es mío."
+        },
+        {
+          "id": "c",
+          "text": "Es gris."
+        },
+        {
+          "id": "d",
+          "text": "Es pequeño."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Запитання стосується кольору. Gris називає сірий колір.",
+      "exampleEs": "Mi bolso es gris.",
+      "exampleUk": "Моя сумка сіра.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cualidad"
+    },
+    {
+      "id": "A1-04-Q18",
+      "topicId": "A1-04",
+      "level": "A1",
+      "conceptIds": [
+        "size"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "— ¿Quieres el vaso grande o el pequeño? Ви обираєте меншу склянку. Що сказати?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El pequeño, gracias."
+        },
+        {
+          "id": "b",
+          "text": "El grande, gracias."
+        },
+        {
+          "id": "c",
+          "text": "Ninguno, gracias."
+        },
+        {
+          "id": "d",
+          "text": "Los dos, gracias."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "El pequeño замінює el vaso pequeño і вибирає менший із двох предметів.",
+      "exampleEs": "Prefiero el vaso pequeño.",
+      "exampleUk": "Я віддаю перевагу маленькій склянці.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cualidad"
+    },
+    {
+      "id": "A1-04-Q19",
+      "topicId": "A1-04",
+      "level": "A1",
+      "conceptIds": [
+        "color-context"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«He perdido una carpeta. Es azul por fuera y blanca por dentro. Lleva mi nombre». Що побачить людина, якщо розгорне теку?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Зелену внутрішню поверхню."
+        },
+        {
+          "id": "b",
+          "text": "Синю внутрішню поверхню."
+        },
+        {
+          "id": "c",
+          "text": "Чорну внутрішню поверхню."
+        },
+        {
+          "id": "d",
+          "text": "Білу внутрішню поверхню."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Blanca por dentro вказує на білий колір усередині. Azul por fuera описує зовнішній бік.",
+      "exampleEs": "La carpeta es blanca por dentro.",
+      "exampleUk": "Тека біла всередині.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cualidad"
+    },
+    {
+      "id": "A1-04-Q20",
+      "topicId": "A1-04",
+      "level": "A1",
+      "conceptIds": [
+        "shape"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Hay dos espejos en la tienda. El redondo cuesta diez euros; el rectangular, quince. Quiero el de diez». Яку форму має вибране дзеркало?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Овальну за описом продавця."
+        },
+        {
+          "id": "b",
+          "text": "Круглу."
+        },
+        {
+          "id": "c",
+          "text": "Прямокутну."
+        },
+        {
+          "id": "d",
+          "text": "Трикутну."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Ціна diez euros стосується el redondo, тобто круглого дзеркала.",
+      "exampleEs": "Me llevo el espejo redondo.",
+      "exampleUk": "Я беру кругле дзеркало.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cualidad"
+    }
+  ]
+}

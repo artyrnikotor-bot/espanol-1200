@@ -1,0 +1,691 @@
+{
+  "id": "B1-11",
+  "title": "Причина, наслідок і зв’язки між думками",
+  "objectives": [
+    "Розрізняти причину, наслідок, протиставлення та мету.",
+    "Вибирати сполучник з огляду на будову речення."
+  ],
+  "theory": "Porque вводить підрядне речення причини. Por eso пов’язує попередню причину з її наслідком. Como в причинному значенні зазвичай ставимо на початку висловлення. Після debido a можна вжити іменник або підрядне з que. Porque («бо») пояснює вчинок, а para que («щоб») називає мету. Bajamos la persiana porque hacía sol — ми опустили жалюзі, бо світило сонце. Bajamos la persiana para que no entrara luz — ми опустили жалюзі, щоб світло не потрапляло всередину.",
+  "questions": [
+    {
+      "id": "B1-11-Q01",
+      "topicId": "B1-11",
+      "level": "B1",
+      "conceptIds": [
+        "cause-clause"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "___ no había ascensor, subimos por las escaleras. Уведіть причину.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Así que"
+        },
+        {
+          "id": "b",
+          "text": "Para que"
+        },
+        {
+          "id": "c",
+          "text": "Por tanto"
+        },
+        {
+          "id": "d",
+          "text": "Como"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Підрядне з como на початку пояснює, через що довелося йти сходами.",
+      "exampleEs": "Como no quedaban plazas, nos apuntamos a la lista de espera.",
+      "exampleUk": "Оскільки вільних місць не залишилося, ми записалися до списку очікування.",
+      "curriculumReference": "PCIC B1-B2 · Tácticas y estrategias pragmáticas, conectores"
+    },
+    {
+      "id": "B1-11-Q02",
+      "topicId": "B1-11",
+      "level": "B1",
+      "conceptIds": [
+        "consequence"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Olvidé la llave, ___ tuve que llamar al portero. Потрібен наслідок.",
+      "options": [
+        {
+          "id": "a",
+          "text": "puesto que"
+        },
+        {
+          "id": "b",
+          "text": "dado que"
+        },
+        {
+          "id": "c",
+          "text": "ya que"
+        },
+        {
+          "id": "d",
+          "text": "así que"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Виклик консьєржа став наслідком того, що ключ залишився вдома.",
+      "exampleEs": "La sala estaba ocupada, así que cambiamos de sitio.",
+      "exampleUk": "Зала була зайнята, тож ми перейшли в інше місце.",
+      "curriculumReference": "PCIC B1-B2 · Tácticas y estrategias pragmáticas, conectores"
+    },
+    {
+      "id": "B1-11-Q03",
+      "topicId": "B1-11",
+      "level": "B1",
+      "conceptIds": [
+        "purpose"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Guardé el recibo ___ me devolvieran el dinero, si hacía falta.",
+      "options": [
+        {
+          "id": "a",
+          "text": "por eso"
+        },
+        {
+          "id": "b",
+          "text": "así que"
+        },
+        {
+          "id": "c",
+          "text": "en cambio"
+        },
+        {
+          "id": "d",
+          "text": "para que"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Повернення грошей є метою збереження чека. Para que поєднується із subjuntivo.",
+      "exampleEs": "Te guardo una silla para que puedas sentarte.",
+      "exampleUk": "Я притримаю для тебе стілець, щоб ти міг сісти.",
+      "curriculumReference": "PCIC B1-B2 · Tácticas y estrategias pragmáticas, conectores"
+    },
+    {
+      "id": "B1-11-Q04",
+      "topicId": "B1-11",
+      "level": "B1",
+      "conceptIds": [
+        "cause-noun"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "El encuentro se suspendió debido ___ la tormenta.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "a"
+        },
+        {
+          "id": "d",
+          "text": "por"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Сталий зворот debido a вводить іменникове позначення причини.",
+      "exampleEs": "El partido se aplazó debido a la lluvia.",
+      "exampleUk": "Матч відклали через дощ.",
+      "curriculumReference": "PCIC B1-B2 · Tácticas y estrategias pragmáticas, conectores"
+    },
+    {
+      "id": "B1-11-Q05",
+      "topicId": "B1-11",
+      "level": "B1",
+      "conceptIds": [
+        "contrast"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Luis prefiere leer en papel. Su hermana, ___, solo usa libros digitales. Вставте маркер зіставлення.",
+      "options": [
+        {
+          "id": "a",
+          "text": "por ello"
+        },
+        {
+          "id": "b",
+          "text": "debido a"
+        },
+        {
+          "id": "c",
+          "text": "en cambio"
+        },
+        {
+          "id": "d",
+          "text": "es decir"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "En cambio зіставляє різні вподобання двох людей.",
+      "exampleEs": "Mi hermano viaja en tren. Yo, en cambio, prefiero el autobús.",
+      "exampleUk": "Мій брат подорожує потягом. Я ж віддаю перевагу автобусу.",
+      "curriculumReference": "PCIC B1-B2 · Tácticas y estrategias pragmáticas, conectores"
+    },
+    {
+      "id": "B1-11-Q06",
+      "topicId": "B1-11",
+      "level": "B1",
+      "conceptIds": [
+        "consequence"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Пішов сніг, тому ми повернулися.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Empezó a nevar. Por eso volvimos."
+        },
+        {
+          "id": "b",
+          "text": "Empezó a nevar porque volvimos."
+        },
+        {
+          "id": "c",
+          "text": "Volvimos para que nevara."
+        },
+        {
+          "id": "d",
+          "text": "Aunque volvimos, no nevó."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Por eso вводить наслідок снігопаду, а volvimos передає завершене повернення.",
+      "exampleEs": "Empezó a nevar. Por eso volvimos.",
+      "exampleUk": "Пішов сніг, тому ми повернулися.",
+      "curriculumReference": "PCIC B1-B2 · Tácticas y estrategias pragmáticas, conectores"
+    },
+    {
+      "id": "B1-11-Q07",
+      "topicId": "B1-11",
+      "level": "B1",
+      "conceptIds": [
+        "purpose"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я написала тобі, щоб ти знав адресу.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me escribiste para saber la dirección."
+        },
+        {
+          "id": "b",
+          "text": "Te escribí porque sabías la dirección."
+        },
+        {
+          "id": "c",
+          "text": "Sabías la dirección antes de escribirme."
+        },
+        {
+          "id": "d",
+          "text": "Te escribí para que supieras la dirección."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Мета стосується адресата, тому para que вводить supieras після минулого escribí.",
+      "exampleEs": "Te escribí para que supieras la dirección.",
+      "exampleUk": "Я написала тобі, щоб ти знав адресу.",
+      "curriculumReference": "PCIC B1-B2 · Tácticas y estrategias pragmáticas, conectores"
+    },
+    {
+      "id": "B1-11-Q08",
+      "topicId": "B1-11",
+      "level": "B1",
+      "conceptIds": [
+        "cause-noun"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Через ремонт бібліотека зачинена.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La biblioteca está cerrada por obras."
+        },
+        {
+          "id": "b",
+          "text": "La biblioteca está abierta tras las obras."
+        },
+        {
+          "id": "c",
+          "text": "La biblioteca cierra para prestar libros."
+        },
+        {
+          "id": "d",
+          "text": "Las obras empezarán cuando abra la biblioteca."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Por obras стисло називає причину тимчасового зачинення.",
+      "exampleEs": "La biblioteca está cerrada por obras.",
+      "exampleUk": "Через ремонт бібліотека зачинена.",
+      "curriculumReference": "PCIC B1-B2 · Tácticas y estrategias pragmáticas, conectores"
+    },
+    {
+      "id": "B1-11-Q09",
+      "topicId": "B1-11",
+      "level": "B1",
+      "conceptIds": [
+        "contrast"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я їхав автобусом, а вона, навпаки, ішла пішки.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yo iba en autobús. Ella, en cambio, iba andando."
+        },
+        {
+          "id": "b",
+          "text": "Ella iba en autobús porque yo caminaba."
+        },
+        {
+          "id": "c",
+          "text": "Los dos íbamos andando."
+        },
+        {
+          "id": "d",
+          "text": "Ella también viajaba en mi autobús."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "En cambio передає протиставлення, а iba andando означає «ішла пішки».",
+      "exampleEs": "Yo iba en autobús. Ella, en cambio, iba andando.",
+      "exampleUk": "Я їхав автобусом, а вона, навпаки, ішла пішки.",
+      "curriculumReference": "PCIC B1-B2 · Tácticas y estrategias pragmáticas, conectores"
+    },
+    {
+      "id": "B1-11-Q10",
+      "topicId": "B1-11",
+      "level": "B1",
+      "conceptIds": [
+        "cause-clause"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. No salimos, ya que el niño tenía fiebre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Дитина мала гарячку, бо ми не вийшли."
+        },
+        {
+          "id": "b",
+          "text": "Ми не вийшли, бо в дитини була гарячка."
+        },
+        {
+          "id": "c",
+          "text": "Ми вийшли, щойно спала гарячка."
+        },
+        {
+          "id": "d",
+          "text": "Ми не виходимо, щоб дитина не захворіла."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Ya que вводить причину рішення залишитися.",
+      "exampleEs": "No salimos, ya que el niño tenía fiebre.",
+      "exampleUk": "Ми не вийшли, бо в дитини була гарячка.",
+      "curriculumReference": "PCIC B1-B2 · Tácticas y estrategias pragmáticas, conectores"
+    },
+    {
+      "id": "B1-11-Q11",
+      "topicId": "B1-11",
+      "level": "B1",
+      "conceptIds": [
+        "consequence"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Había tan poca luz que no pude leer el cartel.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я не читав оголошення, щоб зекономити світло."
+        },
+        {
+          "id": "b",
+          "text": "Світла було так мало, що я не зміг прочитати оголошення."
+        },
+        {
+          "id": "c",
+          "text": "Я прочитав оголошення, хоча було темно."
+        },
+        {
+          "id": "d",
+          "text": "Було надто світло, щоб побачити напис."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Конструкція tan… que вказує на ступінь нестачі світла та її наслідок.",
+      "exampleEs": "Había tan poca luz que no pude leer el cartel.",
+      "exampleUk": "Світла було так мало, що я не зміг прочитати оголошення.",
+      "curriculumReference": "PCIC B1-B2 · Tácticas y estrategias pragmáticas, conectores"
+    },
+    {
+      "id": "B1-11-Q12",
+      "topicId": "B1-11",
+      "level": "B1",
+      "conceptIds": [
+        "contrast"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Aun así, decidimos intentarlo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Попри це, ми вирішили спробувати."
+        },
+        {
+          "id": "b",
+          "text": "Саме тому ми відмовилися."
+        },
+        {
+          "id": "c",
+          "text": "Ми вирішили більше цього не робити."
+        },
+        {
+          "id": "d",
+          "text": "З цією метою ми попросили дозволу."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Aun así пов’язує рішення з попередньою перешкодою, яка не зупинила дію.",
+      "exampleEs": "Aun así, decidimos intentarlo.",
+      "exampleUk": "Попри це, ми вирішили спробувати.",
+      "curriculumReference": "PCIC B1-B2 · Tácticas y estrategias pragmáticas, conectores"
+    },
+    {
+      "id": "B1-11-Q13",
+      "topicId": "B1-11",
+      "level": "B1",
+      "conceptIds": [
+        "cause-noun"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Яке речення правильно приєднує іменник до a causa?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hubo retrasos a causa la niebla."
+        },
+        {
+          "id": "b",
+          "text": "Hubo retrasos a causa que la niebla."
+        },
+        {
+          "id": "c",
+          "text": "Hubo retrasos a causa en la niebla."
+        },
+        {
+          "id": "d",
+          "text": "Hubo retrasos a causa de la niebla."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Перед іменником уживається повний зворот a causa de.",
+      "exampleEs": "Hubo retrasos a causa de la niebla.",
+      "exampleUk": "Через туман були затримки.",
+      "curriculumReference": "PCIC B1-B2 · Tácticas y estrategias pragmáticas, conectores"
+    },
+    {
+      "id": "B1-11-Q14",
+      "topicId": "B1-11",
+      "level": "B1",
+      "conceptIds": [
+        "cause-clause"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Виберіть непряме запитання про причину запізнення.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No sé porque llegó tarde."
+        },
+        {
+          "id": "b",
+          "text": "No sé por qué llegó tarde."
+        },
+        {
+          "id": "c",
+          "text": "No sé porqué llegó tarde."
+        },
+        {
+          "id": "d",
+          "text": "No sé por que llegó tarde."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Питальне por qué пишеться у два слова з наголосом також у непрямому запитанні.",
+      "exampleEs": "No sé por qué han cambiado la fecha.",
+      "exampleUk": "Я не знаю, чому вони змінили дату.",
+      "curriculumReference": "PCIC B1-B2 · Tácticas y estrategias pragmáticas, conectores"
+    },
+    {
+      "id": "B1-11-Q15",
+      "topicId": "B1-11",
+      "level": "B1",
+      "conceptIds": [
+        "consequence"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "У якому реченні que вводить наслідок?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dijo que se quedaba en casa."
+        },
+        {
+          "id": "b",
+          "text": "Espero que tenga voz."
+        },
+        {
+          "id": "c",
+          "text": "Gritó tanto que se quedó sin voz."
+        },
+        {
+          "id": "d",
+          "text": "El chico que gritó se fue."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "У парі tanto… que втрата голосу є наслідком інтенсивності крику.",
+      "exampleEs": "Habló tan bajo que nadie lo oyó.",
+      "exampleUk": "Він говорив так тихо, що ніхто його не почув.",
+      "curriculumReference": "PCIC B1-B2 · Tácticas y estrategias pragmáticas, conectores"
+    },
+    {
+      "id": "B1-11-Q16",
+      "topicId": "B1-11",
+      "level": "B1",
+      "conceptIds": [
+        "purpose"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Виберіть речення, у якому економія має на меті купівлю велосипеда.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ahorro porque compré una bici."
+        },
+        {
+          "id": "b",
+          "text": "Ahorro para comprar una bici."
+        },
+        {
+          "id": "c",
+          "text": "Compré una bici porque ahorraba."
+        },
+        {
+          "id": "d",
+          "text": "Compré una bici aunque no ahorro."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Para з інфінітивом позначає мету дії того самого суб’єкта.",
+      "exampleEs": "Llevo una botella para beber agua durante el viaje.",
+      "exampleUk": "Я беру пляшку, щоб пити воду в дорозі.",
+      "curriculumReference": "PCIC B1-B2 · Tácticas y estrategias pragmáticas, conectores"
+    },
+    {
+      "id": "B1-11-Q17",
+      "topicId": "B1-11",
+      "level": "B1",
+      "conceptIds": [
+        "cause-clause"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "—¿Por qué has cogido un taxi? Оберіть відповідь, що прямо пояснює вибір.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lo cogeré mañana."
+        },
+        {
+          "id": "b",
+          "text": "Porque perdí el último metro."
+        },
+        {
+          "id": "c",
+          "text": "He ido en taxi muchas veces."
+        },
+        {
+          "id": "d",
+          "text": "Me dejó en la estación."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Porque вводить самодостатню відповідь на запитання про причину.",
+      "exampleEs": "Vine a pie porque no pasaba ningún autobús.",
+      "exampleUk": "Я прийшов пішки, бо жоден автобус не їхав.",
+      "curriculumReference": "PCIC B1-B2 · Tácticas y estrategias pragmáticas, conectores"
+    },
+    {
+      "id": "B1-11-Q18",
+      "topicId": "B1-11",
+      "level": "B1",
+      "conceptIds": [
+        "contrast"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "—El piso está muy bien situado. —Sí, ___. Яка репліка додає недолік?",
+      "options": [
+        {
+          "id": "a",
+          "text": "pero no tiene calefacción"
+        },
+        {
+          "id": "b",
+          "text": "por eso está cerca del metro"
+        },
+        {
+          "id": "c",
+          "text": "es decir, está en el centro"
+        },
+        {
+          "id": "d",
+          "text": "además, hay tiendas al lado"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Pero протиставляє перевагу розташування відсутності опалення.",
+      "exampleEs": "El hotel está cerca, pero solo abre en verano.",
+      "exampleUk": "Готель поруч, але він працює лише влітку.",
+      "curriculumReference": "PCIC B1-B2 · Tácticas y estrategias pragmáticas, conectores"
+    },
+    {
+      "id": "B1-11-Q19",
+      "topicId": "B1-11",
+      "level": "B1",
+      "conceptIds": [
+        "consequence"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«El puente estaba cortado. Por eso, el autobús dio un rodeo. A pesar del desvío, llegó a tiempo». Яким був наслідок перекриття?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Автобус запізнився."
+        },
+        {
+          "id": "b",
+          "text": "Автобус скасували."
+        },
+        {
+          "id": "c",
+          "text": "Автобус поїхав в об’їзд."
+        },
+        {
+          "id": "d",
+          "text": "Міст відкрили раніше."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Por eso безпосередньо пов’язує перекриття з об’їздом. Останнє речення уточнює, що прибуття було вчасним.",
+      "exampleEs": "Se averió el ascensor. Por eso subimos andando.",
+      "exampleUk": "Ліфт зламався. Тому ми піднялися пішки.",
+      "curriculumReference": "PCIC B1-B2 · Tácticas y estrategias pragmáticas, conectores"
+    },
+    {
+      "id": "B1-11-Q20",
+      "topicId": "B1-11",
+      "level": "B1",
+      "conceptIds": [
+        "purpose"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«Como se oía mucho ruido en la calle, cerré la ventana para que mi hija pudiera dormir». Що було метою?",
+      "options": [
+        {
+          "id": "a",
+          "text": "З’ясувати причину шуму."
+        },
+        {
+          "id": "b",
+          "text": "Розбудити доньку."
+        },
+        {
+          "id": "c",
+          "text": "Дати доньці змогу поспати."
+        },
+        {
+          "id": "d",
+          "text": "Провітрити кімнату."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Початкове como називає причину, а para que вводить бажаний результат.",
+      "exampleEs": "Cerró la puerta para que los niños no se despertaran.",
+      "exampleUk": "Вона зачинила двері, щоб діти не прокинулися.",
+      "curriculumReference": "PCIC B1-B2 · Tácticas y estrategias pragmáticas, conectores"
+    }
+  ]
+}

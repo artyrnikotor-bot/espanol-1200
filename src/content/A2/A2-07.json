@@ -1,0 +1,692 @@
+{
+  "id": "A2-07",
+  "title": "Як обрати минулий час",
+  "objectives": [
+    "Відрізнити подію від її тла",
+    "Пояснити зв’язок минулого з теперішнім",
+    "Прочитати розповідь із кількома часовими планами"
+  ],
+  "theory": "Imperfecto описує ситуацію зсередини: Dormía cuando sonó el móvil — «Я спав, коли задзвонив телефон». Indefinido подає завершену подію: sonó. Perfecto compuesto пов’язує досвід чи результат із теперішнім: Nunca he visitado Lima — «Я ще ніколи не відвідував Ліму». В Іспанії та інших країнах межі вживання perfecto й indefinido різняться. Орієнтуйтеся на заданий зміст і форму, а не тільки на слова hoy або ayer.",
+  "questions": [
+    {
+      "id": "A2-07-Q01",
+      "topicId": "A2-07",
+      "level": "A2",
+      "conceptIds": [
+        "past-background"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Yo ___ la mesa cuando de pronto se apagó la luz. Дію вже було розпочато.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ponían"
+        },
+        {
+          "id": "b",
+          "text": "pondré"
+        },
+        {
+          "id": "c",
+          "text": "ponía"
+        },
+        {
+          "id": "d",
+          "text": "pondremos"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Ponía подає незавершений у той момент процес. Se apagó називає подію на його тлі.",
+      "exampleEs": "Yo ponía la mesa cuando de pronto se apagó la luz.",
+      "exampleUk": "Я накривав на стіл, коли раптом згасло світло.",
+      "curriculumReference": "PCIC A1-A2: Gramática, contraste de tiempos pasados"
+    },
+    {
+      "id": "A2-07-Q02",
+      "topicId": "A2-07",
+      "level": "A2",
+      "conceptIds": [
+        "past-event"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Mientras los chicos charlaban, de repente ___ un vaso al suelo. Йдеться про одне падіння.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cayó"
+        },
+        {
+          "id": "b",
+          "text": "caían"
+        },
+        {
+          "id": "c",
+          "text": "caerá"
+        },
+        {
+          "id": "d",
+          "text": "caemos"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Одноразову завершену подію з підметом un vaso передає cayó.",
+      "exampleEs": "Mientras los chicos charlaban, de repente cayó un vaso al suelo.",
+      "exampleUk": "Поки хлопці розмовляли, раптом на підлогу впала склянка.",
+      "curriculumReference": "PCIC A1-A2: Gramática, contraste de tiempos pasados"
+    },
+    {
+      "id": "A2-07-Q03",
+      "topicId": "A2-07",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-participle"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Todavía no he ___ la respuesta del hotel.",
+      "options": [
+        {
+          "id": "a",
+          "text": "recibido"
+        },
+        {
+          "id": "b",
+          "text": "recibí"
+        },
+        {
+          "id": "c",
+          "text": "recibía"
+        },
+        {
+          "id": "d",
+          "text": "recibir"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Після допоміжного he потрібен дієприкметник recibido. Todavía no позначає відсутність результату досі.",
+      "exampleEs": "Todavía no he recibido la respuesta del hotel.",
+      "exampleUk": "Я ще не отримав відповіді від готелю.",
+      "curriculumReference": "PCIC A1-A2: Gramática, contraste de tiempos pasados"
+    },
+    {
+      "id": "A2-07-Q04",
+      "topicId": "A2-07",
+      "level": "A2",
+      "conceptIds": [
+        "past-background"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Antes, cuando ___ pequeños, coleccionábamos sellos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "éramos"
+        },
+        {
+          "id": "b",
+          "text": "seremos"
+        },
+        {
+          "id": "c",
+          "text": "hemos"
+        },
+        {
+          "id": "d",
+          "text": "seréis"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Ідеться про дитинство як період життя, на тлі якого існувала звичка. Потрібна форма ser для nosotros.",
+      "exampleEs": "Antes, cuando éramos pequeños, coleccionábamos sellos.",
+      "exampleUk": "Раніше, коли ми були малі, ми колекціонували марки.",
+      "curriculumReference": "PCIC A1-A2: Gramática, contraste de tiempos pasados"
+    },
+    {
+      "id": "A2-07-Q05",
+      "topicId": "A2-07",
+      "level": "A2",
+      "conceptIds": [
+        "past-sequence"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Ayer abrí el sobre, ___ la carta y llamé a mi madre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "leeré"
+        },
+        {
+          "id": "b",
+          "text": "leyendo"
+        },
+        {
+          "id": "c",
+          "text": "leer"
+        },
+        {
+          "id": "d",
+          "text": "leí"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Три завершені послідовні дії оформлено особовими формами indefinido першої особи однини.",
+      "exampleEs": "Ayer abrí el sobre, leí la carta y llamé a mi madre.",
+      "exampleUk": "Учора я розкрив конверт, прочитав листа й зателефонував мамі.",
+      "curriculumReference": "PCIC A1-A2: Gramática, contraste de tiempos pasados"
+    },
+    {
+      "id": "A2-07-Q06",
+      "topicId": "A2-07",
+      "level": "A2",
+      "conceptIds": [
+        "past-background"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Коли я зайшла, діти вже вечеряли.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cuando entré, los niños ya cenaban."
+        },
+        {
+          "id": "b",
+          "text": "Cuando entré, los niños empezaron a cenar después."
+        },
+        {
+          "id": "c",
+          "text": "Cuando entraron los niños, yo ya cenaba."
+        },
+        {
+          "id": "d",
+          "text": "Cuando entré, los niños todavía no cenaban."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Entré позначає момент входу, а ya cenaban — вечерю, що тоді вже тривала.",
+      "exampleEs": "Cuando entré, los niños ya cenaban.",
+      "exampleUk": "Коли я зайшла, діти вже вечеряли.",
+      "curriculumReference": "PCIC A1-A2: Gramática, contraste de tiempos pasados"
+    },
+    {
+      "id": "A2-07-Q07",
+      "topicId": "A2-07",
+      "level": "A2",
+      "conceptIds": [
+        "past-change"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Раніше я жив у Хаені, а в 2020 році переїхав до Луго.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Antes vivía en Lugo y en 2020 me mudé a Jaén."
+        },
+        {
+          "id": "b",
+          "text": "Antes vivía en Jaén y en 2020 me mudé a Lugo."
+        },
+        {
+          "id": "c",
+          "text": "Antes vivo en Jaén y en 2020 me mudaré a Lugo."
+        },
+        {
+          "id": "d",
+          "text": "Antes vivían en Jaén y en 2020 me mudé de Lugo."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Vivía описує колишній стан, а me mudé позначає конкретну зміну місця проживання.",
+      "exampleEs": "Antes vivía en Jaén y en 2020 me mudé a Lugo.",
+      "exampleUk": "Раніше я жив у Хаені, а в 2020 році переїхав до Луго.",
+      "curriculumReference": "PCIC A1-A2: Gramática, contraste de tiempos pasados"
+    },
+    {
+      "id": "A2-07-Q08",
+      "topicId": "A2-07",
+      "level": "A2",
+      "conceptIds": [
+        "present-relevant-experience"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я ще ніколи не бачив снігу.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ya he visto la nieve dos veces."
+        },
+        {
+          "id": "b",
+          "text": "Nunca veré la nieve."
+        },
+        {
+          "id": "c",
+          "text": "Nunca he visto la nieve."
+        },
+        {
+          "id": "d",
+          "text": "Antes veía la nieve a menudo."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Nunca he visto описує досвід від минулого до теперішнього моменту.",
+      "exampleEs": "Nunca he visto la nieve.",
+      "exampleUk": "Я ще ніколи не бачив снігу.",
+      "curriculumReference": "PCIC A1-A2: Gramática, contraste de tiempos pasados"
+    },
+    {
+      "id": "A2-07-Q09",
+      "topicId": "A2-07",
+      "level": "A2",
+      "conceptIds": [
+        "past-onset"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Учора дощ почався, коли ми виходили з музею.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ayer dejó de llover cuando entramos en el museo."
+        },
+        {
+          "id": "b",
+          "text": "Ayer empezó a llover cuando salíamos del museo."
+        },
+        {
+          "id": "c",
+          "text": "Ayer salimos del museo cuando ya no llovía."
+        },
+        {
+          "id": "d",
+          "text": "Ayer empezó a llover cuando dormíamos en casa."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Empezó називає початок дощу. Salíamos показує вихід із музею як процес.",
+      "exampleEs": "Ayer empezó a llover cuando salíamos del museo.",
+      "exampleUk": "Учора дощ почався, коли ми виходили з музею.",
+      "curriculumReference": "PCIC A1-A2: Gramática, contraste de tiempos pasados"
+    },
+    {
+      "id": "A2-07-Q10",
+      "topicId": "A2-07",
+      "level": "A2",
+      "conceptIds": [
+        "past-habit-event"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. De joven tocaba el piano, pero ayer toqué la guitarra.",
+      "options": [
+        {
+          "id": "a",
+          "text": "У молодості я грав на гітарі, а вчора зіграв на піаніно."
+        },
+        {
+          "id": "b",
+          "text": "Учора я вперше побачив піаніно."
+        },
+        {
+          "id": "c",
+          "text": "Я й досі щодня граю на гітарі."
+        },
+        {
+          "id": "d",
+          "text": "У молодості я грав на піаніно, а вчора зіграв на гітарі."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Tocaba подає звичку в молодості. Ayer toqué повідомляє про гру на іншому інструменті конкретного дня.",
+      "exampleEs": "De joven tocaba el piano, pero ayer toqué la guitarra.",
+      "exampleUk": "У молодості я грав на піаніно, а вчора зіграв на гітарі.",
+      "curriculumReference": "PCIC A1-A2: Gramática, contraste de tiempos pasados"
+    },
+    {
+      "id": "A2-07-Q11",
+      "topicId": "A2-07",
+      "level": "A2",
+      "conceptIds": [
+        "past-background"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Cuando lo llamé, él estaba en el metro.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Він зателефонував мені перед поїздкою в метро."
+        },
+        {
+          "id": "b",
+          "text": "Коли я йому зателефонувала, він був у метро."
+        },
+        {
+          "id": "c",
+          "text": "Коли я йому зателефонувала, він вийшов із метро."
+        },
+        {
+          "id": "d",
+          "text": "Він завжди телефонував мені з метро."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Llamé — конкретний дзвінок оповідачки. Estaba вказує на місцеперебування співрозмовника в той момент.",
+      "exampleEs": "Cuando lo llamé, él estaba en el metro.",
+      "exampleUk": "Коли я йому зателефонувала, він був у метро.",
+      "curriculumReference": "PCIC A1-A2: Gramática, contraste de tiempos pasados"
+    },
+    {
+      "id": "A2-07-Q12",
+      "topicId": "A2-07",
+      "level": "A2",
+      "conceptIds": [
+        "present-relevant-experience"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. ¿Has probado alguna vez este queso?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ти завжди їв цей сир на сніданок?"
+        },
+        {
+          "id": "b",
+          "text": "Ти коли-небудь куштував цей сир?"
+        },
+        {
+          "id": "c",
+          "text": "Коли ти купиш цей сир?"
+        },
+        {
+          "id": "d",
+          "text": "Хто вже приготував цей сир?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Alguna vez із has probado запитує про наявність досвіду хоча б одного разу.",
+      "exampleEs": "¿Has probado alguna vez este queso?",
+      "exampleUk": "Ти коли-небудь куштував цей сир?",
+      "curriculumReference": "PCIC A1-A2: Gramática, contraste de tiempos pasados"
+    },
+    {
+      "id": "A2-07-Q13",
+      "topicId": "A2-07",
+      "level": "A2",
+      "conceptIds": [
+        "interrupted-action"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Оберіть речення про дію, яку перервав дзвінок у двері.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estudié después de que llamaran a la puerta."
+        },
+        {
+          "id": "b",
+          "text": "Estaba estudiando cuando llamaron a la puerta."
+        },
+        {
+          "id": "c",
+          "text": "Voy a estudiar antes de llamar a la puerta."
+        },
+        {
+          "id": "d",
+          "text": "Siempre estudiábamos sin interrupciones."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Estaba estudiando показує навчання в процесі, а llamaron — момент, коли хтось постукав чи подзвонив.",
+      "exampleEs": "Estaba estudiando cuando llamaron a la puerta.",
+      "exampleUk": "Я займався, коли подзвонили у двері.",
+      "curriculumReference": "PCIC A1-A2: Gramática, contraste de tiempos pasados"
+    },
+    {
+      "id": "A2-07-Q14",
+      "topicId": "A2-07",
+      "level": "A2",
+      "conceptIds": [
+        "perfect-participle"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Який варіант правильно утворює perfecto від romper?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se ha rompió el espejo."
+        },
+        {
+          "id": "b",
+          "text": "Se ha romper el espejo."
+        },
+        {
+          "id": "c",
+          "text": "Se es roto el espejo."
+        },
+        {
+          "id": "d",
+          "text": "Se ha roto el espejo."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Дієприкметник romper має неправильну форму roto. Допоміжне дієслово — haber.",
+      "exampleEs": "Se ha roto el espejo.",
+      "exampleUk": "Дзеркало розбилося.",
+      "curriculumReference": "PCIC A1-A2: Gramática, contraste de tiempos pasados"
+    },
+    {
+      "id": "A2-07-Q15",
+      "topicId": "A2-07",
+      "level": "A2",
+      "conceptIds": [
+        "past-habit-event"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Де описано звичне заняття, а не окремий завершений випадок?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ayer alquilé una casa."
+        },
+        {
+          "id": "b",
+          "text": "El lunes firmé el contrato."
+        },
+        {
+          "id": "c",
+          "text": "Cada verano alquilábamos una casa."
+        },
+        {
+          "id": "d",
+          "text": "El año pasado vendimos la casa."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Cada verano разом з imperfecto вказує на повторювану літню звичку.",
+      "exampleEs": "Cada verano alquilábamos una casa.",
+      "exampleUk": "Щоліта ми орендували будинок.",
+      "curriculumReference": "PCIC A1-A2: Gramática, contraste de tiempos pasados"
+    },
+    {
+      "id": "A2-07-Q16",
+      "topicId": "A2-07",
+      "level": "A2",
+      "conceptIds": [
+        "past-sequence"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Оберіть речення, у якому спочатку відчинили вікно, а потім сіли.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Abrió la ventana mientras estaba sentada."
+        },
+        {
+          "id": "b",
+          "text": "Se sentó antes de abrir la ventana."
+        },
+        {
+          "id": "c",
+          "text": "Abrió la ventana y luego se sentó."
+        },
+        {
+          "id": "d",
+          "text": "Se sentaba junto a una ventana cerrada."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Luego задає порядок, а abrió та se sentó називають послідовні завершені дії.",
+      "exampleEs": "Abrió la ventana y luego se sentó.",
+      "exampleUk": "Вона відчинила вікно й потім сіла.",
+      "curriculumReference": "PCIC A1-A2: Gramática, contraste de tiempos pasados"
+    },
+    {
+      "id": "A2-07-Q17",
+      "topicId": "A2-07",
+      "level": "A2",
+      "conceptIds": [
+        "past-background"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "—¿Cómo era el barrio antes? Опишіть район у минулому.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ayer compré un coche."
+        },
+        {
+          "id": "b",
+          "text": "Han cerrado la farmacia hoy."
+        },
+        {
+          "id": "c",
+          "text": "Llegaré al barrio a las dos."
+        },
+        {
+          "id": "d",
+          "text": "Era tranquilo y tenía pocos coches."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Era і tenía описують характерні ознаки району в колишній період.",
+      "exampleEs": "Era tranquilo y tenía pocos coches.",
+      "exampleUk": "Район був тихий, машин було мало.",
+      "curriculumReference": "PCIC A1-A2: Gramática, contraste de tiempos pasados"
+    },
+    {
+      "id": "A2-07-Q18",
+      "topicId": "A2-07",
+      "level": "A2",
+      "conceptIds": [
+        "recent-event"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "У готелі запитують: «¿Ha dejado ya la llave?». Ви щойно віддали її на рецепції.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No, nunca había visto una llave."
+        },
+        {
+          "id": "b",
+          "text": "Sí, mañana la llevaré por primera vez."
+        },
+        {
+          "id": "c",
+          "text": "Sí, siempre dejo la maleta allí."
+        },
+        {
+          "id": "d",
+          "text": "Sí, la acabo de dejar en recepción."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Acabar de + інфінітив виражає щойно завершену дію. La відсилає до llave.",
+      "exampleEs": "La acabo de dejar en recepción.",
+      "exampleUk": "Я щойно залишив її на рецепції.",
+      "curriculumReference": "PCIC A1-A2: Gramática, contraste de tiempos pasados"
+    },
+    {
+      "id": "A2-07-Q19",
+      "topicId": "A2-07",
+      "level": "A2",
+      "conceptIds": [
+        "past-habit-event"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "De pequeña, Inés veraneaba en un pueblo. El año pasado, por primera vez, pasó agosto en una ciudad. Що було для Інес новим?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Побувати в селі влітку."
+        },
+        {
+          "id": "b",
+          "text": "Поїхати з міста сьогодні."
+        },
+        {
+          "id": "c",
+          "text": "Провести серпень у місті."
+        },
+        {
+          "id": "d",
+          "text": "Залишитися вдома на всі канікули."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Veraneaba позначає звичку. Por primera vez указує на новий досвід минулого року.",
+      "exampleEs": "Pasó agosto en una ciudad.",
+      "exampleUk": "Вона провела серпень у місті.",
+      "curriculumReference": "PCIC A1-A2: Gramática, contraste de tiempos pasados"
+    },
+    {
+      "id": "A2-07-Q20",
+      "topicId": "A2-07",
+      "level": "A2",
+      "conceptIds": [
+        "interrupted-action"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "Anoche estaba haciendo la cena. Sonó el timbre, apagué el fuego y abrí la puerta. Яка дія тривала до дзвінка?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Приготування вечері."
+        },
+        {
+          "id": "b",
+          "text": "Відчинення дверей."
+        },
+        {
+          "id": "c",
+          "text": "Вимикання плити."
+        },
+        {
+          "id": "d",
+          "text": "Телефонна розмова."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Estaba haciendo представляє процес. Sonó, apagué й abrí послідовно просувають розповідь.",
+      "exampleEs": "Estaba haciendo la cena.",
+      "exampleUk": "Я готував вечерю.",
+      "curriculumReference": "PCIC A1-A2: Gramática, contraste de tiempos pasados"
+    }
+  ]
+}

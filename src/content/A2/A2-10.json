@@ -1,0 +1,692 @@
+{
+  "id": "A2-10",
+  "title": "Порівняння й найвищий ступінь",
+  "objectives": [
+    "Порівняти ознаки й кількості",
+    "Ужити mejor та peor",
+    "Виділити один предмет серед групи"
+  ],
+  "theory": "Для нерівності вживаємо más/menos + ознака + que, для рівності — tan + прикметник + como. Перед іменником кількість узгоджується: tantas sillas como mesas. Mejor означає «кращий», тому додавати más перед ним для звичайного порівняння не треба. Вислів la calle más corta del barrio виділяє найкоротшу вулицю в районі. Перед числовою межею вживають más de: más de veinte euros.",
+  "questions": [
+    {
+      "id": "A2-10-Q01",
+      "topicId": "A2-10",
+      "level": "A2",
+      "conceptIds": [
+        "comparison-equality"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "El té está tan caliente ___ el café.",
+      "options": [
+        {
+          "id": "a",
+          "text": "como"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "a"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Рівність ознак виражає пара tan … como.",
+      "exampleEs": "El té está tan caliente como el café.",
+      "exampleUk": "Чай такий же гарячий, як кава.",
+      "curriculumReference": "PCIC A1-A2: Gramática, comparativos y superlativos"
+    },
+    {
+      "id": "A2-10-Q02",
+      "topicId": "A2-10",
+      "level": "A2",
+      "conceptIds": [
+        "comparison-quantity"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "En clase hay ___ alumnas como alumnos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tan"
+        },
+        {
+          "id": "b",
+          "text": "tantos"
+        },
+        {
+          "id": "c",
+          "text": "tanto"
+        },
+        {
+          "id": "d",
+          "text": "tantas"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Іменник alumnas має жіночий рід і стоїть у множині, тому з ним узгоджується tantas. Como вводить другий елемент порівняння.",
+      "exampleEs": "En clase hay tantas alumnas como alumnos.",
+      "exampleUk": "У класі стільки ж учениць, скільки й учнів.",
+      "curriculumReference": "PCIC A1-A2: Gramática, comparativos y superlativos"
+    },
+    {
+      "id": "A2-10-Q03",
+      "topicId": "A2-10",
+      "level": "A2",
+      "conceptIds": [
+        "comparison-threshold"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "El abrigo cuesta más ___ cien euros.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "que el"
+        },
+        {
+          "id": "c",
+          "text": "como"
+        },
+        {
+          "id": "d",
+          "text": "tan"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Ідеться про перевищення числової межі. Перед cien у цій конструкції ставимо de.",
+      "exampleEs": "El abrigo cuesta más de cien euros.",
+      "exampleUk": "Пальто коштує понад сто євро.",
+      "curriculumReference": "PCIC A1-A2: Gramática, comparativos y superlativos"
+    },
+    {
+      "id": "A2-10-Q04",
+      "topicId": "A2-10",
+      "level": "A2",
+      "conceptIds": [
+        "relative-superlative"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "De todas las rutas, esta es la ___ corta. Йдеться про найкоротший маршрут.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tan"
+        },
+        {
+          "id": "b",
+          "text": "más"
+        },
+        {
+          "id": "c",
+          "text": "muy"
+        },
+        {
+          "id": "d",
+          "text": "mucho"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "La más corta виділяє один маршрут серед усіх за мінімальною довжиною.",
+      "exampleEs": "De todas las rutas, esta es la más corta.",
+      "exampleUk": "З усіх маршрутів цей найкоротший.",
+      "curriculumReference": "PCIC A1-A2: Gramática, comparativos y superlativos"
+    },
+    {
+      "id": "A2-10-Q05",
+      "topicId": "A2-10",
+      "level": "A2",
+      "conceptIds": [
+        "comparison-inequality"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Estos limones son menos ácidos ___ aquellos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "que"
+        },
+        {
+          "id": "b",
+          "text": "como"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "a"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "За menos + прикметник наступний об’єкт порівняння вводить que.",
+      "exampleEs": "Estos limones son menos ácidos que aquellos.",
+      "exampleUk": "Ці лимони менш кислі, ніж ті.",
+      "curriculumReference": "PCIC A1-A2: Gramática, comparativos y superlativos"
+    },
+    {
+      "id": "A2-10-Q06",
+      "topicId": "A2-10",
+      "level": "A2",
+      "conceptIds": [
+        "comparison-quantity"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. У Хуана менше вільного часу, ніж у мене.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Juan tiene menos tiempo libre que yo."
+        },
+        {
+          "id": "b",
+          "text": "Juan tiene tanto tiempo libre como yo."
+        },
+        {
+          "id": "c",
+          "text": "Tengo menos tiempo libre que Juan."
+        },
+        {
+          "id": "d",
+          "text": "Juan tiene más tiempo libre que yo."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Menos tiempo позначає меншу кількість часу, а que yo називає другого учасника порівняння.",
+      "exampleEs": "Juan tiene menos tiempo libre que yo.",
+      "exampleUk": "У Хуана менше вільного часу, ніж у мене.",
+      "curriculumReference": "PCIC A1-A2: Gramática, comparativos y superlativos"
+    },
+    {
+      "id": "A2-10-Q07",
+      "topicId": "A2-10",
+      "level": "A2",
+      "conceptIds": [
+        "relative-superlative"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Це найспокійніша площа в місті.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es una plaza tan tranquila como la ciudad."
+        },
+        {
+          "id": "b",
+          "text": "Es la plaza menos tranquila de la ciudad."
+        },
+        {
+          "id": "c",
+          "text": "Es la plaza más tranquila de la ciudad."
+        },
+        {
+          "id": "d",
+          "text": "Es una plaza más grande que la ciudad."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "La plaza más tranquila de виділяє одну площу з усіх міських площ.",
+      "exampleEs": "Es la plaza más tranquila de la ciudad.",
+      "exampleUk": "Це найспокійніша площа в місті.",
+      "curriculumReference": "PCIC A1-A2: Gramática, comparativos y superlativos"
+    },
+    {
+      "id": "A2-10-Q08",
+      "topicId": "A2-10",
+      "level": "A2",
+      "conceptIds": [
+        "comparison-age"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Моя сестра старша за мене.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mi hermana es menor que yo."
+        },
+        {
+          "id": "b",
+          "text": "Soy mayor que mi hermana."
+        },
+        {
+          "id": "c",
+          "text": "Mi hermana es mayor que yo."
+        },
+        {
+          "id": "d",
+          "text": "Mi hermana es tan joven como yo."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Для порівняння віку mayor que означає «старший за».",
+      "exampleEs": "Mi hermana es mayor que yo.",
+      "exampleUk": "Моя сестра старша за мене.",
+      "curriculumReference": "PCIC A1-A2: Gramática, comparativos y superlativos"
+    },
+    {
+      "id": "A2-10-Q09",
+      "topicId": "A2-10",
+      "level": "A2",
+      "conceptIds": [
+        "comparison-equality"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я плаваю так само швидко, як ти.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nado más rápido que tú."
+        },
+        {
+          "id": "b",
+          "text": "Nadas más rápido que yo."
+        },
+        {
+          "id": "c",
+          "text": "Nadamos menos que tú."
+        },
+        {
+          "id": "d",
+          "text": "Nado tan rápido como tú."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Tan rápido como порівнює швидкість дії й передає рівність.",
+      "exampleEs": "Nado tan rápido como tú.",
+      "exampleUk": "Я плаваю так само швидко, як ти.",
+      "curriculumReference": "PCIC A1-A2: Gramática, comparativos y superlativos"
+    },
+    {
+      "id": "A2-10-Q10",
+      "topicId": "A2-10",
+      "level": "A2",
+      "conceptIds": [
+        "comparison-irregular"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Este libro es mucho mejor que el anterior.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ця книжка така ж добра, як попередня."
+        },
+        {
+          "id": "b",
+          "text": "Ця книжка набагато краща за попередню."
+        },
+        {
+          "id": "c",
+          "text": "Попередня книжка набагато краща за цю."
+        },
+        {
+          "id": "d",
+          "text": "Ця книжка трохи гірша за попередню."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Mejor — вищий ступінь bueno, а mucho підсилює різницю.",
+      "exampleEs": "Este libro es mucho mejor que el anterior.",
+      "exampleUk": "Ця книжка набагато краща за попередню.",
+      "curriculumReference": "PCIC A1-A2: Gramática, comparativos y superlativos"
+    },
+    {
+      "id": "A2-10-Q11",
+      "topicId": "A2-10",
+      "level": "A2",
+      "conceptIds": [
+        "absolute-superlative"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Mi habitación es pequeñísima.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Моя кімната найменша в готелі."
+        },
+        {
+          "id": "b",
+          "text": "Моя кімната дуже маленька."
+        },
+        {
+          "id": "c",
+          "text": "Моя кімната менша за твою."
+        },
+        {
+          "id": "d",
+          "text": "Моя кімната майже порожня."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Суфікс -ísima виражає високий ступінь ознаки сам по собі, без названої групи порівняння.",
+      "exampleEs": "Mi habitación es pequeñísima.",
+      "exampleUk": "Моя кімната дуже маленька.",
+      "curriculumReference": "PCIC A1-A2: Gramática, comparativos y superlativos"
+    },
+    {
+      "id": "A2-10-Q12",
+      "topicId": "A2-10",
+      "level": "A2",
+      "conceptIds": [
+        "comparison-verb"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Aquí comemos fuera menos que antes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Тут ми їмо поза домом частіше, ніж раніше."
+        },
+        {
+          "id": "b",
+          "text": "Раніше ми ніколи не їли поза домом."
+        },
+        {
+          "id": "c",
+          "text": "Тепер ми менше їмо вдома, ніж на роботі."
+        },
+        {
+          "id": "d",
+          "text": "Тут ми їмо поза домом рідше, ніж раніше."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Comer fuera — їсти поза домом. Menos que antes у цьому контексті порівнює частоту.",
+      "exampleEs": "Aquí comemos fuera menos que antes.",
+      "exampleUk": "Тут ми їмо поза домом рідше, ніж раніше.",
+      "curriculumReference": "PCIC A1-A2: Gramática, comparativos y superlativos"
+    },
+    {
+      "id": "A2-10-Q13",
+      "topicId": "A2-10",
+      "level": "A2",
+      "conceptIds": [
+        "comparison-irregular"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Оберіть нормативне порівняння з peor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El camino del norte es más peor que el del sur."
+        },
+        {
+          "id": "b",
+          "text": "El camino del norte es tan peor que el del sur."
+        },
+        {
+          "id": "c",
+          "text": "El camino del norte es peor que el del sur."
+        },
+        {
+          "id": "d",
+          "text": "El camino del norte es peor como el del sur."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Peor уже є вищим ступенем malo. Другий маршрут приєднується за допомогою que.",
+      "exampleEs": "El camino del norte es peor que el del sur.",
+      "exampleUk": "Північна дорога гірша за південну.",
+      "curriculumReference": "PCIC A1-A2: Gramática, comparativos y superlativos"
+    },
+    {
+      "id": "A2-10-Q14",
+      "topicId": "A2-10",
+      "level": "A2",
+      "conceptIds": [
+        "comparison-quantity"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яке речення означає, що обидві групи виконали однакову кількість вправ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hicimos tantos ejercicios como vosotros."
+        },
+        {
+          "id": "b",
+          "text": "Hicimos más ejercicios que vosotros."
+        },
+        {
+          "id": "c",
+          "text": "Hicimos menos ejercicios que vosotros."
+        },
+        {
+          "id": "d",
+          "text": "Hicisteis todos los ejercicios sin nosotros."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Tantos ejercicios como порівнює кількість. Tantos узгоджене з ejercicios.",
+      "exampleEs": "Hicimos tantos ejercicios como vosotros.",
+      "exampleUk": "Ми виконали стільки ж вправ, скільки й ви.",
+      "curriculumReference": "PCIC A1-A2: Gramática, comparativos y superlativos"
+    },
+    {
+      "id": "A2-10-Q15",
+      "topicId": "A2-10",
+      "level": "A2",
+      "conceptIds": [
+        "comparison-equality"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як нормативно сказати, що брати однакові за зростом?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Luis es tanto alto que su hermano."
+        },
+        {
+          "id": "b",
+          "text": "Luis es tan alto que su hermano."
+        },
+        {
+          "id": "c",
+          "text": "Luis es tan alto como su hermano."
+        },
+        {
+          "id": "d",
+          "text": "Luis es tanto alto como su hermano."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Перед прикметником alto потрібне незмінне tan, а рівність вводить como.",
+      "exampleEs": "Luis es tan alto como su hermano.",
+      "exampleUk": "Луїс такого ж зросту, як його брат.",
+      "curriculumReference": "PCIC A1-A2: Gramática, comparativos y superlativos"
+    },
+    {
+      "id": "A2-10-Q16",
+      "topicId": "A2-10",
+      "level": "A2",
+      "conceptIds": [
+        "relative-superlative"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Оберіть фразу, що виділяє найдешевші квитки серед доступних.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son los billetes muy baratos que todos."
+        },
+        {
+          "id": "b",
+          "text": "Son los billetes tan baratos de todos."
+        },
+        {
+          "id": "c",
+          "text": "Son los billetes menos baratos de todos."
+        },
+        {
+          "id": "d",
+          "text": "Son los billetes más baratos de todos."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Los más baratos указує на найнижчу ціну у визначеній групі.",
+      "exampleEs": "Son los billetes más baratos de todos.",
+      "exampleUk": "Це найдешевші квитки з усіх.",
+      "curriculumReference": "PCIC A1-A2: Gramática, comparativos y superlativos"
+    },
+    {
+      "id": "A2-10-Q17",
+      "topicId": "A2-10",
+      "level": "A2",
+      "conceptIds": [
+        "comparison-price"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "У касі ви порівнюєте два місця. Балкон коштує 12 €, партер — 20 €. Що скажете?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El balcón es más caro que el patio de butacas."
+        },
+        {
+          "id": "b",
+          "text": "Cuestan lo mismo."
+        },
+        {
+          "id": "c",
+          "text": "El patio de butacas cuesta menos de doce euros."
+        },
+        {
+          "id": "d",
+          "text": "El balcón es más barato que el patio de butacas."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Дванадцять є меншою ціною. Más barato означає дешевший.",
+      "exampleEs": "El balcón es más barato.",
+      "exampleUk": "На балкон дешевше.",
+      "curriculumReference": "PCIC A1-A2: Gramática, comparativos y superlativos"
+    },
+    {
+      "id": "A2-10-Q18",
+      "topicId": "A2-10",
+      "level": "A2",
+      "conceptIds": [
+        "comparison-quantity"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "Бариста запитує, як приготувати другий напій. Ви хочете менше молока, ніж у першому.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Con tanta leche como el primero."
+        },
+        {
+          "id": "b",
+          "text": "Con menos leche que el primero, por favor."
+        },
+        {
+          "id": "c",
+          "text": "Sin cambiar la cantidad de leche."
+        },
+        {
+          "id": "d",
+          "text": "Con más leche que el primero."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Menos leche вказує на бажане зменшення, а que el primero задає зразок.",
+      "exampleEs": "Con menos leche, por favor.",
+      "exampleUk": "Менше молока, будь ласка.",
+      "curriculumReference": "PCIC A1-A2: Gramática, comparativos y superlativos"
+    },
+    {
+      "id": "A2-10-Q19",
+      "topicId": "A2-10",
+      "level": "A2",
+      "conceptIds": [
+        "relative-superlative"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "El estudio de Ana mide 28 m². El de Paco mide 32 m². El de Luis mide 24 m². У кого найбільша квартира-студія?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В Ани."
+        },
+        {
+          "id": "b",
+          "text": "У Луїса."
+        },
+        {
+          "id": "c",
+          "text": "У Пако."
+        },
+        {
+          "id": "d",
+          "text": "В Ани й Луїса однаково великі."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Серед трьох значень найбільше — 32 м², саме стільки має квартира Пако.",
+      "exampleEs": "El estudio de Paco es el más grande.",
+      "exampleUk": "Квартира-студія Пако найбільша.",
+      "curriculumReference": "PCIC A1-A2: Gramática, comparativos y superlativos"
+    },
+    {
+      "id": "A2-10-Q20",
+      "topicId": "A2-10",
+      "level": "A2",
+      "conceptIds": [
+        "comparison-verb"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "Ayer esperé quince minutos en el banco. Hoy he esperado solo cinco, igual que el martes. ¿Qué comparación es cierta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hoy he esperado más que ayer."
+        },
+        {
+          "id": "b",
+          "text": "Hoy he esperado tanto como el martes."
+        },
+        {
+          "id": "c",
+          "text": "El martes esperé tanto como ayer."
+        },
+        {
+          "id": "d",
+          "text": "Ayer esperé menos que hoy."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Hoy і el martes мають однаковий час очікування. При порівнянні тривалості дії вжито tanto como.",
+      "exampleEs": "He esperado tanto como el martes.",
+      "exampleUk": "Я чекав стільки ж, скільки у вівторок.",
+      "curriculumReference": "PCIC A1-A2: Gramática, comparativos y superlativos"
+    }
+  ]
+}

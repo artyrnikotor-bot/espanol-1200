@@ -1,0 +1,691 @@
+{
+  "id": "B2-03",
+  "title": "Pluscuamperfecto de subjuntivo",
+  "objectives": [
+    "Відрізняти попередню дію у минулому від одночасної.",
+    "Висловлювати жаль і будувати нездійснені умови."
+  ],
+  "theory": "Hubiera або hubiese з незмінним participio позначає завершеність щодо минулого орієнтира: Dudaba que hubieras llamado — я сумнівався, що ти вже телефонував. У Si lo hubiera sabido, habría venido умова й наслідок належать до нездійсненого минулого. Форма сама по собі не означає нереальності: Me alegró que hubieras venido може стосуватися справжнього візиту.",
+  "questions": [
+    {
+      "id": "B2-03-Q01",
+      "topicId": "B2-03",
+      "level": "B2",
+      "conceptIds": [
+        "past-anteriority"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Me sorprendió que, cuando abrimos la tienda, ya se ___ agotado el producto.",
+      "options": [
+        {
+          "id": "a",
+          "text": "habrá"
+        },
+        {
+          "id": "b",
+          "text": "hayáis"
+        },
+        {
+          "id": "c",
+          "text": "habrán"
+        },
+        {
+          "id": "d",
+          "text": "hubiera"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Me sorprendió que вимагає subjuntivo, а вичерпання запасів передувало відкриттю.",
+      "exampleEs": "Me extrañó que ya se hubiera agotado el pan cuando llegué.",
+      "exampleUk": "Мене здивувало, що хліб уже закінчився, коли я прийшов.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-03-Q02",
+      "topicId": "B2-03",
+      "level": "B2",
+      "conceptIds": [
+        "pluperfect-subj-form"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "No creía que vosotros ___ visto una nevada así antes. Виберіть варіант на -se.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hubiesen"
+        },
+        {
+          "id": "b",
+          "text": "hubieseis"
+        },
+        {
+          "id": "c",
+          "text": "hubieses"
+        },
+        {
+          "id": "d",
+          "text": "hubiésemos"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Hubieseis — друга особа множини для vosotros, а visto залишається незмінним.",
+      "exampleEs": "No imaginaba que hubieseis visto ya el montaje final.",
+      "exampleUk": "Я й гадки не мав, що ви вже бачили остаточну версію монтажу.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-03-Q03",
+      "topicId": "B2-03",
+      "level": "B2",
+      "conceptIds": [
+        "past-regret"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "¡Ojalá yo ___ hecho una copia antes de borrar el archivo!",
+      "options": [
+        {
+          "id": "a",
+          "text": "hubiera"
+        },
+        {
+          "id": "b",
+          "text": "habré"
+        },
+        {
+          "id": "c",
+          "text": "he"
+        },
+        {
+          "id": "d",
+          "text": "hube"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Ojalá з hubiera hecho виражає ретроспективний жаль через незроблену копію.",
+      "exampleEs": "¡Ojalá hubiera anotado su número antes de perder el teléfono!",
+      "exampleUk": "Шкода, що я не записав її номер, перш ніж загубив телефон!",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-03-Q04",
+      "topicId": "B2-03",
+      "level": "B2",
+      "conceptIds": [
+        "unreal-past-condition"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Si nos hubieran ___ de la huelga, habríamos cambiado de ruta.",
+      "options": [
+        {
+          "id": "a",
+          "text": "advertido"
+        },
+        {
+          "id": "b",
+          "text": "advirtiendo"
+        },
+        {
+          "id": "c",
+          "text": "advierten"
+        },
+        {
+          "id": "d",
+          "text": "advertidas"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "У нереальній минулій умові після hubieran потрібен participio advertido.",
+      "exampleEs": "Si nos hubieran advertido del corte de agua, habríamos llenado unas botellas.",
+      "exampleUk": "Якби нас попередили про відключення води, ми наповнили б кілька пляшок.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-03-Q05",
+      "topicId": "B2-03",
+      "level": "B2",
+      "conceptIds": [
+        "pluperfect-subj-form"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Era imposible que las cartas hubiesen ___ sin sello. Потрібна форма llegar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "llegadas"
+        },
+        {
+          "id": "b",
+          "text": "llegado"
+        },
+        {
+          "id": "c",
+          "text": "llegando"
+        },
+        {
+          "id": "d",
+          "text": "llegaron"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Після допоміжного haber дієприкметник незмінний навіть за жіночого підмета у множині.",
+      "exampleEs": "Resultaba extraño que aquellas postales hubiesen llegado sin sello.",
+      "exampleUk": "Було дивно, що ті листівки надійшли без марки.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-03-Q06",
+      "topicId": "B2-03",
+      "level": "B2",
+      "conceptIds": [
+        "past-regret"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Якби ж я прочитав умови до оплати!",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me alegro de haber pagado sin leer las condiciones."
+        },
+        {
+          "id": "b",
+          "text": "¡Ojalá hubiera leído las condiciones antes de pagar!"
+        },
+        {
+          "id": "c",
+          "text": "Leeré las condiciones si no tengo que pagar."
+        },
+        {
+          "id": "d",
+          "text": "Ojalá no tenga que leer nada mañana."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Ojalá hubiera leído передає жаль за втраченою нагодою в минулому.",
+      "exampleEs": "¡Ojalá hubiera leído las condiciones antes de pagar!",
+      "exampleUk": "Якби ж я прочитав умови до оплати!",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-03-Q07",
+      "topicId": "B2-03",
+      "level": "B2",
+      "conceptIds": [
+        "past-anteriority"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Її здивувало, що ми вже розв’язали задачу.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nos sorprendió que ella fuera a resolverlo."
+        },
+        {
+          "id": "b",
+          "text": "Le sorprendía que nunca intentáramos resolverlo."
+        },
+        {
+          "id": "c",
+          "text": "Le sorprendió que ya hubiéramos resuelto el problema."
+        },
+        {
+          "id": "d",
+          "text": "Le sorprendió que aún tuviéramos que resolverlo."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Розв’язання передувало подиву, тому в оцінній підрядній ужито hubiéramos resuelto.",
+      "exampleEs": "Le sorprendió que ya hubiéramos resuelto el problema.",
+      "exampleUk": "Її здивувало, що ми вже розв’язали задачу.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-03-Q08",
+      "topicId": "B2-03",
+      "level": "B2",
+      "conceptIds": [
+        "unreal-past-condition"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Якби ти мене попередив, я б учора залишився вдома.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si me hubieras avisado, ayer me habría quedado en casa."
+        },
+        {
+          "id": "b",
+          "text": "Si te hubiera avisado, ayer te habrías quedado en casa."
+        },
+        {
+          "id": "c",
+          "text": "Como me avisaste, ayer salí de casa."
+        },
+        {
+          "id": "d",
+          "text": "Si me avisas, mañana me quedaré en casa."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Умова з hubieras avisado стосується співрозмовника, а наслідок із habría quedado — мовця.",
+      "exampleEs": "Si me hubieras avisado, ayer me habría quedado en casa.",
+      "exampleUk": "Якби ти мене попередив, я б учора залишився вдома.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-03-Q09",
+      "topicId": "B2-03",
+      "level": "B2",
+      "conceptIds": [
+        "pluperfect-subj-form"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я не думала, що вони вже повернулися з Кадіса.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No creía que ya hubieran vuelto de Cádiz."
+        },
+        {
+          "id": "b",
+          "text": "Creía que aún no querían ir a Cádiz."
+        },
+        {
+          "id": "c",
+          "text": "No creo que decidan volver a Cádiz."
+        },
+        {
+          "id": "d",
+          "text": "Yo ya había vuelto a Cádiz cuando llegaron."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "No creía que вводить субхунтив. Hubieran vuelto розташовує можливе повернення до минулої точки відліку.",
+      "exampleEs": "No creía que ya hubieran vuelto de Cádiz.",
+      "exampleUk": "Я не думала, що вони вже повернулися з Кадіса.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-03-Q10",
+      "topicId": "B2-03",
+      "level": "B2",
+      "conceptIds": [
+        "past-anteriority"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. No era seguro que el aviso les hubiera llegado a tiempo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Було доведено, що повідомлення надійшло із запізненням."
+        },
+        {
+          "id": "b",
+          "text": "Повідомлення гарантовано ще надійде."
+        },
+        {
+          "id": "c",
+          "text": "Не було певності, що повідомлення вчасно до них дійшло."
+        },
+        {
+          "id": "d",
+          "text": "Вони підтвердили точний час відправлення."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "No era seguro que виражає минулу невпевненість щодо вже можливого отримання.",
+      "exampleEs": "No era seguro que el aviso les hubiera llegado a tiempo.",
+      "exampleUk": "Не було певності, що повідомлення вчасно до них дійшло.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-03-Q11",
+      "topicId": "B2-03",
+      "level": "B2",
+      "conceptIds": [
+        "past-regret"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Si al menos me hubieras escuchado entonces…",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ти завжди уважно мене слухав…"
+        },
+        {
+          "id": "b",
+          "text": "Якщо ти зараз мене вислухаєш…"
+        },
+        {
+          "id": "c",
+          "text": "Якби ж ти тоді хоча б мене вислухав…"
+        },
+        {
+          "id": "d",
+          "text": "Я б тебе зараз вислухав…"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Si al menos з hubieras escuchado виражає докір або жаль щодо минулого.",
+      "exampleEs": "Si al menos me hubieras escuchado entonces…",
+      "exampleUk": "Якби ж ти тоді хоча б мене вислухав…",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-03-Q12",
+      "topicId": "B2-03",
+      "level": "B2",
+      "conceptIds": [
+        "unreal-past-condition"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Sin tu ayuda, no lo hubiéramos conseguido.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Твоя допомога завадила нам досягти мети."
+        },
+        {
+          "id": "b",
+          "text": "Без твоєї допомоги нам би це не вдалося."
+        },
+        {
+          "id": "c",
+          "text": "Нам не вдалося допомогти тобі."
+        },
+        {
+          "id": "d",
+          "text": "Ми впораємося й без твоєї допомоги."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Sin tu ayuda задає уявну умову, а hubiéramos conseguido виражає минулий наслідок.",
+      "exampleEs": "Sin tu ayuda, no lo hubiéramos conseguido.",
+      "exampleUk": "Без твоєї допомоги нам би це не вдалося.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-03-Q13",
+      "topicId": "B2-03",
+      "level": "B2",
+      "conceptIds": [
+        "pluperfect-subj-form"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "У якій парі обидва варіанти правильно передають ту саму нереальну умову в минулому?",
+      "options": [
+        {
+          "id": "a",
+          "text": "si habría venido / si habría venido yo"
+        },
+        {
+          "id": "b",
+          "text": "si ha venido / si habrá venido"
+        },
+        {
+          "id": "c",
+          "text": "si vino / si viene"
+        },
+        {
+          "id": "d",
+          "text": "si hubiera venido / si hubiese venido"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Hubiera і hubiese з venido рівнозначні в цій умовній підрядній.",
+      "exampleEs": "Si la mensajera hubiera llegado a tiempo, habría recogido el paquete.",
+      "exampleUk": "Якби кур’єрка прибула вчасно, вона забрала б посилку.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-03-Q14",
+      "topicId": "B2-03",
+      "level": "B2",
+      "conceptIds": [
+        "past-anteriority"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Оберіть форму, яка явно ставить завершену дію до минулого сумніву.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dudaba que quisieran marcharse después."
+        },
+        {
+          "id": "b",
+          "text": "Dudaré si se marchan mañana."
+        },
+        {
+          "id": "c",
+          "text": "Dudo que sigan aquí."
+        },
+        {
+          "id": "d",
+          "text": "Dudaba que se hubiesen marchado ya."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Hubiesen marchado позначає можливий від’їзд, який уже міг відбутися на момент сумніву.",
+      "exampleEs": "Dudaba que se hubiesen marchado antes del cierre.",
+      "exampleUk": "Я сумнівався, що вони пішли до закриття.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-03-Q15",
+      "topicId": "B2-03",
+      "level": "B2",
+      "conceptIds": [
+        "past-regret"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яке речення граматично висловлює жаль за незворотним учорашнім рішенням?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¡Quién habría guardar aquella nota!"
+        },
+        {
+          "id": "b",
+          "text": "¡Quién hubiese guardando aquella nota!"
+        },
+        {
+          "id": "c",
+          "text": "¡Quién hubiera guardado aquella nota!"
+        },
+        {
+          "id": "d",
+          "text": "¡Quién hubiera guardada aquella nota!"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Окличне quién з hubiera guardado виражає бажання змінити минуле.",
+      "exampleEs": "¡Quién hubiera conservado aquella grabación!",
+      "exampleUk": "Шкода, що я не зберіг того запису!",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-03-Q16",
+      "topicId": "B2-03",
+      "level": "B2",
+      "conceptIds": [
+        "unreal-past-condition"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Де правильно побудовано умову нездійсненого порятунку даних?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si habríamos hecho copias, salvaremos los datos."
+        },
+        {
+          "id": "b",
+          "text": "Si hubiésemos hecho copias, habríamos salvado los datos."
+        },
+        {
+          "id": "c",
+          "text": "Si hubiésemos haciendo copias, salvamos los datos."
+        },
+        {
+          "id": "d",
+          "text": "Si hubiéramos hechas copias, salvaríamos los datos."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Після si вжито pluscuamperfecto de subjuntivo, після коми — condicional compuesto.",
+      "exampleEs": "Si hubiéramos desconectado el disco a tiempo, los archivos no se habrían dañado.",
+      "exampleUk": "Якби ми вчасно від’єднали диск, файли не пошкодилися б.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-03-Q17",
+      "topicId": "B2-03",
+      "level": "B2",
+      "conceptIds": [
+        "past-regret"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "Квитки на виставу (las entradas) розкуплено. Від імені своєї групи висловіть жаль, що ви не купили їх учора.",
+      "options": [
+        {
+          "id": "a",
+          "text": "¡Ojalá las hubiéramos comprado ayer!"
+        },
+        {
+          "id": "b",
+          "text": "Quizá las compremos mañana."
+        },
+        {
+          "id": "c",
+          "text": "Ayer no queríamos venderlas."
+        },
+        {
+          "id": "d",
+          "text": "Espero que aún queden muchas."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Hubiéramos comprado висловлює нереалізоване бажання щодо минулого. Las замінює entradas.",
+      "exampleEs": "¡Ojalá hubiéramos comprado las entradas para el sábado!",
+      "exampleUk": "Шкода, що ми не купили квитки на суботу!",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-03-Q18",
+      "topicId": "B2-03",
+      "level": "B2",
+      "conceptIds": [
+        "past-anteriority"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "—¿Te extrañó encontrar la sala vacía? Уточніть, що вас здивував попередній відхід усіх людей.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sí, me extraña que todos vuelvan mañana."
+        },
+        {
+          "id": "b",
+          "text": "No, sabía que todos iban a llegar después."
+        },
+        {
+          "id": "c",
+          "text": "Sí, esperaba que nadie fuera a entrar."
+        },
+        {
+          "id": "d",
+          "text": "Sí, me extrañó que todos se hubieran ido ya."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Se hubieran ido позначає завершений відхід раніше за момент подиву.",
+      "exampleEs": "Me sorprendió que todos se hubieran ido antes de recoger las sillas.",
+      "exampleUk": "Мене здивувало, що всі пішли, перш ніж прибрати стільці.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-03-Q19",
+      "topicId": "B2-03",
+      "level": "B2",
+      "conceptIds": [
+        "unreal-past-condition"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "«No revisé el correo. Si hubiera visto el cambio de hora, no habría perdido la entrevista». Що сталося насправді?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Автор помітив зміну й прибув вчасно."
+        },
+        {
+          "id": "b",
+          "text": "Співбесіду скасували."
+        },
+        {
+          "id": "c",
+          "text": "Автор пропустив співбесіду."
+        },
+        {
+          "id": "d",
+          "text": "Автор сам попросив змінити час."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Нереальна умова вказує, що зміни не помітили. Заперечний уявний наслідок передбачає фактичний пропуск.",
+      "exampleEs": "Si hubiera comprobado el nuevo horario, habría llegado a la entrevista.",
+      "exampleUk": "Якби я перевірив новий розклад, то встиг би на співбесіду.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "B2-03-Q20",
+      "topicId": "B2-03",
+      "level": "B2",
+      "conceptIds": [
+        "past-anteriority"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "«Me alegró que el equipo hubiera acabado el trabajo antes de mi llegada. Vi el resultado al entrar». Що завершилося першим?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Візит мовця."
+        },
+        {
+          "id": "b",
+          "text": "Огляд результату."
+        },
+        {
+          "id": "c",
+          "text": "Розмова про наступний проєкт."
+        },
+        {
+          "id": "d",
+          "text": "Робота команди."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Antes de mi llegada визначає черговість. Оцінка me alegró стосується реального завершення.",
+      "exampleEs": "Le alegró que el equipo hubiera enviado el informe antes de la reunión.",
+      "exampleUk": "Їй було приємно, що команда надіслала звіт до зустрічі.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, pluscuamperfecto de subjuntivo"
+    }
+  ]
+}

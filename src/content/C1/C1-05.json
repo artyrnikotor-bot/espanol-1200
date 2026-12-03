@@ -1,0 +1,691 @@
+{
+  "id": "C1-05",
+  "title": "Фразеологія та сталі сполуки",
+  "objectives": [
+    "Розпізнавати переносні значення",
+    "Добирати стійкі сполуки в контексті"
+  ],
+  "theory": "Запам’ятовуйте слова разом із дієсловами, з якими вони сполучаються. Plantear una cuestión означає «порушити питання», despejar una duda — «розвіяти сумнів». Dar el brazo a torcer — поступитися після опору. Буквальний переклад ідіоми часто вводить в оману: Hicieron la vista gorda ante la infracción означає, що на порушення навмисно заплющили очі.",
+  "questions": [
+    {
+      "id": "C1-05-Q01",
+      "topicId": "C1-05",
+      "level": "C1",
+      "conceptIds": [
+        "idiom-pasar-factura"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Tras meses sin descansar, el esfuerzo le pasó ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "factura"
+        },
+        {
+          "id": "b",
+          "text": "cuenta corriente"
+        },
+        {
+          "id": "c",
+          "text": "cobro"
+        },
+        {
+          "id": "d",
+          "text": "talón"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Pasar factura в переносному значенні — мати негативні наслідки після тривалого навантаження.",
+      "exampleEs": "Tras meses sin descansar, el esfuerzo le pasó factura.",
+      "exampleUk": "Після місяців без відпочинку напруження далося йому взнаки.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C1-05-Q02",
+      "topicId": "C1-05",
+      "level": "C1",
+      "conceptIds": [
+        "idiom-dar-abasto"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Con una sola ventanilla no damos ___ para atender a tanta gente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "alcance"
+        },
+        {
+          "id": "b",
+          "text": "recado"
+        },
+        {
+          "id": "c",
+          "text": "salida libre"
+        },
+        {
+          "id": "d",
+          "text": "abasto"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "No dar abasto означає не встигати впоратися з обсягом роботи.",
+      "exampleEs": "Con una sola ventanilla no damos abasto para atender a tanta gente.",
+      "exampleUk": "З одним віконцем ми не встигаємо обслужити стількох людей.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C1-05-Q03",
+      "topicId": "C1-05",
+      "level": "C1",
+      "conceptIds": [
+        "collocation-sentar-precedente"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "La primera sentencia de este tipo podría ___ un precedente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sentarse"
+        },
+        {
+          "id": "b",
+          "text": "sostenerse"
+        },
+        {
+          "id": "c",
+          "text": "sentar"
+        },
+        {
+          "id": "d",
+          "text": "asentirse"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Sentar un precedente — створити прецедент, на який зможуть посилатися згодом.",
+      "exampleEs": "La primera sentencia de este tipo podría sentar un precedente.",
+      "exampleUk": "Перше таке рішення може створити прецедент.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C1-05-Q04",
+      "topicId": "C1-05",
+      "level": "C1",
+      "conceptIds": [
+        "idiom-marcha"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Desestimaron la primera oferta, pero dieron ___ atrás al conocer la segunda.",
+      "options": [
+        {
+          "id": "a",
+          "text": "camino"
+        },
+        {
+          "id": "b",
+          "text": "curso"
+        },
+        {
+          "id": "c",
+          "text": "tránsito"
+        },
+        {
+          "id": "d",
+          "text": "marcha"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Dar marcha atrás означає переглянути рішення або відступити від нього.",
+      "exampleEs": "Desestimaron la primera oferta, pero dieron marcha atrás al conocer la segunda.",
+      "exampleUk": "Спочатку першу пропозицію відхилили, але, дізнавшись про другу, передумали.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C1-05-Q05",
+      "topicId": "C1-05",
+      "level": "C1",
+      "conceptIds": [
+        "collocation-zanjar"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Para ___ la disputa de una vez, aceptaron el arbitraje vinculante.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avivar"
+        },
+        {
+          "id": "b",
+          "text": "suscitar"
+        },
+        {
+          "id": "c",
+          "text": "zanjar"
+        },
+        {
+          "id": "d",
+          "text": "reabrir"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Zanjar una disputa — остаточно її владнати. Обов’язковий арбітраж відповідає цій меті.",
+      "exampleEs": "Para zanjar la disputa de una vez, aceptaron el arbitraje vinculante.",
+      "exampleUk": "Щоб остаточно владнати суперечку, вони погодилися на обов’язковий арбітраж.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C1-05-Q06",
+      "topicId": "C1-05",
+      "level": "C1",
+      "conceptIds": [
+        "idiom-cabo"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Розслідування завершилось, але залишився один невирішений момент.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "La investigación se estancó al perderse el hilo de la pista principal."
+        },
+        {
+          "id": "b",
+          "text": "La investigación ató todos los cabos sin excepción."
+        },
+        {
+          "id": "c",
+          "text": "La investigación terminó, pero quedó un cabo suelto."
+        },
+        {
+          "id": "d",
+          "text": "La investigación confirmó que sobraba un agente."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Quedar un cabo suelto означає, що певну деталь не вдалося пояснити.",
+      "exampleEs": "La investigación terminó, pero quedó un cabo suelto.",
+      "exampleUk": "Розслідування завершилось, але залишився один невирішений момент.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C1-05-Q07",
+      "topicId": "C1-05",
+      "level": "C1",
+      "conceptIds": [
+        "idiom-no-dar-pie"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «На першій репетиції в мене геть нічого не виходило.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "En el primer ensayo di en el clavo siempre."
+        },
+        {
+          "id": "b",
+          "text": "En el primer ensayo llevé la voz cantante."
+        },
+        {
+          "id": "c",
+          "text": "En el primer ensayo no di pie con bola."
+        },
+        {
+          "id": "d",
+          "text": "En el primer ensayo me hice de rogar."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "No dar pie con bola — раз у раз помилятися або діяти невдало.",
+      "exampleEs": "En el primer ensayo no di pie con bola.",
+      "exampleUk": "На першій репетиції в мене геть нічого не виходило.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C1-05-Q08",
+      "topicId": "C1-05",
+      "level": "C1",
+      "conceptIds": [
+        "idiom-en-tela"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Нові дані поставили під сумнів надійність прогнозу.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los nuevos datos dieron por sentada la fiabilidad del pronóstico."
+        },
+        {
+          "id": "b",
+          "text": "Los nuevos datos sacaron adelante el pronóstico sin reparos."
+        },
+        {
+          "id": "c",
+          "text": "Los nuevos datos pusieron en tela de juicio la fiabilidad del pronóstico."
+        },
+        {
+          "id": "d",
+          "text": "Los nuevos datos pasaron por alto todas las dudas."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Poner en tela de juicio означає поставити під сумнів або піддати критичній перевірці.",
+      "exampleEs": "Los nuevos datos pusieron en tela de juicio la fiabilidad del pronóstico.",
+      "exampleUk": "Нові дані поставили під сумнів надійність прогнозу.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C1-05-Q09",
+      "topicId": "C1-05",
+      "level": "C1",
+      "conceptIds": [
+        "idiom-dar-largas"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Мені тижнями відповідали ухильно й відкладали рішення.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me dieron la razón de inmediato."
+        },
+        {
+          "id": "b",
+          "text": "Me dieron largas durante semanas."
+        },
+        {
+          "id": "c",
+          "text": "Me dieron el visto bueno en el acto."
+        },
+        {
+          "id": "d",
+          "text": "Me dieron por perdido hace semanas."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Dar largas a alguien — відтягувати вирішення справи відмовками.",
+      "exampleEs": "Me dieron largas durante semanas.",
+      "exampleUk": "Мені тижнями відповідали ухильно й відкладали рішення.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C1-05-Q10",
+      "topicId": "C1-05",
+      "level": "C1",
+      "conceptIds": [
+        "idiom-a-reganadientes"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Firmó la prórroga a regañadientes.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Він підписав продовження строку з великою неохотою."
+        },
+        {
+          "id": "b",
+          "text": "Він охоче запропонував подовжити строк."
+        },
+        {
+          "id": "c",
+          "text": "Він таємно відмовився підписувати."
+        },
+        {
+          "id": "d",
+          "text": "Він підписав документ, не дочитавши."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "A regañadientes описує внутрішній спротив під час виконання дії.",
+      "exampleEs": "Firmó la prórroga a regañadientes.",
+      "exampleUk": "Він підписав продовження строку з великою неохотою.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C1-05-Q11",
+      "topicId": "C1-05",
+      "level": "C1",
+      "conceptIds": [
+        "idiom-en-vilo"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «El retraso del parte médico tuvo en vilo a la familia.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Через затримку медичного повідомлення родина перебувала в тривожному очікуванні."
+        },
+        {
+          "id": "b",
+          "text": "Лікарське повідомлення остаточно заспокоїло родину."
+        },
+        {
+          "id": "c",
+          "text": "Родина не помітила затримки з повідомленням."
+        },
+        {
+          "id": "d",
+          "text": "Родина змусила медиків відкласти огляд."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Tener en vilo — тримати когось у напрузі через невизначеність.",
+      "exampleEs": "El retraso del parte médico tuvo en vilo a la familia.",
+      "exampleUk": "Через затримку медичного повідомлення родина перебувала в тривожному очікуванні.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C1-05-Q12",
+      "topicId": "C1-05",
+      "level": "C1",
+      "conceptIds": [
+        "idiom-manos"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Se lavó las manos cuando hubo que asumir responsabilidades.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Він сам узяв усю відповідальність."
+        },
+        {
+          "id": "b",
+          "text": "Коли настав час відповідати за наслідки, він умив руки."
+        },
+        {
+          "id": "c",
+          "text": "Він допоміг іншим розподілити обов’язки."
+        },
+        {
+          "id": "d",
+          "text": "Він вимагав санітарної перевірки."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Lavarse las manos у контексті відповідальності означає відмежуватися від наслідків.",
+      "exampleEs": "Se lavó las manos cuando hubo que asumir responsabilidades.",
+      "exampleUk": "Коли настав час відповідати за наслідки, він умив руки.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C1-05-Q13",
+      "topicId": "C1-05",
+      "level": "C1",
+      "conceptIds": [
+        "collocation-objecion"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яке речення означає, що доповідачка висунула заперечення?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ponente aceptó la objeción."
+        },
+        {
+          "id": "b",
+          "text": "La ponente formuló una objeción."
+        },
+        {
+          "id": "c",
+          "text": "La ponente retiró su objeción."
+        },
+        {
+          "id": "d",
+          "text": "La ponente se abstuvo de objetar."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Formular una objeción — висловити заперечення. Retirar означає його відкликати.",
+      "exampleEs": "La ponente formuló una objeción.",
+      "exampleUk": "Доповідачка висунула заперечення.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C1-05-Q14",
+      "topicId": "C1-05",
+      "level": "C1",
+      "conceptIds": [
+        "idiom-oidos"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Знайдіть речення зі значенням «навмисно проігнорували попередження».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se hicieron eco de la advertencia."
+        },
+        {
+          "id": "b",
+          "text": "Hicieron oídos sordos a la advertencia."
+        },
+        {
+          "id": "c",
+          "text": "Dieron crédito a la advertencia."
+        },
+        {
+          "id": "d",
+          "text": "Tomaron nota de la advertencia."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Hacer oídos sordos a — свідомо не зважати на почуте. Hacerse eco de — поширювати звістку.",
+      "exampleEs": "Hicieron oídos sordos a la advertencia.",
+      "exampleUk": "Попередження пропустили повз вуха.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C1-05-Q15",
+      "topicId": "C1-05",
+      "level": "C1",
+      "conceptIds": [
+        "idiom-medias-tintas"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яке прохання означає говорити відверто й без напівнатяків?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Háblame sin medias tintas."
+        },
+        {
+          "id": "b",
+          "text": "Háblame entre dientes."
+        },
+        {
+          "id": "c",
+          "text": "Háblame en voz baja."
+        },
+        {
+          "id": "d",
+          "text": "Háblame con rodeos."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Sin medias tintas вимагає чіткої позиції, а con rodeos означає говорити манівцями.",
+      "exampleEs": "Háblame sin medias tintas.",
+      "exampleUk": "Говори зі мною прямо.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C1-05-Q16",
+      "topicId": "C1-05",
+      "level": "C1",
+      "conceptIds": [
+        "idiom-punto-muerto"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яке твердження передає, що переговори дійшли до етапу, коли просування припинилося?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las conversaciones dieron sus frutos."
+        },
+        {
+          "id": "b",
+          "text": "Las conversaciones cobraron impulso."
+        },
+        {
+          "id": "c",
+          "text": "Las conversaciones entraron en la recta final."
+        },
+        {
+          "id": "d",
+          "text": "Las conversaciones llegaron a un punto muerto."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Punto muerto — стан, у якому сторони вже не просуваються до угоди.",
+      "exampleEs": "Las conversaciones llegaron a un punto muerto.",
+      "exampleUk": "Переговори зайшли в глухий кут.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C1-05-Q17",
+      "topicId": "C1-05",
+      "level": "C1",
+      "conceptIds": [
+        "idiom-pasar-pagina"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "Після примирення співрозмовник пропонує більше не повертатися до давньої сварки. Які слова доречні?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Echemos más leña al fuego."
+        },
+        {
+          "id": "b",
+          "text": "Saquemos otra vez el asunto a relucir."
+        },
+        {
+          "id": "c",
+          "text": "Pidamos cuentas por cada palabra."
+        },
+        {
+          "id": "d",
+          "text": "Pasemos página."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Pasar página означає залишити складний епізод у минулому.",
+      "exampleEs": "Pasemos página.",
+      "exampleUk": "Перегорнімо цю сторінку.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C1-05-Q18",
+      "topicId": "C1-05",
+      "level": "C1",
+      "conceptIds": [
+        "idiom-clavo"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "Колега точно визначила причину збою. Як це визнати розмовно?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Te has ido por las ramas."
+        },
+        {
+          "id": "b",
+          "text": "Has metido la pata."
+        },
+        {
+          "id": "c",
+          "text": "Has tirado la toalla."
+        },
+        {
+          "id": "d",
+          "text": "Has dado en el clavo."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Dar en el clavo — влучити в суть. Irse por las ramas описує відхилення від теми.",
+      "exampleEs": "Has dado en el clavo.",
+      "exampleUk": "Ти влучила в саму точку.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C1-05-Q19",
+      "topicId": "C1-05",
+      "level": "C1",
+      "conceptIds": [
+        "idiom-letra"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "Прочитайте уривок. «La oferta anunciaba “doce euros al mes, sin cuota de alta”. Marta se leyó la letra pequeña y localizó dos condiciones: el precio promocional duraba tres meses y quien se diera de baja antes de un año debía devolver el descuento disfrutado. El comercial insistió en que se podía cancelar en cualquier momento. Marta admitió que eso era cierto, pero pidió que le calculasen cuánto le costaría hacerlo.»\n\nЧому фраза продавця про можливість відмовитися від послуги не знімає питання Марти?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Гнучкість щодо дати відмови сумісна з фінансовою умовою. Якщо відмовитися до року, доведеться повернути суму отриманої знижки."
+        },
+        {
+          "id": "b",
+          "text": "Продавець не помітив, що умови прямо забороняють відмову до спливу року."
+        },
+        {
+          "id": "c",
+          "text": "Фінансовий наслідок виникає лише протягом перших трьох місяців, бо далі промоційна ціна не діє."
+        },
+        {
+          "id": "d",
+          "text": "Початковий внесок можна повернути лише після року, хоча рекламна ціна діє впродовж усього цього строку."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "La letra pequeña — умови, які легко пропустити. Devolver el descuento disfrutado описує фінансовий наслідок відмови до завершення першого року. Тримісячний строк стосується дії ціни, а не цього зобов’язання.",
+      "exampleEs": "Al leer la letra pequeña, Marta descubrió qué tendría que pagar si se daba de baja.",
+      "exampleUk": "Прочитавши детальні умови, Марта з’ясувала, що їй доведеться сплатити в разі відмови.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    },
+    {
+      "id": "C1-05-Q20",
+      "topicId": "C1-05",
+      "level": "C1",
+      "conceptIds": [
+        "idiom-palo"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "Прочитайте уривок. «Para la librería, perder el local fue un palo. Su dueña tenía ya apalabrado el traspaso del negocio cuando la asociación del barrio le brindó un espacio por seis meses. Aceptó el ofrecimiento y dejó el traspaso en suspenso. “Nos ha sacado del apuro”, dijo, aunque reconoció que al vencer la cesión tendría que volver a negociar con la propiedad.»\n\nЯк співвідносяться un palo та nos ha sacado del apuro?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Обидва вислови стосуються тієї самої домовленості про передачу бізнесу, яка остаточно врятувала книгарню."
+        },
+        {
+          "id": "b",
+          "text": "Перший вислів оцінює втрату приміщення як серйозну неприємність, другий — тимчасову допомогу, яка дала змогу впоратися з нагальною проблемою."
+        },
+        {
+          "id": "c",
+          "text": "Перший вислів позначає сувору оцінку роботи книгарні, другий — рішення власника продовжити договір назавжди."
+        },
+        {
+          "id": "d",
+          "text": "Перший вислів характеризує переговори, другий підтверджує, що після переїзду фінансових чи договірних труднощів більше немає."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Ser un palo — бути відчутним ударом або неприємністю. Sacar del apuro — допомогти вийти зі скрутної ситуації. Строк шість місяців і потреба нових переговорів показують межу допомоги.",
+      "exampleEs": "Perder el local fue un palo, pero la cesión temporal nos sacó del apuro.",
+      "exampleUk": "Втрата приміщення була відчутним ударом, але тимчасове надання іншого приміщення виручило нас.",
+      "curriculumReference": "PCIC C1–C2 · Nociones generales"
+    }
+  ]
+}

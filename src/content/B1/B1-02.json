@@ -1,0 +1,691 @@
+{
+  "id": "B1-02",
+  "title": "Простий умовний спосіб",
+  "objectives": [
+    "Висловлювати ввічливе прохання й пораду",
+    "Передавати майбутню дію з погляду минулого"
+  ],
+  "theory": "До інфінітива додаємо -ía, -ías, -ía, -íamos, -íais, -ían. Основи неправильних дієслів ті самі, що й у futuro simple: podría, harías, saldrían. Yo que tú, descansaría означає «На твоєму місці я відпочив би». У Dijo que volvería форма volvería передає майбутнє з погляду минулої розмови. Не плутайте наголос у -íamos та -íais.",
+  "questions": [
+    {
+      "id": "B1-02-Q01",
+      "topicId": "B1-02",
+      "level": "B1",
+      "conceptIds": [
+        "conditional-polite"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Доповніть ввічливе прохання у condicional simple — Señora, ¿me ___ indicar la salida?",
+      "options": [
+        {
+          "id": "a",
+          "text": "querríais"
+        },
+        {
+          "id": "b",
+          "text": "podrías"
+        },
+        {
+          "id": "c",
+          "text": "puede"
+        },
+        {
+          "id": "d",
+          "text": "podría"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Звертання до однієї людини на usted вимагає podría; умовна форма пом’якшує прохання.",
+      "exampleEs": "Señora, ¿me podría indicar la salida?",
+      "exampleUk": "Пані, чи не могли б ви показати мені вихід?",
+      "curriculumReference": "PCIC B1-B2: Gramática, condicional simple"
+    },
+    {
+      "id": "B1-02-Q02",
+      "topicId": "B1-02",
+      "level": "B1",
+      "conceptIds": [
+        "conditional-advice"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Утворіть condicional simple — Yo, en tu lugar, ___ una copia del contrato.",
+      "options": [
+        {
+          "id": "a",
+          "text": "guardaría"
+        },
+        {
+          "id": "b",
+          "text": "guardaba"
+        },
+        {
+          "id": "c",
+          "text": "guardarás"
+        },
+        {
+          "id": "d",
+          "text": "guardaríamos"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Guardaría відповідає yo й позначає пораду з уявної позиції співрозмовника.",
+      "exampleEs": "Yo, en tu lugar, guardaría una copia del contrato.",
+      "exampleUk": "Я на твоєму місці зберіг би копію договору.",
+      "curriculumReference": "PCIC B1-B2: Gramática, condicional simple"
+    },
+    {
+      "id": "B1-02-Q03",
+      "topicId": "B1-02",
+      "level": "B1",
+      "conceptIds": [
+        "conditional-irregular"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Утворіть умовну форму — Sin esas obras, el viaje ___ menos obstáculos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tendríamos"
+        },
+        {
+          "id": "b",
+          "text": "tendría"
+        },
+        {
+          "id": "c",
+          "text": "tendrá"
+        },
+        {
+          "id": "d",
+          "text": "tuve"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "У condicional simple дієслово tener має основу tendr-. Закінчення -ía відповідає підметові el viaje.",
+      "exampleEs": "Sin esas obras, el viaje tendría menos obstáculos.",
+      "exampleUk": "Без цих дорожніх робіт було б менше перешкод у дорозі.",
+      "curriculumReference": "PCIC B1-B2: Gramática, condicional simple"
+    },
+    {
+      "id": "B1-02-Q04",
+      "topicId": "B1-02",
+      "level": "B1",
+      "conceptIds": [
+        "conditional-vosotros"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Виберіть condicional simple — ¿Vosotros ___ capaces de vivir en un faro?",
+      "options": [
+        {
+          "id": "a",
+          "text": "serías"
+        },
+        {
+          "id": "b",
+          "text": "serían"
+        },
+        {
+          "id": "c",
+          "text": "seréis"
+        },
+        {
+          "id": "d",
+          "text": "seríais"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "У vosotros умовна форма ser має закінчення -íais.",
+      "exampleEs": "¿Vosotros seríais capaces de vivir en un faro?",
+      "exampleUk": "Ви змогли б жити в маяку?",
+      "curriculumReference": "PCIC B1-B2: Gramática, condicional simple"
+    },
+    {
+      "id": "B1-02-Q05",
+      "topicId": "B1-02",
+      "level": "B1",
+      "conceptIds": [
+        "conditional-future-past"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Покажіть наступність щодо минулого — Al despedirse, las actrices prometieron que ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "volverían"
+        },
+        {
+          "id": "b",
+          "text": "habían vuelto"
+        },
+        {
+          "id": "c",
+          "text": "volvió"
+        },
+        {
+          "id": "d",
+          "text": "volveríais"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Повернення мало відбутися після обіцянки. Підмет у множині — las actrices.",
+      "exampleEs": "Al despedirse, las actrices prometieron que volverían.",
+      "exampleUk": "Прощаючись, акторки пообіцяли, що повернуться.",
+      "curriculumReference": "PCIC B1-B2: Gramática, condicional simple"
+    },
+    {
+      "id": "B1-02-Q06",
+      "topicId": "B1-02",
+      "level": "B1",
+      "conceptIds": [
+        "conditional-wish"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я хотіла б столик біля вікна.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me gustaría una mesa junto a la ventana."
+        },
+        {
+          "id": "b",
+          "text": "Nos gustaban las mesas redondas."
+        },
+        {
+          "id": "c",
+          "text": "Me gustó una mesa junto a la ventana."
+        },
+        {
+          "id": "d",
+          "text": "Me gustaría cerrar la ventana."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Me gustaría виражає бажання мовця, а junto a la ventana уточнює місце.",
+      "exampleEs": "Me gustaría una mesa junto a la ventana.",
+      "exampleUk": "Я хотіла б столик біля вікна.",
+      "curriculumReference": "PCIC B1-B2: Gramática, condicional simple"
+    },
+    {
+      "id": "B1-02-Q07",
+      "topicId": "B1-02",
+      "level": "B1",
+      "conceptIds": [
+        "conditional-advice"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Тобі варто спитати дозволу.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deberíais negar el permiso."
+        },
+        {
+          "id": "b",
+          "text": "Debiste dar permiso."
+        },
+        {
+          "id": "c",
+          "text": "Deberías pedir permiso."
+        },
+        {
+          "id": "d",
+          "text": "Te pedirán permiso."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Deberías + інфінітив виражає пораду адресатові tú; pedir permiso — просити дозволу.",
+      "exampleEs": "Deberías pedir permiso.",
+      "exampleUk": "Тобі варто спитати дозволу.",
+      "curriculumReference": "PCIC B1-B2: Gramática, condicional simple"
+    },
+    {
+      "id": "B1-02-Q08",
+      "topicId": "B1-02",
+      "level": "B1",
+      "conceptIds": [
+        "conditional-irregular"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ми зробили б це разом.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lo harían juntos."
+        },
+        {
+          "id": "b",
+          "text": "Lo hiciste tú solo."
+        },
+        {
+          "id": "c",
+          "text": "Lo haremos juntos."
+        },
+        {
+          "id": "d",
+          "text": "Lo haríamos juntos."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Haríamos має неправильну основу har- і закінчення першої особи множини.",
+      "exampleEs": "Lo haríamos juntos.",
+      "exampleUk": "Ми зробили б це разом.",
+      "curriculumReference": "PCIC B1-B2: Gramática, condicional simple"
+    },
+    {
+      "id": "B1-02-Q09",
+      "topicId": "B1-02",
+      "level": "B1",
+      "conceptIds": [
+        "conditional-potential"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. З картою вони знайшли б дорогу.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Con un mapa encontraron el camino."
+        },
+        {
+          "id": "b",
+          "text": "Con un mapa encontrarían el camino."
+        },
+        {
+          "id": "c",
+          "text": "Ellos perdieron el mapa por el camino."
+        },
+        {
+          "id": "d",
+          "text": "Sin mapa encontraré el camino."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Encontrarían описує можливий результат для кількох людей, а con un mapa задає умову.",
+      "exampleEs": "Con un mapa encontrarían el camino.",
+      "exampleUk": "З картою вони знайшли б дорогу.",
+      "curriculumReference": "PCIC B1-B2: Gramática, condicional simple"
+    },
+    {
+      "id": "B1-02-Q10",
+      "topicId": "B1-02",
+      "level": "B1",
+      "conceptIds": [
+        "conditional-future-past"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Marta anunció que la tienda abriría en mayo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Марта порадила зачинити магазин до травня."
+        },
+        {
+          "id": "b",
+          "text": "Марта оголосила, що магазин відкриється в травні."
+        },
+        {
+          "id": "c",
+          "text": "Марта в травні запитала, чи працює магазин."
+        },
+        {
+          "id": "d",
+          "text": "Марта оголосила, що магазин уже відкрився в травні."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Abriría тут передає майбутню подію з погляду моменту оголошення.",
+      "exampleEs": "Marta anunció que la tienda abriría en mayo.",
+      "exampleUk": "Марта оголосила, що магазин відкриється в травні.",
+      "curriculumReference": "PCIC B1-B2: Gramática, condicional simple"
+    },
+    {
+      "id": "B1-02-Q11",
+      "topicId": "B1-02",
+      "level": "B1",
+      "conceptIds": [
+        "conditional-conjecture"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. No miré el reloj; serían las dos cuando llegó Ana.",
+      "options": [
+        {
+          "id": "a",
+          "text": "О другій Ана збиралася придбати годинник."
+        },
+        {
+          "id": "b",
+          "text": "Я перевірив годинник. Ана прийшла рівно о другій."
+        },
+        {
+          "id": "c",
+          "text": "Я не дивився на годинник. Коли прийшла Ана, була, мабуть, друга."
+        },
+        {
+          "id": "d",
+          "text": "Ана прийде близько другої, якщо матиме годинник."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Serían виражає здогад про час у минулому; мовець прямо визнає, що не дивився на годинник.",
+      "exampleEs": "No miré el reloj; serían las dos cuando llegó Ana.",
+      "exampleUk": "Я не дивився на годинник. Коли прийшла Ана, була, мабуть, друга.",
+      "curriculumReference": "PCIC B1-B2: Gramática, condicional simple"
+    },
+    {
+      "id": "B1-02-Q12",
+      "topicId": "B1-02",
+      "level": "B1",
+      "conceptIds": [
+        "conditional-irregular"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Sin el ascensor, tendríamos que subir a pie.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ліфт збираються ремонтувати, поки ми йдемо."
+        },
+        {
+          "id": "b",
+          "text": "Нам довелося встановити ліфт для підйому."
+        },
+        {
+          "id": "c",
+          "text": "Без ліфта їм довелося бігти вниз."
+        },
+        {
+          "id": "d",
+          "text": "Без ліфта нам довелося б підніматися пішки."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Tendríamos que передає умовну необхідність для nosotros.",
+      "exampleEs": "Sin el ascensor, tendríamos que subir a pie.",
+      "exampleUk": "Без ліфта нам довелося б підніматися пішки.",
+      "curriculumReference": "PCIC B1-B2: Gramática, condicional simple"
+    },
+    {
+      "id": "B1-02-Q13",
+      "topicId": "B1-02",
+      "level": "B1",
+      "conceptIds": [
+        "conditional-irregular"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Де правильно утворено condicional simple від poner?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pone el escritorio aquí."
+        },
+        {
+          "id": "b",
+          "text": "Ponería el escritorio aquí."
+        },
+        {
+          "id": "c",
+          "text": "Pondría el escritorio aquí."
+        },
+        {
+          "id": "d",
+          "text": "Pondré el escritorio aquí."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Для poner потрібна основа pondr- та закінчення -ía.",
+      "exampleEs": "Pondría el escritorio aquí.",
+      "exampleUk": "Я поставив би письмовий стіл тут.",
+      "curriculumReference": "PCIC B1-B2: Gramática, condicional simple"
+    },
+    {
+      "id": "B1-02-Q14",
+      "topicId": "B1-02",
+      "level": "B1",
+      "conceptIds": [
+        "conditional-agreement"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Оберіть граматично правильну репліку кількох гостей про власне бажання.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nosotros preferirías cenar fuera."
+        },
+        {
+          "id": "b",
+          "text": "Nosotros preferiríais cenar fuera."
+        },
+        {
+          "id": "c",
+          "text": "Nosotros preferirían cenar fuera."
+        },
+        {
+          "id": "d",
+          "text": "Nosotros preferiríamos cenar fuera."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Закінчення -íamos узгоджене з nosotros; інфінітив cenar називає бажану дію.",
+      "exampleEs": "Nosotros preferiríamos cenar fuera.",
+      "exampleUk": "Ми воліли б повечеряти поза домом.",
+      "curriculumReference": "PCIC B1-B2: Gramática, condicional simple"
+    },
+    {
+      "id": "B1-02-Q15",
+      "topicId": "B1-02",
+      "level": "B1",
+      "conceptIds": [
+        "conditional-spelling"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "У якому реченні правильно написано умовну форму від leer?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Leerías mi informe?"
+        },
+        {
+          "id": "b",
+          "text": "¿Leerias mi informe?"
+        },
+        {
+          "id": "c",
+          "text": "¿Leerías mí informé?"
+        },
+        {
+          "id": "d",
+          "text": "¿Lerías mi informe?"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Leer зберігає обидві e. Наголос на í позначає окремий склад у -ías.",
+      "exampleEs": "¿Leerías mi informe?",
+      "exampleUk": "Ти прочитав би мій звіт?",
+      "curriculumReference": "PCIC B1-B2: Gramática, condicional simple"
+    },
+    {
+      "id": "B1-02-Q16",
+      "topicId": "B1-02",
+      "level": "B1",
+      "conceptIds": [
+        "conditional-irregular"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Виберіть фразу з правильною умовною формою decir для ellas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ellas dirían lo mismo."
+        },
+        {
+          "id": "b",
+          "text": "Ellas decirían lo mismo."
+        },
+        {
+          "id": "c",
+          "text": "Ellas diríais lo mismo."
+        },
+        {
+          "id": "d",
+          "text": "Ellas dirán lo mismo."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "У condicional основа dir- поєднується із закінченням -ían.",
+      "exampleEs": "Ellas dirían lo mismo.",
+      "exampleUk": "Вони сказали б те саме.",
+      "curriculumReference": "PCIC B1-B2: Gramática, condicional simple"
+    },
+    {
+      "id": "B1-02-Q17",
+      "topicId": "B1-02",
+      "level": "B1",
+      "conceptIds": [
+        "conditional-polite"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "У черзі хтось загородив прохід. Попросіть посунутися, ввічливо звернувшись на usted.",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Quién se apartará mañana?"
+        },
+        {
+          "id": "b",
+          "text": "¿Podría apartarse un momento, por favor?"
+        },
+        {
+          "id": "c",
+          "text": "¿Me aparté a tiempo?"
+        },
+        {
+          "id": "d",
+          "text": "Te apartaste demasiado pronto."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Podría + інфінітив оформлює ввічливе прохання, а se стосується адресата usted.",
+      "exampleEs": "¿Podría apartarse un momento, por favor?",
+      "exampleUk": "Чи не могли б ви на мить посунутися?",
+      "curriculumReference": "PCIC B1-B2: Gramática, condicional simple"
+    },
+    {
+      "id": "B1-02-Q18",
+      "topicId": "B1-02",
+      "level": "B1",
+      "conceptIds": [
+        "conditional-advice"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "«Voy en bici de noche y apenas veo la carretera». Якою відповіддю ви порадите встановити додаткове світло?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ayer apagué la luz."
+        },
+        {
+          "id": "b",
+          "text": "Yo pondría otra luz en el manillar."
+        },
+        {
+          "id": "c",
+          "text": "Ya has vendido la bicicleta."
+        },
+        {
+          "id": "d",
+          "text": "¿De quién es esa bicicleta?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Yo pondría подає дію як пораду від людини, що уявляє себе на місці велосипедиста.",
+      "exampleEs": "Yo pondría otra luz en el manillar.",
+      "exampleUk": "Я встановив би ще один ліхтар на кермі.",
+      "curriculumReference": "PCIC B1-B2: Gramática, condicional simple"
+    },
+    {
+      "id": "B1-02-Q19",
+      "topicId": "B1-02",
+      "level": "B1",
+      "conceptIds": [
+        "conditional-future-past"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«El lunes Luis dijo que enviaría los planos el jueves. Hoy es viernes y nadie los ha recibido». Що можна стверджувати?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Луїс підтвердив отримання в четвер."
+        },
+        {
+          "id": "b",
+          "text": "Плани отримали в понеділок."
+        },
+        {
+          "id": "c",
+          "text": "За словами Луїса, планованим днем відправлення був четвер."
+        },
+        {
+          "id": "d",
+          "text": "Плани обов’язково загубила пошта."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Enviaría передає оголошений намір. Уривок не встановлює причини, з якої плани не отримали.",
+      "exampleEs": "Luis dijo que enviaría los planos el jueves.",
+      "exampleUk": "Луїс сказав, що надішле креслення в четвер.",
+      "curriculumReference": "PCIC B1-B2: Gramática, condicional simple"
+    },
+    {
+      "id": "B1-02-Q20",
+      "topicId": "B1-02",
+      "level": "B1",
+      "conceptIds": [
+        "conditional-potential"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«Con una beca estudiaría en Granada. De momento sigo trabajando aquí porque el alquiler allí es caro». Яку обставину мовець пов’язує з можливістю навчатися в Гранаді?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Пошук роботи в Гранаді."
+        },
+        {
+          "id": "b",
+          "text": "Переїзд до дешевшого міста."
+        },
+        {
+          "id": "c",
+          "text": "Отримання стипендії."
+        },
+        {
+          "id": "d",
+          "text": "Зниження орендної плати в Гранаді."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Con una beca формулює умову, за якої мовець уявляє навчання.",
+      "exampleEs": "Con una beca estudiaría en Granada.",
+      "exampleUk": "Маючи стипендію, я навчався б у Гранаді.",
+      "curriculumReference": "PCIC B1-B2: Gramática, condicional simple"
+    }
+  ]
+}

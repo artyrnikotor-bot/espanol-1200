@@ -1,0 +1,691 @@
+{
+  "id": "B1-03",
+  "title": "Теперішній час субхунтиву",
+  "objectives": [
+    "Утворювати presente de subjuntivo",
+    "Виражати побажання, потребу та сподівання"
+  ],
+  "theory": "Для дієслів на -ar характерні закінчення з e (hable, hablemos), для -er та -ir — з a (coma, viva). Часто допомагає основа першої особи presente: tengo → tenga, conozco → conozca. Для сумнівів та побажань з іншим виконавцем дії вживають que і особову форму: Espero que vengas. У busque та llegue зміни написання зберігають вимову.",
+  "questions": [
+    {
+      "id": "B1-03-Q01",
+      "topicId": "B1-03",
+      "level": "B1",
+      "conceptIds": [
+        "subj-present-wish"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Espero que tú ___ un momento libre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tienes"
+        },
+        {
+          "id": "b",
+          "text": "tenga"
+        },
+        {
+          "id": "c",
+          "text": "tengas"
+        },
+        {
+          "id": "d",
+          "text": "tener"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Espero que вводить очікувану дію іншої особи. Для tú потрібне tengas.",
+      "exampleEs": "Espero que tú tengas un momento libre.",
+      "exampleUk": "Сподіваюся, у тебе знайдеться вільна хвилина.",
+      "curriculumReference": "PCIC B1-B2: Gramática, presente de subjuntivo"
+    },
+    {
+      "id": "B1-03-Q02",
+      "topicId": "B1-03",
+      "level": "B1",
+      "conceptIds": [
+        "subj-present-orthography"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Te pido que ___ las llaves en tu mochila.",
+      "options": [
+        {
+          "id": "a",
+          "text": "busques"
+        },
+        {
+          "id": "b",
+          "text": "buscas"
+        },
+        {
+          "id": "c",
+          "text": "busces"
+        },
+        {
+          "id": "d",
+          "text": "buscar"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Після te pido que потрібен субхунтив. Перед e пишемо qu, щоб зберегти звук /k/.",
+      "exampleEs": "Te pido que busques las llaves en tu mochila.",
+      "exampleUk": "Прошу тебе пошукати ключі у своєму рюкзаку.",
+      "curriculumReference": "PCIC B1-B2: Gramática, presente de subjuntivo"
+    },
+    {
+      "id": "B1-03-Q03",
+      "topicId": "B1-03",
+      "level": "B1",
+      "conceptIds": [
+        "subj-present-irregular"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Es importante que mis abuelos ___ al centro de salud.",
+      "options": [
+        {
+          "id": "a",
+          "text": "van"
+        },
+        {
+          "id": "b",
+          "text": "irán"
+        },
+        {
+          "id": "c",
+          "text": "vayan"
+        },
+        {
+          "id": "d",
+          "text": "vayáis"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Es importante que виражає оцінку. Для mis abuelos вживаємо vayan від ir.",
+      "exampleEs": "Es importante que mis abuelos vayan al centro de salud.",
+      "exampleUk": "Важливо, щоб мої дідусь і бабуся пішли до медичного центру.",
+      "curriculumReference": "PCIC B1-B2: Gramática, presente de subjuntivo"
+    },
+    {
+      "id": "B1-03-Q04",
+      "topicId": "B1-03",
+      "level": "B1",
+      "conceptIds": [
+        "subj-present-vosotros"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Prefiero que vosotros ___ la puerta despacio.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cierréis"
+        },
+        {
+          "id": "b",
+          "text": "cerréis"
+        },
+        {
+          "id": "c",
+          "text": "cierran"
+        },
+        {
+          "id": "d",
+          "text": "cerráis"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Preferir que вимагає субхунтива. У ненаголошеній основі vosotros дієслово cerrar зберігає e.",
+      "exampleEs": "Prefiero que vosotros cerréis la puerta despacio.",
+      "exampleUk": "Я волію, щоб ви зачиняли двері поволі.",
+      "curriculumReference": "PCIC B1-B2: Gramática, presente de subjuntivo"
+    },
+    {
+      "id": "B1-03-Q05",
+      "topicId": "B1-03",
+      "level": "B1",
+      "conceptIds": [
+        "subj-present-stem"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "El médico recomienda que nosotros ___ ocho horas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "durmamos"
+        },
+        {
+          "id": "b",
+          "text": "dormamos"
+        },
+        {
+          "id": "c",
+          "text": "dormimos"
+        },
+        {
+          "id": "d",
+          "text": "duermamos"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Dormir у presente de subjuntivo має основу durm- для nosotros та vosotros.",
+      "exampleEs": "El médico recomienda que nosotros durmamos ocho horas.",
+      "exampleUk": "Лікар радить нам спати вісім годин.",
+      "curriculumReference": "PCIC B1-B2: Gramática, presente de subjuntivo"
+    },
+    {
+      "id": "B1-03-Q06",
+      "topicId": "B1-03",
+      "level": "B1",
+      "conceptIds": [
+        "subj-present-wish"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Хочу, щоб ти був тут.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quiero estar allí."
+        },
+        {
+          "id": "b",
+          "text": "Sé que estás aquí."
+        },
+        {
+          "id": "c",
+          "text": "Quieres que esté allí."
+        },
+        {
+          "id": "d",
+          "text": "Quiero que estés aquí."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Quiero que позначає бажання, виконавець іншої дії — tú. Перебування в місці передає estés.",
+      "exampleEs": "Quiero que estés aquí.",
+      "exampleUk": "Хочу, щоб ти був тут.",
+      "curriculumReference": "PCIC B1-B2: Gramática, presente de subjuntivo"
+    },
+    {
+      "id": "B1-03-Q07",
+      "topicId": "B1-03",
+      "level": "B1",
+      "conceptIds": [
+        "subj-present-irregular"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Необхідно, щоб вони це знали.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es necesario que lo sepas."
+        },
+        {
+          "id": "b",
+          "text": "Es necesario que lo sepan."
+        },
+        {
+          "id": "c",
+          "text": "Saben que es imposible."
+        },
+        {
+          "id": "d",
+          "text": "Es necesario saberlo yo solo."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Від saber у третій особі множини утворюється sepan. Lo замінює зміст відомостей.",
+      "exampleEs": "Es necesario que lo sepan.",
+      "exampleUk": "Необхідно, щоб вони це знали.",
+      "curriculumReference": "PCIC B1-B2: Gramática, presente de subjuntivo"
+    },
+    {
+      "id": "B1-03-Q08",
+      "topicId": "B1-03",
+      "level": "B1",
+      "conceptIds": [
+        "subj-present-benefactive"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Сподіваюся, тобі стане краще.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sé que te encontraste peor."
+        },
+        {
+          "id": "b",
+          "text": "Esperas encontrarme mañana."
+        },
+        {
+          "id": "c",
+          "text": "Espero que te encuentres mejor."
+        },
+        {
+          "id": "d",
+          "text": "Espero que encuentres mi abrigo."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Encontrarse mejor означає краще почуватися. Після espero que вживаємо encuentres.",
+      "exampleEs": "Espero que te encuentres mejor.",
+      "exampleUk": "Сподіваюся, тобі стане краще.",
+      "curriculumReference": "PCIC B1-B2: Gramática, presente de subjuntivo"
+    },
+    {
+      "id": "B1-03-Q09",
+      "topicId": "B1-03",
+      "level": "B1",
+      "conceptIds": [
+        "subj-present-impersonal"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Краще, щоб ми виїхали рано.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lo mejor del viaje fue la salida."
+        },
+        {
+          "id": "b",
+          "text": "Es mejor que salgas tarde."
+        },
+        {
+          "id": "c",
+          "text": "Es mejor que salgamos temprano."
+        },
+        {
+          "id": "d",
+          "text": "Salimos temprano ayer."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Оцінка es mejor que вводить субхунтив, а salgamos позначає дію групи мовця.",
+      "exampleEs": "Es mejor que salgamos temprano.",
+      "exampleUk": "Краще, щоб ми виїхали рано.",
+      "curriculumReference": "PCIC B1-B2: Gramática, presente de subjuntivo"
+    },
+    {
+      "id": "B1-03-Q10",
+      "topicId": "B1-03",
+      "level": "B1",
+      "conceptIds": [
+        "subj-present-wish"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Ojalá no llueva durante la excursión.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Дощ уже закінчився до екскурсії."
+        },
+        {
+          "id": "b",
+          "text": "Екскурсію скасували через дощ."
+        },
+        {
+          "id": "c",
+          "text": "Хоч би під час екскурсії не було дощу."
+        },
+        {
+          "id": "d",
+          "text": "Під час екскурсії точно йшов дощ."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Ojalá оформлює побажання, а no llueva — бажану відсутність дощу.",
+      "exampleEs": "Ojalá no llueva durante la excursión.",
+      "exampleUk": "Хоч би під час екскурсії не було дощу.",
+      "curriculumReference": "PCIC B1-B2: Gramática, presente de subjuntivo"
+    },
+    {
+      "id": "B1-03-Q11",
+      "topicId": "B1-03",
+      "level": "B1",
+      "conceptIds": [
+        "subj-present-request"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. La profesora nos pide que leamos el texto en silencio.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Викладачка просить, щоб усі говорили голосніше."
+        },
+        {
+          "id": "b",
+          "text": "Ми просимо викладачку прочитати текст."
+        },
+        {
+          "id": "c",
+          "text": "Викладачка мовчки читає нам текст."
+        },
+        {
+          "id": "d",
+          "text": "Викладачка просить нас прочитати текст мовчки."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Pide que leamos називає прохання викладачки до групи, en silencio уточнює спосіб читання.",
+      "exampleEs": "La profesora nos pide que leamos el texto en silencio.",
+      "exampleUk": "Викладачка просить нас прочитати текст мовчки.",
+      "curriculumReference": "PCIC B1-B2: Gramática, presente de subjuntivo"
+    },
+    {
+      "id": "B1-03-Q12",
+      "topicId": "B1-03",
+      "level": "B1",
+      "conceptIds": [
+        "subj-present-impersonal"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Conviene que el pan se enfríe antes de cortarlo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Варто заморозити скибки після нарізання."
+        },
+        {
+          "id": "b",
+          "text": "Варто дати хлібові охолонути, перш ніж його різати."
+        },
+        {
+          "id": "c",
+          "text": "Хліб треба нарізати, поки він ще гарячий."
+        },
+        {
+          "id": "d",
+          "text": "Хліб охолонув, бо його вже нарізали."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Conviene que передає доцільність, enfriarse — охолоджуватися, а antes de задає порядок.",
+      "exampleEs": "Conviene que el pan se enfríe antes de cortarlo.",
+      "exampleUk": "Варто дати хлібові охолонути, перш ніж його різати.",
+      "curriculumReference": "PCIC B1-B2: Gramática, presente de subjuntivo"
+    },
+    {
+      "id": "B1-03-Q13",
+      "topicId": "B1-03",
+      "level": "B1",
+      "conceptIds": [
+        "subj-present-irregular"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "У якому побажанні правильно утворено субхунтив від ser для vosotros?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¡Que sean vosotros felices!"
+        },
+        {
+          "id": "b",
+          "text": "¡Que seáis felices!"
+        },
+        {
+          "id": "c",
+          "text": "¡Que searéis felices!"
+        },
+        {
+          "id": "d",
+          "text": "¡Que séis felices!"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Для vosotros форма ser у presente de subjuntivo — seáis.",
+      "exampleEs": "¡Que seáis felices!",
+      "exampleUk": "Будьте щасливі!",
+      "curriculumReference": "PCIC B1-B2: Gramática, presente de subjuntivo"
+    },
+    {
+      "id": "B1-03-Q14",
+      "topicId": "B1-03",
+      "level": "B1",
+      "conceptIds": [
+        "subj-present-orthography"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Оберіть граматичне речення з проханням до Ани прийти вчасно.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le pido a Ana que llega a tiempo."
+        },
+        {
+          "id": "b",
+          "text": "Le pido a Ana que llegue a tiempo."
+        },
+        {
+          "id": "c",
+          "text": "Le pido a Ana que llegúe a tiempo."
+        },
+        {
+          "id": "d",
+          "text": "Le pido a Ana que llegues a tiempo ella."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Потрібне llegue від llegar: u зберігає вимову твердого g перед e.",
+      "exampleEs": "Le pido a Ana que llegue a tiempo.",
+      "exampleUk": "Я прошу Ану прийти вчасно.",
+      "curriculumReference": "PCIC B1-B2: Gramática, presente de subjuntivo"
+    },
+    {
+      "id": "B1-03-Q15",
+      "topicId": "B1-03",
+      "level": "B1",
+      "conceptIds": [
+        "subj-present-infinitive"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Виберіть природне речення про власне бажання мовця вивчити баскську.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quiero aprender euskera."
+        },
+        {
+          "id": "b",
+          "text": "Quiero aprendo euskera."
+        },
+        {
+          "id": "c",
+          "text": "Quiero que aprendas euskera tú."
+        },
+        {
+          "id": "d",
+          "text": "Quiero que aprender euskera."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "За спільного виконавця querer та aprender зручно поєднати без que через інфінітив.",
+      "exampleEs": "Quiero aprender euskera.",
+      "exampleUk": "Я хочу вивчати баскську.",
+      "curriculumReference": "PCIC B1-B2: Gramática, presente de subjuntivo"
+    },
+    {
+      "id": "B1-03-Q16",
+      "topicId": "B1-03",
+      "level": "B1",
+      "conceptIds": [
+        "subj-present-irregular"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Яка фраза правильно висловлює сумнів щодо наявності місць?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dudo que habéis plazas libres."
+        },
+        {
+          "id": "b",
+          "text": "Dudo que hay plazas libres."
+        },
+        {
+          "id": "c",
+          "text": "Dudo que hayan plazas libres."
+        },
+        {
+          "id": "d",
+          "text": "Dudo que haya plazas libres."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Dudo que вимагає субхунтива; безособове haber у значенні наявності має форму haya.",
+      "exampleEs": "Dudo que haya plazas libres.",
+      "exampleUk": "Сумніваюся, що є вільні місця.",
+      "curriculumReference": "PCIC B1-B2: Gramática, presente de subjuntivo"
+    },
+    {
+      "id": "B1-03-Q17",
+      "topicId": "B1-03",
+      "level": "B1",
+      "conceptIds": [
+        "subj-present-wish"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "Колега їде у відпустку. Як побажати їй добре провести час, звертаючись на tú?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lo pasé bastante mal."
+        },
+        {
+          "id": "b",
+          "text": "¿Lo pasaste bien?"
+        },
+        {
+          "id": "c",
+          "text": "¿Cuánto tiempo ha pasado?"
+        },
+        {
+          "id": "d",
+          "text": "¡Que lo pases bien!"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Que + субхунтив без головного дієслова утворює побажання. Pasarlo bien — гарно проводити час.",
+      "exampleEs": "¡Que lo pases bien!",
+      "exampleUk": "Гарно проведи час!",
+      "curriculumReference": "PCIC B1-B2: Gramática, presente de subjuntivo"
+    },
+    {
+      "id": "B1-03-Q18",
+      "topicId": "B1-03",
+      "level": "B1",
+      "conceptIds": [
+        "subj-present-request"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "«Aquí no oigo nada». Ви просите співрозмовника говорити голосніше. Яка репліка підходить?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Te ruego que hables más alto."
+        },
+        {
+          "id": "b",
+          "text": "Te ruego que hables más bajo."
+        },
+        {
+          "id": "c",
+          "text": "Te sugiero que enciendas la luz."
+        },
+        {
+          "id": "d",
+          "text": "Te pido que esperes fuera."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Rogar que вводить прохання про дію іншої людини. Hables відповідає tú.",
+      "exampleEs": "Te ruego que hables más alto.",
+      "exampleUk": "Прошу тебе говорити голосніше.",
+      "curriculumReference": "PCIC B1-B2: Gramática, presente de subjuntivo"
+    },
+    {
+      "id": "B1-03-Q19",
+      "topicId": "B1-03",
+      "level": "B1",
+      "conceptIds": [
+        "subj-present-impersonal"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«Para participar, es imprescindible que cada vecino traiga un documento de identidad. Las fotos son opcionales». Що обов’язкове?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Привести сусіда як свідка."
+        },
+        {
+          "id": "b",
+          "text": "Надіслати фото електронною поштою."
+        },
+        {
+          "id": "c",
+          "text": "Принести дві фотографії."
+        },
+        {
+          "id": "d",
+          "text": "Принести документ, що посвідчує особу."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Es imprescindible que traiga формулює обов’язкову умову. Фотографії прямо названо необов’язковими.",
+      "exampleEs": "Es imprescindible que cada vecino traiga un documento de identidad.",
+      "exampleUk": "Кожен мешканець обов’язково має принести посвідчення особи.",
+      "curriculumReference": "PCIC B1-B2: Gramática, presente de subjuntivo"
+    },
+    {
+      "id": "B1-03-Q20",
+      "topicId": "B1-03",
+      "level": "B1",
+      "conceptIds": [
+        "subj-present-wish"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«Me alegra que compartáis piso conmigo. Solo os pido que aviséis antes de invitar a alguien». Чого просить мовець?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Попереджати перед тим, як запросити гостя."
+        },
+        {
+          "id": "b",
+          "text": "Запрошувати друзів без попередження."
+        },
+        {
+          "id": "c",
+          "text": "Платити за кожного гостя."
+        },
+        {
+          "id": "d",
+          "text": "Негайно знайти інше житло."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Os pido que aviséis передає прохання, тоді як me alegra que compartáis виражає радість.",
+      "exampleEs": "Solo os pido que aviséis antes de invitar a alguien.",
+      "exampleUk": "Прошу лише, щоб ви попереджали перед тим, як когось запросити.",
+      "curriculumReference": "PCIC B1-B2: Gramática, presente de subjuntivo"
+    }
+  ]
+}

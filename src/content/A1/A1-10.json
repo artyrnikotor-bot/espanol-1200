@@ -1,0 +1,692 @@
+{
+  "id": "A1-10",
+  "title": "Ser, estar і hay",
+  "objectives": [
+    "Описувати властивості та стани.",
+    "Відрізняти наявність предмета від його розташування.",
+    "Називати місце події за допомогою ser."
+  ],
+  "theory": "Ser допомагає визначити особу, походження чи властивість: Soy de Jaén. Estar указує, де перебуває конкретна особа або річ, і описує її стан: El vaso está vacío. Hay повідомляє про наявність: Hay un vaso en la mesa. Воно має однакову форму для однини та множини. Для місця проведення заходу вживають ser: La clase es en el aula dos.",
+  "questions": [
+    {
+      "id": "A1-10-Q01",
+      "topicId": "A1-10",
+      "level": "A1",
+      "conceptIds": [
+        "existence-hay"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "En esta calle ___ tres farmacias. Повідомте про їхню наявність.",
+      "options": [
+        {
+          "id": "a",
+          "text": "es"
+        },
+        {
+          "id": "b",
+          "text": "son"
+        },
+        {
+          "id": "c",
+          "text": "ha"
+        },
+        {
+          "id": "d",
+          "text": "hay"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Безособова форма hay повідомляє, які об’єкти є в певному місці. Кількість її не змінює.",
+      "exampleEs": "En mi barrio hay tres farmacias.",
+      "exampleUk": "У моєму районі є три аптеки.",
+      "curriculumReference": "PCIC A1-A2: Gramática: ser, estar y haber"
+    },
+    {
+      "id": "A1-10-Q02",
+      "topicId": "A1-10",
+      "level": "A1",
+      "conceptIds": [
+        "location-estar"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Mi pasaporte ___ en el cajón. Назвіть місце, де лежить документ.",
+      "options": [
+        {
+          "id": "a",
+          "text": "es"
+        },
+        {
+          "id": "b",
+          "text": "está"
+        },
+        {
+          "id": "c",
+          "text": "hay"
+        },
+        {
+          "id": "d",
+          "text": "soy"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Місце конкретного предмета mi pasaporte описує estar у третій особі однини.",
+      "exampleEs": "El pasaporte está en el cajón.",
+      "exampleUk": "Паспорт лежить у шухляді.",
+      "curriculumReference": "PCIC A1-A2: Gramática: ser, estar y haber"
+    },
+    {
+      "id": "A1-10-Q03",
+      "topicId": "A1-10",
+      "level": "A1",
+      "conceptIds": [
+        "identity-ser"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "— ¿Quién es el hombre de la foto? — ___ mi abuelo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es"
+        },
+        {
+          "id": "b",
+          "text": "Hay"
+        },
+        {
+          "id": "c",
+          "text": "Son"
+        },
+        {
+          "id": "d",
+          "text": "Está"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Для встановлення особи вживають ser. Підмет в однині потребує es.",
+      "exampleEs": "Es mi abuelo Manuel.",
+      "exampleUk": "Це мій дідусь Мануель.",
+      "curriculumReference": "PCIC A1-A2: Gramática: ser, estar y haber"
+    },
+    {
+      "id": "A1-10-Q04",
+      "topicId": "A1-10",
+      "level": "A1",
+      "conceptIds": [
+        "state-estar"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Después de correr, mis amigos ___ cansados.",
+      "options": [
+        {
+          "id": "a",
+          "text": "está"
+        },
+        {
+          "id": "b",
+          "text": "es"
+        },
+        {
+          "id": "c",
+          "text": "están"
+        },
+        {
+          "id": "d",
+          "text": "hay"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Стан після бігу передають через estar. Підмет mis amigos множинний, тому están.",
+      "exampleEs": "Mis amigos están cansados.",
+      "exampleUk": "Мої друзі втомлені.",
+      "curriculumReference": "PCIC A1-A2: Gramática: ser, estar y haber"
+    },
+    {
+      "id": "A1-10-Q05",
+      "topicId": "A1-10",
+      "level": "A1",
+      "conceptIds": [
+        "origin-ser"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Nosotras ___ de Granada.",
+      "options": [
+        {
+          "id": "a",
+          "text": "son"
+        },
+        {
+          "id": "b",
+          "text": "estamos"
+        },
+        {
+          "id": "c",
+          "text": "hay"
+        },
+        {
+          "id": "d",
+          "text": "somos"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Походження виражає ser de. Першій особі множини відповідає somos.",
+      "exampleEs": "Somos de Granada.",
+      "exampleUk": "Ми з Гранади.",
+      "curriculumReference": "PCIC A1-A2: Gramática: ser, estar y haber"
+    },
+    {
+      "id": "A1-10-Q06",
+      "topicId": "A1-10",
+      "level": "A1",
+      "conceptIds": [
+        "existence-hay"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «На площі є фонтан».",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fuente tiene una plaza."
+        },
+        {
+          "id": "b",
+          "text": "Hay una fuente en la plaza."
+        },
+        {
+          "id": "c",
+          "text": "Hay una plaza en la fuente."
+        },
+        {
+          "id": "d",
+          "text": "La plaza es una fuente."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Hay una fuente вводить новий об’єкт, а en la plaza указує, де він є.",
+      "exampleEs": "Hay una fuente en la plaza.",
+      "exampleUk": "На площі є фонтан.",
+      "curriculumReference": "PCIC A1-A2: Gramática: ser, estar y haber"
+    },
+    {
+      "id": "A1-10-Q07",
+      "topicId": "A1-10",
+      "level": "A1",
+      "conceptIds": [
+        "location-estar"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Де мої окуляри?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Dónde están mis gafas?"
+        },
+        {
+          "id": "b",
+          "text": "¿Cómo son mis gafas?"
+        },
+        {
+          "id": "c",
+          "text": "¿De quién son mis gafas?"
+        },
+        {
+          "id": "d",
+          "text": "¿Cuánto cuestan mis gafas?"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Щоб спитати про місце відомих окулярів, уживають dónde та множину están.",
+      "exampleEs": "¿Dónde están mis gafas?",
+      "exampleUk": "Де мої окуляри?",
+      "curriculumReference": "PCIC A1-A2: Gramática: ser, estar y haber"
+    },
+    {
+      "id": "A1-10-Q08",
+      "topicId": "A1-10",
+      "level": "A1",
+      "conceptIds": [
+        "material-ser"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Перстень зі срібла».",
+      "options": [
+        {
+          "id": "a",
+          "text": "El anillo está en un plato."
+        },
+        {
+          "id": "b",
+          "text": "La plata es un anillo."
+        },
+        {
+          "id": "c",
+          "text": "El anillo es de plata."
+        },
+        {
+          "id": "d",
+          "text": "El anillo es de oro."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Матеріал виражає ser de. Plata означає срібло.",
+      "exampleEs": "El anillo es de plata.",
+      "exampleUk": "Перстень зі срібла.",
+      "curriculumReference": "PCIC A1-A2: Gramática: ser, estar y haber"
+    },
+    {
+      "id": "A1-10-Q09",
+      "topicId": "A1-10",
+      "level": "A1",
+      "conceptIds": [
+        "state-estar"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Сьогодні офіс зачинений».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hoy la oficina está abierta."
+        },
+        {
+          "id": "b",
+          "text": "Hoy la oficina cierra tarde."
+        },
+        {
+          "id": "c",
+          "text": "Hoy hay una oficina nueva."
+        },
+        {
+          "id": "d",
+          "text": "Hoy la oficina está cerrada."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Стан офісу позначає está cerrada з узгодженим жіночим прикметником.",
+      "exampleEs": "Hoy la oficina está cerrada.",
+      "exampleUk": "Сьогодні офіс зачинений.",
+      "curriculumReference": "PCIC A1-A2: Gramática: ser, estar y haber"
+    },
+    {
+      "id": "A1-10-Q10",
+      "topicId": "A1-10",
+      "level": "A1",
+      "conceptIds": [
+        "event-ser"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «La fiesta es en mi casa».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Будинок уже прикрашено."
+        },
+        {
+          "id": "b",
+          "text": "Мій будинок поряд зі святом."
+        },
+        {
+          "id": "c",
+          "text": "У мене вихідний удома."
+        },
+        {
+          "id": "d",
+          "text": "Свято відбудеться в мене вдома."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Коли називають місце проведення події, вживають ser en.",
+      "exampleEs": "La fiesta es en mi casa.",
+      "exampleUk": "Свято відбудеться в мене вдома.",
+      "curriculumReference": "PCIC A1-A2: Gramática: ser, estar y haber"
+    },
+    {
+      "id": "A1-10-Q11",
+      "topicId": "A1-10",
+      "level": "A1",
+      "conceptIds": [
+        "existence-negative"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «No hay leche en la nevera».",
+      "options": [
+        {
+          "id": "a",
+          "text": "У холодильнику є тільки молоко."
+        },
+        {
+          "id": "b",
+          "text": "У холодильнику немає молока."
+        },
+        {
+          "id": "c",
+          "text": "Молоко в холодильнику холодне."
+        },
+        {
+          "id": "d",
+          "text": "Молоко не в моєму холодильнику, а в іншому."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "No hay заперечує наявність молока у вказаному місці.",
+      "exampleEs": "No hay leche en la nevera.",
+      "exampleUk": "У холодильнику немає молока.",
+      "curriculumReference": "PCIC A1-A2: Gramática: ser, estar y haber"
+    },
+    {
+      "id": "A1-10-Q12",
+      "topicId": "A1-10",
+      "level": "A1",
+      "conceptIds": [
+        "state-estar"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «¿Estás mejor hoy?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ти сьогодні найкращий у групі?"
+        },
+        {
+          "id": "b",
+          "text": "Ти зараз у кращому місті?"
+        },
+        {
+          "id": "c",
+          "text": "Ти краще готуєш сьогодні?"
+        },
+        {
+          "id": "d",
+          "text": "Тобі сьогодні краще?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Estar mejor у запитанні про самопочуття означає почуватися краще.",
+      "exampleEs": "¿Estás mejor hoy?",
+      "exampleUk": "Тобі сьогодні краще?",
+      "curriculumReference": "PCIC A1-A2: Gramática: ser, estar y haber"
+    },
+    {
+      "id": "A1-10-Q13",
+      "topicId": "A1-10",
+      "level": "A1",
+      "conceptIds": [
+        "existence-hay"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яке речення граматично повідомляє про наявність двох вільних кімнат?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Han dos habitaciones libres."
+        },
+        {
+          "id": "b",
+          "text": "Hay dos habitación libres."
+        },
+        {
+          "id": "c",
+          "text": "Hay dos habitaciones libres."
+        },
+        {
+          "id": "d",
+          "text": "Habéis dos habitaciones libres."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Безособове hay не узгоджується з dos habitaciones, а прикметник libres стоїть у множині.",
+      "exampleEs": "En el hotel hay dos habitaciones libres.",
+      "exampleUk": "У готелі є дві вільні кімнати.",
+      "curriculumReference": "PCIC A1-A2: Gramática: ser, estar y haber"
+    },
+    {
+      "id": "A1-10-Q14",
+      "topicId": "A1-10",
+      "level": "A1",
+      "conceptIds": [
+        "location-estar"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як правильно сказати, де розташована конкретна лікарня?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El hospital estar junto al parque."
+        },
+        {
+          "id": "b",
+          "text": "El hospital está junto al parque."
+        },
+        {
+          "id": "c",
+          "text": "El hospital están junto al parque."
+        },
+        {
+          "id": "d",
+          "text": "El hospital hay junto al parque."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Для місця конкретного hospital потрібна особова форма está.",
+      "exampleEs": "El hospital está cerca.",
+      "exampleUk": "Лікарня розташована близько.",
+      "curriculumReference": "PCIC A1-A2: Gramática: ser, estar y haber"
+    },
+    {
+      "id": "A1-10-Q15",
+      "topicId": "A1-10",
+      "level": "A1",
+      "conceptIds": [
+        "time-ser"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як граматично вказати день тижня?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hoy soy lunes."
+        },
+        {
+          "id": "b",
+          "text": "Hoy es lunes."
+        },
+        {
+          "id": "c",
+          "text": "Hoy está lunes."
+        },
+        {
+          "id": "d",
+          "text": "Hoy son lunes."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Щоб назвати день, уживають третю особу однини ser: es lunes.",
+      "exampleEs": "Mañana es martes.",
+      "exampleUk": "Завтра вівторок.",
+      "curriculumReference": "PCIC A1-A2: Gramática: ser, estar y haber"
+    },
+    {
+      "id": "A1-10-Q16",
+      "topicId": "A1-10",
+      "level": "A1",
+      "conceptIds": [
+        "profession-ser"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як назвати професію двох сестер?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mis hermanas son arquitectas."
+        },
+        {
+          "id": "b",
+          "text": "Mis hermanas sois arquitectas."
+        },
+        {
+          "id": "c",
+          "text": "Mis hermanas hay arquitectas."
+        },
+        {
+          "id": "d",
+          "text": "Mis hermanas es arquitectas."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Для професії вживаємо ser. Підмет mis hermanas вимагає третьої особи множини son.",
+      "exampleEs": "Ellas son arquitectas.",
+      "exampleUk": "Вони архітекторки.",
+      "curriculumReference": "PCIC A1-A2: Gramática: ser, estar y haber"
+    },
+    {
+      "id": "A1-10-Q17",
+      "topicId": "A1-10",
+      "level": "A1",
+      "conceptIds": [
+        "existence-hay"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "Ви вперше в містечку й хочете дізнатися, чи є поблизу бодай один банкомат. Що запитати?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Hay algún cajero cerca?"
+        },
+        {
+          "id": "b",
+          "text": "¿Está roto el cajero?"
+        },
+        {
+          "id": "c",
+          "text": "¿Quién usa ese cajero?"
+        },
+        {
+          "id": "d",
+          "text": "¿De quién es el cajero?"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Hay algún cajero запитує про саму наявність. Конкретний банкомат ще не визначено.",
+      "exampleEs": "¿Hay algún banco cerca?",
+      "exampleUk": "Чи є поблизу якийсь банк?",
+      "curriculumReference": "PCIC A1-A2: Gramática: ser, estar y haber"
+    },
+    {
+      "id": "A1-10-Q18",
+      "topicId": "A1-10",
+      "level": "A1",
+      "conceptIds": [
+        "state-estar"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "Друг питає: «¿Está libre esta silla?». На неї вже поклали речі, і вона зайнята. Що відповісти?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sí, puedes sentarte."
+        },
+        {
+          "id": "b",
+          "text": "No, es mi mesa."
+        },
+        {
+          "id": "c",
+          "text": "No, está ocupada."
+        },
+        {
+          "id": "d",
+          "text": "Sí, está libre."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Está ocupada описує теперішній стан конкретного стільця. Означення має жіночу форму через silla.",
+      "exampleEs": "Esta silla está ocupada.",
+      "exampleUk": "Цей стілець зайнятий.",
+      "curriculumReference": "PCIC A1-A2: Gramática: ser, estar y haber"
+    },
+    {
+      "id": "A1-10-Q19",
+      "topicId": "A1-10",
+      "level": "A1",
+      "conceptIds": [
+        "location-context"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«En el edificio hay una cafetería y una sala de lectura. La cafetería está abajo; la sala, arriba». Що розташоване нагорі?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Обидва приміщення."
+        },
+        {
+          "id": "b",
+          "text": "Кав’ярня."
+        },
+        {
+          "id": "c",
+          "text": "Читальна зала."
+        },
+        {
+          "id": "d",
+          "text": "За текстом нагорі немає жодного приміщення."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "La sala, arriba скорочує la sala está arriba. Hay спочатку вводить обидва приміщення.",
+      "exampleEs": "La sala de lectura está arriba.",
+      "exampleUk": "Читальна зала нагорі.",
+      "curriculumReference": "PCIC A1-A2: Gramática: ser, estar y haber"
+    },
+    {
+      "id": "A1-10-Q20",
+      "topicId": "A1-10",
+      "level": "A1",
+      "conceptIds": [
+        "event-context"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«El concierto es en el teatro. Mis entradas están en la mochila. Hay una copia del programa en mi móvil». Де зараз лежать квитки?",
+      "options": [
+        {
+          "id": "a",
+          "text": "У рюкзаку."
+        },
+        {
+          "id": "b",
+          "text": "У телефоні."
+        },
+        {
+          "id": "c",
+          "text": "У програмці концерту."
+        },
+        {
+          "id": "d",
+          "text": "У театрі."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Mis entradas están en la mochila безпосередньо називає місце квитків. Театр є місцем події.",
+      "exampleEs": "Las entradas están en mi mochila.",
+      "exampleUk": "Квитки в моєму рюкзаку.",
+      "curriculumReference": "PCIC A1-A2: Gramática: ser, estar y haber"
+    }
+  ]
+}

@@ -1,0 +1,691 @@
+{
+  "id": "B2-07",
+  "title": "Складнопідрядні речення",
+  "objectives": [
+    "Виражати мету, умову, часову межу та поступку в підрядному реченні.",
+    "Обирати спосіб залежно від того, чи мовець стверджує факт, чи розглядає можливість."
+  ],
+  "theory": "Para que вводить мету з дієсловом у subjuntivo: Te dejo la llave para que entres. Після antes de que також уживають subjuntivo. Коли cuando стосується ще не здійсненої майбутньої дії, кажуть Cuando lleguéis, llamad. З aunque вибір способу залежить від смислу: aunque llueve стверджує, що дощ іде, а aunque llueva допускає дощ або залишає його поза суперечкою. Не переносьте майбутній час головного речення автоматично в часову підрядну частину.",
+  "questions": [
+    {
+      "id": "B2-07-Q01",
+      "topicId": "B2-07",
+      "level": "B2",
+      "conceptIds": [
+        "purpose-clause"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Te apunto mi número para que me ___ si cambia el horario. Звертання на tú.",
+      "options": [
+        {
+          "id": "a",
+          "text": "llamas"
+        },
+        {
+          "id": "b",
+          "text": "llamarás"
+        },
+        {
+          "id": "c",
+          "text": "llamaste"
+        },
+        {
+          "id": "d",
+          "text": "llames"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Para que називає мету. Для tú теперішня форма subjuntivo дієслова llamar — llames.",
+      "exampleEs": "Os mando el mapa para que encontréis la entrada.",
+      "exampleUk": "Надсилаю вам мапу, щоб ви знайшли вхід.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales"
+    },
+    {
+      "id": "B2-07-Q02",
+      "topicId": "B2-07",
+      "level": "B2",
+      "conceptIds": [
+        "temporal-subjunctive"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Mañana, en cuanto el mecánico ___ la avería, me avisará. Йдеться про майбутнє виявлення несправності.",
+      "options": [
+        {
+          "id": "a",
+          "text": "localizará"
+        },
+        {
+          "id": "b",
+          "text": "localizó"
+        },
+        {
+          "id": "c",
+          "text": "localice"
+        },
+        {
+          "id": "d",
+          "text": "localizaría"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "У майбутній часовій підрядній частині після en cuanto потрібен presente de subjuntivo.",
+      "exampleEs": "En cuanto termine la función, saldremos al patio.",
+      "exampleUk": "Щойно вистава закінчиться, ми вийдемо на подвір’я.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales"
+    },
+    {
+      "id": "B2-07-Q03",
+      "topicId": "B2-07",
+      "level": "B2",
+      "conceptIds": [
+        "conditional-link"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Os presto el estudio con tal de que no ___ las ventanas abiertas al salir. Адресат — vosotros.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dejáis"
+        },
+        {
+          "id": "b",
+          "text": "dejasteis"
+        },
+        {
+          "id": "c",
+          "text": "dejéis"
+        },
+        {
+          "id": "d",
+          "text": "dejaréis"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Con tal de que вводить умову з subjuntivo. Для vosotros це dejéis.",
+      "exampleEs": "Podemos aplazar el ensayo siempre que el coro esté de acuerdo.",
+      "exampleUk": "Можемо відкласти репетицію за умови, що хор погодиться.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales"
+    },
+    {
+      "id": "B2-07-Q04",
+      "topicId": "B2-07",
+      "level": "B2",
+      "conceptIds": [
+        "before-clause"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Тоді ми замінили акумулятор, не чекаючи, поки машина заглухне. Cambiamos la batería antes de que el coche se ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "parara"
+        },
+        {
+          "id": "b",
+          "text": "paró"
+        },
+        {
+          "id": "c",
+          "text": "parará"
+        },
+        {
+          "id": "d",
+          "text": "paraba"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Antes de que вимагає subjuntivo. У розповіді про минулий епізод ужито imperfecto de subjuntivo.",
+      "exampleEs": "Recogimos las sillas antes de que empezara a nevar.",
+      "exampleUk": "Ми позбирали стільці до того, як почався сніг.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales"
+    },
+    {
+      "id": "B2-07-Q05",
+      "topicId": "B2-07",
+      "level": "B2",
+      "conceptIds": [
+        "concession-clause"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Aun en ese caso hipotético, aunque mañana ___ toda la tarde, mantendríamos el acto bajo techo. Оберіть imperfecto de subjuntivo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lloviera"
+        },
+        {
+          "id": "b",
+          "text": "llovía"
+        },
+        {
+          "id": "c",
+          "text": "llueve"
+        },
+        {
+          "id": "d",
+          "text": "lloverá"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Умовний результат mantendríamos та прямо задана гіпотетичність узгоджуються з lloviera.",
+      "exampleEs": "Aunque hiciera frío, iríamos andando.",
+      "exampleUk": "Навіть якби було холодно, ми пішли б пішки.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales"
+    },
+    {
+      "id": "B2-07-Q06",
+      "topicId": "B2-07",
+      "level": "B2",
+      "conceptIds": [
+        "purpose-clause"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я залишила записку, щоб сусіди знали, де ключ.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dejé una nota porque los vecinos ya sabían dónde estaba la llave."
+        },
+        {
+          "id": "b",
+          "text": "Dejé una nota para que los vecinos supieran dónde estaba la llave."
+        },
+        {
+          "id": "c",
+          "text": "Los vecinos me dejaron una nota para preguntarme por la llave."
+        },
+        {
+          "id": "d",
+          "text": "Dejé la llave para que los vecinos escondieran la nota."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Para que… supieran передає мету минулої дії. Підмет supieran — сусіди.",
+      "exampleEs": "Dejé una nota para que los vecinos supieran dónde estaba la llave.",
+      "exampleUk": "Я залишила записку, щоб сусіди знали, де ключ.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales"
+    },
+    {
+      "id": "B2-07-Q07",
+      "topicId": "B2-07",
+      "level": "B2",
+      "conceptIds": [
+        "temporal-subjunctive"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Щойно ви отримаєте посилку, зателефонуйте мені. Звертайтеся на vosotros.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En cuanto recibáis el paquete, llamadme."
+        },
+        {
+          "id": "b",
+          "text": "En cuanto recibisteis el paquete, me llamasteis."
+        },
+        {
+          "id": "c",
+          "text": "Mientras esperáis el paquete, no me llaméis."
+        },
+        {
+          "id": "d",
+          "text": "Después de devolver el paquete, os llamaré."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Ще не здійснене отримання передає recibáis, а наказ кільком знайомим людям — llamadme.",
+      "exampleEs": "En cuanto recibáis el paquete, llamadme.",
+      "exampleUk": "Щойно ви отримаєте посилку, зателефонуйте мені.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales"
+    },
+    {
+      "id": "B2-07-Q08",
+      "topicId": "B2-07",
+      "level": "B2",
+      "conceptIds": [
+        "conditional-link"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ми поїдемо поїздом, якщо тільки не скасують рейс.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Iremos en tren para que cancelen el servicio."
+        },
+        {
+          "id": "b",
+          "text": "Iremos en tren en cuanto cancelen el servicio."
+        },
+        {
+          "id": "c",
+          "text": "Iremos en tren a menos que cancelen el servicio."
+        },
+        {
+          "id": "d",
+          "text": "Iremos en tren porque han cancelado el servicio."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "A menos que виражає виняткову умову й вимагає subjuntivo. Тут виняток — скасування рейсу.",
+      "exampleEs": "Iremos en tren a menos que cancelen el servicio.",
+      "exampleUk": "Ми поїдемо поїздом, якщо тільки не скасують рейс.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales"
+    },
+    {
+      "id": "B2-07-Q09",
+      "topicId": "B2-07",
+      "level": "B2",
+      "conceptIds": [
+        "concession-clause"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Навіть якби це було дешевше, я б відмовився.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Como era más barato, acepté."
+        },
+        {
+          "id": "b",
+          "text": "Aunque fuera más barato, me negaría."
+        },
+        {
+          "id": "c",
+          "text": "Si fuera más caro, aceptaría."
+        },
+        {
+          "id": "d",
+          "text": "Aunque era barato, no me negué."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Aunque fuera вводить гіпотетичну поступку. Me negaría передає умовну відмову.",
+      "exampleEs": "Aunque fuera más barato, me negaría.",
+      "exampleUk": "Навіть якби це було дешевше, я б відмовився.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales"
+    },
+    {
+      "id": "B2-07-Q10",
+      "topicId": "B2-07",
+      "level": "B2",
+      "conceptIds": [
+        "before-clause"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Avísame antes de que se publique la lista definitiva.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Попередь мене до оприлюднення остаточного списку."
+        },
+        {
+          "id": "b",
+          "text": "Попередь мене, щойно оприлюднять остаточний список."
+        },
+        {
+          "id": "c",
+          "text": "Я попереджу тебе замість того, щоб публікувати список."
+        },
+        {
+          "id": "d",
+          "text": "Я попередив тебе, бо список уже оприлюднили."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Antes de que задає часову межу: попередження має передувати публікації.",
+      "exampleEs": "Avísame antes de que se publique la lista definitiva.",
+      "exampleUk": "Попередь мене до оприлюднення остаточного списку.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales"
+    },
+    {
+      "id": "B2-07-Q11",
+      "topicId": "B2-07",
+      "level": "B2",
+      "conceptIds": [
+        "conditional-link"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Os guardamos las plazas siempre que confirméis hoy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ми притримаємо для вас місця за умови, що ви сьогодні підтвердите участь."
+        },
+        {
+          "id": "b",
+          "text": "Ми вже звільнили ваші місця, бо ви підтвердили участь сьогодні."
+        },
+        {
+          "id": "c",
+          "text": "Ми тримаємо місця навіть тоді, коли ви сьогодні відмовляєтеся."
+        },
+        {
+          "id": "d",
+          "text": "Підтвердьте місця, які ви притримали для нас на сьогодні."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Siempre que з confirméis у цій домовленості означає умову збереження місць.",
+      "exampleEs": "Os guardamos las plazas siempre que confirméis hoy.",
+      "exampleUk": "Ми притримаємо для вас місця за умови, що ви сьогодні підтвердите участь.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales"
+    },
+    {
+      "id": "B2-07-Q12",
+      "topicId": "B2-07",
+      "level": "B2",
+      "conceptIds": [
+        "temporal-subjunctive"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. No abriremos las puertas hasta que se encienda la señal verde.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ми відчинимо двері, щоб вимкнути зелений сигнал."
+        },
+        {
+          "id": "b",
+          "text": "Ми не зачинимо двері, доки горітиме зелений сигнал."
+        },
+        {
+          "id": "c",
+          "text": "Ми не відчинимо двері, доки не засвітиться зелений сигнал."
+        },
+        {
+          "id": "d",
+          "text": "Ми вже відчинили двері, хоча зелений сигнал не світився."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Hasta que задає майбутню межу очікування. Se encienda означає початок світіння.",
+      "exampleEs": "No abriremos las puertas hasta que se encienda la señal verde.",
+      "exampleUk": "Ми не відчинимо двері, доки не засвітиться зелений сигнал.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales"
+    },
+    {
+      "id": "B2-07-Q13",
+      "topicId": "B2-07",
+      "level": "B2",
+      "conceptIds": [
+        "purpose-clause"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яке речення прямо вказує, навіщо сховали кабель?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ocultaron el cable aunque todos lo veían."
+        },
+        {
+          "id": "b",
+          "text": "Ocultaron el cable para que nadie tropezara con él."
+        },
+        {
+          "id": "c",
+          "text": "Ocultaron el cable después de que alguien tropezó con él."
+        },
+        {
+          "id": "d",
+          "text": "Ocultaron el cable cuando acabó el ensayo."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Para que nadie tropezara виражає мету — запобігти падінню.",
+      "exampleEs": "Apartamos las cajas para que nadie tropezara con ellas.",
+      "exampleUk": "Ми відсунули коробки, щоб ніхто об них не спіткнувся.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales"
+    },
+    {
+      "id": "B2-07-Q14",
+      "topicId": "B2-07",
+      "level": "B2",
+      "conceptIds": [
+        "concession-clause"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яке речення прямо стверджує, що зараз іде сніг, і водночас описує рух автобусів?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si nevara, los autobuses seguirían circulando."
+        },
+        {
+          "id": "b",
+          "text": "Por si nieva, han preparado los autobuses."
+        },
+        {
+          "id": "c",
+          "text": "Cuando nieve, los autobuses seguirán circulando."
+        },
+        {
+          "id": "d",
+          "text": "Aunque está nevando, los autobuses siguen circulando."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Está nevando у дійсному способі подає снігопад як актуальний факт.",
+      "exampleEs": "Aunque hay hielo en la calzada, los autobuses siguen circulando.",
+      "exampleUk": "Хоча дорога вкрита льодом, автобуси й далі їздять.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales"
+    },
+    {
+      "id": "B2-07-Q15",
+      "topicId": "B2-07",
+      "level": "B2",
+      "conceptIds": [
+        "temporal-subjunctive"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Оберіть нормативну інструкцію з часовим cuando про ще не виконану майбутню дію.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cuando habrás leído las instrucciones, pulsa el botón azul."
+        },
+        {
+          "id": "b",
+          "text": "Cuando hayas leído las instrucciones, pulsa el botón azul."
+        },
+        {
+          "id": "c",
+          "text": "Cuando haber leído las instrucciones, pulsa el botón azul."
+        },
+        {
+          "id": "d",
+          "text": "Cuando lees las instrucciones, aprendes cómo funciona el aparato."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Cuando hayas leído встановлює попередню дію, яку ще тільки належить завершити.",
+      "exampleEs": "Cuando hayas comprobado los datos, firma al final del formulario.",
+      "exampleUk": "Коли перевіриш дані, постав підпис у кінці бланка.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales"
+    },
+    {
+      "id": "B2-07-Q16",
+      "topicId": "B2-07",
+      "level": "B2",
+      "conceptIds": [
+        "conditional-link"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "У якій фразі попередній запис сформульовано як умову доступу до фонду, яку ще треба виконати?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Podréis consultar el fondo puesto que ayer pedisteis cita."
+        },
+        {
+          "id": "b",
+          "text": "Podréis consultar el fondo con tal de que pidáis cita."
+        },
+        {
+          "id": "c",
+          "text": "Podréis consultar el fondo incluso si no pedís cita."
+        },
+        {
+          "id": "d",
+          "text": "Podréis consultar el fondo sin necesidad de pedir cita."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Con tal de que формулює умову. Решта відповідей повідомляють причину або дозволяють обійтися без запису.",
+      "exampleEs": "Os dejarán consultar los manuscritos con tal de que pidáis cita.",
+      "exampleUk": "Вам дозволять ознайомитися з рукописами за умови, що ви запишетеся.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales"
+    },
+    {
+      "id": "B2-07-Q17",
+      "topicId": "B2-07",
+      "level": "B2",
+      "conceptIds": [
+        "before-clause"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "Ви маєте попередити колегу заздалегідь. Він питає «¿Me avisas después de que cierren?». Як виправити час?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sí, cuando ya esté todo cerrado."
+        },
+        {
+          "id": "b",
+          "text": "Sí, después de que echen la llave."
+        },
+        {
+          "id": "c",
+          "text": "No, esperaré hasta que hayan cerrado."
+        },
+        {
+          "id": "d",
+          "text": "No, te avisaré antes de que cierren."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Antes de que cierren означає, що повідомлення надійде ще до закриття.",
+      "exampleEs": "Te mandaré un mensaje antes de que salga el tren.",
+      "exampleUk": "Я надішлю тобі повідомлення ще до відправлення потяга.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales"
+    },
+    {
+      "id": "B2-07-Q18",
+      "topicId": "B2-07",
+      "level": "B2",
+      "conceptIds": [
+        "purpose-clause"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "«¿Por qué has bajado la música?» Ви хочете назвати мету — щоб гості могли розмовляти. Що скажете?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque los invitados ya se han ido."
+        },
+        {
+          "id": "b",
+          "text": "Aunque los invitados hablen en voz baja."
+        },
+        {
+          "id": "c",
+          "text": "En cuanto los invitados hayan hablado."
+        },
+        {
+          "id": "d",
+          "text": "Para que los invitados puedan hablar."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Para que… puedan прямо вказує на бажаний наслідок зменшення гучності.",
+      "exampleEs": "Cerró la puerta para que los asistentes pudieran oír la charla.",
+      "exampleUk": "Вона зачинила двері, щоб присутні могли чути виступ.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales"
+    },
+    {
+      "id": "B2-07-Q19",
+      "topicId": "B2-07",
+      "level": "B2",
+      "conceptIds": [
+        "conditional-link"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "«La escuela prestará cascos siempre que se devuelvan el mismo día. Aunque la clase termine tarde, la recepción permanecerá abierta hasta las nueve.» Яка умова обов’язкова для позики?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Завершити заняття до полудня."
+        },
+        {
+          "id": "b",
+          "text": "Повернутися по шоломи лише після дев’ятої."
+        },
+        {
+          "id": "c",
+          "text": "Погодитися залишити шоломи собі."
+        },
+        {
+          "id": "d",
+          "text": "Повернути шоломи того самого дня."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Siempre que se devuelvan вводить умову. Aunque лише пояснює, що пізнє закінчення заняття не змінює годин прийому.",
+      "exampleEs": "Alquilamos bicicletas siempre que se devuelvan antes de las ocho.",
+      "exampleUk": "Ми здаємо велосипеди напрокат за умови, що їх повернуть до восьмої.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales"
+    },
+    {
+      "id": "B2-07-Q20",
+      "topicId": "B2-07",
+      "level": "B2",
+      "conceptIds": [
+        "temporal-subjunctive"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "«Cuando llegaba el bibliobús, Ana avisaba al pueblo. Este verano, en cuanto llegue por primera vez, publicará el horario en la plaza.» Що відрізняє друге речення від першого?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Друге пояснює, чому автобус уже запізнився."
+        },
+        {
+          "id": "b",
+          "text": "Друге підтверджує, що розклад висить щоліта."
+        },
+        {
+          "id": "c",
+          "text": "Друге описує заплановану реакцію на майбутнє прибуття."
+        },
+        {
+          "id": "d",
+          "text": "Друге описує звичку в минулому."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Llegaba й avisaba виражають повторення в минулому. Llegue та publicará стосуються першого майбутнього візиту.",
+      "exampleEs": "En cuanto llegue el primer envío, anunciaremos el nuevo horario.",
+      "exampleUk": "Щойно надійде перша партія, ми оголосимо новий графік.",
+      "curriculumReference": "PCIC B1-B2 · Gramática, oraciones subordinadas adverbiales"
+    }
+  ]
+}

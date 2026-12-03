@@ -1,0 +1,692 @@
+{
+  "id": "B1-10",
+  "title": "Дієслівні перифрази",
+  "objectives": [
+    "Виражати початок, тривалість і завершення дії",
+    "Розрізняти звичку, повторення та переривання",
+    "Розуміти часові відтінки в побутових повідомленнях"
+  ],
+  "theory": "У дієслівній перифразі кілька слів разом передають фазу або характер дії. Empezó a nevar — почався сніг. Sigue nevando — сніг і далі йде. Ha dejado de nevar — сніг перестав іти. Volver a + інфінітив виражає повторення, soler + інфінітив — звичку. У Llevo dos días esperando підкреслено тривалість очікування до теперішнього моменту. Зберігайте прийменники: acabar de llegar — щойно прибути, ponerse a estudiar — узятися до навчання. Перед герундієм у seguir esperando прийменника немає.",
+  "questions": [
+    {
+      "id": "B1-10-Q01",
+      "topicId": "B1-10",
+      "level": "B1",
+      "conceptIds": [
+        "periphrasis-recent"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Звістка надійшла щойно. — Acabamos ___ recibir la confirmación.",
+      "options": [
+        {
+          "id": "a",
+          "text": "con"
+        },
+        {
+          "id": "b",
+          "text": "por"
+        },
+        {
+          "id": "c",
+          "text": "a"
+        },
+        {
+          "id": "d",
+          "text": "de"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Acabar de + інфінітив передає нещодавню завершену дію. Acabamos узгоджено з nosotros.",
+      "exampleEs": "Acabamos de recibir la confirmación.",
+      "exampleUk": "Ми щойно отримали підтвердження.",
+      "curriculumReference": "PCIC B1-B2: Gramática, perífrasis verbales"
+    },
+    {
+      "id": "B1-10-Q02",
+      "topicId": "B1-10",
+      "level": "B1",
+      "conceptIds": [
+        "periphrasis-duration"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Прочитайте фразу про незавершене очікування. — Llevo media hora ___ en la parada.",
+      "options": [
+        {
+          "id": "a",
+          "text": "esperado"
+        },
+        {
+          "id": "b",
+          "text": "a esperar"
+        },
+        {
+          "id": "c",
+          "text": "esperando"
+        },
+        {
+          "id": "d",
+          "text": "esperar"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Llevar + відрізок часу + герундій вказує, скільки триває дія. Герундій від esperar — esperando.",
+      "exampleEs": "Llevo media hora esperando en la parada.",
+      "exampleUk": "Я вже пів години чекаю на зупинці.",
+      "curriculumReference": "PCIC B1-B2: Gramática, perífrasis verbales"
+    },
+    {
+      "id": "B1-10-Q03",
+      "topicId": "B1-10",
+      "level": "B1",
+      "conceptIds": [
+        "periphrasis-repeat"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Касир не почув і просить вимовити суму ще раз. — ¿Puede volver ___ decir la cantidad?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "por"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "en"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Повторення передає volver a + інфінітив. Тут це повторне озвучення суми.",
+      "exampleEs": "¿Puede volver a decir la cantidad?",
+      "exampleUk": "Чи можете ще раз назвати суму?",
+      "curriculumReference": "PCIC B1-B2: Gramática, perífrasis verbales"
+    },
+    {
+      "id": "B1-10-Q04",
+      "topicId": "B1-10",
+      "level": "B1",
+      "conceptIds": [
+        "periphrasis-habit"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Для Карлоса це звичка. — Carlos suele ___ el periódico con el desayuno.",
+      "options": [
+        {
+          "id": "a",
+          "text": "leído"
+        },
+        {
+          "id": "b",
+          "text": "leer"
+        },
+        {
+          "id": "c",
+          "text": "leyendo"
+        },
+        {
+          "id": "d",
+          "text": "a leer"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Soler поєднується без прийменника з інфінітивом і означає звичну дію.",
+      "exampleEs": "Carlos suele leer el periódico con el desayuno.",
+      "exampleUk": "Карлос зазвичай читає газету за сніданком.",
+      "curriculumReference": "PCIC B1-B2: Gramática, perífrasis verbales"
+    },
+    {
+      "id": "B1-10-Q05",
+      "topicId": "B1-10",
+      "level": "B1",
+      "conceptIds": [
+        "periphrasis-continuation"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Робота триває попри дощ. — Los técnicos siguen ___ la antena bajo la lluvia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "reparando"
+        },
+        {
+          "id": "b",
+          "text": "reparar"
+        },
+        {
+          "id": "c",
+          "text": "reparada"
+        },
+        {
+          "id": "d",
+          "text": "a reparar"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Seguir + герундій позначає продовження дії. Reparando стосується роботи техніків.",
+      "exampleEs": "Los técnicos siguen reparando la antena bajo la lluvia.",
+      "exampleUk": "Техніки й далі ремонтують антену під дощем.",
+      "curriculumReference": "PCIC B1-B2: Gramática, perífrasis verbales"
+    },
+    {
+      "id": "B1-10-Q06",
+      "topicId": "B1-10",
+      "level": "B1",
+      "conceptIds": [
+        "periphrasis-cessation"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Мій брат перестав пити каву після обіду.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mi hermano sigue tomando café por las tardes."
+        },
+        {
+          "id": "b",
+          "text": "Mi hermano ha dejado de tomar café por las tardes."
+        },
+        {
+          "id": "c",
+          "text": "Mi hermano ha vuelto a tomar café por las tardes."
+        },
+        {
+          "id": "d",
+          "text": "Mi hermano acaba de pedir café para esta tarde."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Dejar de + інфінітив означає припинити дію. В інших відповідях ідеться про повторення, продовження або недавнє замовлення.",
+      "exampleEs": "Mi hermano ha dejado de tomar café por las tardes.",
+      "exampleUk": "Мій брат перестав пити каву після обіду.",
+      "curriculumReference": "PCIC B1-B2: Gramática, perífrasis verbales"
+    },
+    {
+      "id": "B1-10-Q07",
+      "topicId": "B1-10",
+      "level": "B1",
+      "conceptIds": [
+        "periphrasis-onset"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Щойно відчинили двері, діти почали аплодувати.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En cuanto cerraron la puerta, los niños siguieron aplaudiendo."
+        },
+        {
+          "id": "b",
+          "text": "Antes de abrir la puerta, los niños terminaron de aplaudir."
+        },
+        {
+          "id": "c",
+          "text": "En cuanto abrieron la puerta, los niños dejaron de aplaudir."
+        },
+        {
+          "id": "d",
+          "text": "En cuanto abrieron la puerta, los niños se pusieron a aplaudir."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Ponerse a + інфінітив позначає початок дії. En cuanto abrieron передає «щойно відчинили».",
+      "exampleEs": "En cuanto abrieron la puerta, los niños se pusieron a aplaudir.",
+      "exampleUk": "Щойно відчинили двері, діти почали аплодувати.",
+      "curriculumReference": "PCIC B1-B2: Gramática, perífrasis verbales"
+    },
+    {
+      "id": "B1-10-Q08",
+      "topicId": "B1-10",
+      "level": "B1",
+      "conceptIds": [
+        "periphrasis-repeat"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ми знову загубилися в старому місті.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nos volvimos a perder en el casco antiguo."
+        },
+        {
+          "id": "b",
+          "text": "Estamos a punto de perdernos en el casco antiguo."
+        },
+        {
+          "id": "c",
+          "text": "Solemos perdernos en el casco antiguo."
+        },
+        {
+          "id": "d",
+          "text": "Dejamos de perdernos en el casco antiguo."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Volvimos a perdernos, або nos volvimos a perder, позначає повторення завершеної події. Форма volvimos передає минулий час.",
+      "exampleEs": "Nos volvimos a perder en el casco antiguo.",
+      "exampleUk": "Ми знову загубилися в старому місті.",
+      "curriculumReference": "PCIC B1-B2: Gramática, perífrasis verbales"
+    },
+    {
+      "id": "B1-10-Q09",
+      "topicId": "B1-10",
+      "level": "B1",
+      "conceptIds": [
+        "periphrasis-imminence"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Потяг ось-ось вирушить.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El tren acaba de salir."
+        },
+        {
+          "id": "b",
+          "text": "El tren ha dejado de circular."
+        },
+        {
+          "id": "c",
+          "text": "El tren está a punto de salir."
+        },
+        {
+          "id": "d",
+          "text": "El tren suele salir a su hora."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Estar a punto de називає подію, яка має статися за мить. Acaba de salir означало б, що потяг уже вирушив.",
+      "exampleEs": "El tren está a punto de salir.",
+      "exampleUk": "Потяг ось-ось вирушить.",
+      "curriculumReference": "PCIC B1-B2: Gramática, perífrasis verbales"
+    },
+    {
+      "id": "B1-10-Q10",
+      "topicId": "B1-10",
+      "level": "B1",
+      "conceptIds": [
+        "periphrasis-result"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Después de varias propuestas, acabaron por aceptar la primera.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Вони щойно погодилися розглянути кілька пропозицій."
+        },
+        {
+          "id": "b",
+          "text": "Після кількох пропозицій вони відмовилися від першої."
+        },
+        {
+          "id": "c",
+          "text": "Вони почали з прийняття першої пропозиції."
+        },
+        {
+          "id": "d",
+          "text": "Після кількох пропозицій вони зрештою погодилися на першу."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Acabar por + інфінітив передає підсумок процесу, а aceptar la primera означає прийняти першу пропозицію.",
+      "exampleEs": "Después de varias propuestas, acabaron por aceptar la primera.",
+      "exampleUk": "Після кількох пропозицій вони зрештою погодилися на першу.",
+      "curriculumReference": "PCIC B1-B2: Gramática, perífrasis verbales"
+    },
+    {
+      "id": "B1-10-Q11",
+      "topicId": "B1-10",
+      "level": "B1",
+      "conceptIds": [
+        "periphrasis-duration"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Llevamos seis meses compartiendo piso.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Через пів року ми житимемо в одній квартирі."
+        },
+        {
+          "id": "b",
+          "text": "Ми перестали жити разом пів року тому."
+        },
+        {
+          "id": "c",
+          "text": "Ми винайняли шість квартир за місяць."
+        },
+        {
+          "id": "d",
+          "text": "Ми вже пів року живемо разом в одній квартирі."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Llevamos + тривалість + compartiendo показує, скільки часу співмешканці вже ділять житло.",
+      "exampleEs": "Llevamos seis meses compartiendo piso.",
+      "exampleUk": "Ми вже пів року живемо разом в одній квартирі.",
+      "curriculumReference": "PCIC B1-B2: Gramática, perífrasis verbales"
+    },
+    {
+      "id": "B1-10-Q12",
+      "topicId": "B1-10",
+      "level": "B1",
+      "conceptIds": [
+        "periphrasis-progressive"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. A medida que practico, voy entendiendo los chistes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Перш ніж почати практикуватися, я зрозумів усі жарти."
+        },
+        {
+          "id": "b",
+          "text": "У міру практики я поступово починаю розуміти жарти."
+        },
+        {
+          "id": "c",
+          "text": "Я піду практикуватися, щойно зрозумію жарт."
+        },
+        {
+          "id": "d",
+          "text": "Коли практикуюся, я перестаю розуміти жарти."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Ir + герундій передає поступовий розвиток. Voy entendiendo стосується зростання розуміння мовця.",
+      "exampleEs": "A medida que practico, voy entendiendo los chistes.",
+      "exampleUk": "У міру практики я поступово починаю розуміти жарти.",
+      "curriculumReference": "PCIC B1-B2: Gramática, perífrasis verbales"
+    },
+    {
+      "id": "B1-10-Q13",
+      "topicId": "B1-10",
+      "level": "B1",
+      "conceptIds": [
+        "periphrasis-habit"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Яке речення описує регулярну звичку в минулому?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De estudiante dejé de cenar tarde."
+        },
+        {
+          "id": "b",
+          "text": "De estudiante solía cenar tarde."
+        },
+        {
+          "id": "c",
+          "text": "De estudiante acabé de cenar a las once aquel día."
+        },
+        {
+          "id": "d",
+          "text": "De estudiante empecé a cenar tarde aquel martes."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Solía + інфінітив позначає те, що людина зазвичай робила в минулому.",
+      "exampleEs": "De estudiante solía cenar tarde.",
+      "exampleUk": "У студентські роки я зазвичай пізно вечеряв.",
+      "curriculumReference": "PCIC B1-B2: Gramática, perífrasis verbales"
+    },
+    {
+      "id": "B1-10-Q14",
+      "topicId": "B1-10",
+      "level": "B1",
+      "conceptIds": [
+        "periphrasis-continuation"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Оберіть граматично правильне речення зі значенням продовження навчання після переїзду.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Después de mudarse, Ana siguió estudia catalán."
+        },
+        {
+          "id": "b",
+          "text": "Después de mudarse, Ana siguió de estudiar catalán."
+        },
+        {
+          "id": "c",
+          "text": "Después de mudarse, Ana siguió estudiado catalán."
+        },
+        {
+          "id": "d",
+          "text": "Después de mudarse, Ana siguió estudiando catalán."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Siguió вимагає герундія estudiando для вираження дії, яка тривала далі.",
+      "exampleEs": "Después de mudarse, Ana siguió estudiando catalán.",
+      "exampleUk": "Після переїзду Ана й далі вивчала каталонську мову.",
+      "curriculumReference": "PCIC B1-B2: Gramática, perífrasis verbales"
+    },
+    {
+      "id": "B1-10-Q15",
+      "topicId": "B1-10",
+      "level": "B1",
+      "conceptIds": [
+        "periphrasis-obligation"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Виберіть граматично правильне речення про безособову вимогу забронювати місце.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hay de reserva plaza."
+        },
+        {
+          "id": "b",
+          "text": "Hay reservar plaza."
+        },
+        {
+          "id": "c",
+          "text": "Hay que reservar plaza."
+        },
+        {
+          "id": "d",
+          "text": "Hay que reservando plaza."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Безособову необхідність виражає незмінна конструкція hay que + інфінітив. Вона не вказує на конкретного виконавця.",
+      "exampleEs": "Hay que reservar plaza.",
+      "exampleUk": "Потрібно забронювати місце.",
+      "curriculumReference": "PCIC B1-B2: Gramática, perífrasis verbales"
+    },
+    {
+      "id": "B1-10-Q16",
+      "topicId": "B1-10",
+      "level": "B1",
+      "conceptIds": [
+        "periphrasis-recent"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Виберіть фразу зі значенням «на той момент редактор щойно вийшов».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cuando llamé, el redactor acababa de salir."
+        },
+        {
+          "id": "b",
+          "text": "Cuando llamé, el redactor iba a salir enseguida."
+        },
+        {
+          "id": "c",
+          "text": "Cuando llamé, el redactor tenía que salir."
+        },
+        {
+          "id": "d",
+          "text": "Cuando llamé, el redactor estaba a punto de salir."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Acababa de + інфінітив позначає недавню дію щодо минулого моменту, у цьому разі дзвінка.",
+      "exampleEs": "Cuando llamé, el redactor acababa de salir.",
+      "exampleUk": "Коли я зателефонував, редактор щойно вийшов.",
+      "curriculumReference": "PCIC B1-B2: Gramática, perífrasis verbales"
+    },
+    {
+      "id": "B1-10-Q17",
+      "topicId": "B1-10",
+      "level": "B1",
+      "conceptIds": [
+        "periphrasis-repeat"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "Ви відкрили документ вдруге, бо зміни не збереглися. Колега питає: «¿Qué has hecho con el archivo?» Як відповісти?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lo he vuelto a abrir."
+        },
+        {
+          "id": "b",
+          "text": "Lo acabo de borrar."
+        },
+        {
+          "id": "c",
+          "text": "He dejado de usarlo."
+        },
+        {
+          "id": "d",
+          "text": "Estoy a punto de crearlo."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Volver a abrir — відкрити знову. Минула дія в контексті відповідає he vuelto.",
+      "exampleEs": "Lo he vuelto a abrir para revisar los cambios.",
+      "exampleUk": "Я знову відкрив його, щоб переглянути зміни.",
+      "curriculumReference": "PCIC B1-B2: Gramática, perífrasis verbales"
+    },
+    {
+      "id": "B1-10-Q18",
+      "topicId": "B1-10",
+      "level": "B1",
+      "conceptIds": [
+        "periphrasis-cessation"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "Подруга питає: «¿Ya no vas a clases de baile?» Ви остаточно припинили ходити через новий графік. Як це сказати?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sigo yendo con el mismo horario."
+        },
+        {
+          "id": "b",
+          "text": "Acabo de empezar un curso de baile."
+        },
+        {
+          "id": "c",
+          "text": "He dejado de ir por mi nuevo horario."
+        },
+        {
+          "id": "d",
+          "text": "Suelo ir antes del trabajo."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "He dejado de ir прямо повідомляє про припинення відвідування. Por називає причину.",
+      "exampleEs": "He dejado de ir los jueves.",
+      "exampleUk": "Я перестав ходити по четвергах.",
+      "curriculumReference": "PCIC B1-B2: Gramática, perífrasis verbales"
+    },
+    {
+      "id": "B1-10-Q19",
+      "topicId": "B1-10",
+      "level": "B1",
+      "conceptIds": [
+        "periphrasis-phase"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "Прочитайте запис у журналі рейсу. «A las nueve empezó a soplar viento. A las diez seguía soplando. Justo antes de llegar al puerto dejó de soplar». Яким був вітер перед прибуттям?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Вітер не вщухав і після прибуття."
+        },
+        {
+          "id": "b",
+          "text": "Вітер уперше подув о десятій."
+        },
+        {
+          "id": "c",
+          "text": "Вітер ущух безпосередньо перед прибуттям."
+        },
+        {
+          "id": "d",
+          "text": "Вітер почав посилюватися лише в порту."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Empezó a soplar позначає початок, seguía soplando — продовження, а dejó de soplar — припинення вітру.",
+      "exampleEs": "Antes de llegar al puerto dejó de soplar el viento.",
+      "exampleUk": "Перед прибуттям до порту вітер ущух.",
+      "curriculumReference": "PCIC B1-B2: Gramática, perífrasis verbales"
+    },
+    {
+      "id": "B1-10-Q20",
+      "topicId": "B1-10",
+      "level": "B1",
+      "conceptIds": [
+        "periphrasis-imminence"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "Прочитайте чат. «Ya he terminado de pintar la pared. Estoy a punto de quitar la cinta, pero todavía no he limpiado los pinceles». Яка дія має відбутися найближчої миті?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Початок фарбування стіни."
+        },
+        {
+          "id": "b",
+          "text": "Знімання стрічки."
+        },
+        {
+          "id": "c",
+          "text": "Наклеювання нової стрічки."
+        },
+        {
+          "id": "d",
+          "text": "Завершення миття пензлів."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Estoy a punto de quitar вказує на найближчу заплановану дію. Фарбування вже завершено, пензлі ще не помито.",
+      "exampleEs": "Estoy a punto de quitar la cinta.",
+      "exampleUk": "Я ось-ось зніму стрічку.",
+      "curriculumReference": "PCIC B1-B2: Gramática, perífrasis verbales"
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+{
+  "id": "A2-05",
+  "title": "Завершені події в минулому",
+  "objectives": [
+    "Розповісти про завершену подію",
+    "Упізнати неправильні основи indefinido",
+    "Розрізнити особові закінчення"
+  ],
+  "theory": "Pretérito indefinido подає подію як завершене ціле. Ayer envié el paquete — «Учора я відправив посилку». Для -ar порівняйте hablé, hablaste, habló, hablamos, hablasteis, hablaron. Для -er та -ir закінчення збігаються: comí, comiste, comió. Неправильні форми tuve, hizo, fueron слід запам’ятати. У третій особі однини dijo пишемо без графічного наголосу.",
+  "questions": [
+    {
+      "id": "A2-05-Q01",
+      "topicId": "A2-05",
+      "level": "A2",
+      "conceptIds": [
+        "indefinido-ar"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "El domingo pasado yo ___ una postal a mi abuela.",
+      "options": [
+        {
+          "id": "a",
+          "text": "envié"
+        },
+        {
+          "id": "b",
+          "text": "enviaste"
+        },
+        {
+          "id": "c",
+          "text": "enviaron"
+        },
+        {
+          "id": "d",
+          "text": "enviáis"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Підмет yo потребує першої особи однини. У завершеній розповіді enviar має форму envié.",
+      "exampleEs": "El domingo pasado yo envié una postal a mi abuela.",
+      "exampleUk": "Минулої неділі я надіслав листівку бабусі.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito indefinido"
+    },
+    {
+      "id": "A2-05-Q02",
+      "topicId": "A2-05",
+      "level": "A2",
+      "conceptIds": [
+        "indefinido-vosotros"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Ayer vosotros ___ el tren de las ocho.",
+      "options": [
+        {
+          "id": "a",
+          "text": "perdieron"
+        },
+        {
+          "id": "b",
+          "text": "perdiste"
+        },
+        {
+          "id": "c",
+          "text": "perdisteis"
+        },
+        {
+          "id": "d",
+          "text": "perdimos"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Для vosotros дієслова на -er мають у цьому часі закінчення -isteis.",
+      "exampleEs": "Ayer vosotros perdisteis el tren de las ocho.",
+      "exampleUk": "Учора ви пропустили потяг о восьмій.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito indefinido"
+    },
+    {
+      "id": "A2-05-Q03",
+      "topicId": "A2-05",
+      "level": "A2",
+      "conceptIds": [
+        "indefinido-ir"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "En 2018, mi hermana ___ su primera tienda.",
+      "options": [
+        {
+          "id": "a",
+          "text": "abrió"
+        },
+        {
+          "id": "b",
+          "text": "abrí"
+        },
+        {
+          "id": "c",
+          "text": "abriste"
+        },
+        {
+          "id": "d",
+          "text": "abrieron"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Mi hermana — третя особа однини. Abrir утворює форму abrió.",
+      "exampleEs": "En 2018, mi hermana abrió su primera tienda.",
+      "exampleUk": "У 2018 році моя сестра відкрила свій перший магазин.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito indefinido"
+    },
+    {
+      "id": "A2-05-Q04",
+      "topicId": "A2-05",
+      "level": "A2",
+      "conceptIds": [
+        "indefinido-decir"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "El guía nos ___ el precio al final de la visita.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dijo"
+        },
+        {
+          "id": "b",
+          "text": "dijeron"
+        },
+        {
+          "id": "c",
+          "text": "dijiste"
+        },
+        {
+          "id": "d",
+          "text": "dijimos"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Діяч — один гід. Nos позначає адресатів, а особу дієслова визначає el guía.",
+      "exampleEs": "El guía nos dijo el precio al final de la visita.",
+      "exampleUk": "Наприкінці екскурсії гід назвав нам ціну.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito indefinido"
+    },
+    {
+      "id": "A2-05-Q05",
+      "topicId": "A2-05",
+      "level": "A2",
+      "conceptIds": [
+        "indefinido-ir"
+      ],
+      "difficulty": 2,
+      "type": "fill-in-the-blank",
+      "prompt": "Después de pagar, mis amigos ___ de la cafetería.",
+      "options": [
+        {
+          "id": "a",
+          "text": "salimos"
+        },
+        {
+          "id": "b",
+          "text": "saliste"
+        },
+        {
+          "id": "c",
+          "text": "salieron"
+        },
+        {
+          "id": "d",
+          "text": "salió"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Mis amigos відповідає ellos, тому потрібна форма salieron.",
+      "exampleEs": "Después de pagar, mis amigos salieron de la cafetería.",
+      "exampleUk": "Заплативши, мої друзі вийшли з кав’ярні.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito indefinido"
+    },
+    {
+      "id": "A2-05-Q06",
+      "topicId": "A2-05",
+      "level": "A2",
+      "conceptIds": [
+        "indefinido-hacer"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ти вчора зробила фотографію.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ayer hice una foto."
+        },
+        {
+          "id": "b",
+          "text": "Ayer hicimos una foto."
+        },
+        {
+          "id": "c",
+          "text": "Ayer hicieron una foto."
+        },
+        {
+          "id": "d",
+          "text": "Ayer hiciste una foto."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Hiciste — форма hacer для tú. Стать співрозмовниці на форму не впливає.",
+      "exampleEs": "Ayer hiciste una foto.",
+      "exampleUk": "Ти вчора зробила фотографію.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito indefinido"
+    },
+    {
+      "id": "A2-05-Q07",
+      "topicId": "A2-05",
+      "level": "A2",
+      "conceptIds": [
+        "indefinido-estar"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. У суботу ми були в Толедо. Передайте місцеперебування.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El sábado estuvisteis en Toledo."
+        },
+        {
+          "id": "b",
+          "text": "El sábado fuimos de Toledo a León."
+        },
+        {
+          "id": "c",
+          "text": "El sábado vinieron de Toledo."
+        },
+        {
+          "id": "d",
+          "text": "El sábado estuvimos en Toledo."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Місцеперебування передає estar en. Формою для nosotros є estuvimos.",
+      "exampleEs": "El sábado estuvimos en Toledo.",
+      "exampleUk": "У суботу ми були в Толедо.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito indefinido"
+    },
+    {
+      "id": "A2-05-Q08",
+      "topicId": "A2-05",
+      "level": "A2",
+      "conceptIds": [
+        "indefinido-ar"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Два роки тому вони купили будинок.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hace dos años vendieron una casa."
+        },
+        {
+          "id": "b",
+          "text": "Hace dos años compraron una casa."
+        },
+        {
+          "id": "c",
+          "text": "Dentro de dos años comprarán una casa."
+        },
+        {
+          "id": "d",
+          "text": "Hace dos años compraste una casa."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Hace dos años задає минулий час, compraron передає покупку кількома людьми.",
+      "exampleEs": "Hace dos años compraron una casa.",
+      "exampleUk": "Два роки тому вони купили будинок.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito indefinido"
+    },
+    {
+      "id": "A2-05-Q09",
+      "topicId": "A2-05",
+      "level": "A2",
+      "conceptIds": [
+        "indefinido-ver"
+      ],
+      "difficulty": 2,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я вперше побачила море у квітні.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En abril vio el mar por primera vez."
+        },
+        {
+          "id": "b",
+          "text": "En abril vi el mar por primera vez."
+        },
+        {
+          "id": "c",
+          "text": "En abril vimos el mar por última vez."
+        },
+        {
+          "id": "d",
+          "text": "En abril visteis el mar por primera vez."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Коротка форма vi без наголосу на письмі відповідає «я побачила».",
+      "exampleEs": "En abril vi el mar por primera vez.",
+      "exampleUk": "Я вперше побачила море у квітні.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito indefinido"
+    },
+    {
+      "id": "A2-05-Q10",
+      "topicId": "A2-05",
+      "level": "A2",
+      "conceptIds": [
+        "indefinido-poner"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Pusimos las sillas en el patio.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Вони поставили стільці у дворику."
+        },
+        {
+          "id": "b",
+          "text": "Ми забрали стільці з дворика."
+        },
+        {
+          "id": "c",
+          "text": "Ви поставили столи у дворику."
+        },
+        {
+          "id": "d",
+          "text": "Ми поставили стільці у дворику."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Pusimos — перша особа множини від poner. Las sillas — стільці.",
+      "exampleEs": "Pusimos las sillas en el patio.",
+      "exampleUk": "Ми поставили стільці у дворику.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito indefinido"
+    },
+    {
+      "id": "A2-05-Q11",
+      "topicId": "A2-05",
+      "level": "A2",
+      "conceptIds": [
+        "indefinido-traer"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. ¿Quién trajo la llave?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Хто загубив ключ?"
+        },
+        {
+          "id": "b",
+          "text": "Кому принесли ключ?"
+        },
+        {
+          "id": "c",
+          "text": "Хто приніс ключ?"
+        },
+        {
+          "id": "d",
+          "text": "Де залишили ключ?"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Trajo — третя особа однини від traer, а quién запитує про виконавця.",
+      "exampleEs": "¿Quién trajo la llave?",
+      "exampleUk": "Хто приніс ключ?",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito indefinido"
+    },
+    {
+      "id": "A2-05-Q12",
+      "topicId": "A2-05",
+      "level": "A2",
+      "conceptIds": [
+        "indefinido-poder"
+      ],
+      "difficulty": 2,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. El lunes no pude entrar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "У понеділок я не захотів виходити."
+        },
+        {
+          "id": "b",
+          "text": "У понеділок мені не вдалося зайти."
+        },
+        {
+          "id": "c",
+          "text": "У понеділок нам дозволили зайти."
+        },
+        {
+          "id": "d",
+          "text": "У понеділок я зміг зайти."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "No pude з інфінітивом означає, що конкретну дію здійснити не вдалося.",
+      "exampleEs": "El lunes no pude entrar.",
+      "exampleUk": "У понеділок мені не вдалося зайти.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito indefinido"
+    },
+    {
+      "id": "A2-05-Q13",
+      "topicId": "A2-05",
+      "level": "A2",
+      "conceptIds": [
+        "indefinido-spelling"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Оберіть правильно написану форму першої особи від llegar у завершеній розповіді.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Llegé tarde al cine."
+        },
+        {
+          "id": "b",
+          "text": "Llequé tarde al cine."
+        },
+        {
+          "id": "c",
+          "text": "Llegúe tarde al cine."
+        },
+        {
+          "id": "d",
+          "text": "Llegué tarde al cine."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Перед e пишемо gu, щоб зберегти звук /g/. Наголос має кінцеве é.",
+      "exampleEs": "Llegué tarde al cine.",
+      "exampleUk": "Я запізнився до кінотеатру.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito indefinido"
+    },
+    {
+      "id": "A2-05-Q14",
+      "topicId": "A2-05",
+      "level": "A2",
+      "conceptIds": [
+        "indefinido-ir-ser"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яким реченням двоє друзів можуть сказати, що вчора були на концерті?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ayer fuisteis a un concierto."
+        },
+        {
+          "id": "b",
+          "text": "Ayer fueron a un concierto."
+        },
+        {
+          "id": "c",
+          "text": "Ayer fuimos a un concierto."
+        },
+        {
+          "id": "d",
+          "text": "Ayer fuiste a un concierto."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Коли друзі говорять про себе разом, підмет — nosotros. Рух до місця передає fuimos a.",
+      "exampleEs": "Ayer fuimos a un concierto.",
+      "exampleUk": "Учора ми сходили на концерт.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito indefinido"
+    },
+    {
+      "id": "A2-05-Q15",
+      "topicId": "A2-05",
+      "level": "A2",
+      "conceptIds": [
+        "indefinido-tener"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "У якому реченні підмет і дієслово узгоджено?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mis primos tuvo suerte."
+        },
+        {
+          "id": "b",
+          "text": "Mis primos tuvieron suerte."
+        },
+        {
+          "id": "c",
+          "text": "Mis primos tuvisteis suerte."
+        },
+        {
+          "id": "d",
+          "text": "Mis primos tuve suerte."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Mis primos — третя особа множини. Tener у цій формі має основу tuv- і закінчення -ieron.",
+      "exampleEs": "Mis primos tuvieron suerte.",
+      "exampleUk": "Моїм двоюрідним братам пощастило.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito indefinido"
+    },
+    {
+      "id": "A2-05-Q16",
+      "topicId": "A2-05",
+      "level": "A2",
+      "conceptIds": [
+        "indefinido-dar"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Оберіть нормативне завершене повідомлення з дієсловом dar для ella.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ana dió una respuesta clara."
+        },
+        {
+          "id": "b",
+          "text": "Ana dio una respuesta clara."
+        },
+        {
+          "id": "c",
+          "text": "Ana dío una respuesta clara."
+        },
+        {
+          "id": "d",
+          "text": "Ana daron una respuesta clara."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Односкладова форма dio пишеться без графічного наголосу.",
+      "exampleEs": "Ana dio una respuesta clara.",
+      "exampleUk": "Ана дала чітку відповідь.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito indefinido"
+    },
+    {
+      "id": "A2-05-Q17",
+      "topicId": "A2-05",
+      "level": "A2",
+      "conceptIds": [
+        "indefinido-person"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "—¿Cómo volvisteis anoche? Ви відповідаєте за себе й сестру. Ви їхали автобусом.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Volvimos en autobús."
+        },
+        {
+          "id": "b",
+          "text": "Volvisteis en autobús."
+        },
+        {
+          "id": "c",
+          "text": "Volvieron en taxi."
+        },
+        {
+          "id": "d",
+          "text": "Volví solo a pie."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Запитання звернене до vosotros, але у відповіді від імені двох людей потрібне nosotros — volvimos.",
+      "exampleEs": "Volvimos en autobús.",
+      "exampleUk": "Ми повернулися автобусом.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito indefinido"
+    },
+    {
+      "id": "A2-05-Q18",
+      "topicId": "A2-05",
+      "level": "A2",
+      "conceptIds": [
+        "indefinido-nacer"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "Друг питає: «¿Cuándo nació tu hermano?». Яка відповідь указує рік народження?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nació en 2004."
+        },
+        {
+          "id": "b",
+          "text": "Tiene veinte años."
+        },
+        {
+          "id": "c",
+          "text": "Nació en Granada."
+        },
+        {
+          "id": "d",
+          "text": "Se llama Pablo."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Cuándo вимагає часу події. Рік народження передає nació en із числом.",
+      "exampleEs": "Nació en 2004.",
+      "exampleUk": "Він народився у 2004 році.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito indefinido"
+    },
+    {
+      "id": "A2-05-Q19",
+      "topicId": "A2-05",
+      "level": "A2",
+      "conceptIds": [
+        "indefinido-sequence"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "Rosa salió a las nueve. Compró pan y después recogió a su hija. Що вона зробила між виходом із дому та зустріччю з донькою?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Відвела доньку додому."
+        },
+        {
+          "id": "b",
+          "text": "Спекла хліб."
+        },
+        {
+          "id": "c",
+          "text": "Купила хліб."
+        },
+        {
+          "id": "d",
+          "text": "Повернулася о дев’ятій."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Послідовність форм salió, compró та recogió показує три завершені дії. Другою була покупка.",
+      "exampleEs": "Compró pan antes de recoger a su hija.",
+      "exampleUk": "Вона купила хліб, перш ніж забрати доньку.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito indefinido"
+    },
+    {
+      "id": "A2-05-Q20",
+      "topicId": "A2-05",
+      "level": "A2",
+      "conceptIds": [
+        "indefinido-haber"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "El sábado hubo un mercado en la plaza. Fui por la mañana, pero no compré nada. ¿Qué ocurrió?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El narrador vendió fruta."
+        },
+        {
+          "id": "b",
+          "text": "No hubo mercado."
+        },
+        {
+          "id": "c",
+          "text": "El narrador hizo una compra."
+        },
+        {
+          "id": "d",
+          "text": "El narrador visitó el mercado."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Hubo повідомляє про подію, fui — про візит оповідача. No compré nada виключає покупку.",
+      "exampleEs": "Fui al mercado el sábado.",
+      "exampleUk": "У суботу я сходив на ринок.",
+      "curriculumReference": "PCIC A1-A2: Gramática, tiempos del indicativo: pretérito indefinido"
+    }
+  ]
+}

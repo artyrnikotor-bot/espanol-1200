@@ -1,0 +1,691 @@
+{
+  "id": "B1-01",
+  "title": "Простий майбутній час",
+  "objectives": [
+    "Утворювати futuro simple, зокрема vosotros",
+    "Розрізняти прогноз і припущення про теперішнє"
+  ],
+  "theory": "Для прогнозів додаємо до інфінітива -é, -ás, -á, -emos, -éis, -án. Cambiaré de tren означає «Я пересяду на інший потяг». У salir, tener, poder основи змінюються: saldr-, tendr-, podr-. У припущеннях про теперішнє Estará en casa означає «Мабуть, він удома». Зберігайте наголос у saldréis.",
+  "questions": [
+    {
+      "id": "B1-01-Q01",
+      "topicId": "B1-01",
+      "level": "B1",
+      "conceptIds": [
+        "future-infinitive"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Вставте форму futuro simple — El próximo martes yo ___ la solicitud.",
+      "options": [
+        {
+          "id": "a",
+          "text": "enviaré"
+        },
+        {
+          "id": "b",
+          "text": "enviaréis"
+        },
+        {
+          "id": "c",
+          "text": "enviará"
+        },
+        {
+          "id": "d",
+          "text": "enviara"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Для yo закінчення -é приєднується до інфінітива enviar.",
+      "exampleEs": "El próximo martes yo enviaré la solicitud.",
+      "exampleUk": "Наступного вівторка я надішлю заяву.",
+      "curriculumReference": "PCIC B1-B2: Gramática, futuro imperfecto"
+    },
+    {
+      "id": "B1-01-Q02",
+      "topicId": "B1-01",
+      "level": "B1",
+      "conceptIds": [
+        "future-vosotros"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Вставте форму futuro simple — Vosotros ___ las llaves en recepción.",
+      "options": [
+        {
+          "id": "a",
+          "text": "recogerás"
+        },
+        {
+          "id": "b",
+          "text": "recogisteis"
+        },
+        {
+          "id": "c",
+          "text": "recogerán"
+        },
+        {
+          "id": "d",
+          "text": "recogeréis"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Для vosotros вживаємо -éis. Recogisteis позначало б минулу дію.",
+      "exampleEs": "Vosotros recogeréis las llaves en recepción.",
+      "exampleUk": "Ви заберете ключі на рецепції.",
+      "curriculumReference": "PCIC B1-B2: Gramática, futuro imperfecto"
+    },
+    {
+      "id": "B1-01-Q03",
+      "topicId": "B1-01",
+      "level": "B1",
+      "conceptIds": [
+        "future-irregular"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Доповніть прогноз у futuro simple — Según el parte, mañana ___ viento.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hará"
+        },
+        {
+          "id": "b",
+          "text": "hacerá"
+        },
+        {
+          "id": "c",
+          "text": "haré"
+        },
+        {
+          "id": "d",
+          "text": "harán"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "У погодному виразі hacer viento дієслово безособове. Форма майбутнього — hará.",
+      "exampleEs": "Según el parte, mañana hará viento.",
+      "exampleUk": "За прогнозом, завтра буде вітряно.",
+      "curriculumReference": "PCIC B1-B2: Gramática, futuro imperfecto"
+    },
+    {
+      "id": "B1-01-Q04",
+      "topicId": "B1-01",
+      "level": "B1",
+      "conceptIds": [
+        "future-existential"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Виберіть futuro simple — El año que viene ___ dos líneas nuevas de autobús.",
+      "options": [
+        {
+          "id": "a",
+          "text": "habríamos"
+        },
+        {
+          "id": "b",
+          "text": "habrán"
+        },
+        {
+          "id": "c",
+          "text": "habrá"
+        },
+        {
+          "id": "d",
+          "text": "haberá"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Безособове haber має форму однини навіть перед назвою кількох об’єктів.",
+      "exampleEs": "El año que viene habrá dos líneas nuevas de autobús.",
+      "exampleUk": "Наступного року з’являться два нові автобусні маршрути.",
+      "curriculumReference": "PCIC B1-B2: Gramática, futuro imperfecto"
+    },
+    {
+      "id": "B1-01-Q05",
+      "topicId": "B1-01",
+      "level": "B1",
+      "conceptIds": [
+        "future-irregular"
+      ],
+      "difficulty": 3,
+      "type": "fill-in-the-blank",
+      "prompt": "Доповніть у futuro simple — Con otra firma, nosotros ___ abrir la cuenta.",
+      "options": [
+        {
+          "id": "a",
+          "text": "poderemos"
+        },
+        {
+          "id": "b",
+          "text": "podremos"
+        },
+        {
+          "id": "c",
+          "text": "podréis"
+        },
+        {
+          "id": "d",
+          "text": "podrá"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Основа poder в майбутньому — podr-, а для nosotros додаємо -emos.",
+      "exampleEs": "Con otra firma, nosotros podremos abrir la cuenta.",
+      "exampleUk": "З іще одним підписом ми зможемо відкрити рахунок.",
+      "curriculumReference": "PCIC B1-B2: Gramática, futuro imperfecto"
+    },
+    {
+      "id": "B1-01-Q06",
+      "topicId": "B1-01",
+      "level": "B1",
+      "conceptIds": [
+        "future-irregular"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Вони скажуть правду.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dijeron la verdad."
+        },
+        {
+          "id": "b",
+          "text": "Diréis la verdad."
+        },
+        {
+          "id": "c",
+          "text": "Diría la verdad."
+        },
+        {
+          "id": "d",
+          "text": "Dirán la verdad."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Dirán має основу dir- від decir і закінчення третьої особи множини.",
+      "exampleEs": "Dirán la verdad.",
+      "exampleUk": "Вони скажуть правду.",
+      "curriculumReference": "PCIC B1-B2: Gramática, futuro imperfecto"
+    },
+    {
+      "id": "B1-01-Q07",
+      "topicId": "B1-01",
+      "level": "B1",
+      "conceptIds": [
+        "future-vosotros"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ви, друзі, приїдете в п’ятницю. Використайте vosotros і futuro simple.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Amigos, llegaríamos el viernes."
+        },
+        {
+          "id": "b",
+          "text": "Amigos, llegaron el viernes."
+        },
+        {
+          "id": "c",
+          "text": "Amigos, llegaréis el viernes."
+        },
+        {
+          "id": "d",
+          "text": "Amigos, llegarás el viernes."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Завдання прямо вимагає форми для vosotros. Основа llegar- і закінчення -éis утворюють llegaréis.",
+      "exampleEs": "Amigos, llegaréis el viernes.",
+      "exampleUk": "Друзі, ви приїдете в п’ятницю.",
+      "curriculumReference": "PCIC B1-B2: Gramática, futuro imperfecto"
+    },
+    {
+      "id": "B1-01-Q08",
+      "topicId": "B1-01",
+      "level": "B1",
+      "conceptIds": [
+        "future-promise"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Я особисто поверну тобі гроші.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Te devolví el dinero personalmente."
+        },
+        {
+          "id": "b",
+          "text": "Nos devolverá el dinero personalmente."
+        },
+        {
+          "id": "c",
+          "text": "Te devolveré el dinero personalmente."
+        },
+        {
+          "id": "d",
+          "text": "Me devolverás el dinero personalmente."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Te передає адресата «тобі», а devolveré — обіцянку мовця.",
+      "exampleEs": "Te devolveré el dinero personalmente.",
+      "exampleUk": "Я особисто поверну тобі гроші.",
+      "curriculumReference": "PCIC B1-B2: Gramática, futuro imperfecto"
+    },
+    {
+      "id": "B1-01-Q09",
+      "topicId": "B1-01",
+      "level": "B1",
+      "conceptIds": [
+        "future-irregular"
+      ],
+      "difficulty": 3,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. Ми знатимемо результат завтра.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sabrán el resultado mañana."
+        },
+        {
+          "id": "b",
+          "text": "Sabremos el resultado mañana."
+        },
+        {
+          "id": "c",
+          "text": "Tendremos que dar el resultado mañana."
+        },
+        {
+          "id": "d",
+          "text": "Supimos el resultado ayer."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Saber утворює майбутній час від основи sabr-. Закінчення -emos вказує на «ми».",
+      "exampleEs": "Sabremos el resultado mañana.",
+      "exampleUk": "Ми знатимемо результат завтра.",
+      "curriculumReference": "PCIC B1-B2: Gramática, futuro imperfecto"
+    },
+    {
+      "id": "B1-01-Q10",
+      "topicId": "B1-01",
+      "level": "B1",
+      "conceptIds": [
+        "future-prediction"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Dentro de un siglo, el paisaje cambiará.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Краєвид змінювався протягом століття."
+        },
+        {
+          "id": "b",
+          "text": "Через століття краєвид зміниться."
+        },
+        {
+          "id": "c",
+          "text": "Краєвид змінюється щостоліття."
+        },
+        {
+          "id": "d",
+          "text": "Століття тому краєвид змінився."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Dentro de un siglo позначає майбутню мить, а cambiará виражає прогноз.",
+      "exampleEs": "Dentro de un siglo, el paisaje cambiará.",
+      "exampleUk": "Через століття краєвид зміниться.",
+      "curriculumReference": "PCIC B1-B2: Gramática, futuro imperfecto"
+    },
+    {
+      "id": "B1-01-Q11",
+      "topicId": "B1-01",
+      "level": "B1",
+      "conceptIds": [
+        "future-conjecture"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. ¿Dónde está Leo ahora? Estará en el taller, supongo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Де Лео зараз? Мабуть, у майстерні."
+        },
+        {
+          "id": "b",
+          "text": "Коли Лео буде в майстерні? Завтра."
+        },
+        {
+          "id": "c",
+          "text": "Де був Лео? Він точно був у майстерні."
+        },
+        {
+          "id": "d",
+          "text": "Чому Лео залишив майстерню? Не знаю."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Ahora і supongo задають припущення про нинішнє місцеперебування.",
+      "exampleEs": "¿Dónde está Leo ahora? Estará en el taller, supongo.",
+      "exampleUk": "Де Лео зараз? Мабуть, у майстерні.",
+      "curriculumReference": "PCIC B1-B2: Gramática, futuro imperfecto"
+    },
+    {
+      "id": "B1-01-Q12",
+      "topicId": "B1-01",
+      "level": "B1",
+      "conceptIds": [
+        "future-irregular"
+      ],
+      "difficulty": 3,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. Si perdéis el último tren, tendréis que buscar alojamiento.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Якщо ви пропустите останній потяг, вам доведеться шукати житло."
+        },
+        {
+          "id": "b",
+          "text": "Ви пропустили потяг, бо шукали житло."
+        },
+        {
+          "id": "c",
+          "text": "Якщо ми пропустимо останній потяг, ви нас зустрінете."
+        },
+        {
+          "id": "d",
+          "text": "Вам потрібно було переселитися до відправлення потяга."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Tendréis que означає майбутню необхідність для співрозмовників.",
+      "exampleEs": "Si perdéis el último tren, tendréis que buscar alojamiento.",
+      "exampleUk": "Якщо ви пропустите останній потяг, вам доведеться шукати житло.",
+      "curriculumReference": "PCIC B1-B2: Gramática, futuro imperfecto"
+    },
+    {
+      "id": "B1-01-Q13",
+      "topicId": "B1-01",
+      "level": "B1",
+      "conceptIds": [
+        "future-irregular"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "У якому реченні правильно утворено futuro simple від salir?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Saldríemos por la puerta norte."
+        },
+        {
+          "id": "b",
+          "text": "Saldreís por la puerta norte."
+        },
+        {
+          "id": "c",
+          "text": "Salirémos por la puerta norte."
+        },
+        {
+          "id": "d",
+          "text": "Saldremos por la puerta norte."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Основа saldr- поєднується з -emos без графічного наголосу.",
+      "exampleEs": "Saldremos por la puerta norte.",
+      "exampleUk": "Ми вийдемо через північні двері.",
+      "curriculumReference": "PCIC B1-B2: Gramática, futuro imperfecto"
+    },
+    {
+      "id": "B1-01-Q14",
+      "topicId": "B1-01",
+      "level": "B1",
+      "conceptIds": [
+        "future-time-clause"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Яке речення граматично правильно повідомляє про дзвінок після майбутнього прибуття?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Te llamarás cuando llegar yo."
+        },
+        {
+          "id": "b",
+          "text": "Te llamaré cuando llegaré."
+        },
+        {
+          "id": "c",
+          "text": "Te llamaré cuando llegue."
+        },
+        {
+          "id": "d",
+          "text": "Te llamaré cuando llegué ayer."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Майбутній дзвінок передано llamaré. Після часового cuando для ще не здійсненого прибуття потрібне llegue.",
+      "exampleEs": "Te llamaré cuando llegue.",
+      "exampleUk": "Я зателефоную тобі, коли приїду.",
+      "curriculumReference": "PCIC B1-B2: Gramática, futuro imperfecto"
+    },
+    {
+      "id": "B1-01-Q15",
+      "topicId": "B1-01",
+      "level": "B1",
+      "conceptIds": [
+        "future-agreement"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Виберіть правильний прогноз про кілька магазинів.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las tiendas abrirán a las diez."
+        },
+        {
+          "id": "b",
+          "text": "Las tiendas abriremos a las diez."
+        },
+        {
+          "id": "c",
+          "text": "Las tiendas abriréis a las diez."
+        },
+        {
+          "id": "d",
+          "text": "Las tiendas abrirá a las diez."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Підмет las tiendas вимагає третьої особи множини abrirán.",
+      "exampleEs": "Las tiendas abrirán a las diez.",
+      "exampleUk": "Магазини відчиняться о десятій.",
+      "curriculumReference": "PCIC B1-B2: Gramática, futuro imperfecto"
+    },
+    {
+      "id": "B1-01-Q16",
+      "topicId": "B1-01",
+      "level": "B1",
+      "conceptIds": [
+        "future-irregular"
+      ],
+      "difficulty": 3,
+      "type": "grammar",
+      "prompt": "Яке речення правильно передає майбутню ціну саме в futuro simple?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El abono valerá treinta euros."
+        },
+        {
+          "id": "b",
+          "text": "El abono valdrán treinta euros."
+        },
+        {
+          "id": "c",
+          "text": "El abono valdría treinta euros."
+        },
+        {
+          "id": "d",
+          "text": "El abono valdrá treinta euros."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Valer має основу valdr-. Valdría є умовною формою, яка не відповідає вказаній умові.",
+      "exampleEs": "El abono valdrá treinta euros.",
+      "exampleUk": "Абонемент коштуватиме тридцять євро.",
+      "curriculumReference": "PCIC B1-B2: Gramática, futuro imperfecto"
+    },
+    {
+      "id": "B1-01-Q17",
+      "topicId": "B1-01",
+      "level": "B1",
+      "conceptIds": [
+        "future-conjecture"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "Друг запитує «¿Qué hora es?». Ви без годинника й лише припускаєте, що близько п’ятої. Яка відповідь підходить?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A las cinco en punto saldré."
+        },
+        {
+          "id": "b",
+          "text": "Ayer eran las cinco."
+        },
+        {
+          "id": "c",
+          "text": "Han pasado cinco días."
+        },
+        {
+          "id": "d",
+          "text": "Serán las cinco, más o menos."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Serán las cinco тут виражає приблизну оцінку теперішнього часу.",
+      "exampleEs": "Serán las cinco, más o menos.",
+      "exampleUk": "Мабуть, зараз близько п’ятої.",
+      "curriculumReference": "PCIC B1-B2: Gramática, futuro imperfecto"
+    },
+    {
+      "id": "B1-01-Q18",
+      "topicId": "B1-01",
+      "level": "B1",
+      "conceptIds": [
+        "future-promise"
+      ],
+      "difficulty": 3,
+      "type": "dialogue",
+      "prompt": "«¿Quién se encargará del perro mientras estoy fuera?» Ви хочете взяти це на себе. Що скажете?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ya no tengo tu maleta."
+        },
+        {
+          "id": "b",
+          "text": "Yo le daré de comer cada día."
+        },
+        {
+          "id": "c",
+          "text": "¿Me diste de comer ayer?"
+        },
+        {
+          "id": "d",
+          "text": "¿Quién te dio el perro?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Daré de comer у першій особі позначає обіцянку годувати тварину.",
+      "exampleEs": "Yo le daré de comer cada día.",
+      "exampleUk": "Я годуватиму його щодня.",
+      "curriculumReference": "PCIC B1-B2: Gramática, futuro imperfecto"
+    },
+    {
+      "id": "B1-01-Q19",
+      "topicId": "B1-01",
+      "level": "B1",
+      "conceptIds": [
+        "future-timetable"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«El museo cerrará el lunes por obras. El martes solo abrirá la biblioteca y el miércoles se podrá visitar de nuevo la colección». Коли знову пустять до колекції?",
+      "options": [
+        {
+          "id": "a",
+          "text": "У вівторок."
+        },
+        {
+          "id": "b",
+          "text": "У середу."
+        },
+        {
+          "id": "c",
+          "text": "Лише після вихідних."
+        },
+        {
+          "id": "d",
+          "text": "У понеділок."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Se podrá visitar de nuevo вказує на відновлення доступу в середу; у вівторок відкриють лише бібліотеку.",
+      "exampleEs": "El miércoles se podrá visitar de nuevo la colección.",
+      "exampleUk": "У середу знову можна буде оглянути колекцію.",
+      "curriculumReference": "PCIC B1-B2: Gramática, futuro imperfecto"
+    },
+    {
+      "id": "B1-01-Q20",
+      "topicId": "B1-01",
+      "level": "B1",
+      "conceptIds": [
+        "future-order"
+      ],
+      "difficulty": 3,
+      "type": "reading",
+      "prompt": "«Iré primero a Correos. Al salir, compraré pan. No pasaré por el banco porque estará cerrado». Що людина планує зробити відразу після відвідин пошти?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Закрити пошту."
+        },
+        {
+          "id": "b",
+          "text": "Віднести хліб до банку."
+        },
+        {
+          "id": "c",
+          "text": "Купити хліб."
+        },
+        {
+          "id": "d",
+          "text": "Зайти до банку."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Al salir відсилає до виходу з пошти; наступна дія — compraré pan.",
+      "exampleEs": "Al salir, compraré pan.",
+      "exampleUk": "Коли вийду, куплю хліб.",
+      "curriculumReference": "PCIC B1-B2: Gramática, futuro imperfecto"
+    }
+  ]
+}

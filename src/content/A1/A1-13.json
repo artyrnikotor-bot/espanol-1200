@@ -1,0 +1,692 @@
+{
+  "id": "A1-13",
+  "title": "Поширені неправильні дієслова в теперішньому часі",
+  "objectives": [
+    "Розпізнавати зміни голосних в основі.",
+    "Уживати неправильні форми першої особи.",
+    "Узгоджувати форми із vosotros та nosotros."
+  ],
+  "theory": "У наголошеній основі e може переходити в ie (quiero), o в ue (puede), e в i (pide). У nosotros та vosotros в цих дієсловах зберігається початковий голосний: queremos, podéis, pedimos. Деякі дієслова мають окрему форму yo: salgo, pongo, sé, conozco. Помилка — переносити зміну основи на всі особи, наприклад писати puedemos.",
+  "questions": [
+    {
+      "id": "A1-13-Q01",
+      "topicId": "A1-13",
+      "level": "A1",
+      "conceptIds": [
+        "present-stem-ie"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "La clase ___ a las ocho. (починається)",
+      "options": [
+        {
+          "id": "a",
+          "text": "empiezo"
+        },
+        {
+          "id": "b",
+          "text": "empieza"
+        },
+        {
+          "id": "c",
+          "text": "empiezan"
+        },
+        {
+          "id": "d",
+          "text": "empezamos"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "У empezar наголошена e переходить в ie. La clase вимагає форми empieza.",
+      "exampleEs": "La clase empieza a las ocho.",
+      "exampleUk": "Урок починається о восьмій.",
+      "curriculumReference": "PCIC A1-A2: Gramática, irregularidades del presente de indicativo"
+    },
+    {
+      "id": "A1-13-Q02",
+      "topicId": "A1-13",
+      "level": "A1",
+      "conceptIds": [
+        "present-stem-ue"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "¿Tú ___ venir el jueves? (можеш)",
+      "options": [
+        {
+          "id": "a",
+          "text": "podes"
+        },
+        {
+          "id": "b",
+          "text": "pueden"
+        },
+        {
+          "id": "c",
+          "text": "puedes"
+        },
+        {
+          "id": "d",
+          "text": "podéis"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Для tú дієслово poder змінює o на ue та отримує -es.",
+      "exampleEs": "¿Tú puedes venir el jueves?",
+      "exampleUk": "Ти можеш прийти в четвер?",
+      "curriculumReference": "PCIC A1-A2: Gramática, irregularidades del presente de indicativo"
+    },
+    {
+      "id": "A1-13-Q03",
+      "topicId": "A1-13",
+      "level": "A1",
+      "conceptIds": [
+        "present-irregular-yo"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Al entrar, yo ___ las llaves en una caja.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pongo"
+        },
+        {
+          "id": "b",
+          "text": "pone"
+        },
+        {
+          "id": "c",
+          "text": "pono"
+        },
+        {
+          "id": "d",
+          "text": "pones"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Poner має особливу форму yo — pongo.",
+      "exampleEs": "Al entrar, yo pongo las llaves en una caja.",
+      "exampleUk": "Коли я заходжу, то кладу ключі у коробку.",
+      "curriculumReference": "PCIC A1-A2: Gramática, irregularidades del presente de indicativo"
+    },
+    {
+      "id": "A1-13-Q04",
+      "topicId": "A1-13",
+      "level": "A1",
+      "conceptIds": [
+        "present-stem-i"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "El cliente ___ la cuenta. (просить)",
+      "options": [
+        {
+          "id": "a",
+          "text": "pedo"
+        },
+        {
+          "id": "b",
+          "text": "pedimos"
+        },
+        {
+          "id": "c",
+          "text": "pide"
+        },
+        {
+          "id": "d",
+          "text": "piden"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Pedir змінює e на i в наголошеній основі. El cliente відповідає третій особі однини.",
+      "exampleEs": "El cliente pide la cuenta.",
+      "exampleUk": "Клієнт просить рахунок.",
+      "curriculumReference": "PCIC A1-A2: Gramática, irregularidades del presente de indicativo"
+    },
+    {
+      "id": "A1-13-Q05",
+      "topicId": "A1-13",
+      "level": "A1",
+      "conceptIds": [
+        "present-irregular-yo"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Yo ___ de casa antes que mis hijos. (виходжу)",
+      "options": [
+        {
+          "id": "a",
+          "text": "salo"
+        },
+        {
+          "id": "b",
+          "text": "salgo"
+        },
+        {
+          "id": "c",
+          "text": "sale"
+        },
+        {
+          "id": "d",
+          "text": "salen"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "У формі першої особи salir додає g: salgo.",
+      "exampleEs": "Yo salgo de casa antes que mis hijos.",
+      "exampleUk": "Я виходжу з дому раніше за своїх дітей.",
+      "curriculumReference": "PCIC A1-A2: Gramática, irregularidades del presente de indicativo"
+    },
+    {
+      "id": "A1-13-Q06",
+      "topicId": "A1-13",
+      "level": "A1",
+      "conceptIds": [
+        "present-stem-ie"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Я хочу чашку чаю».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quiere una taza de té."
+        },
+        {
+          "id": "b",
+          "text": "Quiero una taza de café."
+        },
+        {
+          "id": "c",
+          "text": "Quieren una taza de té."
+        },
+        {
+          "id": "d",
+          "text": "Quiero una taza de té."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Quiero — перша особа однини querer. Té — чай.",
+      "exampleEs": "Quiero una taza de té.",
+      "exampleUk": "Я хочу чашку чаю.",
+      "curriculumReference": "PCIC A1-A2: Gramática, irregularidades del presente de indicativo"
+    },
+    {
+      "id": "A1-13-Q07",
+      "topicId": "A1-13",
+      "level": "A1",
+      "conceptIds": [
+        "present-stem-ue"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Вони повертаються в неділю».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Volvemos el domingo."
+        },
+        {
+          "id": "b",
+          "text": "Vuelven el lunes."
+        },
+        {
+          "id": "c",
+          "text": "Vuelven el domingo."
+        },
+        {
+          "id": "d",
+          "text": "Vuelve el domingo."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Volver у третій особі множини має форму vuelven. Domingo — неділя.",
+      "exampleEs": "Vuelven el domingo.",
+      "exampleUk": "Вони повертаються в неділю.",
+      "curriculumReference": "PCIC A1-A2: Gramática, irregularidades del presente de indicativo"
+    },
+    {
+      "id": "A1-13-Q08",
+      "topicId": "A1-13",
+      "level": "A1",
+      "conceptIds": [
+        "present-irregular-yo"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Я добре знаю цей район».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conoce bien este barrio."
+        },
+        {
+          "id": "b",
+          "text": "Conocemos bien este barrio."
+        },
+        {
+          "id": "c",
+          "text": "Conozco bien este barrio."
+        },
+        {
+          "id": "d",
+          "text": "Conozco mal este barrio."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Для знайомства з місцем підходить conocer. Його форма yo — conozco.",
+      "exampleEs": "Conozco bien este barrio.",
+      "exampleUk": "Я добре знаю цей район.",
+      "curriculumReference": "PCIC A1-A2: Gramática, irregularidades del presente de indicativo"
+    },
+    {
+      "id": "A1-13-Q09",
+      "topicId": "A1-13",
+      "level": "A1",
+      "conceptIds": [
+        "present-stem-i"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Ми замовляємо два соки».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Piden dos zumos."
+        },
+        {
+          "id": "b",
+          "text": "Pedimos dos zumos."
+        },
+        {
+          "id": "c",
+          "text": "Pedís dos zumos."
+        },
+        {
+          "id": "d",
+          "text": "Pedimos doce zumos."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Форма nosotros від pedir зберігає e. Dos означає «два», а doce — «дванадцять».",
+      "exampleEs": "Pedimos dos zumos.",
+      "exampleUk": "Ми замовляємо два соки.",
+      "curriculumReference": "PCIC A1-A2: Gramática, irregularidades del presente de indicativo"
+    },
+    {
+      "id": "A1-13-Q10",
+      "topicId": "A1-13",
+      "level": "A1",
+      "conceptIds": [
+        "present-irregular-yo"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «No sé nadar».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я не хочу плавати."
+        },
+        {
+          "id": "b",
+          "text": "Я не плаваю сьогодні."
+        },
+        {
+          "id": "c",
+          "text": "Я не люблю плавати."
+        },
+        {
+          "id": "d",
+          "text": "Я не вмію плавати."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Saber з інфінітивом означає вміти щось робити. Sé — форма yo від saber.",
+      "exampleEs": "No sé nadar.",
+      "exampleUk": "Я не вмію плавати.",
+      "curriculumReference": "PCIC A1-A2: Gramática, irregularidades del presente de indicativo"
+    },
+    {
+      "id": "A1-13-Q11",
+      "topicId": "A1-13",
+      "level": "A1",
+      "conceptIds": [
+        "present-stem-ie"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Cierran la oficina al mediodía».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Вони відчиняють офіс опівдні."
+        },
+        {
+          "id": "b",
+          "text": "Вони зачиняють офіс опівдні."
+        },
+        {
+          "id": "c",
+          "text": "Ми зачиняємо офіс опівночі."
+        },
+        {
+          "id": "d",
+          "text": "Вони зачиняють офіс уранці."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Cierran — форма множини від cerrar. Al mediodía означає «опівдні».",
+      "exampleEs": "Cierran la oficina al mediodía.",
+      "exampleUk": "Вони зачиняють офіс опівдні.",
+      "curriculumReference": "PCIC A1-A2: Gramática, irregularidades del presente de indicativo"
+    },
+    {
+      "id": "A1-13-Q12",
+      "topicId": "A1-13",
+      "level": "A1",
+      "conceptIds": [
+        "present-irregular-yo"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Traigo una silla más».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я купую ще один стілець."
+        },
+        {
+          "id": "b",
+          "text": "Я приношу ще один стілець."
+        },
+        {
+          "id": "c",
+          "text": "Вони приносять ще один стілець."
+        },
+        {
+          "id": "d",
+          "text": "Я виношу всі стільці."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Traigo — перша особа traer, тобто «приносити сюди». Una más означає «ще одна».",
+      "exampleEs": "Traigo una silla más.",
+      "exampleUk": "Я приношу ще один стілець.",
+      "curriculumReference": "PCIC A1-A2: Gramática, irregularidades del presente de indicativo"
+    },
+    {
+      "id": "A1-13-Q13",
+      "topicId": "A1-13",
+      "level": "A1",
+      "conceptIds": [
+        "present-stem-ue"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Яка форма правильна для nosotros від dormir?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Duermimos poco."
+        },
+        {
+          "id": "b",
+          "text": "Dormís poco nosotros."
+        },
+        {
+          "id": "c",
+          "text": "Dormimos poco."
+        },
+        {
+          "id": "d",
+          "text": "Nosotros duermen poco."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "У nosotros наголос падає на закінчення, тому зберігається o: dormimos.",
+      "exampleEs": "Dormimos poco.",
+      "exampleUk": "Ми мало спимо.",
+      "curriculumReference": "PCIC A1-A2: Gramática, irregularidades del presente de indicativo"
+    },
+    {
+      "id": "A1-13-Q14",
+      "topicId": "A1-13",
+      "level": "A1",
+      "conceptIds": [
+        "present-stem-ie"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Як правильно запитати групу друзів із vosotros?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Qué preferís vosotros?"
+        },
+        {
+          "id": "b",
+          "text": "¿Qué prefierís vosotros?"
+        },
+        {
+          "id": "c",
+          "text": "¿Qué prefieren vosotros?"
+        },
+        {
+          "id": "d",
+          "text": "¿Qué prefieres vosotros?"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Preferir у vosotros має форму preferís, без зміни e на ie.",
+      "exampleEs": "¿Qué preferís vosotros?",
+      "exampleUk": "Чому ви віддаєте перевагу?",
+      "curriculumReference": "PCIC A1-A2: Gramática, irregularidades del presente de indicativo"
+    },
+    {
+      "id": "A1-13-Q15",
+      "topicId": "A1-13",
+      "level": "A1",
+      "conceptIds": [
+        "present-irregular-yo"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Як правильно сказати про себе, вживаючи ver?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yo ve la montaña."
+        },
+        {
+          "id": "b",
+          "text": "Yo vo la montaña."
+        },
+        {
+          "id": "c",
+          "text": "Yo ves la montaña."
+        },
+        {
+          "id": "d",
+          "text": "Yo veo la montaña."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Ver має форму veo для першої особи однини.",
+      "exampleEs": "Yo veo la montaña.",
+      "exampleUk": "Я бачу гору.",
+      "curriculumReference": "PCIC A1-A2: Gramática, irregularidades del presente de indicativo"
+    },
+    {
+      "id": "A1-13-Q16",
+      "topicId": "A1-13",
+      "level": "A1",
+      "conceptIds": [
+        "present-stem-i"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Оберіть граматично правильне речення з decir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mi hermana dice la verdad."
+        },
+        {
+          "id": "b",
+          "text": "Mi hermana decimos la verdad."
+        },
+        {
+          "id": "c",
+          "text": "Mi hermana digo la verdad."
+        },
+        {
+          "id": "d",
+          "text": "Mi hermana dicen la verdad."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "До mi hermana вживаємо dice, із переходом e в i.",
+      "exampleEs": "Mi hermana dice la verdad.",
+      "exampleUk": "Моя сестра каже правду.",
+      "curriculumReference": "PCIC A1-A2: Gramática, irregularidades del presente de indicativo"
+    },
+    {
+      "id": "A1-13-Q17",
+      "topicId": "A1-13",
+      "level": "A1",
+      "conceptIds": [
+        "present-stem-ue"
+      ],
+      "difficulty": 1,
+      "type": "dialogue",
+      "prompt": "«¿Cuánto cuesta esta mochila?» Яка відповідь називає ціну запитаного предмета?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cuestan veinte kilos."
+        },
+        {
+          "id": "b",
+          "text": "Tiene veinte años."
+        },
+        {
+          "id": "c",
+          "text": "Cierra a las veinte."
+        },
+        {
+          "id": "d",
+          "text": "Cuesta veinte euros."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Питання cuánto cuesta стосується вартості. Однині mochila відповідає cuesta.",
+      "exampleEs": "Cuesta veinte euros.",
+      "exampleUk": "Рюкзак коштує двадцять євро.",
+      "curriculumReference": "PCIC A1-A2: Gramática, irregularidades del presente de indicativo"
+    },
+    {
+      "id": "A1-13-Q18",
+      "topicId": "A1-13",
+      "level": "A1",
+      "conceptIds": [
+        "present-stem-ie"
+      ],
+      "difficulty": 1,
+      "type": "dialogue",
+      "prompt": "Касир пропонує папір або пакет. Як сказати, що ви віддаєте перевагу пакету?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pierdo una bolsa."
+        },
+        {
+          "id": "b",
+          "text": "Preparo una bolsa."
+        },
+        {
+          "id": "c",
+          "text": "Piden una bolsa."
+        },
+        {
+          "id": "d",
+          "text": "Prefiero una bolsa."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Prefiero походить від preferir і виражає особистий вибір.",
+      "exampleEs": "Prefiero una bolsa.",
+      "exampleUk": "Я віддаю перевагу пакету.",
+      "curriculumReference": "PCIC A1-A2: Gramática, irregularidades del presente de indicativo"
+    },
+    {
+      "id": "A1-13-Q19",
+      "topicId": "A1-13",
+      "level": "A1",
+      "conceptIds": [
+        "present-stem-ue"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«La librería abre a las diez. A las dos cierra y vuelve a abrir a las cinco». Коли книгарня знову відчиняється після перерви?",
+      "options": [
+        {
+          "id": "a",
+          "text": "О п’ятій."
+        },
+        {
+          "id": "b",
+          "text": "О другій."
+        },
+        {
+          "id": "c",
+          "text": "О десятій."
+        },
+        {
+          "id": "d",
+          "text": "Опівдні."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Vuelve a abrir означає «знову відчиняється». Після нього названо годину a las cinco.",
+      "exampleEs": "La librería vuelve a abrir a las cinco.",
+      "exampleUk": "Книгарня знову відчиняється о п’ятій.",
+      "curriculumReference": "PCIC A1-A2: Gramática, irregularidades del presente de indicativo"
+    },
+    {
+      "id": "A1-13-Q20",
+      "topicId": "A1-13",
+      "level": "A1",
+      "conceptIds": [
+        "present-irregular-yo"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Soy guía en Cádiz. Conozco el puerto, pero no sé el nombre de este barco». Чого саме не знає гід?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Назви цього судна."
+        },
+        {
+          "id": "b",
+          "text": "Де розташований порт."
+        },
+        {
+          "id": "c",
+          "text": "Яке місто він відвідує."
+        },
+        {
+          "id": "d",
+          "text": "Як стати гідом."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Conozco el puerto означає, що гід знайомий із портом. No sé el nombre прямо вказує, що він не знає назви судна.",
+      "exampleEs": "No sé el nombre de este barco.",
+      "exampleUk": "Я не знаю назви цього судна.",
+      "curriculumReference": "PCIC A1-A2: Gramática, irregularidades del presente de indicativo"
+    }
+  ]
+}

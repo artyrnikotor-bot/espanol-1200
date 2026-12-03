@@ -1,0 +1,692 @@
+{
+  "id": "A1-05",
+  "title": "Години, дати й календар",
+  "objectives": [
+    "Називати час та дати.",
+    "Читати розклад і знаходити день події.",
+    "Розрізняти час на годиннику й час початку."
+  ],
+  "theory": "Для однієї години кажуть Es la una, для інших — Son las dos, son las once. Початок події позначають a la una або a las seis. Y cuarto — п’ятнадцять хвилин після години, menos cuarto — за п’ятнадцять хвилин до неї. У датах уживають de: el tres de abril. Дні тижня й місяці пишуть із малої літери.",
+  "questions": [
+    {
+      "id": "A1-05-Q01",
+      "topicId": "A1-05",
+      "level": "A1",
+      "conceptIds": [
+        "clock-one"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "___ la una en punto.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tienen"
+        },
+        {
+          "id": "b",
+          "text": "Es"
+        },
+        {
+          "id": "c",
+          "text": "Hay"
+        },
+        {
+          "id": "d",
+          "text": "Son"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Годині una в однині відповідає es з артиклем la.",
+      "exampleEs": "Es la una de la tarde.",
+      "exampleUk": "Зараз перша година дня.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: tiempo"
+    },
+    {
+      "id": "A1-05-Q02",
+      "topicId": "A1-05",
+      "level": "A1",
+      "conceptIds": [
+        "clock-start"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "La película empieza ___ las ocho.",
+      "options": [
+        {
+          "id": "a",
+          "text": "el"
+        },
+        {
+          "id": "b",
+          "text": "por"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "a"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Конкретний час початку після empieza позначають a las + година.",
+      "exampleEs": "La película empieza a las ocho.",
+      "exampleUk": "Фільм починається о восьмій.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: tiempo"
+    },
+    {
+      "id": "A1-05-Q03",
+      "topicId": "A1-05",
+      "level": "A1",
+      "conceptIds": [
+        "date"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Mi cumpleaños es el nueve ___ marzo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "por"
+        },
+        {
+          "id": "d",
+          "text": "desde"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Число та місяць у даті з’єднує de.",
+      "exampleEs": "Nací el nueve de marzo.",
+      "exampleUk": "Я народився дев’ятого березня.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: tiempo"
+    },
+    {
+      "id": "A1-05-Q04",
+      "topicId": "A1-05",
+      "level": "A1",
+      "conceptIds": [
+        "weekday"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Hoy es viernes; mañana es ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sábado"
+        },
+        {
+          "id": "b",
+          "text": "domingo"
+        },
+        {
+          "id": "c",
+          "text": "jueves"
+        },
+        {
+          "id": "d",
+          "text": "lunes"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "У календарі наступним днем після viernes є sábado.",
+      "exampleEs": "Mañana es sábado.",
+      "exampleUk": "Завтра субота.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: tiempo"
+    },
+    {
+      "id": "A1-05-Q05",
+      "topicId": "A1-05",
+      "level": "A1",
+      "conceptIds": [
+        "clock-quarter"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "08:15 — Son las ocho y ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "menos"
+        },
+        {
+          "id": "b",
+          "text": "media"
+        },
+        {
+          "id": "c",
+          "text": "cuarto"
+        },
+        {
+          "id": "d",
+          "text": "cuatro"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Y cuarto означає, що після названої години минула чверть години.",
+      "exampleEs": "Son las ocho y cuarto.",
+      "exampleUk": "Зараз восьма п’ятнадцять.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: tiempo"
+    },
+    {
+      "id": "A1-05-Q06",
+      "topicId": "A1-05",
+      "level": "A1",
+      "conceptIds": [
+        "month"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «У січні».",
+      "options": [
+        {
+          "id": "a",
+          "text": "En julio."
+        },
+        {
+          "id": "b",
+          "text": "En agosto."
+        },
+        {
+          "id": "c",
+          "text": "En enero."
+        },
+        {
+          "id": "d",
+          "text": "En junio."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Назва січня — enero. Для місяця без точної дати використовують en.",
+      "exampleEs": "En enero.",
+      "exampleUk": "У січні.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: tiempo"
+    },
+    {
+      "id": "A1-05-Q07",
+      "topicId": "A1-05",
+      "level": "A1",
+      "conceptIds": [
+        "clock-half"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Зараз пів на сьому ранку».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es la una y media de la mañana."
+        },
+        {
+          "id": "b",
+          "text": "Son las seis y media de la mañana."
+        },
+        {
+          "id": "c",
+          "text": "Son las seis menos media de la mañana."
+        },
+        {
+          "id": "d",
+          "text": "Son las siete y media de la mañana."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Українське «пів на сьому» означає 6:30, іспанською las seis y media.",
+      "exampleEs": "Son las seis y media de la mañana.",
+      "exampleUk": "Зараз пів на сьому ранку.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: tiempo"
+    },
+    {
+      "id": "A1-05-Q08",
+      "topicId": "A1-05",
+      "level": "A1",
+      "conceptIds": [
+        "weekday"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Щопонеділка я вчуся».",
+      "options": [
+        {
+          "id": "a",
+          "text": "El lunes pasado estudié."
+        },
+        {
+          "id": "b",
+          "text": "Los domingos estudio."
+        },
+        {
+          "id": "c",
+          "text": "Los lunes estudio."
+        },
+        {
+          "id": "d",
+          "text": "El martes estudio."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Множинний артикль los перед lunes позначає повторювану дію по понеділках.",
+      "exampleEs": "Los lunes estudio.",
+      "exampleUk": "Щопонеділка я вчуся.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: tiempo"
+    },
+    {
+      "id": "A1-05-Q09",
+      "topicId": "A1-05",
+      "level": "A1",
+      "conceptIds": [
+        "date"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Сьогодні друге травня».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hoy es dos de marzo."
+        },
+        {
+          "id": "b",
+          "text": "Hoy es doce de mayo."
+        },
+        {
+          "id": "c",
+          "text": "Hoy es dos de mayo."
+        },
+        {
+          "id": "d",
+          "text": "Mañana es dos de mayo."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Dos de mayo називає другий день травня, а hoy означає «сьогодні».",
+      "exampleEs": "Hoy es dos de mayo.",
+      "exampleUk": "Сьогодні друге травня.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: tiempo"
+    },
+    {
+      "id": "A1-05-Q10",
+      "topicId": "A1-05",
+      "level": "A1",
+      "conceptIds": [
+        "clock-quarter"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «La clase termina a las diez menos cuarto».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Заняття закінчується о дев’ятій сорок п’ять."
+        },
+        {
+          "id": "b",
+          "text": "Заняття закінчується о десятій нуль чотири."
+        },
+        {
+          "id": "c",
+          "text": "Заняття починається о десятій п’ятнадцять."
+        },
+        {
+          "id": "d",
+          "text": "Заняття закінчується о десятій сорок п’ять."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Las diez menos cuarto — за чверть десята, тобто 9:45.",
+      "exampleEs": "La clase termina a las diez menos cuarto.",
+      "exampleUk": "Заняття закінчується о дев’ятій сорок п’ять.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: tiempo"
+    },
+    {
+      "id": "A1-05-Q11",
+      "topicId": "A1-05",
+      "level": "A1",
+      "conceptIds": [
+        "date"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Pasado mañana es festivo».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Завтра звичайний день."
+        },
+        {
+          "id": "b",
+          "text": "Позавчора був святковий день."
+        },
+        {
+          "id": "c",
+          "text": "Сьогодні вихідний."
+        },
+        {
+          "id": "d",
+          "text": "Післязавтра святковий день."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Pasado mañana вказує на день після завтрашнього.",
+      "exampleEs": "Pasado mañana es festivo.",
+      "exampleUk": "Післязавтра святковий день.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: tiempo"
+    },
+    {
+      "id": "A1-05-Q12",
+      "topicId": "A1-05",
+      "level": "A1",
+      "conceptIds": [
+        "month"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Cerramos en agosto».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ми зачиняємося о восьмій."
+        },
+        {
+          "id": "b",
+          "text": "У вересні ми відкриваємося."
+        },
+        {
+          "id": "c",
+          "text": "У серпні ми зачиняємося."
+        },
+        {
+          "id": "d",
+          "text": "Ми зачиняємося щосуботи."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Agosto — серпень. En перед ним указує на місяць.",
+      "exampleEs": "Cerramos en agosto.",
+      "exampleUk": "У серпні ми зачиняємося.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: tiempo"
+    },
+    {
+      "id": "A1-05-Q13",
+      "topicId": "A1-05",
+      "level": "A1",
+      "conceptIds": [
+        "clock-plural"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яке речення правильно називає 14:00, використовуючи дванадцятигодинну систему?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son la dos de la tarde."
+        },
+        {
+          "id": "b",
+          "text": "Es las dos de la tarde."
+        },
+        {
+          "id": "c",
+          "text": "Son los dos de la tarde."
+        },
+        {
+          "id": "d",
+          "text": "Son las dos de la tarde."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Дві години вимагають множини son las dos, а de la tarde уточнює частину доби.",
+      "exampleEs": "Son las dos de la tarde.",
+      "exampleUk": "Зараз друга година дня.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: tiempo"
+    },
+    {
+      "id": "A1-05-Q14",
+      "topicId": "A1-05",
+      "level": "A1",
+      "conceptIds": [
+        "date"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Виберіть стандартний запис дати словами всередині речення.",
+      "options": [
+        {
+          "id": "a",
+          "text": "la cita del cuatro a octubre"
+        },
+        {
+          "id": "b",
+          "text": "la cita del cuatro de octubre"
+        },
+        {
+          "id": "c",
+          "text": "la cita del cuatro por octubre"
+        },
+        {
+          "id": "d",
+          "text": "la cita del cuatro en Octubre"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Місяць усередині речення пишуть із малої літери, а дату утворюють через de.",
+      "exampleEs": "Confirmo la cita del cuatro de octubre.",
+      "exampleUk": "Підтверджую зустріч четвертого жовтня.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: tiempo"
+    },
+    {
+      "id": "A1-05-Q15",
+      "topicId": "A1-05",
+      "level": "A1",
+      "conceptIds": [
+        "weekday"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як правильно сказати про одну зустріч у найближчу середу?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La reunión es la miércoles."
+        },
+        {
+          "id": "b",
+          "text": "La reunión es el miércoles."
+        },
+        {
+          "id": "c",
+          "text": "La reunión es todos los miércoles."
+        },
+        {
+          "id": "d",
+          "text": "La reunión fue el miércoles pasado."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Для конкретного дня тижня в такому реченні вживають el miércoles.",
+      "exampleEs": "La reunión es el miércoles a las cinco.",
+      "exampleUk": "Зустріч у середу о п’ятій.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: tiempo"
+    },
+    {
+      "id": "A1-05-Q16",
+      "topicId": "A1-05",
+      "level": "A1",
+      "conceptIds": [
+        "clock-start"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як граматично запитати, о котрій годині відходить поїзд?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿A qué hora sale los trenes?"
+        },
+        {
+          "id": "b",
+          "text": "¿Qué hora es en el tren?"
+        },
+        {
+          "id": "c",
+          "text": "¿A qué hora llega el tren?"
+        },
+        {
+          "id": "d",
+          "text": "¿A qué hora sale el tren?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "A qué hora — усталена питальна група для конкретного часу події.",
+      "exampleEs": "¿A qué hora sale el tren de Vigo?",
+      "exampleUk": "О котрій відходить поїзд із Віго?",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: tiempo"
+    },
+    {
+      "id": "A1-05-Q17",
+      "topicId": "A1-05",
+      "level": "A1",
+      "conceptIds": [
+        "clock-quarter"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "У квитку 17:45. Друг перепитує час у другій половині дня. Що відповісти?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A las cinco y cuarto."
+        },
+        {
+          "id": "b",
+          "text": "A las siete menos cuarto."
+        },
+        {
+          "id": "c",
+          "text": "A las seis y cuarto."
+        },
+        {
+          "id": "d",
+          "text": "A las seis menos cuarto."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "17:45 — за чверть шоста вечора. Називаємо наступну годину й віднімаємо чверть.",
+      "exampleEs": "Salimos a las seis menos cuarto.",
+      "exampleUk": "Ми вирушаємо за чверть шоста.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: tiempo"
+    },
+    {
+      "id": "A1-05-Q18",
+      "topicId": "A1-05",
+      "level": "A1",
+      "conceptIds": [
+        "month"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "Ви питаєте, який місяць настає відразу після червня. Що вам мають відповісти?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Julio."
+        },
+        {
+          "id": "b",
+          "text": "Mayo."
+        },
+        {
+          "id": "c",
+          "text": "Septiembre."
+        },
+        {
+          "id": "d",
+          "text": "Junio."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Після junio (червня) іде julio (липень).",
+      "exampleEs": "En julio hace calor.",
+      "exampleUk": "У липні спекотно.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: tiempo"
+    },
+    {
+      "id": "A1-05-Q19",
+      "topicId": "A1-05",
+      "level": "A1",
+      "conceptIds": [
+        "calendar-context"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«La biblioteca abre de lunes a viernes de nueve a seis. El sábado abre solo por la mañana. El domingo está cerrada». Коли бібліотека зачинена весь день?",
+      "options": [
+        {
+          "id": "a",
+          "text": "У суботу."
+        },
+        {
+          "id": "b",
+          "text": "У неділю."
+        },
+        {
+          "id": "c",
+          "text": "У п’ятницю."
+        },
+        {
+          "id": "d",
+          "text": "У понеділок."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "El domingo está cerrada прямо вказує на неділю. У суботу бібліотека працює вранці.",
+      "exampleEs": "El domingo no abre la biblioteca.",
+      "exampleUk": "У неділю бібліотека не відчиняється.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: tiempo"
+    },
+    {
+      "id": "A1-05-Q20",
+      "topicId": "A1-05",
+      "level": "A1",
+      "conceptIds": [
+        "calendar-context"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Hoy es martes 10. La visita no es hoy: es el jueves de esta misma semana, a mediodía». Якого числа відбудеться візит?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12-го."
+        },
+        {
+          "id": "b",
+          "text": "13-го."
+        },
+        {
+          "id": "c",
+          "text": "11-го."
+        },
+        {
+          "id": "d",
+          "text": "10-го."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Jueves стоїть через два дні після martes, тому від десятого числа переходимо до дванадцятого.",
+      "exampleEs": "La visita es el jueves doce.",
+      "exampleUk": "Візит у четвер, дванадцятого.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: tiempo"
+    }
+  ]
+}

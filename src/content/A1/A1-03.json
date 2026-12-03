@@ -1,0 +1,692 @@
+{
+  "id": "A1-03",
+  "title": "Числа та кількість",
+  "objectives": [
+    "Читати цілі числа й ціни.",
+    "Узгоджувати uno та сотні з іменниками.",
+    "Розуміти кількість у побутових повідомленнях."
+  ],
+  "theory": "Uno перед іменником чоловічого роду скорочується до un: veintiún euros. Перед жіночим уживають una: veintiuna páginas. У складених числах від 31 до 99 десятки й одиниці зазвичай з’єднують через y: treinta y dos. Рівно сто — cien, а сто один — ciento uno. Сотні від doscientos узгоджуються в роді: doscientas personas.",
+  "questions": [
+    {
+      "id": "A1-03-Q01",
+      "topicId": "A1-03",
+      "level": "A1",
+      "conceptIds": [
+        "apocope-one"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Cuesta veinti___ euros. Впишіть закінчення числа 21.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ún"
+        },
+        {
+          "id": "b",
+          "text": "unos"
+        },
+        {
+          "id": "c",
+          "text": "uno"
+        },
+        {
+          "id": "d",
+          "text": "una"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Перед іменником чоловічого роду euros число veintiuno втрачає -o й отримує знак наголосу.",
+      "exampleEs": "Pago veintiún euros.",
+      "exampleUk": "Я плачу двадцять одне євро.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cantidad"
+    },
+    {
+      "id": "A1-03-Q02",
+      "topicId": "A1-03",
+      "level": "A1",
+      "conceptIds": [
+        "hundreds"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "У залі рівно сто місць: Hay ___ plazas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cien"
+        },
+        {
+          "id": "b",
+          "text": "ciento"
+        },
+        {
+          "id": "c",
+          "text": "cienes"
+        },
+        {
+          "id": "d",
+          "text": "cientos"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Перед іменником для рівно 100 використовують cien.",
+      "exampleEs": "Hay cien plazas libres.",
+      "exampleUk": "Є сто вільних місць.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cantidad"
+    },
+    {
+      "id": "A1-03-Q03",
+      "topicId": "A1-03",
+      "level": "A1",
+      "conceptIds": [
+        "tens"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Son cuarenta ___ seis páginas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "con"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "y"
+        },
+        {
+          "id": "d",
+          "text": "de"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Між десятками й одиницями в числі 46 використовують y.",
+      "exampleEs": "Leo cuarenta y seis páginas.",
+      "exampleUk": "Я читаю сорок шість сторінок.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cantidad"
+    },
+    {
+      "id": "A1-03-Q04",
+      "topicId": "A1-03",
+      "level": "A1",
+      "conceptIds": [
+        "quantity-agreement"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Quedan ___ botellas. Виберіть число 200 з правильним узгодженням.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dos cientos"
+        },
+        {
+          "id": "b",
+          "text": "doscientas"
+        },
+        {
+          "id": "c",
+          "text": "dos cientas"
+        },
+        {
+          "id": "d",
+          "text": "doscientos"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Doscientas пишуть разом і узгоджують із жіночим botellas.",
+      "exampleEs": "Son doscientas botellas.",
+      "exampleUk": "Це двісті пляшок.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cantidad"
+    },
+    {
+      "id": "A1-03-Q05",
+      "topicId": "A1-03",
+      "level": "A1",
+      "conceptIds": [
+        "dozen"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Una docena son ___ unidades.",
+      "options": [
+        {
+          "id": "a",
+          "text": "veinte"
+        },
+        {
+          "id": "b",
+          "text": "diez"
+        },
+        {
+          "id": "c",
+          "text": "dos"
+        },
+        {
+          "id": "d",
+          "text": "doce"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Docena означає групу з дванадцяти одиниць.",
+      "exampleEs": "Quiero una docena de huevos.",
+      "exampleUk": "Я хочу дюжину яєць.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cantidad"
+    },
+    {
+      "id": "A1-03-Q06",
+      "topicId": "A1-03",
+      "level": "A1",
+      "conceptIds": [
+        "cardinal"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «П’ятнадцять хвилин».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Catorce minutos."
+        },
+        {
+          "id": "b",
+          "text": "Quince minutos."
+        },
+        {
+          "id": "c",
+          "text": "Cincuenta minutos."
+        },
+        {
+          "id": "d",
+          "text": "Cinco minutos."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Quince — п’ятнадцять, а cincuenta — п’ятдесят.",
+      "exampleEs": "Quince minutos.",
+      "exampleUk": "П’ятнадцять хвилин.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cantidad"
+    },
+    {
+      "id": "A1-03-Q07",
+      "topicId": "A1-03",
+      "level": "A1",
+      "conceptIds": [
+        "quantity-agreement"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Тридцять одна учениця».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trece alumnas."
+        },
+        {
+          "id": "b",
+          "text": "Treinta y una alumnas."
+        },
+        {
+          "id": "c",
+          "text": "Treinta alumnas."
+        },
+        {
+          "id": "d",
+          "text": "Treinta y un alumnos."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Перед жіночим alumnas останній компонент складеного числа має форму una.",
+      "exampleEs": "Treinta y una alumnas.",
+      "exampleUk": "Тридцять одна учениця.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cantidad"
+    },
+    {
+      "id": "A1-03-Q08",
+      "topicId": "A1-03",
+      "level": "A1",
+      "conceptIds": [
+        "half"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Пів кілограма рису».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Medio kilo de arroz."
+        },
+        {
+          "id": "b",
+          "text": "Dos kilos de arroz."
+        },
+        {
+          "id": "c",
+          "text": "Un cuarto de kilo de arroz."
+        },
+        {
+          "id": "d",
+          "text": "Un kilo y medio de arroz."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Medio kilo — половина кілограма. Інгредієнт після одиниці виміру вводить de.",
+      "exampleEs": "Medio kilo de arroz.",
+      "exampleUk": "Пів кілограма рису.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cantidad"
+    },
+    {
+      "id": "A1-03-Q09",
+      "topicId": "A1-03",
+      "level": "A1",
+      "conceptIds": [
+        "thousand"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Тисяча євро».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mil euros."
+        },
+        {
+          "id": "b",
+          "text": "Diez mil euros."
+        },
+        {
+          "id": "c",
+          "text": "Cien euros."
+        },
+        {
+          "id": "d",
+          "text": "Un millón de euros."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Число 1000 перед іменником передається через mil.",
+      "exampleEs": "Mil euros.",
+      "exampleUk": "Тисяча євро.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cantidad"
+    },
+    {
+      "id": "A1-03-Q10",
+      "topicId": "A1-03",
+      "level": "A1",
+      "conceptIds": [
+        "cardinal"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «El autobús lleva dieciséis viajeros».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Автобус везе сімдесят пасажирів."
+        },
+        {
+          "id": "b",
+          "text": "Автобус їде шістнадцять хвилин."
+        },
+        {
+          "id": "c",
+          "text": "Автобус везе шістнадцять пасажирів."
+        },
+        {
+          "id": "d",
+          "text": "В автобусі шістдесят місць."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Dieciséis — 16. Viajeros тут означає пасажирів.",
+      "exampleEs": "El autobús lleva dieciséis viajeros.",
+      "exampleUk": "Автобус везе шістнадцять пасажирів.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cantidad"
+    },
+    {
+      "id": "A1-03-Q11",
+      "topicId": "A1-03",
+      "level": "A1",
+      "conceptIds": [
+        "quantifier"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Necesito un par de calcetines».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я шукаю дюжину шкарпеток."
+        },
+        {
+          "id": "b",
+          "text": "Мені потрібна пара шкарпеток."
+        },
+        {
+          "id": "c",
+          "text": "Я маю дві пари шкарпеток."
+        },
+        {
+          "id": "d",
+          "text": "Мені бракує однієї рукавички."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Un par — два предмети, що становлять пару, а necesito виражає потребу.",
+      "exampleEs": "Necesito un par de calcetines.",
+      "exampleUk": "Мені потрібна пара шкарпеток.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cantidad"
+    },
+    {
+      "id": "A1-03-Q12",
+      "topicId": "A1-03",
+      "level": "A1",
+      "conceptIds": [
+        "ordinal"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Vivo en el tercer piso».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я живу на першому поверсі."
+        },
+        {
+          "id": "b",
+          "text": "Я живу у квартирі тринадцять."
+        },
+        {
+          "id": "c",
+          "text": "Я живу на третьому поверсі."
+        },
+        {
+          "id": "d",
+          "text": "Я живу в трьох будинках."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Tercer — скорочення tercero перед іменником чоловічого роду piso.",
+      "exampleEs": "Vivo en el tercer piso.",
+      "exampleUk": "Я живу на третьому поверсі.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cantidad"
+    },
+    {
+      "id": "A1-03-Q13",
+      "topicId": "A1-03",
+      "level": "A1",
+      "conceptIds": [
+        "cardinal"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яке речення правильно передає число 22 словами?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tengo véintidos años."
+        },
+        {
+          "id": "b",
+          "text": "Tengo veinte dos años."
+        },
+        {
+          "id": "c",
+          "text": "Tengo veintidós años."
+        },
+        {
+          "id": "d",
+          "text": "Tengo veintidos años."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Нормативна форма veintidós пишеться разом із наголосом на останньому складі.",
+      "exampleEs": "Tengo veintidós años.",
+      "exampleUk": "Мені двадцять два роки.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cantidad"
+    },
+    {
+      "id": "A1-03-Q14",
+      "topicId": "A1-03",
+      "level": "A1",
+      "conceptIds": [
+        "hundreds"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яке речення правильно називає кількість у 105 книжок?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hay ciento cincuenta libros."
+        },
+        {
+          "id": "b",
+          "text": "Hay cien cinco libros."
+        },
+        {
+          "id": "c",
+          "text": "Hay cientos cinco libros."
+        },
+        {
+          "id": "d",
+          "text": "Hay ciento cinco libros."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "У числах від 101 до 199 уживають ciento, після якого називають решту.",
+      "exampleEs": "Hay ciento cinco libros.",
+      "exampleUk": "Є сто п’ять книжок.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cantidad"
+    },
+    {
+      "id": "A1-03-Q15",
+      "topicId": "A1-03",
+      "level": "A1",
+      "conceptIds": [
+        "thousand"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як правильно сказати «Приходять дві тисячі людей»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vienen dos mil personas."
+        },
+        {
+          "id": "b",
+          "text": "Vienen dos mil de personas."
+        },
+        {
+          "id": "c",
+          "text": "Vienen dos miles personas."
+        },
+        {
+          "id": "d",
+          "text": "Vienen dos mila personas."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "У точному числі dos mil слово mil не отримує -s, а іменник іде без de.",
+      "exampleEs": "Vienen dos mil personas.",
+      "exampleUk": "Приходять дві тисячі людей.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cantidad"
+    },
+    {
+      "id": "A1-03-Q16",
+      "topicId": "A1-03",
+      "level": "A1",
+      "conceptIds": [
+        "ordinal"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як правильно сказати «Сьогодні мій перший день»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hoy es mi primera día."
+        },
+        {
+          "id": "b",
+          "text": "Hoy es mi primero días."
+        },
+        {
+          "id": "c",
+          "text": "Hoy es mi primero día."
+        },
+        {
+          "id": "d",
+          "text": "Hoy es mi primer día."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Слово primero скорочується до primer перед іменником чоловічого роду однини.",
+      "exampleEs": "Hoy es mi primer día.",
+      "exampleUk": "Сьогодні мій перший день.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cantidad"
+    },
+    {
+      "id": "A1-03-Q17",
+      "topicId": "A1-03",
+      "level": "A1",
+      "conceptIds": [
+        "price"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "— Son dos euros con cincuenta. Яку суму потрібно дати без решти?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,20 €"
+        },
+        {
+          "id": "b",
+          "text": "25,00 €"
+        },
+        {
+          "id": "c",
+          "text": "2,50 €"
+        },
+        {
+          "id": "d",
+          "text": "2,05 €"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Після суми в євро con cincuenta означає п’ятдесят центів.",
+      "exampleEs": "Cuesta dos euros con cincuenta.",
+      "exampleUk": "Це коштує два євро п’ятдесят центів.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cantidad"
+    },
+    {
+      "id": "A1-03-Q18",
+      "topicId": "A1-03",
+      "level": "A1",
+      "conceptIds": [
+        "quantifier"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "Продавець перепитує: «¿Cuántas manzanas?». Ви хочете чотири. Яка відповідь підходить?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un cuarto de hora."
+        },
+        {
+          "id": "b",
+          "text": "Cuarto piso."
+        },
+        {
+          "id": "c",
+          "text": "Cuarenta, por favor."
+        },
+        {
+          "id": "d",
+          "text": "Cuatro, por favor."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "На ¿Cuántas? відповідають кількісним числівником. Cuatro — чотири.",
+      "exampleEs": "Cuatro manzanas, por favor.",
+      "exampleUk": "Чотири яблука, будь ласка.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cantidad"
+    },
+    {
+      "id": "A1-03-Q19",
+      "topicId": "A1-03",
+      "level": "A1",
+      "conceptIds": [
+        "quantity-context"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«El menú cuesta doce euros. La bebida no está incluida. Un vaso de zumo cuesta dos euros». Скільки загалом коштують меню та склянка соку?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 €"
+        },
+        {
+          "id": "b",
+          "text": "14 €"
+        },
+        {
+          "id": "c",
+          "text": "12 €"
+        },
+        {
+          "id": "d",
+          "text": "2 €"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "За меню потрібно сплатити дванадцять євро. Сік у ціну меню не входить, тож додаємо ще два євро й отримуємо чотирнадцять.",
+      "exampleEs": "En total son catorce euros.",
+      "exampleUk": "Загалом це чотирнадцять євро.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cantidad"
+    },
+    {
+      "id": "A1-03-Q20",
+      "topicId": "A1-03",
+      "level": "A1",
+      "conceptIds": [
+        "quantity-context"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«En la caja hay diez lápices. Reparto tres y guardo los demás». Скільки олівців залишається в того, хто їх роздає?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Десять."
+        },
+        {
+          "id": "b",
+          "text": "Три."
+        },
+        {
+          "id": "c",
+          "text": "Тринадцять."
+        },
+        {
+          "id": "d",
+          "text": "Сім."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Reparto tres означає, що три з десяти роздано, а los demás — решта, тобто сім.",
+      "exampleEs": "Guardo siete lápices.",
+      "exampleUk": "Я залишаю в себе сім олівців.",
+      "curriculumReference": "PCIC A1-A2: Nociones generales: cantidad"
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+{
+  "id": "A1-01",
+  "title": "Абетка, правопис і наголос",
+  "objectives": [
+    "Розпізнавати звукове значення буквосполучень.",
+    "Писати слова з тильдою та дієрезою.",
+    "Визначати наголошений склад."
+  ],
+  "theory": "Іспанські слова на голосну, n або s зазвичай мають наголос на передостанньому складі. В інших словах зазвичай наголошений останній склад. Знак наголосу позначає відхилення: café, lápiz. Літера h зазвичай німа. У queso та guitarra літера u не звучить, а в pingüino дві крапки над ü вказують на вимову u. Не ототожнюйте n і ñ: año означає «рік».",
+  "questions": [
+    {
+      "id": "A1-01-Q01",
+      "topicId": "A1-01",
+      "level": "A1",
+      "conceptIds": [
+        "hard-g"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Доповніть назву музичного інструмента: ___itarra.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gu"
+        },
+        {
+          "id": "b",
+          "text": "gü"
+        },
+        {
+          "id": "c",
+          "text": "j"
+        },
+        {
+          "id": "d",
+          "text": "qu"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Перед i сполука gu передає твердий звук /g/, а u у слові guitarra не читають.",
+      "exampleEs": "Toco la guitarra.",
+      "exampleUk": "Я граю на гітарі.",
+      "curriculumReference": "PCIC A1-A2: Ortografía y pronunciación"
+    },
+    {
+      "id": "A1-01-Q02",
+      "topicId": "A1-01",
+      "level": "A1",
+      "conceptIds": [
+        "tilde-final"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Уставте останню літеру в назву напою: caf___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "è"
+        },
+        {
+          "id": "b",
+          "text": "e"
+        },
+        {
+          "id": "c",
+          "text": "ë"
+        },
+        {
+          "id": "d",
+          "text": "é"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Café має наголос на останньому складі всупереч загальному правилу для слів на голосну.",
+      "exampleEs": "Un café, por favor.",
+      "exampleUk": "Одну каву, будь ласка.",
+      "curriculumReference": "PCIC A1-A2: Ortografía y pronunciación"
+    },
+    {
+      "id": "A1-01-Q03",
+      "topicId": "A1-01",
+      "level": "A1",
+      "conceptIds": [
+        "letter-enye"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Доповніть слово зі значенням «осінь»: oto___o.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ni"
+        },
+        {
+          "id": "b",
+          "text": "ll"
+        },
+        {
+          "id": "c",
+          "text": "ñ"
+        },
+        {
+          "id": "d",
+          "text": "n"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "У слові otoño між голосними пишеться одна літера ñ.",
+      "exampleEs": "En otoño llueve.",
+      "exampleUk": "Восени дощить.",
+      "curriculumReference": "PCIC A1-A2: Ortografía y pronunciación"
+    },
+    {
+      "id": "A1-01-Q04",
+      "topicId": "A1-01",
+      "level": "A1",
+      "conceptIds": [
+        "silent-h"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Доповніть назву дня тижня, що йде після середи: ___ueves.",
+      "options": [
+        {
+          "id": "a",
+          "text": "y"
+        },
+        {
+          "id": "b",
+          "text": "j"
+        },
+        {
+          "id": "c",
+          "text": "h"
+        },
+        {
+          "id": "d",
+          "text": "g"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Четвер іспанською jueves. Початковий приголосний цього слова перед u пишуть j.",
+      "exampleEs": "El jueves descanso.",
+      "exampleUk": "У четвер я відпочиваю.",
+      "curriculumReference": "PCIC A1-A2: Ortografía y pronunciación"
+    },
+    {
+      "id": "A1-01-Q05",
+      "topicId": "A1-01",
+      "level": "A1",
+      "conceptIds": [
+        "dieresis"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "У слові «пінгвін» оберіть пропущену літеру: ping___ino.",
+      "options": [
+        {
+          "id": "a",
+          "text": "i"
+        },
+        {
+          "id": "b",
+          "text": "u"
+        },
+        {
+          "id": "c",
+          "text": "ú"
+        },
+        {
+          "id": "d",
+          "text": "ü"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "У güi дві крапки показують, що u треба вимовити.",
+      "exampleEs": "El pingüino nada.",
+      "exampleUk": "Пінгвін плаває.",
+      "curriculumReference": "PCIC A1-A2: Ortografía y pronunciación"
+    },
+    {
+      "id": "A1-01-Q06",
+      "topicId": "A1-01",
+      "level": "A1",
+      "conceptIds": [
+        "letter-enye"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Один рік».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un año."
+        },
+        {
+          "id": "b",
+          "text": "Un día."
+        },
+        {
+          "id": "c",
+          "text": "Un ano."
+        },
+        {
+          "id": "d",
+          "text": "Un mes."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Año з ñ означає «рік». Заміна ñ на n змінює слово та його значення.",
+      "exampleEs": "Un año.",
+      "exampleUk": "Один рік.",
+      "curriculumReference": "PCIC A1-A2: Ortografía y pronunciación"
+    },
+    {
+      "id": "A1-01-Q07",
+      "topicId": "A1-01",
+      "level": "A1",
+      "conceptIds": [
+        "tilde-diacritic"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Так, звісно».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sí, claro."
+        },
+        {
+          "id": "b",
+          "text": "Sin azúcar."
+        },
+        {
+          "id": "c",
+          "text": "No, claro."
+        },
+        {
+          "id": "d",
+          "text": "Si llueve."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Стверджувальне sí пишуть із наголосом, а сполучник si означає «якщо».",
+      "exampleEs": "Sí, claro.",
+      "exampleUk": "Так, звісно.",
+      "curriculumReference": "PCIC A1-A2: Ortografía y pronunciación"
+    },
+    {
+      "id": "A1-01-Q08",
+      "topicId": "A1-01",
+      "level": "A1",
+      "conceptIds": [
+        "silent-h"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Привіт, Ано!»",
+      "options": [
+        {
+          "id": "a",
+          "text": "¡Adiós, Ana!"
+        },
+        {
+          "id": "b",
+          "text": "¡Ola, Ana!"
+        },
+        {
+          "id": "c",
+          "text": "¡Hasta mañana, Ana!"
+        },
+        {
+          "id": "d",
+          "text": "¡Hola, Ana!"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Привітання hola пишуть із німою h. Іменник ola означає «хвиля».",
+      "exampleEs": "¡Hola, Ana!",
+      "exampleUk": "Привіт, Ано!",
+      "curriculumReference": "PCIC A1-A2: Ortografía y pronunciación"
+    },
+    {
+      "id": "A1-01-Q09",
+      "topicId": "A1-01",
+      "level": "A1",
+      "conceptIds": [
+        "tilde-diacritic"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Чай з лимоном».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Te con limón."
+        },
+        {
+          "id": "b",
+          "text": "Café con leche."
+        },
+        {
+          "id": "c",
+          "text": "Té con limón."
+        },
+        {
+          "id": "d",
+          "text": "Pan con limón."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Назва напою té має графічний наголос, який відрізняє її від займенника te.",
+      "exampleEs": "Té con limón.",
+      "exampleUk": "Чай з лимоном.",
+      "curriculumReference": "PCIC A1-A2: Ortografía y pronunciación"
+    },
+    {
+      "id": "A1-01-Q10",
+      "topicId": "A1-01",
+      "level": "A1",
+      "conceptIds": [
+        "spelling"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «¿Cómo se escribe?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Скільки це коштує?"
+        },
+        {
+          "id": "b",
+          "text": "Як це пишеться?"
+        },
+        {
+          "id": "c",
+          "text": "Де це продають?"
+        },
+        {
+          "id": "d",
+          "text": "Коли це буде?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Питання зі зворотом se escribe стосується написання слова.",
+      "exampleEs": "¿Cómo se escribe?",
+      "exampleUk": "Як це пишеться?",
+      "curriculumReference": "PCIC A1-A2: Ortografía y pronunciación"
+    },
+    {
+      "id": "A1-01-Q11",
+      "topicId": "A1-01",
+      "level": "A1",
+      "conceptIds": [
+        "letter-name"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Mi apellido empieza por jota».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Моє ім’я закінчується на j."
+        },
+        {
+          "id": "b",
+          "text": "Моє прізвище має одну літеру."
+        },
+        {
+          "id": "c",
+          "text": "Моє прізвище починається на j."
+        },
+        {
+          "id": "d",
+          "text": "Моє прізвище починається на g."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Jota — іспанська назва літери j, а empieza por вказує на початок.",
+      "exampleEs": "Mi apellido empieza por jota.",
+      "exampleUk": "Моє прізвище починається на j.",
+      "curriculumReference": "PCIC A1-A2: Ortografía y pronunciación"
+    },
+    {
+      "id": "A1-01-Q12",
+      "topicId": "A1-01",
+      "level": "A1",
+      "conceptIds": [
+        "spelling"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Se escribe con dos erres».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Це слово має два склади."
+        },
+        {
+          "id": "b",
+          "text": "Це вимовляється двічі."
+        },
+        {
+          "id": "c",
+          "text": "Це пишеться з двома e."
+        },
+        {
+          "id": "d",
+          "text": "Це пишеться з двома r."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Erre — назва літери r. Dos erres означає, що в написанні слова є дві літери r. Наприклад, у perro вони стоять поруч.",
+      "exampleEs": "Se escribe con dos erres.",
+      "exampleUk": "Це пишеться з двома r.",
+      "curriculumReference": "PCIC A1-A2: Ortografía y pronunciación"
+    },
+    {
+      "id": "A1-01-Q13",
+      "topicId": "A1-01",
+      "level": "A1",
+      "conceptIds": [
+        "stress"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "У якому реченні виділене великими літерами слово має наголос на першому складі?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La MESA es baja."
+        },
+        {
+          "id": "b",
+          "text": "Mi RELOJ es nuevo."
+        },
+        {
+          "id": "c",
+          "text": "Necesito PAPEL."
+        },
+        {
+          "id": "d",
+          "text": "Voy al HOTEL."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Mesa закінчується голосною, має два склади й наголос на передостанньому: ME-sa.",
+      "exampleEs": "La mesa es baja.",
+      "exampleUk": "Стіл низький.",
+      "curriculumReference": "PCIC A1-A2: Ortografía y pronunciación"
+    },
+    {
+      "id": "A1-01-Q14",
+      "topicId": "A1-01",
+      "level": "A1",
+      "conceptIds": [
+        "hard-k"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "У якому реченні виділене великими літерами слово містить німу u?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La PUERTA está abierta."
+        },
+        {
+          "id": "b",
+          "text": "El QUESO está frío."
+        },
+        {
+          "id": "c",
+          "text": "El pan está BUENO."
+        },
+        {
+          "id": "d",
+          "text": "Aquí tiene la CUENTA."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "У QUESO буквосполучення qu перед e позначає звук /k/. У PUERTA, BUENO й CUENTA літера u вимовляється.",
+      "exampleEs": "Comemos queso.",
+      "exampleUk": "Ми їмо сир.",
+      "curriculumReference": "PCIC A1-A2: Ortografía y pronunciación"
+    },
+    {
+      "id": "A1-01-Q15",
+      "topicId": "A1-01",
+      "level": "A1",
+      "conceptIds": [
+        "tilde-final"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "У якому реченні правильно написані назва столиці Іспанії та назва мови?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En Madrid hablo españól."
+        },
+        {
+          "id": "b",
+          "text": "En Madríd hablo español."
+        },
+        {
+          "id": "c",
+          "text": "En Madrid hablo español."
+        },
+        {
+          "id": "d",
+          "text": "En Madríd hablo españól."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Madrid та español закінчуються на приголосні d і l. В обох наголошено останній склад за загальним правилом.",
+      "exampleEs": "Madrid es la capital de España.",
+      "exampleUk": "Мадрид — столиця Іспанії.",
+      "curriculumReference": "PCIC A1-A2: Ortografía y pronunciación"
+    },
+    {
+      "id": "A1-01-Q16",
+      "topicId": "A1-01",
+      "level": "A1",
+      "conceptIds": [
+        "double-r"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яке речення правильно передає зміст «Собака спить»? Зверніть увагу на одну та подвійну r.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El coro duerme."
+        },
+        {
+          "id": "b",
+          "text": "El corro duerme."
+        },
+        {
+          "id": "c",
+          "text": "El perro duerme."
+        },
+        {
+          "id": "d",
+          "text": "Pero duerme."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Іменник perro означає «собака». Між голосними сильний звук r передається через rr. Pero з однією r означає «але».",
+      "exampleEs": "El perro duerme.",
+      "exampleUk": "Собака спить.",
+      "curriculumReference": "PCIC A1-A2: Ortografía y pronunciación"
+    },
+    {
+      "id": "A1-01-Q17",
+      "topicId": "A1-01",
+      "level": "A1",
+      "conceptIds": [
+        "letter-name"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "— ¿Con be o con uve? Ви пояснюєте першу літеру слова Valencia. Що відповісти?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Con dos bes."
+        },
+        {
+          "id": "b",
+          "text": "Con uve."
+        },
+        {
+          "id": "c",
+          "text": "Con be."
+        },
+        {
+          "id": "d",
+          "text": "Con hache."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Valencia починається на v, її назва в Іспанії — uve.",
+      "exampleEs": "Valencia se escribe con uve.",
+      "exampleUk": "Валенсія пишеться з v.",
+      "curriculumReference": "PCIC A1-A2: Ortografía y pronunciación"
+    },
+    {
+      "id": "A1-01-Q18",
+      "topicId": "A1-01",
+      "level": "A1",
+      "conceptIds": [
+        "interrogative-mark"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "Ви записуєте запитання «Де?». Який запис містить обидва знаки питання та правильний наголос?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Dónde?"
+        },
+        {
+          "id": "b",
+          "text": "Dónde?"
+        },
+        {
+          "id": "c",
+          "text": "¿Donde?"
+        },
+        {
+          "id": "d",
+          "text": "¡Dónde!"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Пряме запитання обрамлюють знаками ¿ та ?, а питальний прислівник dónde має наголос.",
+      "exampleEs": "¿Dónde está León?",
+      "exampleUk": "Де розташований Леон?",
+      "curriculumReference": "PCIC A1-A2: Ortografía y pronunciación"
+    },
+    {
+      "id": "A1-01-Q19",
+      "topicId": "A1-01",
+      "level": "A1",
+      "conceptIds": [
+        "silent-h"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Mi nombre es Hugo. Empieza por hache, pero esa letra no suena». Що Уго каже про першу літеру свого імені?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Вона стоїть після u."
+        },
+        {
+          "id": "b",
+          "text": "Її пишуть, але не вимовляють."
+        },
+        {
+          "id": "c",
+          "text": "Її вимовляють двічі."
+        },
+        {
+          "id": "d",
+          "text": "Вона позначає наголос."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Hache називає літеру h. No suena означає, що вона не звучить.",
+      "exampleEs": "Hugo empieza por hache.",
+      "exampleUk": "Ім’я Уго починається з h.",
+      "curriculumReference": "PCIC A1-A2: Ortografía y pronunciación"
+    },
+    {
+      "id": "A1-01-Q20",
+      "topicId": "A1-01",
+      "level": "A1",
+      "conceptIds": [
+        "stress"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Escribo dos palabras: sábado y domingo. Solo la primera lleva tilde». Яке зі слів у записці має графічний наголос?",
+      "options": [
+        {
+          "id": "a",
+          "text": "domingo"
+        },
+        {
+          "id": "b",
+          "text": "Жодне"
+        },
+        {
+          "id": "c",
+          "text": "Обидва"
+        },
+        {
+          "id": "d",
+          "text": "sábado"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "У sábado наголошено третій склад від кінця. Такі слова завжди мають графічний наголос.",
+      "exampleEs": "El sábado estudio español.",
+      "exampleUk": "У суботу я вивчаю іспанську.",
+      "curriculumReference": "PCIC A1-A2: Ortografía y pronunciación"
+    }
+  ]
+}

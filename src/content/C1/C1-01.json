@@ -1,0 +1,691 @@
+{
+  "id": "C1-01",
+  "title": "Час і спосіб у складному реченні",
+  "objectives": [
+    "Визначати часову точку відліку",
+    "Розрізняти твердження, припущення та нереалізовану умову"
+  ],
+  "theory": "Спершу знайдіть точку відліку. У No sabía que ya habían cerrado закриття передує моментові, коли людина про нього ще не знала. У Buscaba a alguien que supiera coser йдеться про пошук людини з потрібною навичкою. Для уявного порівняння після como si вживайте imperfecto de subjuntivo (habla como si lo supiera) або pluscuamperfecto de subjuntivo (habla como si lo hubiera visto). Часта помилка — переносити condicional з головної частини в підрядну умову: Si lo hubiera visto, te habría avisado.",
+  "questions": [
+    {
+      "id": "C1-01-Q01",
+      "topicId": "C1-01",
+      "level": "C1",
+      "conceptIds": [
+        "counterfactual-past"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Si me lo ___ ayer, ahora llevaría el original conmigo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hubieras advertido"
+        },
+        {
+          "id": "b",
+          "text": "advertirías"
+        },
+        {
+          "id": "c",
+          "text": "hayas advertido"
+        },
+        {
+          "id": "d",
+          "text": "habrías advertido"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Нереалізоване попередження стосується вчора, а його уявний наслідок — тепер. У підрядній умові потрібен pluscuamperfecto de subjuntivo.",
+      "exampleEs": "Si me lo hubieras advertido ayer, ahora llevaría el original conmigo.",
+      "exampleUk": "Якби ти мене вчора попередив, оригінал зараз був би зі мною.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-01-Q02",
+      "topicId": "C1-01",
+      "level": "C1",
+      "conceptIds": [
+        "future-temporal-clause"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Te devolveré el expediente en cuanto ___ de consultarlo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "terminaré"
+        },
+        {
+          "id": "b",
+          "text": "terminaba"
+        },
+        {
+          "id": "c",
+          "text": "terminé"
+        },
+        {
+          "id": "d",
+          "text": "termine"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "En cuanto вводить очікувану дію, після якої відбудеться повернення. Для неї вживають presente de subjuntivo.",
+      "exampleEs": "Te devolveré el expediente en cuanto termine de consultarlo.",
+      "exampleUk": "Я поверну тобі справу, щойно закінчу її переглядати.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-01-Q03",
+      "topicId": "C1-01",
+      "level": "C1",
+      "conceptIds": [
+        "counterfactual-comparison"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Describe la batalla como si él mismo la ___ en 1808.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ha presenciado"
+        },
+        {
+          "id": "b",
+          "text": "presenciará"
+        },
+        {
+          "id": "c",
+          "text": "presencia"
+        },
+        {
+          "id": "d",
+          "text": "hubiera presenciado"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Como si вводить уявне порівняння. Битва відбулася раніше за опис, тому доречна складена форма минулого.",
+      "exampleEs": "Describe la batalla como si él mismo la hubiera presenciado en 1808.",
+      "exampleUk": "Він описує битву, наче сам бачив її 1808 року.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-01-Q04",
+      "topicId": "C1-01",
+      "level": "C1",
+      "conceptIds": [
+        "past-anteriority"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Al abrir el archivo descubrí que alguien ya lo ___ la víspera.",
+      "options": [
+        {
+          "id": "a",
+          "text": "modificará"
+        },
+        {
+          "id": "b",
+          "text": "había modificado"
+        },
+        {
+          "id": "c",
+          "text": "habrá de modificar"
+        },
+        {
+          "id": "d",
+          "text": "está por modificar"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "La víspera означає «напередодні». Había modificado показує, що зміна файла передувала його відкриттю в минулому.",
+      "exampleEs": "Al abrir el archivo descubrí que alguien ya lo había modificado la víspera.",
+      "exampleUk": "Відкривши файл, я виявила, що хтось змінив його ще напередодні.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-01-Q05",
+      "topicId": "C1-01",
+      "level": "C1",
+      "conceptIds": [
+        "past-purpose"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Cerraron las persianas para que los reflejos no ___ a los espectadores durante aquella sesión.",
+      "options": [
+        {
+          "id": "a",
+          "text": "molestarán"
+        },
+        {
+          "id": "b",
+          "text": "molestaran"
+        },
+        {
+          "id": "c",
+          "text": "molestaron"
+        },
+        {
+          "id": "d",
+          "text": "habían molestado"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Para que виражає мету, а закриття й сеанс належать до минулого. Molestaran узгоджує спосіб і час.",
+      "exampleEs": "Cerraron las persianas para que los reflejos no molestaran a los espectadores durante aquella sesión.",
+      "exampleUk": "Жалюзі закрили, щоб відблиски не заважали глядачам під час того сеансу.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-01-Q06",
+      "topicId": "C1-01",
+      "level": "C1",
+      "conceptIds": [
+        "past-posteriority"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Того дня вона пообіцяла, що повернеться через місяць.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aquel día negó haber vuelto un mes antes."
+        },
+        {
+          "id": "b",
+          "text": "Aquel día prometió que volvería al cabo de un mes."
+        },
+        {
+          "id": "c",
+          "text": "Aquel día lamentó haber vuelto hacía un mes."
+        },
+        {
+          "id": "d",
+          "text": "Aquel día prometió que ya había vuelto."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Volvería передає майбутню дію з погляду минулого моменту обіцянки.",
+      "exampleEs": "Aquel día prometió que volvería al cabo de un mes.",
+      "exampleUk": "Того дня вона пообіцяла, що повернеться через місяць.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-01-Q07",
+      "topicId": "C1-01",
+      "level": "C1",
+      "conceptIds": [
+        "unasserted-relative"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Ми шукали когось, хто міг би перекласти цей напис.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Buscábamos a alguien que pudiera traducir esa inscripción."
+        },
+        {
+          "id": "b",
+          "text": "Sabíamos quién había traducido esa inscripción."
+        },
+        {
+          "id": "c",
+          "text": "Buscábamos la inscripción que alguien había traducido."
+        },
+        {
+          "id": "d",
+          "text": "Encontramos al traductor que había escrito esa inscripción."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Невизначена особа й потрібна здатність пояснюють pudiera у відносному реченні.",
+      "exampleEs": "Buscábamos a alguien que pudiera traducir esa inscripción.",
+      "exampleUk": "Ми шукали когось, хто міг би перекласти цей напис.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-01-Q08",
+      "topicId": "C1-01",
+      "level": "C1",
+      "conceptIds": [
+        "completed-subjunctive"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Мене тішить, що ти вже подав апеляцію.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me alegra que ya hayas presentado el recurso."
+        },
+        {
+          "id": "b",
+          "text": "Me alegra que vayas a presentar el recurso mañana."
+        },
+        {
+          "id": "c",
+          "text": "Me alegra presentar yo el recurso por ti."
+        },
+        {
+          "id": "d",
+          "text": "Me alegraría que retiraras el recurso."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Hayas presentado передає завершену дію, яку мовець тепер оцінює емоційно.",
+      "exampleEs": "Me alegra que ya hayas presentado el recurso.",
+      "exampleUk": "Мене тішить, що ти вже подав апеляцію.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-01-Q09",
+      "topicId": "C1-01",
+      "level": "C1",
+      "conceptIds": [
+        "past-deadline"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «До того як ми прийшли, голосування вже закінчилося.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cuando empezamos a votar, todos llegaron."
+        },
+        {
+          "id": "b",
+          "text": "La votación terminó mucho después de que llegáramos."
+        },
+        {
+          "id": "c",
+          "text": "Llegamos para que la votación pudiera empezar."
+        },
+        {
+          "id": "d",
+          "text": "Para cuando llegamos, la votación ya había terminado."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Había terminado показує, що кінець голосування передував нашому приходу.",
+      "exampleEs": "Para cuando llegamos, la votación ya había terminado.",
+      "exampleUk": "До того як ми прийшли, голосування вже закінчилося.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-01-Q10",
+      "topicId": "C1-01",
+      "level": "C1",
+      "conceptIds": [
+        "epistemic-future-perfect"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «No está el paquete. Se lo habrá llevado el portero.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Пакунка немає. Консьєрж мусить забрати його завтра."
+        },
+        {
+          "id": "b",
+          "text": "Консьєрж заперечив, що забирав пакунок."
+        },
+        {
+          "id": "c",
+          "text": "Пакунка немає. Мабуть, його забрав консьєрж."
+        },
+        {
+          "id": "d",
+          "text": "Пакунок точно ще в консьєржа."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Futuro compuesto тут виражає здогад про вже завершену дію.",
+      "exampleEs": "No está el paquete. Se lo habrá llevado el portero.",
+      "exampleUk": "Пакунка немає. Мабуть, його забрав консьєрж.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-01-Q11",
+      "topicId": "C1-01",
+      "level": "C1",
+      "conceptIds": [
+        "negative-belief"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «No creía que ya hubieran publicado las actas.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я наказала негайно опублікувати протоколи."
+        },
+        {
+          "id": "b",
+          "text": "Я знала, що протоколи видали раніше."
+        },
+        {
+          "id": "c",
+          "text": "Я не вважала, що протоколи вже опублікували."
+        },
+        {
+          "id": "d",
+          "text": "Я не вірила, що протоколи колись опублікують."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Hubieran publicado відносить можливу публікацію до часу перед минулим переконанням.",
+      "exampleEs": "No creía que ya hubieran publicado las actas.",
+      "exampleUk": "Я не вважала, що протоколи вже опублікували.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-01-Q12",
+      "topicId": "C1-01",
+      "level": "C1",
+      "conceptIds": [
+        "reproach-perfect"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Podrías habérmelo dicho antes.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Можливо, я скажу тобі про це згодом."
+        },
+        {
+          "id": "b",
+          "text": "Ти міг би сказати мені це раніше."
+        },
+        {
+          "id": "c",
+          "text": "Ти зможеш сказати мені про це завтра."
+        },
+        {
+          "id": "d",
+          "text": "Ти, певно, розповів мені про це заздалегідь."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Condicional із перфектним інфінітивом представляє змарновану можливість і може передавати докір.",
+      "exampleEs": "Podrías habérmelo dicho antes.",
+      "exampleUk": "Ти міг би сказати мені це раніше.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-01-Q13",
+      "topicId": "C1-01",
+      "level": "C1",
+      "conceptIds": [
+        "concessive-future"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яке речення передає рішення їхати навіть за можливої негоди завтра?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aunque mañana llueva, iremos."
+        },
+        {
+          "id": "b",
+          "text": "Ayer llovió tanto que no fuimos."
+        },
+        {
+          "id": "c",
+          "text": "Iremos porque mañana hará sol."
+        },
+        {
+          "id": "d",
+          "text": "Solo iremos si no llueve."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Aunque з llueva подає дощ як можливу обставину, що не змінює рішення.",
+      "exampleEs": "Aunque mañana llueva, iremos.",
+      "exampleUk": "Навіть якщо завтра піде дощ, ми поїдемо.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-01-Q14",
+      "topicId": "C1-01",
+      "level": "C1",
+      "conceptIds": [
+        "factual-cause"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яке речення стверджує причину скасування концерту як факт?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se suspendió el concierto porque falló el sonido."
+        },
+        {
+          "id": "b",
+          "text": "Se suspendió el concierto para que revisaran el sonido."
+        },
+        {
+          "id": "c",
+          "text": "Quizá se suspendiera el concierto por el sonido."
+        },
+        {
+          "id": "d",
+          "text": "De fallar el sonido, se suspendería el concierto."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Porque з falló повідомляє реальну причину. Мета ремонту або припущення такого твердження не містять.",
+      "exampleEs": "Se suspendió el concierto porque falló el sonido.",
+      "exampleUk": "Концерт скасували, бо зламалася звукова система.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-01-Q15",
+      "topicId": "C1-01",
+      "level": "C1",
+      "conceptIds": [
+        "past-unfulfilled-wish"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Як висловити жаль про остаточно пропущену вчора зустріч?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¡Ojalá pueda ir mañana!"
+        },
+        {
+          "id": "b",
+          "text": "Espero llegar a la reunión a tiempo."
+        },
+        {
+          "id": "c",
+          "text": "¡Ojalá hubiera ido a la reunión!"
+        },
+        {
+          "id": "d",
+          "text": "Quiero que convoquen otra reunión."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Ojalá з hubiera ido повертає уявне бажання до минулого, яке вже не змінити.",
+      "exampleEs": "¡Ojalá hubiera ido a la reunión!",
+      "exampleUk": "Якби ж я пішла на ту зустріч!",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-01-Q16",
+      "topicId": "C1-01",
+      "level": "C1",
+      "conceptIds": [
+        "iterative-temporal"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яка фраза описує реальну повторювану дію в дитинстві?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si mañana nieva, saldremos al patio."
+        },
+        {
+          "id": "b",
+          "text": "Saldremos al patio en cuanto nieve."
+        },
+        {
+          "id": "c",
+          "text": "Cada vez que nevaba, salíamos al patio."
+        },
+        {
+          "id": "d",
+          "text": "Ojalá nevara para poder salir."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Дві форми imperfecto вказують на звичний збіг подій у минулому.",
+      "exampleEs": "Cada vez que nevaba, salíamos al patio.",
+      "exampleUk": "Щоразу, коли падав сніг, ми виходили на подвір’я.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-01-Q17",
+      "topicId": "C1-01",
+      "level": "C1",
+      "conceptIds": [
+        "reported-request"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "Редактор переказує вчорашнє прохання авторки не розголошувати розв’язку. Що він скаже?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me aseguró que ya había revelado el desenlace."
+        },
+        {
+          "id": "b",
+          "text": "Me preguntó quién había revelado el desenlace."
+        },
+        {
+          "id": "c",
+          "text": "Me prometió que ella revelaría el desenlace."
+        },
+        {
+          "id": "d",
+          "text": "Me pidió que no revelara el desenlace."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Pedir que вводить прохання в субхунтиві. Me pidió визначає минулу часову перспективу.",
+      "exampleEs": "Me pidió que no revelara el desenlace.",
+      "exampleUk": "Вона попросила мене не розкривати розв’язки.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-01-Q18",
+      "topicId": "C1-01",
+      "level": "C1",
+      "conceptIds": [
+        "past-conjecture"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "«¿Por qué no vino Ana anoche?» Дайте обережне припущення про її стан у той час.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estará aquí mañana."
+        },
+        {
+          "id": "b",
+          "text": "Estaba cansada, lo sé de primera mano."
+        },
+        {
+          "id": "c",
+          "text": "Estaría cansada."
+        },
+        {
+          "id": "d",
+          "text": "Que venga descansada."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Estaría може виражати припущення про минулий стан. Lo sé стверджувало б достовірність.",
+      "exampleEs": "Estaría cansada.",
+      "exampleUk": "Мабуть, вона була втомлена.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-01-Q19",
+      "topicId": "C1-01",
+      "level": "C1",
+      "conceptIds": [
+        "past-planned-event"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "Прочитайте уривок. «En enero la directora anunció que dejaría la empresa en junio, una vez presentado el plan de expansión. Cuando hizo el anuncio, el consejo ya había contratado a su sustituta. En mayo, al suspenderse la expansión, renegociaron el relevo. La directora acabó quedándose y la sustituta pasó a dirigir otra filial. Al reconstruir la cronología, el periódico mantuvo la referencia al anuncio de enero, pero añadió los hechos de mayo.»\n\nЧому редакція може залишити у переказі dejaría після уточнення подій травня?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Форма розташовує відхід до січневого оголошення, а травневе уточнення пояснює, чому він лишився поза звітом."
+        },
+        {
+          "id": "b",
+          "text": "Форма виражає нинішнє припущення журналістів про те, що директорка могла звільнитися в червні."
+        },
+        {
+          "id": "c",
+          "text": "Форма підтверджує виконання плану, а травневі події стосуються лише нового місця роботи наступниці."
+        },
+        {
+          "id": "d",
+          "text": "Форма розташовує запланований відхід після січневого оголошення, і подальша зміна плану цьому не суперечить."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Dejaría виражає майбутнє з погляду минулого anunció. У січні йшлося про запланований відхід, а acabó quedándose прямо встановлює, що директорка залишилася. Ці відомості стосуються різних моментів.",
+      "exampleEs": "En enero anunció que se marcharía, pero en mayo decidió quedarse.",
+      "exampleUk": "У січні вона повідомила, що піде, але в травні вирішила залишитися.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    },
+    {
+      "id": "C1-01-Q20",
+      "topicId": "C1-01",
+      "level": "C1",
+      "conceptIds": [
+        "concessive-background"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "Прочитайте уривок. «El informe confirma que el recorrido en tren dura tres horas más que el trayecto por carretera. No discuto ese cálculo. Aunque sea más largo, sigue siendo mi primera opción: puedo aprovechar el tiempo para trabajar y llego directamente al centro. Si al final se cancelara la conexión, entonces sí me plantearía ir en coche. Por ahora mantengo la reserva.»\n\nЯку роль відіграє sea в аргументації автора?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Воно показує, що автор сумнівається в розрахунку часу так само, як у можливості скасування рейсу."
+        },
+        {
+          "id": "b",
+          "text": "Воно відсуває вже прийнятий факт про тривалість на другий план, тоді як скасування рейсу автор подає як гіпотезу."
+        },
+        {
+          "id": "c",
+          "text": "Воно пом’якшує прогноз тривалості, адже автор вважає поїзд і авто однаково швидкими."
+        },
+        {
+          "id": "d",
+          "text": "Воно означає, що автор визнає тривалість аргументом на користь авто і тому вже відмовився від бронювання."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Перші два речення встановлюють факт. У допустовій частині sea подає його як чинник, що не змінює вибору. Натомість si al final se cancelara вводить гіпотетичну обставину, здатну змінити рішення.",
+      "exampleEs": "Aunque el plazo sea breve, tenemos personal suficiente para cumplirlo.",
+      "exampleUk": "Хоча строк короткий, у нас достатньо працівників, щоб вкластися в нього.",
+      "curriculumReference": "PCIC C1–C2 · Gramática"
+    }
+  ]
+}

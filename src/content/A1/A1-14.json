@@ -1,0 +1,692 @@
+{
+  "id": "A1-14",
+  "title": "Gustar та особисті вподобання",
+  "objectives": [
+    "Розрізняти gusta і gustan.",
+    "Називати людину, якій щось подобається.",
+    "Висловлювати згоду й незгоду щодо смаків."
+  ],
+  "theory": "У реченні Me gusta el mar підмет — el mar. Тому з множиною вживають gustan: Me gustan las olas. Інфінітив потребує однини: Nos gusta nadar. Особу позначають me, te, le, nos, os, les. Навіть після уточнення A Marta потрібен займенник le. Щоб погодитися з позитивною оцінкою, кажуть A mí también, із негативною — A mí tampoco.",
+  "questions": [
+    {
+      "id": "A1-14-Q01",
+      "topicId": "A1-14",
+      "level": "A1",
+      "conceptIds": [
+        "gustar-number"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "A Jaime le ___ las aceitunas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gusta"
+        },
+        {
+          "id": "b",
+          "text": "gustas"
+        },
+        {
+          "id": "c",
+          "text": "gustan"
+        },
+        {
+          "id": "d",
+          "text": "gusto"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Граматичний підмет las aceitunas у множині, тому потрібне gustan.",
+      "exampleEs": "A Jaime le gustan las aceitunas.",
+      "exampleUk": "Хайме подобаються оливки.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos con pronombre de objeto indirecto; funciones, expresar gustos"
+    },
+    {
+      "id": "A1-14-Q02",
+      "topicId": "A1-14",
+      "level": "A1",
+      "conceptIds": [
+        "gustar-infinitive"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Nos ___ pasear después de cenar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gustan"
+        },
+        {
+          "id": "b",
+          "text": "gustamos"
+        },
+        {
+          "id": "c",
+          "text": "gusta"
+        },
+        {
+          "id": "d",
+          "text": "gustáis"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Інфінітив pasear виступає підметом і вимагає однини: gusta.",
+      "exampleEs": "Nos gusta pasear después de cenar.",
+      "exampleUk": "Нам подобається гуляти після вечері.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos con pronombre de objeto indirecto; funciones, expresar gustos"
+    },
+    {
+      "id": "A1-14-Q03",
+      "topicId": "A1-14",
+      "level": "A1",
+      "conceptIds": [
+        "gustar-pronoun"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "A vosotras ___ gusta este barrio.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nos"
+        },
+        {
+          "id": "b",
+          "text": "les"
+        },
+        {
+          "id": "c",
+          "text": "os"
+        },
+        {
+          "id": "d",
+          "text": "te"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Для vosotras потрібний ненаголошений займенник os.",
+      "exampleEs": "A vosotras os gusta este barrio.",
+      "exampleUk": "Вам подобається цей район.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos con pronombre de objeto indirecto; funciones, expresar gustos"
+    },
+    {
+      "id": "A1-14-Q04",
+      "topicId": "A1-14",
+      "level": "A1",
+      "conceptIds": [
+        "gustar-pronoun"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "A mis abuelos ___ encanta el teatro. Узгодьте займенник із множиною abuelos за стандартною письмовою нормою.",
+      "options": [
+        {
+          "id": "a",
+          "text": "le"
+        },
+        {
+          "id": "b",
+          "text": "se"
+        },
+        {
+          "id": "c",
+          "text": "les"
+        },
+        {
+          "id": "d",
+          "text": "nos"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "A mis abuelos називає двох людей. Їм відповідає les, а театр як підмет залишається в однині.",
+      "exampleEs": "A mis abuelos les encanta el teatro.",
+      "exampleUk": "Мої дідусь і бабуся обожнюють театр.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos con pronombre de objeto indirecto; funciones, expresar gustos"
+    },
+    {
+      "id": "A1-14-Q05",
+      "topicId": "A1-14",
+      "level": "A1",
+      "conceptIds": [
+        "gustar-negation"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "A mí ___ me gusta el ruido. Prefiero el silencio. Оберіть звичайне нейтральне заперечення.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ni"
+        },
+        {
+          "id": "b",
+          "text": "no"
+        },
+        {
+          "id": "c",
+          "text": "sin"
+        },
+        {
+          "id": "d",
+          "text": "nunca no"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "У нейтральному запереченні no ставимо перед ненаголошеним займенником me.",
+      "exampleEs": "A mí no me gusta el ruido. Prefiero el silencio.",
+      "exampleUk": "Мені не подобається шум. Я віддаю перевагу тиші.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos con pronombre de objeto indirecto; funciones, expresar gustos"
+    },
+    {
+      "id": "A1-14-Q06",
+      "topicId": "A1-14",
+      "level": "A1",
+      "conceptIds": [
+        "gustar-pronoun"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Тобі подобається ця пісня?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Me gusta esta canción?"
+        },
+        {
+          "id": "b",
+          "text": "¿Te gusta esta canción?"
+        },
+        {
+          "id": "c",
+          "text": "¿Le gusta esta canción a él?"
+        },
+        {
+          "id": "d",
+          "text": "¿Os gusta esta canción?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Тому, до кого звертаються на «ти», відповідає te. Однина canción вимагає gusta.",
+      "exampleEs": "¿Te gusta esta canción?",
+      "exampleUk": "Тобі подобається ця пісня?",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos con pronombre de objeto indirecto; funciones, expresar gustos"
+    },
+    {
+      "id": "A1-14-Q07",
+      "topicId": "A1-14",
+      "level": "A1",
+      "conceptIds": [
+        "gustar-number"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Мені подобаються зелені яблука».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me gusta la manzana roja."
+        },
+        {
+          "id": "b",
+          "text": "Me gustan las manzanas verdes."
+        },
+        {
+          "id": "c",
+          "text": "Nos gustan las manzanas verdes."
+        },
+        {
+          "id": "d",
+          "text": "Me gustan las peras verdes."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Las manzanas verdes позначає зелені яблука у множині, тому дієслово має форму gustan.",
+      "exampleEs": "Me gustan las manzanas verdes.",
+      "exampleUk": "Мені подобаються зелені яблука.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos con pronombre de objeto indirecto; funciones, expresar gustos"
+    },
+    {
+      "id": "A1-14-Q08",
+      "topicId": "A1-14",
+      "level": "A1",
+      "conceptIds": [
+        "gustar-infinitive"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Їй подобається малювати».",
+      "options": [
+        {
+          "id": "a",
+          "text": "A él le gusta dibujar."
+        },
+        {
+          "id": "b",
+          "text": "A ella le gusta bailar."
+        },
+        {
+          "id": "c",
+          "text": "A ellas les gusta dibujar."
+        },
+        {
+          "id": "d",
+          "text": "A ella le gusta dibujar."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "A ella уточнює, що йдеться про неї. Після gusta потрібен інфінітив dibujar.",
+      "exampleEs": "A ella le gusta dibujar.",
+      "exampleUk": "Їй подобається малювати.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos con pronombre de objeto indirecto; funciones, expresar gustos"
+    },
+    {
+      "id": "A1-14-Q09",
+      "topicId": "A1-14",
+      "level": "A1",
+      "conceptIds": [
+        "gustar-intensity"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Нам дуже подобається море».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nos gusta mucho el mar."
+        },
+        {
+          "id": "b",
+          "text": "Os gusta mucho el mar."
+        },
+        {
+          "id": "c",
+          "text": "Nos gusta poco el mar."
+        },
+        {
+          "id": "d",
+          "text": "No nos gusta el mar."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Nos відповідає слову «нам», а mucho посилює ступінь уподобання.",
+      "exampleEs": "Nos gusta mucho el mar.",
+      "exampleUk": "Нам дуже подобається море.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos con pronombre de objeto indirecto; funciones, expresar gustos"
+    },
+    {
+      "id": "A1-14-Q10",
+      "topicId": "A1-14",
+      "level": "A1",
+      "conceptIds": [
+        "gustar-pronoun"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «A Carlos le encanta la cocina italiana».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Карлос обожнює італійську кухню."
+        },
+        {
+          "id": "b",
+          "text": "Карлос готує італійські страви."
+        },
+        {
+          "id": "c",
+          "text": "Італійському кухарю подобається Карлос."
+        },
+        {
+          "id": "d",
+          "text": "Карлос не любить італійську кухню."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Le encanta виражає сильну симпатію. La cocina italiana тут означає італійську кухню.",
+      "exampleEs": "A Carlos le encanta la cocina italiana.",
+      "exampleUk": "Карлос обожнює італійську кухню.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos con pronombre de objeto indirecto; funciones, expresar gustos"
+    },
+    {
+      "id": "A1-14-Q11",
+      "topicId": "A1-14",
+      "level": "A1",
+      "conceptIds": [
+        "gustar-negation"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «A mí tampoco me gusta madrugar».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Мені теж не подобається рано вставати."
+        },
+        {
+          "id": "b",
+          "text": "Мені теж подобається рано вставати."
+        },
+        {
+          "id": "c",
+          "text": "Лише я люблю рано вставати."
+        },
+        {
+          "id": "d",
+          "text": "Мені подобається пізно лягати."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Tampoco приєднує мовця до вже висловленого заперечення. Madrugar — рано вставати.",
+      "exampleEs": "A mí tampoco me gusta madrugar.",
+      "exampleUk": "Мені теж не подобається рано вставати.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos con pronombre de objeto indirecto; funciones, expresar gustos"
+    },
+    {
+      "id": "A1-14-Q12",
+      "topicId": "A1-14",
+      "level": "A1",
+      "conceptIds": [
+        "gustar-intensity"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Me gusta más el invierno que el verano».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Літо мені подобається більше за зиму."
+        },
+        {
+          "id": "b",
+          "text": "Я однаково люблю зиму й літо."
+        },
+        {
+          "id": "c",
+          "text": "Мені зовсім не подобається літо."
+        },
+        {
+          "id": "d",
+          "text": "Зима мені подобається більше за літо."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Más ... que виражає перевагу першого з двох варіантів. Другий теж може подобатися.",
+      "exampleEs": "Me gusta más el invierno que el verano.",
+      "exampleUk": "Зима мені подобається більше за літо.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos con pronombre de objeto indirecto; funciones, expresar gustos"
+    },
+    {
+      "id": "A1-14-Q13",
+      "topicId": "A1-14",
+      "level": "A1",
+      "conceptIds": [
+        "gustar-pronoun"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Оберіть нормативне речення зі значенням «Олені подобається чай».",
+      "options": [
+        {
+          "id": "a",
+          "text": "A Olena le gusta el té."
+        },
+        {
+          "id": "b",
+          "text": "A Olena gusta el té."
+        },
+        {
+          "id": "c",
+          "text": "A Olena se gusta el té."
+        },
+        {
+          "id": "d",
+          "text": "Olena le gustan el té."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "При винесенні a Olena на початок потрібне le. Дієслово узгоджується з el té.",
+      "exampleEs": "A Olena le gusta el té.",
+      "exampleUk": "Олені подобається чай.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos con pronombre de objeto indirecto; funciones, expresar gustos"
+    },
+    {
+      "id": "A1-14-Q14",
+      "topicId": "A1-14",
+      "level": "A1",
+      "conceptIds": [
+        "gustar-number"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Яке речення правильно передає зміст «Моїм дітям подобаються шахи»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A mis hijos les gustan el ajedrez."
+        },
+        {
+          "id": "b",
+          "text": "A mis hijos les gusta el ajedrez."
+        },
+        {
+          "id": "c",
+          "text": "A mis hijos le gustamos el ajedrez."
+        },
+        {
+          "id": "d",
+          "text": "A mis hijos os gusta el ajedrez."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "El ajedrez в однині. Les відсилає до mis hijos, а дієслово має форму gusta.",
+      "exampleEs": "A mis hijos les gusta el ajedrez.",
+      "exampleUk": "Моїм дітям подобаються шахи.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos con pronombre de objeto indirecto; funciones, expresar gustos"
+    },
+    {
+      "id": "A1-14-Q15",
+      "topicId": "A1-14",
+      "level": "A1",
+      "conceptIds": [
+        "gustar-negation"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Де правильно розміщене no у звичайному повідомленні «Тобі не подобається кава»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No te gusta el café."
+        },
+        {
+          "id": "b",
+          "text": "Te no gusta el café."
+        },
+        {
+          "id": "c",
+          "text": "Te gusta no el café."
+        },
+        {
+          "id": "d",
+          "text": "No gusta te el café."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Заперечення no ставимо перед групою te gusta.",
+      "exampleEs": "No te gusta el café.",
+      "exampleUk": "Тобі не подобається кава.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos con pronombre de objeto indirecto; funciones, expresar gustos"
+    },
+    {
+      "id": "A1-14-Q16",
+      "topicId": "A1-14",
+      "level": "A1",
+      "conceptIds": [
+        "gustar-infinitive"
+      ],
+      "difficulty": 1,
+      "type": "grammar",
+      "prompt": "Оберіть правильне запитання з інфінітивом.",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Os gustan cocinar?"
+        },
+        {
+          "id": "b",
+          "text": "¿Os gustáis cocinar?"
+        },
+        {
+          "id": "c",
+          "text": "¿Os gusto cocinar?"
+        },
+        {
+          "id": "d",
+          "text": "¿Os gusta cocinar?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Дія cocinar має значення одного заняття, тому потребує gusta. Os позначає групу співрозмовників.",
+      "exampleEs": "¿Os gusta cocinar?",
+      "exampleUk": "Вам подобається готувати?",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos con pronombre de objeto indirecto; funciones, expresar gustos"
+    },
+    {
+      "id": "A1-14-Q17",
+      "topicId": "A1-14",
+      "level": "A1",
+      "conceptIds": [
+        "gustar-agreement"
+      ],
+      "difficulty": 1,
+      "type": "dialogue",
+      "prompt": "Лола каже: «Me gustan los gatos». Я теж їх люблю. Яка найкоротша природна відповідь?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A mí tampoco."
+        },
+        {
+          "id": "b",
+          "text": "Yo no tengo."
+        },
+        {
+          "id": "c",
+          "text": "A mí nada."
+        },
+        {
+          "id": "d",
+          "text": "A mí también."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "У стверджувальній відповіді про спільне вподобання використовуємо también. A mí повторює роль me.",
+      "exampleEs": "A mí también.",
+      "exampleUk": "Мені теж.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos con pronombre de objeto indirecto; funciones, expresar gustos"
+    },
+    {
+      "id": "A1-14-Q18",
+      "topicId": "A1-14",
+      "level": "A1",
+      "conceptIds": [
+        "gustar-agreement"
+      ],
+      "difficulty": 1,
+      "type": "dialogue",
+      "prompt": "Друг каже «No me gusta correr». Вам, навпаки, бігати подобається. Що відповісти?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A mí tampoco."
+        },
+        {
+          "id": "b",
+          "text": "A mí no."
+        },
+        {
+          "id": "c",
+          "text": "A él tampoco."
+        },
+        {
+          "id": "d",
+          "text": "Pues a mí sí."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Sí протиставляє позитивне вподобання попередньому запереченню. A mí вказує на мовця.",
+      "exampleEs": "Pues a mí sí.",
+      "exampleUk": "А мені подобається.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos con pronombre de objeto indirecto; funciones, expresar gustos"
+    },
+    {
+      "id": "A1-14-Q19",
+      "topicId": "A1-14",
+      "level": "A1",
+      "conceptIds": [
+        "gustar-number"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«A Inés le gustan los museos. A su hermano le gusta la música. A los dos les encanta el cine». Що обоє особливо люблять?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Музеї."
+        },
+        {
+          "id": "b",
+          "text": "Музику."
+        },
+        {
+          "id": "c",
+          "text": "Кіно."
+        },
+        {
+          "id": "d",
+          "text": "Театр."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "A los dos означає «їм обом». Саме з ним у тексті пов’язано el cine.",
+      "exampleEs": "A los dos les encanta el cine.",
+      "exampleUk": "Обоє обожнюють кіно.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos con pronombre de objeto indirecto; funciones, expresar gustos"
+    },
+    {
+      "id": "A1-14-Q20",
+      "topicId": "A1-14",
+      "level": "A1",
+      "conceptIds": [
+        "gustar-infinitive"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Me gusta comer en casa, pero no me gusta cocinar. Normalmente cocina mi pareja». Яке заняття не подобається оповідачеві?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Їсти вдома."
+        },
+        {
+          "id": "b",
+          "text": "Готувати їжу."
+        },
+        {
+          "id": "c",
+          "text": "Їсти разом із партнером."
+        },
+        {
+          "id": "d",
+          "text": "Відпочивати вдома."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Заперечення стоїть лише перед me gusta cocinar, тож стосується приготування їжі.",
+      "exampleEs": "No me gusta cocinar.",
+      "exampleUk": "Мені не подобається готувати.",
+      "curriculumReference": "PCIC A1-A2: Gramática, verbos con pronombre de objeto indirecto; funciones, expresar gustos"
+    }
+  ]
+}

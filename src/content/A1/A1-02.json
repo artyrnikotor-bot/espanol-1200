@@ -1,0 +1,692 @@
+{
+  "id": "A1-02",
+  "title": "Вітання, знайомство й особисті дані",
+  "objectives": [
+    "Вітатися й представлятися.",
+    "Розрізняти ім’я, прізвище, походження та адресу.",
+    "Обирати tú або usted за контекстом."
+  ],
+  "theory": "Для знайомства кажуть Me llamo Ana або Soy Ana. Походження передають через ser de, а місце проживання — через vivir en. У формулярі nombre означає ім’я, apellido — прізвище. У звертанні на tú запитують ¿Cómo te llamas?, на usted — ¿Cómo se llama? Вік указують із tener: Tengo veinte años.",
+  "questions": [
+    {
+      "id": "A1-02-Q01",
+      "topicId": "A1-02",
+      "level": "A1",
+      "conceptIds": [
+        "introduce-self"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "— ¿Cómo te llamas? — Me ___ Luis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "llamas"
+        },
+        {
+          "id": "b",
+          "text": "llamo"
+        },
+        {
+          "id": "c",
+          "text": "llama"
+        },
+        {
+          "id": "d",
+          "text": "llaman"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "У першій особі однини llamarse має форму me llamo.",
+      "exampleEs": "Me llamo Luis García.",
+      "exampleUk": "Мене звати Луїс Гарсія.",
+      "curriculumReference": "PCIC A1-A2: Funciones: saludar y presentarse"
+    },
+    {
+      "id": "A1-02-Q02",
+      "topicId": "A1-02",
+      "level": "A1",
+      "conceptIds": [
+        "origin"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Soy ___ Sevilla. Там я народилася.",
+      "options": [
+        {
+          "id": "a",
+          "text": "por"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "a"
+        },
+        {
+          "id": "d",
+          "text": "en"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Для вказівки на походження після ser ставлять de.",
+      "exampleEs": "Soy de Sevilla.",
+      "exampleUk": "Я із Севільї.",
+      "curriculumReference": "PCIC A1-A2: Funciones: saludar y presentarse"
+    },
+    {
+      "id": "A1-02-Q03",
+      "topicId": "A1-02",
+      "level": "A1",
+      "conceptIds": [
+        "residence"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Vivo ___ un pueblo de Galicia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "hacia"
+        },
+        {
+          "id": "d",
+          "text": "desde"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Місце проживання після vivir зазвичай вводить en.",
+      "exampleEs": "Vivo en Lugo.",
+      "exampleUk": "Я живу в Луго.",
+      "curriculumReference": "PCIC A1-A2: Funciones: saludar y presentarse"
+    },
+    {
+      "id": "A1-02-Q04",
+      "topicId": "A1-02",
+      "level": "A1",
+      "conceptIds": [
+        "farewell"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Hasta ___, Marta. Nos vemos el día después de hoy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "anoche"
+        },
+        {
+          "id": "b",
+          "text": "mañana"
+        },
+        {
+          "id": "c",
+          "text": "ayer"
+        },
+        {
+          "id": "d",
+          "text": "nunca"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Mañana тут означає «завтра». Hasta mañana — прощання до наступного дня.",
+      "exampleEs": "Hasta mañana, Marta.",
+      "exampleUk": "До завтра, Марто.",
+      "curriculumReference": "PCIC A1-A2: Funciones: saludar y presentarse"
+    },
+    {
+      "id": "A1-02-Q05",
+      "topicId": "A1-02",
+      "level": "A1",
+      "conceptIds": [
+        "formal-address"
+      ],
+      "difficulty": 1,
+      "type": "fill-in-the-blank",
+      "prompt": "Señora Ruiz, ¿cómo ___ llama usted?",
+      "options": [
+        {
+          "id": "a",
+          "text": "se"
+        },
+        {
+          "id": "b",
+          "text": "os"
+        },
+        {
+          "id": "c",
+          "text": "me"
+        },
+        {
+          "id": "d",
+          "text": "te"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Формальне usted поєднується із займенником se у формі se llama.",
+      "exampleEs": "¿Cómo se llama usted?",
+      "exampleUk": "Як Вас звати?",
+      "curriculumReference": "PCIC A1-A2: Funciones: saludar y presentarse"
+    },
+    {
+      "id": "A1-02-Q06",
+      "topicId": "A1-02",
+      "level": "A1",
+      "conceptIds": [
+        "surname"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Моє прізвище — Ріос».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mi nombre de pila es Ríos."
+        },
+        {
+          "id": "b",
+          "text": "Mi calle es Ríos."
+        },
+        {
+          "id": "c",
+          "text": "Su apellido es Ríos."
+        },
+        {
+          "id": "d",
+          "text": "Mi apellido es Ríos."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Apellido означає прізвище, а mi вказує, що воно належить мовцеві.",
+      "exampleEs": "Mi apellido es Ríos.",
+      "exampleUk": "Моє прізвище — Ріос.",
+      "curriculumReference": "PCIC A1-A2: Funciones: saludar y presentarse"
+    },
+    {
+      "id": "A1-02-Q07",
+      "topicId": "A1-02",
+      "level": "A1",
+      "conceptIds": [
+        "greeting"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Доброї ночі, тату!»",
+      "options": [
+        {
+          "id": "a",
+          "text": "¡Buenos días, papá!"
+        },
+        {
+          "id": "b",
+          "text": "¡Buenas noches, papá!"
+        },
+        {
+          "id": "c",
+          "text": "¡Hasta el lunes, papá!"
+        },
+        {
+          "id": "d",
+          "text": "¡Feliz cumpleaños, papá!"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Buenas noches вживають зокрема перед сном.",
+      "exampleEs": "¡Buenas noches, papá!",
+      "exampleUk": "Доброї ночі, тату!",
+      "curriculumReference": "PCIC A1-A2: Funciones: saludar y presentarse"
+    },
+    {
+      "id": "A1-02-Q08",
+      "topicId": "A1-02",
+      "level": "A1",
+      "conceptIds": [
+        "origin"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Звідки ти родом?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿De dónde eres?"
+        },
+        {
+          "id": "b",
+          "text": "¿Dónde vives ahora?"
+        },
+        {
+          "id": "c",
+          "text": "¿Quién eres?"
+        },
+        {
+          "id": "d",
+          "text": "¿Adónde vas?"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "De dónde у поєднанні з ser запитує про походження, а не адресу.",
+      "exampleEs": "¿De dónde eres?",
+      "exampleUk": "Звідки ти родом?",
+      "curriculumReference": "PCIC A1-A2: Funciones: saludar y presentarse"
+    },
+    {
+      "id": "A1-02-Q09",
+      "topicId": "A1-02",
+      "level": "A1",
+      "conceptIds": [
+        "age"
+      ],
+      "difficulty": 1,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Мені вісімнадцять років».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tengo dieciocho años."
+        },
+        {
+          "id": "b",
+          "text": "Soy dieciocho años."
+        },
+        {
+          "id": "c",
+          "text": "Cumplo ocho años."
+        },
+        {
+          "id": "d",
+          "text": "Tiene dieciocho años."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Вік виражають tener + число + años. Для yo потрібне tengo.",
+      "exampleEs": "Tengo dieciocho años.",
+      "exampleUk": "Мені вісімнадцять років.",
+      "curriculumReference": "PCIC A1-A2: Funciones: saludar y presentarse"
+    },
+    {
+      "id": "A1-02-Q10",
+      "topicId": "A1-02",
+      "level": "A1",
+      "conceptIds": [
+        "personal-data"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Esta es mi nueva dirección».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Це моє нове ім’я."
+        },
+        {
+          "id": "b",
+          "text": "Це моє друге прізвище."
+        },
+        {
+          "id": "c",
+          "text": "Це моя нова адреса."
+        },
+        {
+          "id": "d",
+          "text": "Це моя нова робота."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "У контактних даних dirección означає адресу. Nueva вказує, що адреса нова.",
+      "exampleEs": "Esta es mi nueva dirección.",
+      "exampleUk": "Це моя нова адреса.",
+      "curriculumReference": "PCIC A1-A2: Funciones: saludar y presentarse"
+    },
+    {
+      "id": "A1-02-Q11",
+      "topicId": "A1-02",
+      "level": "A1",
+      "conceptIds": [
+        "politeness"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Igualmente».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Зачекайте."
+        },
+        {
+          "id": "b",
+          "text": "Вибачте."
+        },
+        {
+          "id": "c",
+          "text": "На добраніч."
+        },
+        {
+          "id": "d",
+          "text": "Взаємно."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Igualmente може бути відповіддю на побажання й повертає його співрозмовнику.",
+      "exampleEs": "Igualmente.",
+      "exampleUk": "Взаємно.",
+      "curriculumReference": "PCIC A1-A2: Funciones: saludar y presentarse"
+    },
+    {
+      "id": "A1-02-Q12",
+      "topicId": "A1-02",
+      "level": "A1",
+      "conceptIds": [
+        "name"
+      ],
+      "difficulty": 1,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «¿Cuál es tu segundo apellido?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Де ти народився?"
+        },
+        {
+          "id": "b",
+          "text": "Яке твоє друге прізвище?"
+        },
+        {
+          "id": "c",
+          "text": "Яке твоє друге ім’я?"
+        },
+        {
+          "id": "d",
+          "text": "Як звати твого батька?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Segundo означає «другий», а apellido — прізвище.",
+      "exampleEs": "¿Cuál es tu segundo apellido?",
+      "exampleUk": "Яке твоє друге прізвище?",
+      "curriculumReference": "PCIC A1-A2: Funciones: saludar y presentarse"
+    },
+    {
+      "id": "A1-02-Q13",
+      "topicId": "A1-02",
+      "level": "A1",
+      "conceptIds": [
+        "informal-address"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як запитати на tú про місце проживання за стандартною нормою Іспанії?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¿Dónde vivís tú?"
+        },
+        {
+          "id": "b",
+          "text": "¿Dónde vivo tú?"
+        },
+        {
+          "id": "c",
+          "text": "¿Dónde viven tú?"
+        },
+        {
+          "id": "d",
+          "text": "¿Dónde vives tú?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Для tú дієслово vivir має форму vives.",
+      "exampleEs": "¿Vives cerca de aquí?",
+      "exampleUk": "Ти живеш поблизу?",
+      "curriculumReference": "PCIC A1-A2: Funciones: saludar y presentarse"
+    },
+    {
+      "id": "A1-02-Q14",
+      "topicId": "A1-02",
+      "level": "A1",
+      "conceptIds": [
+        "introduce-other"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Як граматично правильно представити двох сестер, що стоять поруч?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estas son mis hermanas."
+        },
+        {
+          "id": "b",
+          "text": "Estas es mis hermanas."
+        },
+        {
+          "id": "c",
+          "text": "Esta son mis hermanas."
+        },
+        {
+          "id": "d",
+          "text": "Estas son mi hermana."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Estas, son і mis hermanas узгоджено у множині.",
+      "exampleEs": "Estas son mis hermanas, Eva y Luz.",
+      "exampleUk": "Це мої сестри, Ева та Лус.",
+      "curriculumReference": "PCIC A1-A2: Funciones: saludar y presentarse"
+    },
+    {
+      "id": "A1-02-Q15",
+      "topicId": "A1-02",
+      "level": "A1",
+      "conceptIds": [
+        "origin"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Оберіть правильне повідомлення про країну походження Марти.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Marta es en Ucrania."
+        },
+        {
+          "id": "b",
+          "text": "Marta está de Ucrania."
+        },
+        {
+          "id": "c",
+          "text": "Marta es de Ucrania."
+        },
+        {
+          "id": "d",
+          "text": "Marta son de Ucrania."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Походження однієї особи виражає es de.",
+      "exampleEs": "Marta es de Ucrania y vive en Toledo.",
+      "exampleUk": "Марта з України й живе в Толедо.",
+      "curriculumReference": "PCIC A1-A2: Funciones: saludar y presentarse"
+    },
+    {
+      "id": "A1-02-Q16",
+      "topicId": "A1-02",
+      "level": "A1",
+      "conceptIds": [
+        "greeting"
+      ],
+      "difficulty": 2,
+      "type": "grammar",
+      "prompt": "Яка формула ранкового вітання має правильне узгодження?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Buenas días."
+        },
+        {
+          "id": "b",
+          "text": "Buenos día."
+        },
+        {
+          "id": "c",
+          "text": "Bueno días."
+        },
+        {
+          "id": "d",
+          "text": "Buenos días."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Día — іменник чоловічого роду. У привітанні вживають множину buenos días.",
+      "exampleEs": "Buenos días, profesora.",
+      "exampleUk": "Доброго ранку, пані викладачко.",
+      "curriculumReference": "PCIC A1-A2: Funciones: saludar y presentarse"
+    },
+    {
+      "id": "A1-02-Q17",
+      "topicId": "A1-02",
+      "level": "A1",
+      "conceptIds": [
+        "surname"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "Адміністратор питає: «¿Me dice su apellido?». У паспорті вказано Nombre: Alba; Apellido: Soler. Що відповісти?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Soy de Soria."
+        },
+        {
+          "id": "b",
+          "text": "Alba."
+        },
+        {
+          "id": "c",
+          "text": "Soler."
+        },
+        {
+          "id": "d",
+          "text": "Tengo veinte años."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Адміністратор просить apellido, отже, потрібно назвати Soler.",
+      "exampleEs": "Mi apellido es Soler.",
+      "exampleUk": "Моє прізвище — Солер.",
+      "curriculumReference": "PCIC A1-A2: Funciones: saludar y presentarse"
+    },
+    {
+      "id": "A1-02-Q18",
+      "topicId": "A1-02",
+      "level": "A1",
+      "conceptIds": [
+        "politeness"
+      ],
+      "difficulty": 2,
+      "type": "dialogue",
+      "prompt": "До вашої групи приходить нова учениця. Вона каже «Hola, soy Vera». Якою реплікою ви також представляєтеся?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perdona, ¿qué hora es?"
+        },
+        {
+          "id": "b",
+          "text": "Hasta mañana, Vera."
+        },
+        {
+          "id": "c",
+          "text": "Encantada, me llamo Inés."
+        },
+        {
+          "id": "d",
+          "text": "Buen viaje, Vera."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Me llamo вводить ім’я мовця. Encantada висловлює приємність від знайомства від імені жінки.",
+      "exampleEs": "Encantada de conocerte.",
+      "exampleUk": "Приємно познайомитися.",
+      "curriculumReference": "PCIC A1-A2: Funciones: saludar y presentarse"
+    },
+    {
+      "id": "A1-02-Q19",
+      "topicId": "A1-02",
+      "level": "A1",
+      "conceptIds": [
+        "residence"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Soy de Cádiz. Ahora vivo en León con mi hermano. Trabajo en una librería». У якому місті ця людина зараз мешкає?",
+      "options": [
+        {
+          "id": "a",
+          "text": "У Луго."
+        },
+        {
+          "id": "b",
+          "text": "У Мадриді."
+        },
+        {
+          "id": "c",
+          "text": "У Леоні."
+        },
+        {
+          "id": "d",
+          "text": "У Кадісі."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Ahora vivo en León прямо називає теперішнє місце проживання. Soy de Cádiz указує на походження.",
+      "exampleEs": "Ahora vivo en León.",
+      "exampleUk": "Зараз я живу в Леоні.",
+      "curriculumReference": "PCIC A1-A2: Funciones: saludar y presentarse"
+    },
+    {
+      "id": "A1-02-Q20",
+      "topicId": "A1-02",
+      "level": "A1",
+      "conceptIds": [
+        "personal-data"
+      ],
+      "difficulty": 2,
+      "type": "reading",
+      "prompt": "«Ficha de inscripción. Nombre: Pilar. Apellidos: Luna Vidal. Idiomas: español y francés». Яке ім’я потрібно надрукувати на бейджі, якщо просять лише nombre?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Luna"
+        },
+        {
+          "id": "b",
+          "text": "Vidal"
+        },
+        {
+          "id": "c",
+          "text": "Luna Vidal"
+        },
+        {
+          "id": "d",
+          "text": "Pilar"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Поле Nombre містить особисте ім’я Pilar. Luna Vidal наведено в полі прізвищ.",
+      "exampleEs": "Mi nombre es Pilar.",
+      "exampleUk": "Моє ім’я — Пілар.",
+      "curriculumReference": "PCIC A1-A2: Funciones: saludar y presentarse"
+    }
+  ]
+}

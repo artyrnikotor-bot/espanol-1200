@@ -1,0 +1,691 @@
+{
+  "id": "C1-06",
+  "title": "Розуміння складного тексту й будова аргументу",
+  "objectives": [
+    "Визначати функцію зв’язків між тезами",
+    "Відрізняти позицію автора від наведеної чужої думки"
+  ],
+  "theory": "У тексті орієнтуйтесь на зв’язок між твердженнями. Ahora bien вводить застереження, de ahí que з субхунтивом — наслідок, en otras palabras — переформулювання. Не приписуйте авторові тезу лише тому, що її процитовано: Según sus detractores вводить позицію критиків.",
+  "questions": [
+    {
+      "id": "C1-06-Q01",
+      "topicId": "C1-06",
+      "level": "C1",
+      "conceptIds": [
+        "discourse-correction"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "El archivo no desapareció; ___, se trasladó a otra sede. Оберіть маркер виправлення попередньої версії.",
+      "options": [
+        {
+          "id": "a",
+          "text": "por consiguiente"
+        },
+        {
+          "id": "b",
+          "text": "a condición de que"
+        },
+        {
+          "id": "c",
+          "text": "más bien"
+        },
+        {
+          "id": "d",
+          "text": "a causa de que"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Más bien вводить точніше пояснення замість відкинутої версії про зникнення.",
+      "exampleEs": "El archivo no desapareció; más bien, se trasladó a otra sede.",
+      "exampleUk": "Архів не зник, його радше перенесли в іншу будівлю.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C1-06-Q02",
+      "topicId": "C1-06",
+      "level": "C1",
+      "conceptIds": [
+        "discourse-consequence"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "La encuesta excluyó a menores; de ahí que los resultados no ___ a toda la población.",
+      "options": [
+        {
+          "id": "a",
+          "text": "representan"
+        },
+        {
+          "id": "b",
+          "text": "representarán"
+        },
+        {
+          "id": "c",
+          "text": "representen"
+        },
+        {
+          "id": "d",
+          "text": "han representado"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "De ahí que вводить наслідок у субхунтиві. Висновок випливає з обмеження вибірки.",
+      "exampleEs": "La encuesta excluyó a menores; de ahí que los resultados no representen a toda la población.",
+      "exampleUk": "Опитування не охопило неповнолітніх, тому результати не представляють усе населення.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C1-06-Q03",
+      "topicId": "C1-06",
+      "level": "C1",
+      "conceptIds": [
+        "discourse-contrast"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Al norte llueve con frecuencia. En ___, el sur atraviesa una sequía. Який маркер прямо протиставляє ситуації у двох регіонах?",
+      "options": [
+        {
+          "id": "a",
+          "text": "cambio"
+        },
+        {
+          "id": "b",
+          "text": "suma"
+        },
+        {
+          "id": "c",
+          "text": "efecto"
+        },
+        {
+          "id": "d",
+          "text": "definitiva"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "En cambio зіставляє дві території з протилежними умовами.",
+      "exampleEs": "Al norte llueve con frecuencia. En cambio, el sur atraviesa una sequía.",
+      "exampleUk": "На півночі часто дощить. На півдні ж триває посуха.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C1-06-Q04",
+      "topicId": "C1-06",
+      "level": "C1",
+      "conceptIds": [
+        "discourse-concession"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "___ de reconocer sus ventajas, el comité rechazó el plan por su coste. Оберіть зворот зі значенням допусту.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A fin"
+        },
+        {
+          "id": "b",
+          "text": "A falta"
+        },
+        {
+          "id": "c",
+          "text": "A cambio"
+        },
+        {
+          "id": "d",
+          "text": "A pesar"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "A pesar de вводить визнану перевагу, яка не змінила негативного рішення.",
+      "exampleEs": "A pesar de reconocer sus ventajas, el comité rechazó el plan por su coste.",
+      "exampleUk": "Попри визнання переваг, комітет відхилив план через його вартість.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C1-06-Q05",
+      "topicId": "C1-06",
+      "level": "C1",
+      "conceptIds": [
+        "discourse-perspective"
+      ],
+      "difficulty": 4,
+      "type": "fill-in-the-blank",
+      "prompt": "Por lo que ___ a la accesibilidad, todavía faltan dos rampas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "respectan"
+        },
+        {
+          "id": "b",
+          "text": "respectando"
+        },
+        {
+          "id": "c",
+          "text": "respecta"
+        },
+        {
+          "id": "d",
+          "text": "respectarse"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "Por lo que respecta a виокремлює аспект для розгляду. Дієслово цієї формули стоїть в однині.",
+      "exampleEs": "Por lo que respecta a la accesibilidad, todavía faltan dos rampas.",
+      "exampleUk": "Щодо доступності, досі бракує двох пандусів.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C1-06-Q06",
+      "topicId": "C1-06",
+      "level": "C1",
+      "conceptIds": [
+        "discourse-restatement"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Інакше кажучи, змінився спосіб підрахунку.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "A pesar de todo, se conservó el método de recuento."
+        },
+        {
+          "id": "b",
+          "text": "Dicho de otro modo, cambió el método de recuento."
+        },
+        {
+          "id": "c",
+          "text": "Por ejemplo, habrá que contar otra vez."
+        },
+        {
+          "id": "d",
+          "text": "A continuación, se justificará el recuento."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Dicho de otro modo сигналізує переформулювання вже висловленої ідеї.",
+      "exampleEs": "Dicho de otro modo, cambió el método de recuento.",
+      "exampleUk": "Інакше кажучи, змінився спосіб підрахунку.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C1-06-Q07",
+      "topicId": "C1-06",
+      "level": "C1",
+      "conceptIds": [
+        "discourse-qualification"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Проте цей висновок потребує одного уточнення.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Por tanto, esta conclusión queda demostrada."
+        },
+        {
+          "id": "b",
+          "text": "Para empezar, descartamos toda conclusión."
+        },
+        {
+          "id": "c",
+          "text": "De hecho, esta conclusión carece de excepciones."
+        },
+        {
+          "id": "d",
+          "text": "Ahora bien, esta conclusión requiere una precisión."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Ahora bien повертає аргумент до застереження. Una precisión означає уточнення.",
+      "exampleEs": "Ahora bien, esta conclusión requiere una precisión.",
+      "exampleUk": "Проте цей висновок потребує одного уточнення.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C1-06-Q08",
+      "topicId": "C1-06",
+      "level": "C1",
+      "conceptIds": [
+        "discourse-attribution"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «На думку противників заходу, його вартість занизили.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "A juicio de sus partidarios, el coste resulta exagerado."
+        },
+        {
+          "id": "b",
+          "text": "Los detractores aceptan sin reservas el presupuesto."
+        },
+        {
+          "id": "c",
+          "text": "A juicio de quienes se oponen a la medida, se ha infravalorado su coste."
+        },
+        {
+          "id": "d",
+          "text": "El coste bajó gracias a quienes se opusieron a la medida."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "A juicio de приписує оцінку певним людям. Infravalorar — оцінити нижче за належне.",
+      "exampleEs": "A juicio de quienes se oponen a la medida, se ha infravalorado su coste.",
+      "exampleUk": "На думку противників заходу, його вартість занизили.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C1-06-Q09",
+      "topicId": "C1-06",
+      "level": "C1",
+      "conceptIds": [
+        "discourse-condition"
+      ],
+      "difficulty": 4,
+      "type": "uk-es",
+      "prompt": "Перекладіть іспанською. «Це спрацює лише за умови, що дані оновлюватимуть.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Funcionará aunque nunca se actualicen los datos."
+        },
+        {
+          "id": "b",
+          "text": "Solo funcionará a condición de que se actualicen los datos."
+        },
+        {
+          "id": "c",
+          "text": "Ya funcionó antes de actualizar los datos."
+        },
+        {
+          "id": "d",
+          "text": "No funcionará precisamente porque se actualizaron los datos."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Solo та a condición de que подають оновлення як необхідну умову.",
+      "exampleEs": "Solo funcionará a condición de que se actualicen los datos.",
+      "exampleUk": "Це спрацює лише за умови, що дані оновлюватимуть.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C1-06-Q10",
+      "topicId": "C1-06",
+      "level": "C1",
+      "conceptIds": [
+        "discourse-counterexpectation"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Lejos de disipar las dudas, el informe suscitó otras nuevas.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Звіт підтвердив, що попередні сумніви безпідставні."
+        },
+        {
+          "id": "b",
+          "text": "Нові сумніви виникли лише до публікації звіту."
+        },
+        {
+          "id": "c",
+          "text": "Звіт розвіяв нові сумніви, але залишив старі."
+        },
+        {
+          "id": "d",
+          "text": "Звіт аж ніяк не розвіяв сумнівів і навіть породив нові."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Lejos de відкидає очікуваний результат. Suscitar — породжувати чи викликати.",
+      "exampleEs": "Lejos de disipar las dudas, el informe suscitó otras nuevas.",
+      "exampleUk": "Звіт аж ніяк не розвіяв сумнівів і навіть породив нові.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C1-06-Q11",
+      "topicId": "C1-06",
+      "level": "C1",
+      "conceptIds": [
+        "discourse-without"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «Ello no obsta para que revisemos los criterios.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Це зобов’язує нас зберегти критерії."
+        },
+        {
+          "id": "b",
+          "text": "Саме це унеможливлює перегляд критеріїв."
+        },
+        {
+          "id": "c",
+          "text": "Це не заважає нам переглянути критерії."
+        },
+        {
+          "id": "d",
+          "text": "Критерії вже переглянули всупереч забороні."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanationUk": "No obstar para que означає не перешкоджати іншій дії.",
+      "exampleEs": "Ello no obsta para que revisemos los criterios.",
+      "exampleUk": "Це не заважає нам переглянути критерії.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C1-06-Q12",
+      "topicId": "C1-06",
+      "level": "C1",
+      "conceptIds": [
+        "discourse-inference"
+      ],
+      "difficulty": 4,
+      "type": "es-uk",
+      "prompt": "Перекладіть українською. «De lo anterior no se desprende que la reforma sea inútil.»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Вищесказане доводить марність реформи."
+        },
+        {
+          "id": "b",
+          "text": "Попередні аргументи забороняють оцінювати реформу."
+        },
+        {
+          "id": "c",
+          "text": "Вище було прямо доведено успіх реформи."
+        },
+        {
+          "id": "d",
+          "text": "З наведеного вище не випливає, що реформа марна."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "Desprenderse de щодо висновку означає логічно випливати. Заперечення обмежує висновок.",
+      "exampleEs": "De lo anterior no se desprende que la reforma sea inútil.",
+      "exampleUk": "З наведеного вище не випливає, що реформа марна.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C1-06-Q13",
+      "topicId": "C1-06",
+      "level": "C1",
+      "conceptIds": [
+        "discourse-counterargument"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Після тези «El billete único simplifica el viaje» яке речення вводить застереження про витрати?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Con todo, implantarlo exige una inversión inicial."
+        },
+        {
+          "id": "b",
+          "text": "Por ejemplo, permite cambiar de autobús."
+        },
+        {
+          "id": "c",
+          "text": "En otras palabras, facilita los transbordos."
+        },
+        {
+          "id": "d",
+          "text": "Así pues, el trayecto resulta más sencillo."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Con todo вводить противагу загальній перевазі, а inversión називає ціну впровадження.",
+      "exampleEs": "Con todo, implantarlo exige una inversión inicial.",
+      "exampleUk": "Утім, для впровадження потрібні початкові інвестиції.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C1-06-Q14",
+      "topicId": "C1-06",
+      "level": "C1",
+      "conceptIds": [
+        "discourse-enumeration"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яке речення прямо повідомляє про порядок подальшого викладу?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Primero describiremos el método y luego discutiremos sus límites."
+        },
+        {
+          "id": "b",
+          "text": "El método ha cambiado dos veces."
+        },
+        {
+          "id": "c",
+          "text": "El método presenta límites difíciles de medir."
+        },
+        {
+          "id": "d",
+          "text": "La discusión duró más de lo previsto."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Primero та luego разом із формами майбутнього оголошують послідовність частин тексту.",
+      "exampleEs": "Primero describiremos el método y luego discutiremos sus límites.",
+      "exampleUk": "Спершу опишемо метод, а потім обговоримо його обмеження.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C1-06-Q15",
+      "topicId": "C1-06",
+      "level": "C1",
+      "conceptIds": [
+        "discourse-illustration"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яке речення ілюструє загальну тезу «Varias especies se han adaptado a la ciudad» конкретним випадком?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En definitiva, la adaptación urbana existe."
+        },
+        {
+          "id": "b",
+          "text": "Sirva de ejemplo el vencejo que anida bajo los aleros."
+        },
+        {
+          "id": "c",
+          "text": "Por consiguiente, conviene estudiar la ciudad."
+        },
+        {
+          "id": "d",
+          "text": "No obstante, la tesis sigue en discusión."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Sirva de ejemplo прямо вводить приклад, а vencejo — конкретний вид.",
+      "exampleEs": "Sirva de ejemplo el vencejo que anida bajo los aleros.",
+      "exampleUk": "Прикладом є серпокрилець, який гніздиться під стріхами.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C1-06-Q16",
+      "topicId": "C1-06",
+      "level": "C1",
+      "conceptIds": [
+        "discourse-source-distance"
+      ],
+      "difficulty": 4,
+      "type": "grammar",
+      "prompt": "Яке речення явно відмежовує автора від неперевіреної заяви постачальника?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La empresa afirma que no hubo vertido, extremo que no hemos podido verificar."
+        },
+        {
+          "id": "b",
+          "text": "Hemos comprobado que no hubo vertido."
+        },
+        {
+          "id": "c",
+          "text": "Aseguramos que la empresa no tuvo fugas."
+        },
+        {
+          "id": "d",
+          "text": "Certificamos la completa ausencia de vertidos."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Afirma приписує твердження компанії, а остання частина зазначає його неперевіреність.",
+      "exampleEs": "La empresa afirma que no hubo vertido, extremo que no hemos podido verificar.",
+      "exampleUk": "Компанія стверджує, що скиду не було, але ми не змогли цього перевірити.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C1-06-Q17",
+      "topicId": "C1-06",
+      "level": "C1",
+      "conceptIds": [
+        "discourse-clarification"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "«¿Entonces propone cerrar todas las bibliotecas?» Насправді Ви пропонуєте змінити лише літній графік. Виправте розуміння.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En efecto, habría que cerrar todos los edificios."
+        },
+        {
+          "id": "b",
+          "text": "Eso mismo, la medida es permanente."
+        },
+        {
+          "id": "c",
+          "text": "Como decía, no necesitamos bibliotecas."
+        },
+        {
+          "id": "d",
+          "text": "No exactamente. Me refiero solo al horario de verano."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanationUk": "No exactamente м’яко коригує висновок, а solo обмежує пропозицію графіком.",
+      "exampleEs": "No exactamente. Me refiero solo al horario de verano.",
+      "exampleUk": "Не зовсім. Я маю на увазі лише літній графік.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C1-06-Q18",
+      "topicId": "C1-06",
+      "level": "C1",
+      "conceptIds": [
+        "discourse-return"
+      ],
+      "difficulty": 4,
+      "type": "dialogue",
+      "prompt": "Після відступу про історію будівлі поверніть слухачів до головної теми — фінансування ремонту.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Volviendo a la financiación de las obras, faltan dos partidas."
+        },
+        {
+          "id": "b",
+          "text": "Dicho sea de paso, el edificio data de 1890."
+        },
+        {
+          "id": "c",
+          "text": "Por cierto, el arquitecto vivió aquí."
+        },
+        {
+          "id": "d",
+          "text": "Abro otro paréntesis sobre la fachada."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationUk": "Volviendo a сигналізує відновлення перерваної лінії викладу.",
+      "exampleEs": "Volviendo a la financiación de las obras, faltan dos partidas.",
+      "exampleUk": "Повернімося до фінансування робіт. Бракує двох статей кошторису.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C1-06-Q19",
+      "topicId": "C1-06",
+      "level": "C1",
+      "conceptIds": [
+        "discourse-comparison-basis"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "Прочитайте уривок. «La memoria ferroviaria atribuye el aumento de 2021 a un cambio de criterio. Hasta 2020 se contaban solo los viajes de ida; desde enero se suman también los de vuelta. El total casi se duplicó, sin que cambiara la frecuencia de los trenes. Para hacer una comparación válida habría que recalcular la serie anterior. Es posible que también variara la afluencia, pero los datos publicados no permiten aislar ese efecto.»\n\nЯка теза враховує і пояснення звіту, і межу висновку про пасажиропотік?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Стала частота руху дозволяє довести, що пасажиропотік залишився сталим, незалежно від правил підрахунку."
+        },
+        {
+          "id": "b",
+          "text": "Правило підрахунку змінилося. Поки ряди не зіставлять за єдиним критерієм, із підсумкової цифри не можна вивести, як змінився пасажиропотік."
+        },
+        {
+          "id": "c",
+          "text": "Перерахунок із включенням зворотних поїздок засвідчить, що в 2020 році людей їздило рівно вдвічі менше."
+        },
+        {
+          "id": "d",
+          "text": "Щоб підтвердити майже дворазове зростання пасажиропотоку, достатньо порівняти опубліковані показники за обидва роки."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "Зміна критерію пояснює, чому підсумки не можна порівнювати напряму. Стала частота потягів не встановлює число пасажирів. Текст прямо допускає зміну пасажиропотоку, але залишає її масштаб відкритим.",
+      "exampleEs": "Habría que recalcular la serie anterior antes de comparar ambos periodos.",
+      "exampleUk": "Перш ніж зіставляти обидва періоди, треба перерахувати попередній ряд даних.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    },
+    {
+      "id": "C1-06-Q20",
+      "topicId": "C1-06",
+      "level": "C1",
+      "conceptIds": [
+        "discourse-perspectives"
+      ],
+      "difficulty": 4,
+      "type": "reading",
+      "prompt": "Прочитайте уривок. «La plataforma vecinal pide ampliar la plaza. El informe técnico no discute esa aspiración; advierte, eso sí, de que habría que desviar una tubería. Señala que el coste dependerá del trazado y remite al pleno la decisión de encargar un estudio. Los vecinos interpretan el documento como un aval, aunque en ningún párrafo se recomienda aprobar las obras. La nota de prensa del ayuntamiento cita el informe y anuncia un debate para el mes siguiente.»\n\nЯке формулювання правильно розмежовує позицію авторів і тлумачення документа?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Автори встановили вартість перенесення, а мешканці закликають спочатку призначити дослідження."
+        },
+        {
+          "id": "b",
+          "text": "Автори вказують на технічну передумову й передають рішення про дослідження на розгляд ради. Мешканці тлумачать документ як підтримку."
+        },
+        {
+          "id": "c",
+          "text": "Автори рекомендують затвердити роботи за умови перенесення труби. Мешканці згодні лише з цією умовою."
+        },
+        {
+          "id": "d",
+          "text": "Заплановані дебати свідчать, що технічний звіт уже затвердив розширення, хоча мешканці вважають документ стриманим."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanationUk": "No discute відділяє саму мету від технічного застереження, а remite al pleno передає питання про замовлення дослідження на розгляд ради. Aval — тлумачення мешканців.",
+      "exampleEs": "El informe identifica un obstáculo técnico y remite la decisión al pleno.",
+      "exampleUk": "Звіт визначає технічну перешкоду й передає рішення на розгляд ради.",
+      "curriculumReference": "PCIC C1–C2 · Tácticas y estrategias pragmáticas"
+    }
+  ]
+}

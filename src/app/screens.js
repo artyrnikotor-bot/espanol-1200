@@ -454,6 +454,7 @@ var Screens = (function () {
         row('Розмір шрифту', seg('font', [['normal', 'Звичайний'], ['large', 'Великий']], 'Шрифт'))) +
       group('Озвучка', ttsCtrl) +
       group('Дані',
+        linkRow('go', ICONS.backup, 'Google-вхід і хмарний прогрес', ' data-to="google"') +
         linkRow('go', ICONS.backup, 'Бекап прогресу', ' data-to="backup"') +
         linkRow('howto', ICONS.phone, 'Як додати на головний екран') +
         linkRow('resetAll', ICONS.trash, 'Скинути весь прогрес')) +

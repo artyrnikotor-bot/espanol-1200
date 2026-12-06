@@ -17,7 +17,7 @@ function ok(cond, msg) {
 }
 
 async function main() {
-  const browser = await chromium.launch();
+  const browser = await chromium.launch(process.env.CHROMIUM ? {executablePath: process.env.CHROMIUM} : {});
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1 });
   const page = await ctx.newPage();
   const errors = [];

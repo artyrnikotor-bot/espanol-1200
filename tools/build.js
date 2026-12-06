@@ -4,18 +4,21 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const crypto = require('crypto');
 const { ROOT, dataFiles } = require('./course');
 
 const APP_MODULES = [
   'util', 'icons', 'version', 'storage', 'tts', 'quiz-engine',
-  'ui', 'router', 'screens', 'quiz-view', 'backup', 'app'
+  'ui', 'router', 'screens', 'quiz-view', 'backup', 'google', 'app'
 ];
 
 function read(rel) { return fs.readFileSync(path.join(ROOT, rel), 'utf8'); }
 
 function build() {
   const today = new Date().toISOString().slice(0, 10);
-  const parts = ['var APP_BUILD = ' + JSON.stringify(today) + ';'];
+  const clientId = (process.env.GOOGLE_CLIENT_ID || read('src/google-client-id.txt')).trim();
+  if (clientId && !/^\d+-[\w-]+\.apps\.googleusercontent\.com$/.test(clientId)) throw Error('Invalid public Google OAuth client ID');
+  const parts = ['var APP_BUILD = ' + JSON.stringify(today) + '; var GOOGLE_CLIENT_ID = ' + JSON.stringify(clientId) + ';'];
   for (const f of dataFiles()) {
     parts.push('/* ' + path.relative(ROOT, f) + ' */\n' + fs.readFileSync(f, 'utf8'));
   }
@@ -57,6 +60,11 @@ function build() {
 
   fs.mkdirSync(path.join(ROOT, 'dist'), { recursive: true });
   fs.writeFileSync(path.join(ROOT, 'dist', 'index.html'), html);
+  fs.copyFileSync(path.join(ROOT, 'src', 'icon.svg'), path.join(ROOT, 'dist', 'icon.svg'));
+  fs.copyFileSync(path.join(ROOT, 'src', 'icon-180.png'), path.join(ROOT, 'dist', 'icon-180.png'));
+  fs.copyFileSync(path.join(ROOT, 'src', 'site.webmanifest'), path.join(ROOT, 'dist', 'site.webmanifest'));
+  const hash = crypto.createHash('sha256').update(html).digest('hex').slice(0, 20);
+  fs.writeFileSync(path.join(ROOT, 'dist', 'sw.js'), read('src/sw.js').replace('%CACHE_VERSION%', hash));
   const kb = (Buffer.byteLength(html) / 1024).toFixed(1);
   console.log('dist/index.html — ' + kb + ' КБ, збірка ' + today);
 }

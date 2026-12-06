@@ -63,7 +63,7 @@ var App = (function () {
     if (!s.meta.knownTopics) { s.meta.knownTopics = avail; Store.save(); }
     else App.newTopics = avail.filter(function (id) { return s.meta.knownTopics.indexOf(id) < 0; });
 
-    [Screens.actions, QuizView.actions, Backup.actions].forEach(function (src) {
+    [Screens.actions, QuizView.actions, Backup.actions, GoogleProgress.actions].forEach(function (src) {
       for (var k in src) A[k] = src[k];
     });
     document.addEventListener('click', onClick);
@@ -73,7 +73,12 @@ var App = (function () {
     Screens.register();
     QuizView.register();
     Backup.register();
+    GoogleProgress.register();
     Router.start(s.meta.welcomed ? 'home' : 'welcome');
+
+    if (window.isSecureContext && /^https?:$/.test(location.protocol) && window.self === window.top && 'serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js').catch(function () {});
+    }
 
     // Збереження файлів у переглядачі артефактів (якщо доступне).
     try {

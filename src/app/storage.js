@@ -5,6 +5,7 @@ var Store = (function () {
   'use strict';
 
   var KEY = 'espanol-tests-progress-v1';
+  var activeKey = KEY;
   var VERSION = 1;
   var EPOCH = Date.UTC(2025, 0, 1);       // точка відліку для компактного коду (у хвилинах)
   var persistent = false;                 // чи працює localStorage
@@ -46,7 +47,7 @@ var Store = (function () {
     v = Math.round(v);
     return v < min ? min : v > max ? max : v;
   }
-  function isId(v) { return typeof v === 'string' && v.length > 0 && v.length <= 120; }
+  function isId(v) { return typeof v === 'string' && v.length > 0 && v.length <= 120 && !hasOwn.call(Object.prototype, v); }
   function uniqStr(a, max) {
     var out = [], seen = {};
     if (!Array.isArray(a)) return out;
@@ -143,9 +144,9 @@ var Store = (function () {
     var raw = null;
     try {
       var ls = window.localStorage;
-      raw = ls.getItem(KEY);
-      ls.setItem(KEY + '-probe', '1');
-      ls.removeItem(KEY + '-probe');
+      raw = ls.getItem(activeKey);
+      ls.setItem(activeKey + '-probe', '1');
+      ls.removeItem(activeKey + '-probe');
       persistent = true;
     } catch (e) {
       persistent = false;
@@ -155,7 +156,7 @@ var Store = (function () {
       try { obj = JSON.parse(raw); } catch (e) {
         obj = null;
         // Не перезаписуємо пошкоджені дані мовчки: відкладаємо копію.
-        try { window.localStorage.setItem(KEY + '-damaged-' + Date.now(), raw); } catch (e2) { /* ignore */ }
+        try { window.localStorage.setItem(activeKey + '-damaged-' + Date.now(), raw); } catch (e2) { /* ignore */ }
       }
     }
     state = obj ? sanitize(obj) : defaults();
@@ -172,7 +173,7 @@ var Store = (function () {
     state.updatedAt = Date.now();
     if (!persistent) return false;
     try {
-      window.localStorage.setItem(KEY, JSON.stringify(state));
+      window.localStorage.setItem(activeKey, JSON.stringify(state));
       return true;
     } catch (e) {
       if (onSaveError) onSaveError(e);
@@ -539,6 +540,11 @@ var Store = (function () {
 
   return {
     KEY: KEY,
+    useGoogleProfile: function (sub) {
+      if (sub !== null && !/^\d{1,100}$/.test(sub)) throw new Error('Invalid Google profile');
+      activeKey = sub === null ? KEY : KEY + '-google-' + sub;
+      return load();
+    },
     load: load, save: save, get: get, isPersistent: isPersistent, setErrorHandler: setErrorHandler,
     resetAll: resetAll, exportCode: exportCode, exportFile: exportFile,
     parseBackup: parseBackup, applyImport: applyImport, markBackup: markBackup,

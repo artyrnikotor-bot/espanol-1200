@@ -1,194 +1,517 @@
-/* Google Identity Services + Drive app-private backup, with memory-only OAuth. */
+/* Вхід через Google (Google Identity Services, лише публічний Client ID — без секрету) і Google-профіль.
+   - Екран «Увійти через Google» показується перед першими вправами (можна продовжити без входу).
+   - Профіль запам'ятовується на пристрої, тож після перезавантаження чи оновлення сайту він не зникає.
+   - Гостьовий прогрес ніколи не видаляється; перенести його до профілю можна лише за згодою.
+   - Токен доступу (лише drive.appdata, ~1 година) живе в пам'яті й у sessionStorage цієї вкладки. */
 var GoogleProgress = (function () {
   'use strict';
-  var A = {}, profile = null, token = '', expires = 0, pending = false;
-  var message = '', ready = false, loading = false;
-  var scope = 'https://www.googleapis.com/auth/drive.appdata';
-  var name = 'espanol-tests-backup-v1.json';
-  var api = 'https://www.googleapis.com';
-  var max = 1024 * 1024;
+  var A = {};
+  var ACCOUNT_KEY = 'espanol-tests-account-v1';
+  var TOKEN_KEY = 'espanol-tests-google-token';
+  var DRIVE = 'https://www.googleapis.com/auth/drive.appdata';
+  var SCOPES = 'openid email ' + DRIVE;
+  var GIS_URL = 'https://accounts.google.com/gsi/client';
 
-  function draw() {
-    if (Router.cur() && Router.cur().name === 'google') Router.refresh();
+  var account = { choice: '', sub: '', email: '', drive: true, offered: {}, hideNoDrive: false };
+  var token = '', expires = 0;
+  var gis = { ready: false, loading: false, slow: false, failed: false, client: null };
+  var auth = null;            // { resolve, reject } поточного запиту доступу
+  var busy = false;
+  var message = '';
+  var gatePending = null;     // що запустити після екрана входу
+
+  function enabled() { return typeof GOOGLE_CLIENT_ID === 'string' && !!GOOGLE_CLIENT_ID; }
+  function signedIn() { return account.choice === 'google' && !!account.sub; }
+  function hasToken() { return !!token && Date.now() < expires - 60e3; }
+  function standalone() {
+    try { return navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches; } catch (e) { return false; }
   }
-  function report(msg) { message = msg; draw(); }
 
-  function script() {
-    if (ready || loading || !GOOGLE_CLIENT_ID) return;
-    if (window.google && window.google.accounts && window.google.accounts.oauth2) { ready = true; draw(); return; }
-    loading = true;
-    var el = document.createElement('script');
-    function end(ok) {
-      loading = false;
-      ready = ok && !!(window.google && window.google.accounts && window.google.accounts.oauth2);
-      if (!ready) { el.remove(); report('Не вдалося завантажити Google. Спробуйте ще раз у Safari.'); }
-      else draw();
+  // ---------- збережений вибір: гість чи Google-профіль ----------
+  function readAccount() {
+    try {
+      var a = JSON.parse(window.localStorage.getItem(ACCOUNT_KEY) || 'null');
+      if (!a || typeof a !== 'object') return;
+      var sub = /^\d{1,100}$/.test(a.sub || '') ? a.sub : '';
+      account.choice = a.choice === 'google' && sub ? 'google' : a.choice === 'guest' ? 'guest' : '';
+      account.sub = sub;
+      account.email = typeof a.email === 'string' ? a.email.slice(0, 320) : '';
+      account.drive = a.drive !== false;
+      account.hideNoDrive = !!a.hideNoDrive;
+      account.offered = {};
+      if (a.offered && typeof a.offered === 'object') {
+        for (var k in a.offered) if (/^\d{1,100}$/.test(k)) account.offered[k] = true;
+      }
+    } catch (e) { /* ignore */ }
+  }
+  function writeAccount() {
+    try { window.localStorage.setItem(ACCOUNT_KEY, JSON.stringify(account)); } catch (e) { /* ignore */ }
+  }
+
+  function saveToken() {
+    try {
+      if (token && signedIn()) window.sessionStorage.setItem(TOKEN_KEY, JSON.stringify({ sub: account.sub, token: token, exp: expires }));
+      else window.sessionStorage.removeItem(TOKEN_KEY);
+    } catch (e) { /* ignore */ }
+  }
+  function restoreToken() {
+    try {
+      var t = JSON.parse(window.sessionStorage.getItem(TOKEN_KEY) || 'null');
+      if (t && t.sub === account.sub && typeof t.token === 'string' && t.token.length < 4096 && typeof t.exp === 'number' && t.exp > Date.now() + 60e3) {
+        token = t.token; expires = t.exp;
+      }
+    } catch (e) { /* ignore */ }
+  }
+  function dropToken() { token = ''; expires = 0; saveToken(); }
+
+  // Викликається з App.boot до першого малювання: відкриває збережений профіль.
+  function boot() {
+    readAccount();
+    if (!enabled() && account.choice === 'google') {
+      // Збірка без Client ID: профіль лишається на пристрої, але працюємо як гість.
+      return Store.load();
     }
-    el.src = 'https://accounts.google.com/gsi/client';
-    el.async = true;
-    var timeout = setTimeout(function () { el.onload = el.onerror = null; end(false); }, 12000);
-    el.onload = function () { clearTimeout(timeout); end(true); };
-    el.onerror = function () { clearTimeout(timeout); end(false); };
-    document.head.appendChild(el);
-  }
-  function render() {
-    var btn = Screens.btn;
-    var off = pending ? ' disabled' : '';
-    var content = profile ?
-      '<p><b>' + U.esc(profile.email) + '</b></p>' +
-      '<p>Збережіть копію відповідей у приватному сховищі застосунку на Google Drive. На іншому пристрої увійдіть у той самий акаунт і відновіть копію.</p>' +
-      '<div class="stack">' + btn('Зберегти на Google Drive', 'googleSave', 'primary', off) +
-      btn('Відновити з Google Drive', 'googleRestore', 'ghost', off) +
-      btn('Додати гостьовий прогрес', 'googleGuest', 'ghost', off) +
-      btn('Вийти з акаунта', 'googleOut', 'ghost', off) + '</div>' :
-      '<p>Навчатися можна без реєстрації. Увійдіть, щоб мати окремий профіль і резервну копію прогресу на Диску.</p>' +
-      (GOOGLE_CLIENT_ID ? btn('Увійти через Google', 'googleIn', 'primary', ready ? off : ' disabled') :
-        '<p>Вхід через Google ще не налаштовано. Гостьовий режим працює.</p>') +
-      (GOOGLE_CLIENT_ID && !ready && !loading && message ? btn('Завантажити вхід ще раз', 'googleRetry', 'ghost') : '');
-    return Screens.top({title: 'Хмарний прогрес'}) + '<main class="wrap"><div class="card">' + content +
-      '<p class="muted" role="status">' + U.esc(message) + '</p></div></main>';
+    if (signedIn()) {
+      restoreToken();
+      return Store.useGoogleProfile(account.sub);
+    }
+    return Store.load();
   }
 
-  function auth() {
-    return new Promise(function (resolve, reject) {
-      var oauth = window.google.accounts.oauth2;
-      var client = oauth.initTokenClient({
-        client_id: GOOGLE_CLIENT_ID, scope: 'openid email ' + scope, include_granted_scopes: false,
-        callback: function (r) {
-          if (!r.access_token || r.error || String(r.scope || '').split(' ').indexOf(scope) < 0 ||
-              !Number.isFinite(Number(r.expires_in)) || Number(r.expires_in) <= 0) {
-            reject(Error('Google не надав доступ до прогресу. Спробуйте ще раз.'));
-            return;
-          }
-          resolve(r);
-        },
-        error_callback: function () { reject(Error('Вікно Google закрилося або його заблокував браузер. Спробуйте у Safari.')); }
+  var homeSig = '';
+  function draw() {
+    var c = Router.cur();
+    if (!c) return;
+    if (c.name === 'google' || c.name === 'signin') { Router.refresh(); return; }
+    if (c.name === 'home') {
+      // Головний екран перемальовуємо лише тоді, коли змінюється банер про копію.
+      var sig = JSON.stringify(bannerInfo() || '');
+      if (sig !== homeSig) { homeSig = sig; Router.refresh(); }
+    }
+  }
+  function report(msg) { message = msg || ''; draw(); }
+
+  // ---------- завантаження Google Identity Services ----------
+  function hasGis() { return !!(window.google && window.google.accounts && window.google.accounts.oauth2); }
+
+  function onGisReady() {
+    if (gis.client) return;
+    try {
+      gis.client = window.google.accounts.oauth2.initTokenClient({
+        client_id: GOOGLE_CLIENT_ID, scope: SCOPES, include_granted_scopes: true,
+        callback: function (r) { var a = auth; auth = null; if (a) a.resolve(r); },
+        error_callback: function (err) { var a = auth; auth = null; if (a) a.reject(err || {}); }
       });
-      // Call from the original click, before any asynchronous work.
-      client.requestAccessToken({prompt: 'select_account'});
+      gis.ready = true; gis.failed = false; gis.slow = false; gis.loading = false;
+    } catch (e) {
+      gis.failed = true; gis.loading = false;
+    }
+    draw();
+  }
+
+  // Завантажуємо одразу під час запуску, щоб кнопка була готова, коли людина до неї дійде.
+  // Пізнє завантаження (повільний мобільний інтернет) не відкидаємо — кнопка просто оживає.
+  function loadGis(force) {
+    if (!enabled() || gis.ready) return;
+    if (hasGis()) { onGisReady(); return; }
+    if ((gis.loading || gis.failed) && !force) return;   // після збою — лише за кнопкою «Спробувати ще раз» або коли з'явиться інтернет
+    var old = document.getElementById('gis-script');
+    if (old) old.remove();
+    gis.loading = true; gis.failed = false; gis.slow = false;
+    var el = document.createElement('script');
+    el.id = 'gis-script';
+    el.src = GIS_URL;
+    el.async = true;
+    el.onload = function () {
+      if (hasGis()) onGisReady();
+      else { gis.loading = false; gis.failed = true; draw(); }
+    };
+    el.onerror = function () {
+      if (document.getElementById('gis-script') !== el) return;
+      gis.loading = false; gis.failed = true; draw();
+    };
+    setTimeout(function () { if (gis.loading && !gis.ready) { gis.slow = true; draw(); } }, 8000);
+    setTimeout(function () { if (gis.loading && !gis.ready) { gis.loading = false; gis.failed = true; draw(); } }, 30000);
+    document.head.appendChild(el);
+    draw();
+  }
+
+  // ---------- запит доступу: лише синхронно з натискання (інакше Safari блокує вікно) ----------
+  function askAccess(first) {
+    return new Promise(function (resolve, reject) {
+      if (!gis.client) { reject({ type: 'not_ready' }); return; }
+      if (auth) auth.reject({ type: 'replaced' });
+      auth = { resolve: resolve, reject: reject };
+      var o = { prompt: first ? 'select_account' : '' };
+      if (!first && account.email) o.login_hint = account.email;
+      try { gis.client.requestAccessToken(o); }
+      catch (e) { auth = null; reject({ type: 'popup_failed_to_open' }); }
     });
   }
 
-  async function req(path, opts) {
-    var headers = {Authorization: 'Bearer ' + token};
-    if (opts && opts.type) headers['Content-Type'] = opts.type;
-    var res = await fetch(api + path, {headers: headers, method: opts && opts.method || 'GET',
-      body: opts && opts.body, credentials: 'omit', cache: 'no-store', redirect: 'error',
-      signal: AbortSignal.timeout ? AbortSignal.timeout(15000) : undefined});
-    if (res.status === 401) { clearSession(); throw Error('Доступ до Google закінчився. Увійдіть ще раз.'); }
-    if (!res.ok) throw Error('Google не виконав запит (' + res.status + '). Локальний прогрес не змінено.');
-    return res;
+  function authError(err) {
+    var t = err && err.type;
+    if (t === 'popup_failed_to_open') return 'Safari не відкрив вікно Google. Дозвольте спливні вікна (Параметри → Safari → вимкніть «Блокувати спливні вікна») і натисніть кнопку ще раз.';
+    if (t === 'popup_closed') return 'Вікно Google закрито до завершення входу. Натисніть кнопку ще раз.';
+    if (t === 'not_ready') return 'Вхід Google ще завантажується. Зачекайте кілька секунд.';
+    if (t === 'replaced') return '';
+    if (err && err.message) return err.message;
+    return 'Google не дав доступ. Спробуйте ще раз.';
   }
-  function change(sub) {
+
+  function checkGrant(r) {
+    if (!r || r.error || !r.access_token) throw Error(r && r.error === 'access_denied' ? 'Вхід скасовано.' : 'Google не дав доступ. Спробуйте ще раз.');
+    var sec = Number(r.expires_in);
+    if (!isFinite(sec) || sec <= 0) throw Error('Google повернув недійсний доступ. Спробуйте ще раз.');
+    var drive = false;
+    try { drive = window.google.accounts.oauth2.hasGrantedAllScopes(r, DRIVE); }
+    catch (e) { drive = String(r.scope || '').split(' ').indexOf(DRIVE) >= 0; }
+    return { token: r.access_token, expires: Date.now() + sec * 1000, drive: drive };
+  }
+
+  async function whoAmI(t) {
+    var res;
+    try {
+      res = await fetch('https://www.googleapis.com/oauth2/v3/userinfo', {
+        headers: { Authorization: 'Bearer ' + t }, credentials: 'omit', cache: 'no-store', redirect: 'error'
+      });
+    } catch (e) { throw Error('Немає зв’язку з Google. Перевірте інтернет і спробуйте ще раз.'); }
+    if (!res.ok) throw Error('Google не підтвердив акаунт (' + res.status + '). Спробуйте ще раз.');
+    var u = await res.json();
+    if (!u || !/^\d{1,100}$/.test(u.sub || '')) throw Error('Google не підтвердив акаунт.');
+    if (u.email && u.email_verified === false) throw Error('Адресу цього Google-акаунта не підтверджено.');
+    return { sub: u.sub, email: typeof u.email === 'string' ? u.email : '' };
+  }
+
+  function switchProfile(sub) {
     QuizView.clear();
-    Store.useGoogleProfile(sub);
+    if (sub) Store.useGoogleProfile(sub); else Store.load();
     App.applyPrefs();
     App.newTopics = [];
+    var s = Store.get();
+    if (!s.meta.welcomed || !s.meta.knownTopics) {
+      s.meta.welcomed = true;
+      s.meta.knownTopics = Engine.topics.map(function (t) { return t.id; });
+      Store.save();
+    }
   }
-  function clearSession() {
-    token = ''; expires = 0;
-    if (profile) { profile = null; change(null); }
+
+  function guestAnswers() {
+    var g = Store.peekGuest();
+    return g ? Object.keys(g.answers).length : 0;
   }
-  function validSession() {
-    if (profile && token && Date.now() < expires) return true;
-    clearSession();
-    report('Доступ до Google закінчився. Увійдіть ще раз.');
-    return false;
+
+  // Перенести гостьовий прогрес до профілю (копіюванням; гостьовий лишається на місці).
+  function mergeGuest() {
+    var g = Store.peekGuest();
+    if (!g) return false;
+    Store.applyImport({ state: g, exportedAt: g.updatedAt }, 'merge');
+    return true;
   }
-  async function work(fn) {
-    if (pending) return;
-    pending = true;
-    report('Зачекайте…');
-    try { message = await fn(); }
-    catch (e) { message = e instanceof TypeError ? 'Немає зв’язку з Google. Перевірте інтернет.' :
-      (e && e.name === 'TimeoutError' ? 'Google не відповів вчасно. Спробуйте ще раз.' : e.message); }
-    finally { pending = false; draw(); }
+
+  async function offerGuest() {
+    var n = guestAnswers();
+    if (!n || account.offered[account.sub]) return '';
+    account.offered[account.sub] = true;
+    writeAccount();
+    var yes = await UI.confirm('Перенести гостьовий прогрес?',
+      'На цьому пристрої є ' + n + ' ' + U.plural(n, 'відповідь', 'відповіді', 'відповідей') + ' без входу. ' +
+      'Додати цей прогрес до Google-профілю' + (account.email ? ' ' + account.email : '') + '? Гостьовий прогрес не видалиться, а відповіді профілю не зміняться — лише доповняться.',
+      'Перенести', 'Не переносити', false);
+    if (!yes) return 'Гостьовий прогрес залишився окремо. Перенести його можна пізніше в Налаштуваннях.';
+    mergeGuest();
+    return 'Гостьовий прогрес додано до профілю.';
   }
-  async function files() {
-    var q = new URLSearchParams({spaces: 'appDataFolder', q: "name = '" + name + "' and trashed = false",
-      fields: 'files(id,modifiedTime),nextPageToken', orderBy: 'modifiedTime desc', pageSize: '10'});
-    var res = await req('/drive/v3/files?' + q);
-    var list = (await res.json()).files;
-    return Array.isArray(list) ? list.filter(function (f) { return /^[\w-]{1,250}$/.test(f.id || ''); }) : [];
+
+  function syncState() {
+    DriveSync.enable(signedIn() && enabled(), account.drive);
   }
-  function confirmRestore() {
-    return UI.confirm('Додати прогрес із Диска?', 'Відповіді будуть об’єднані з поточними. Поточний прогрес не видалиться.',
-      'Об’єднати', 'Скасувати', false);
-  }
-  A.googleRetry = function () { message = ''; script(); };
+
+  // ---------- дії ----------
+  // Перший вхід (з екрана входу або з налаштувань).
   A.googleIn = function () {
-    if (!ready || pending) return;
-    var login = auth();
-    return work(async function () {
+    if (busy) return;
+    if (!gis.ready) { loadGis(gis.failed); report(authError({ type: 'not_ready' })); return; }
+    var req = askAccess(true);   // синхронно в обробнику натискання
+    // Кнопку не блокуємо: якщо вікно Google не з'явилося, можна натиснути ще раз.
+    report('Відкривається вікно Google… Якщо воно не з’явилося, натисніть кнопку ще раз.');
+    return (async function () {
+      var g;
+      try { g = checkGrant(await req); }
+      catch (e) { var m = authError(e); if (m) report(m); return; }
+      busy = true;
+      report('Перевіряємо акаунт…');
       try {
-        var grant = await login;
-        token = grant.access_token; expires = Date.now() + Number(grant.expires_in) * 1000;
-        var u = await (await req('/oauth2/v3/userinfo')).json();
-        if (!/^\d{1,100}$/.test(u.sub || '') || typeof u.email !== 'string' || u.email_verified !== true) {
-          throw Error('Google не підтвердив акаунт.');
+        var u = await whoAmI(g.token);
+        var prevSub = signedIn() ? account.sub : '';
+        account.choice = 'google'; account.sub = u.sub; account.email = u.email; account.drive = g.drive;
+        token = g.token; expires = g.expires;
+        writeAccount(); saveToken();
+        if (prevSub !== u.sub) switchProfile(u.sub);
+        syncState();
+        report('Ви увійшли як ' + (u.email || 'Google-користувач') + '.');
+        var note = await offerGuest();
+        if (g.drive) {
+          report((note ? note + ' ' : '') + 'Перевіряємо копію на Google Drive…');
+          // Відновлення з іншого пристрою: копія з Диска об'єднується з локальною (чекаємо не довше 8 с).
+          await Promise.race([DriveSync.sync(), new Promise(function (r) { setTimeout(r, 8000); })]);
+          message = (note ? note + ' ' : '') + syncSentence();
+        } else {
+          message = (note ? note + ' ' : '') + 'Доступ до Google Drive не надано: відповіді зберігаються лише на цьому пристрої.';
         }
-        change(u.sub);
-        profile = {sub: u.sub, email: u.email};
-        return 'Ви увійшли. Прогрес цього профілю зберігається на пристрої.';
-      } catch (e) { clearSession(); throw e; }
+        busy = false;
+        finishGate();
+      } catch (e) {
+        message = authError(e);
+      } finally {
+        busy = false;
+        draw();
+      }
+    })();
+  };
+
+  // Поновити доступ, коли він закінчився (той самий акаунт, без вибору акаунта).
+  A.googleReauth = function () {
+    if (busy || !signedIn()) return;
+    if (!gis.ready) { loadGis(gis.failed); report(authError({ type: 'not_ready' })); return; }
+    var req = askAccess(false);
+    report('Відкривається вікно Google… Якщо воно не з’явилося, натисніть кнопку ще раз.');
+    return (async function () {
+      var g;
+      try { g = checkGrant(await req); }
+      catch (e) { var m = authError(e); if (m) report(m); return; }
+      busy = true;
+      report('Перевіряємо акаунт…');
+      try {
+        var u = await whoAmI(g.token);
+        if (u.sub !== account.sub) {
+          throw Error('Вибрано інший Google-акаунт. Увійдіть як ' + (account.email || 'попередній користувач') + ' або вийдіть і увійдіть заново.');
+        }
+        token = g.token; expires = g.expires; account.drive = g.drive;
+        writeAccount(); saveToken();
+        syncState();
+        if (g.drive) { report('Оновлюємо копію на Google Drive…'); await DriveSync.sync(); message = syncSentence(); }
+        else message = 'Доступ до Google Drive не надано. У вікні Google позначте доступ до Drive, щоб увімкнути копію.';
+      } catch (e) {
+        message = authError(e);
+      } finally {
+        busy = false;
+        draw();
+      }
+    })();
+  };
+
+  // Синхронізувати зараз (за потреби спершу поновити доступ — теж синхронно з натискання).
+  A.googleSync = function () {
+    if (!signedIn() || busy) return;
+    if (!hasToken() || !account.drive) return A.googleReauth();
+    busy = true;
+    report('Оновлюємо копію на Google Drive…');
+    return DriveSync.sync().then(function () { busy = false; report(syncSentence()); });
+  };
+
+  A.googleGuestChoice = function () {
+    if (!signedIn()) { account.choice = 'guest'; writeAccount(); }
+    finishGate();
+  };
+
+  A.googleOut = function () {
+    if (busy) return;
+    return UI.confirm('Вийти з Google-профілю?',
+      'Відповіді профілю залишаться на цьому пристрої' + (DriveSync.pending() && account.drive ? ', але останні зміни ще не скопійовані на Google Drive' : ' і на Google Drive') +
+      '. Після виходу відкриється гостьовий прогрес.', 'Вийти', 'Скасувати', false).then(function (yes) {
+      if (!yes) return;
+      dropToken();
+      account.choice = 'guest';
+      writeAccount();
+      switchProfile(null);
+      syncState();
+      report('Ви вийшли. Відповіді профілю збережено на пристрої — увійдіть знову, щоб продовжити з ними.');
     });
   };
-  A.googleOut = function () { clearSession(); report('Ви вийшли. Локальний прогрес акаунта збережено.'); };
+
   A.googleGuest = function () {
-    if (!validSession() || pending) return;
-    return work(async function () {
-      var raw = window.localStorage.getItem(Store.KEY);
-      if (!raw) return 'На цьому пристрої ще немає гостьового прогресу.';
-      if (!await UI.confirm('Додати гостьовий прогрес?', 'Поточні відповіді акаунта не видаляться.',
-        'Додати', 'Скасувати', false)) return 'Скасовано.';
-      Store.applyImport({state: Store._sanitize(JSON.parse(raw))}, 'merge');
-      return 'Гостьовий прогрес додано.';
+    if (!signedIn() || busy) return;
+    var n = guestAnswers();
+    if (!n) { report('На цьому пристрої немає гостьового прогресу.'); return; }
+    return UI.confirm('Перенести гостьовий прогрес?',
+      n + ' ' + U.plural(n, 'відповідь', 'відповіді', 'відповідей') + ' без входу буде додано до профілю. Гостьовий прогрес не видалиться.',
+      'Перенести', 'Скасувати', false).then(function (yes) {
+      if (!yes) return;
+      mergeGuest();
+      report('Гостьовий прогрес додано до профілю.');
     });
   };
-  A.googleSave = function () {
-    if (!validSession()) return;
-    return work(async function () {
-      var list = await files();
-      var body = Store.exportFile();
-      if (new Blob([body]).size > max) throw Error('Копія завелика. Спробуйте зберегти її файлом.');
-      if (list.length) {
-        if (!await UI.confirm('Оновити копію на Google Drive?', 'Поточна копія на Диску буде замінена прогресом цього профілю. Якщо ви навчалися на іншому пристрої, спочатку відновіть копію.',
-          'Зберегти', 'Скасувати', false)) return 'Скасовано.';
-        await req('/upload/drive/v3/files/' + encodeURIComponent(list[0].id) + '?uploadType=media',
-          {method: 'PATCH', type: 'application/json', body: body});
-      } else {
-        var boundary = 'espanol_' + crypto.randomUUID();
-        var meta = JSON.stringify({name: name, mimeType: 'application/json', parents: ['appDataFolder']});
-        var part = '--' + boundary + '\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n';
-        await req('/upload/drive/v3/files?uploadType=multipart', {method: 'POST',
-          type: 'multipart/related; boundary=' + boundary, body: part + meta + '\r\n' + part + body + '\r\n--' + boundary + '--\r\n'});
-      }
-      Store.markBackup();
-      return 'Прогрес збережено на Google Drive.';
-    });
-  };
-  A.googleRestore = function () {
-    if (!validSession()) return;
-    return work(async function () {
-      var list = await files();
-      if (!list.length) return 'На Google Drive ще немає копії.';
-      var res = await req('/drive/v3/files/' + encodeURIComponent(list[0].id) + '?alt=media');
-      if (Number(res.headers.get('Content-Length')) > max) throw Error('Копія завелика.');
-      var raw = await res.text();
-      if (new Blob([raw]).size > max) throw Error('Копія завелика.');
-      var format;
-      try { format = JSON.parse(raw); } catch (e) { throw Error('Не вдалося прочитати копію.'); }
-      if (!format || format.app !== 'espanol-tests' || format.kind !== 'progress' || format.v !== 1) {
-        throw Error('Це не копія прогресу Español · Тести.');
-      }
-      var data = await Store.parseBackup(raw);
-      if (!await confirmRestore()) return 'Скасовано.';
-      Store.applyImport(data, 'merge');
-      return 'Прогрес із Google Drive додано.';
-    });
-  };
-  function register() {
-    Router.reg('google', {render: render, after: function () { if (!message) script(); }});
+
+  A.googleRetry = function () { message = ''; loadGis(true); };
+  A.googleHideNoDrive = function () { account.hideNoDrive = true; writeAccount(); draw(); };
+
+  // ---------- екран входу перед вправами ----------
+  function needsChoice() { return enabled() && !account.choice; }
+
+  function gate(fn) {
+    if (!needsChoice()) { fn(); return; }
+    gatePending = fn;
+    loadGis();
+    Router.go('signin', {});
   }
-  return {actions: A, register: register};
+
+  function finishGate() {
+    var c = Router.cur();
+    if (!c || c.name !== 'signin') return;
+    var fn = gatePending;
+    gatePending = null;
+    if (c.params && c.params.first) {
+      Router.start('home');
+      return;
+    }
+    if (fn) Router.asReplace(fn);
+    if (Router.cur() && Router.cur().name === 'signin') Router.back(true);
+  }
+
+  var GLOGO = '<svg class="g-logo" width="20" height="20" viewBox="0 0 48 48" aria-hidden="true" focusable="false">' +
+    '<path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>' +
+    '<path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>' +
+    '<path fill="#FBBC05" d="M10.53 28.59A14.5 14.5 0 0 1 9.5 24c0-1.59.28-3.14.76-4.59l-7.98-6.19A23.94 23.94 0 0 0 0 24c0 3.87.92 7.54 2.56 10.78l7.97-6.19z"/>' +
+    '<path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>';
+
+  // Кнопка входу видима завжди: поки бібліотека Google вантажиться — з поясненням, а не порожнє місце.
+  function signInButton() {
+    var label = 'Увійти через Google', off = '';
+    if (busy) { off = ' disabled'; }
+    else if (!gis.ready) { off = ' disabled'; label = gis.failed ? 'Вхід Google недоступний' : 'Завантажуємо вхід Google…'; }
+    var out = '<button type="button" class="btn btn-google" data-act="googleIn" id="google-signin"' + off + '>' + GLOGO + '<span>' + label + '</span></button>';
+    if (!gis.ready && gis.slow && !gis.failed) out += '<p class="muted small">Google відповідає повільно. Зачекайте або перевірте інтернет.</p>';
+    if (!gis.ready && gis.failed) {
+      out += '<p class="note-bad" role="alert">Не вдалося завантажити вхід Google. Перевірте інтернет. Якщо в Safari увімкнено блокувальник вмісту або «Приватне перенаправлення», вимкніть їх для цього сайту.</p>' +
+        Screens.btn('Спробувати ще раз', 'googleRetry', 'ghost');
+    }
+    return out;
+  }
+
+  function standaloneNote() {
+    return standalone() ? '<p class="muted small">Ви відкрили сайт з іконки на головному екрані. Якщо вікно Google не відкривається або не повертає вас назад, відкрийте сайт у Safari й увійдіть там.</p>' : '';
+  }
+
+  function renderSignin(p) {
+    var guest = guestAnswers();
+    return (p && p.first ? '' : Screens.top({ title: 'Вхід' })) +
+      '<main class="wrap signin"><div class="card signin-card">' +
+      '<span class="signin-i">' + GLOGO + '</span>' +
+      '<h1 data-focus tabindex="-1">Увійти через Google</h1>' +
+      '<p>Увійдіть перед вправами, щоб мати власний профіль:</p>' +
+      '<ul class="signin-list">' +
+      '<li>кожна відповідь одразу зберігається на цьому пристрої;</li>' +
+      '<li>копія прогресу автоматично оновлюється на вашому Google Drive (у прихованій папці застосунку);</li>' +
+      '<li>на іншому пристрої увійдіть у той самий акаунт — прогрес підтягнеться сам.</li></ul>' +
+      '<div class="stack">' + signInButton() +
+      Screens.btn('Продовжити без входу', 'googleGuestChoice', 'ghost') + '</div>' +
+      '<p class="muted small" role="status">' + U.esc(message) + '</p>' +
+      (guest ? '<p class="muted small">Ваш гостьовий прогрес (' + guest + ' ' + U.plural(guest, 'відповідь', 'відповіді', 'відповідей') + ') не зникне. Після входу ми запитаємо, чи перенести його до профілю.</p>' : '') +
+      standaloneNote() +
+      '</div></main>';
+  }
+
+  // ---------- стан синхронізації: тексти ----------
+  function syncSentence() {
+    var st = DriveSync.status(), pend = DriveSync.pending(), at = DriveSync.lastAt();
+    if (!account.drive) return 'Доступ до Google Drive не надано — відповіді зберігаються лише на цьому пристрої.';
+    switch (st) {
+      case 'syncing': return 'Оновлюємо копію на Google Drive…';
+      case 'offline': return 'Немає інтернету. ' + (pend ? 'Нові відповіді збережено на цьому пристрої; копія на Google Drive оновиться сама, коли з’явиться зв’язок і сайт буде відкритий.' : 'Копія на Google Drive актуальна.') + (DriveSync.detail() ? ' ' + DriveSync.detail() : '');
+      case 'auth': return pend ? 'Доступ до Google закінчився. Нові відповіді збережено на цьому пристрої. Натисніть «Продовжити копіювання», щоб оновити копію на Google Drive.' : 'Доступ до Google закінчився — копію оновимо, щойно ви натиснете «Синхронізувати зараз».';
+      case 'error': return (DriveSync.detail() || 'Не вдалося оновити копію на Google Drive.') + ' Відповіді збережено на цьому пристрої; спробуємо ще раз автоматично.';
+      case 'ok': case 'idle':
+        if (pend) return 'Нові відповіді збережено на цьому пристрої; копія на Google Drive оновиться за кілька секунд.';
+        return at ? 'Копію на Google Drive оновлено: ' + U.fmtDate(at) + '.' : 'Копія на Google Drive актуальна.';
+      default: return '';
+    }
+  }
+
+  function renderGoogle() {
+    var content;
+    if (!enabled()) {
+      content = '<p>Вхід через Google у цій версії сайту не налаштовано. Гостьовий режим працює: відповіді зберігаються на цьому пристрої.</p>';
+    } else if (signedIn()) {
+      var renew = !hasToken() || !account.drive;
+      content = '<p>Профіль: <b>' + U.esc(account.email || 'Google-акаунт') + '</b></p>' +
+        '<p>Кожна відповідь одразу зберігається на цьому пристрої. Копія на Google Drive оновлюється автоматично, коли є інтернет і доступ до Google. На іншому пристрої увійдіть у той самий акаунт — прогрес об’єднається, новіші відповіді не затираються старішими.</p>' +
+        '<p class="sync-line" role="status">' + U.esc(syncSentence()) + '</p>' +
+        '<div class="stack">' +
+        (renew ? Screens.btn(account.drive ? 'Продовжити копіювання' : 'Дозволити Google Drive', 'googleReauth', 'primary', busy ? ' disabled' : '') :
+          Screens.btn('Синхронізувати зараз', 'googleSync', 'primary', busy ? ' disabled' : '')) +
+        (guestAnswers() ? Screens.btn('Перенести гостьовий прогрес', 'googleGuest', 'ghost', busy ? ' disabled' : '') : '') +
+        Screens.btn('Вийти з профілю', 'googleOut', 'ghost', busy ? ' disabled' : '') + '</div>' +
+        (renew && !gis.ready ? signInButtonStatus() : '');
+    } else {
+      content = '<p>Зараз ви навчаєтеся без входу: відповіді зберігаються на цьому пристрої. Увійдіть, щоб мати профіль і автоматичну копію на Google Drive.</p>' +
+        '<div class="stack">' + signInButton() + '</div>' + standaloneNote();
+    }
+    return Screens.top({ title: 'Google-профіль' }) + '<main class="wrap"><div class="card">' + content +
+      (message ? '<p class="muted small" role="status">' + U.esc(message) + '</p>' : '') + '</div></main>';
+  }
+
+  function signInButtonStatus() {
+    if (gis.failed) return '<p class="note-bad" role="alert">Не вдалося завантажити Google. Перевірте інтернет.</p>' + Screens.btn('Спробувати ще раз', 'googleRetry', 'ghost');
+    return '<p class="muted small">Завантажуємо Google…</p>';
+  }
+
+  // Банер на головному екрані — лише коли копія відстає і потрібна увага.
+  function banner() {
+    var b = bannerInfo();
+    homeSig = JSON.stringify(b || '');
+    return b;
+  }
+  function bannerInfo() {
+    if (!enabled() || !signedIn()) return '';
+    var st = DriveSync.status();
+    if (!account.drive) {
+      if (account.hideNoDrive) return '';
+      return { title: 'Копія на Google Drive вимкнена', text: 'Доступ до Drive не надано. Відповіді зберігаються лише на цьому пристрої.',
+        act: 'googleReauth', label: 'Дозволити Google Drive', close: 'googleHideNoDrive' };
+    }
+    if (!DriveSync.pending()) return '';
+    if (st === 'auth') return { title: 'Доступ до Google закінчився', text: 'Нові відповіді збережено на цьому пристрої. Натисніть, щоб оновити копію на Google Drive.', act: 'googleReauth', label: 'Продовжити копіювання' };
+    if (st === 'offline') return { title: 'Немає інтернету', text: 'Відповіді збережено на цьому пристрої. Копія на Google Drive оновиться сама, коли з’явиться зв’язок.', act: 'go', to: 'google', label: 'Докладніше' };
+    if (st === 'error') return { title: 'Копія на Google Drive не оновилася', text: (DriveSync.detail() || '') + ' Відповіді збережено на цьому пристрої.', act: 'googleSync', label: 'Спробувати ще раз' };
+    return '';
+  }
+
+  function backedUpRecently() {
+    return signedIn() && account.drive && !!DriveSync.lastAt() && Date.now() - DriveSync.lastAt() < 7 * 864e5;
+  }
+
+  function settingsLabel() {
+    if (!enabled()) return 'Google-профіль';
+    return signedIn() ? 'Google-профіль: ' + (account.email || 'увійшли') : 'Увійти через Google';
+  }
+
+  function storageNote() {
+    if (signedIn() && enabled()) return 'Відповіді зберігаються на цьому пристрої' + (account.drive ? ' і копіюються на ваш Google Drive.' : '.');
+    return 'Прогрес зберігається лише в цьому браузері на цьому пристрої.';
+  }
+
+  function start() {
+    DriveSync.init({
+      getToken: function () { return hasToken() ? token : ''; },
+      onAuthLost: function () { dropToken(); },
+      onChange: function () { draw(); }
+    });
+    syncState();
+    loadGis();
+    window.addEventListener('online', function () { if (gis.failed) loadGis(true); });
+    if (signedIn() && enabled() && hasToken()) setTimeout(function () { DriveSync.sync(); }, 300);
+    window.addEventListener('pageshow', function (e) { if (e.persisted) { draw(); if (hasToken()) DriveSync.schedule(500); } });
+  }
+
+  function register() {
+    Router.reg('signin', { render: renderSignin, after: function () { loadGis(); } });
+    Router.reg('google', { render: renderGoogle, after: function () { loadGis(); } });
+  }
+
+  return {
+    actions: A, register: register, boot: boot, start: start, gate: gate, needsChoice: needsChoice,
+    banner: banner, backedUpRecently: backedUpRecently, settingsLabel: settingsLabel, storageNote: storageNote,
+    signedIn: function () { return signedIn() && enabled(); }, enabled: enabled
+  };
 })();

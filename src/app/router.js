@@ -10,6 +10,7 @@ var Router = (function () {
   var guard = null;        // { active: fn → bool, prompt: fn } — підтвердження виходу з тесту
   var skipGuard = false;
   var current = null;      // визначення екрана, що зараз показаний
+  var replaceNext = false; // наступний go() замінює поточний екран (екран входу → вправа)
 
   function init(el) {
     view = el;
@@ -57,6 +58,7 @@ var Router = (function () {
   }
 
   function go(name, params) {
+    if (replaceNext) { replaceNext = false; replace(name, params); return; }
     saveScroll();
     UI.closeModal();
     stack.push({ name: name, params: params || {} });
@@ -122,8 +124,14 @@ var Router = (function () {
 
   function setGuard(g) { guard = g; }
 
+  // Виконати fn так, щоб перший перехід у ній замінив поточний екран, а не додав новий.
+  function asReplace(fn) {
+    replaceNext = true;
+    try { fn(); } finally { replaceNext = false; }
+  }
+
   return {
     init: init, reg: reg, start: start, go: go, replace: replace, back: back, home: home,
-    refresh: refresh, cur: cur, depth: depth, setGuard: setGuard
+    refresh: refresh, cur: cur, depth: depth, setGuard: setGuard, asReplace: asReplace
   };
 })();

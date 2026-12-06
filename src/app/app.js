@@ -3,6 +3,46 @@ var App = (function () {
   'use strict';
   var A = {};
   var mql = null, rmql = null;
+  var GATED = ['continue', 'startTopic', 'restartTopic', 'reviewTopic', 'checkSelf', 'exam',
+    'mistakesAll', 'mistakesTopic', 'favAll'];
+
+  /* Оновлення сайту: service worker без кешу для сторінки + перевірка version.json.
+     Якщо вийшла нова збірка, показуємо смужку «Оновити» (відповіді вже збережені). */
+  var Updater = (function () {
+    var reg = null, shown = false, last = 0;
+    function http() { return /^https?:$/.test(location.protocol) && window.self === window.top; }
+    function check() {
+      if (!http() || shown || typeof APP_BUILD_ID === 'undefined' || Date.now() - last < 15000) return;
+      last = Date.now();
+      try { if (reg) reg.update().catch(function () {}); } catch (e) { /* ignore */ }
+      fetch('./version.json?t=' + Date.now(), { cache: 'no-store', credentials: 'same-origin' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (j) { if (j && typeof j.build === 'string' && j.build !== APP_BUILD_ID) show(); })
+        .catch(function () {});
+    }
+    function show() {
+      var el = document.getElementById('update-bar');
+      if (!el || shown) return;
+      shown = true;
+      el.innerHTML = '<span>Вийшла нова версія сайту. Ваші відповіді збережено.</span>' +
+        '<button type="button" class="btn btn-dark" data-act="appReload"><span>Оновити</span></button>';
+      el.hidden = false;
+    }
+    function start() {
+      if (!http()) return;
+      if (window.isSecureContext && 'serviceWorker' in navigator) {
+        navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' })
+          .then(function (r) { reg = r; }, function () {});
+      }
+      document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') check(); });
+      window.addEventListener('pageshow', function (e) { if (e.persisted) { last = 0; check(); } });
+      window.addEventListener('online', check);
+      setInterval(check, 30 * 60e3);
+      setTimeout(check, 4000);
+    }
+    return { start: start, check: check, show: show };
+  })();
+  A.appReload = function () { location.reload(); };   // відповіді вже збережені після кожного натискання
 
   var App = {
     newTopics: [],
@@ -44,7 +84,7 @@ var App = (function () {
 
   App.boot = function () {
     Engine.init();
-    var s = Store.load();
+    var s = GoogleProgress.boot();   // гість або збережений Google-профіль
     Store.setErrorHandler(function () {
       if (App._warned) return;
       App._warned = true;
@@ -66,6 +106,11 @@ var App = (function () {
     [Screens.actions, QuizView.actions, Backup.actions, GoogleProgress.actions].forEach(function (src) {
       for (var k in src) A[k] = src[k];
     });
+    // Перед першими вправами — екран «Увійти через Google» (якщо людина ще не обрала).
+    GATED.forEach(function (name) {
+      var fn = A[name];
+      if (fn) A[name] = function (el, e) { GoogleProgress.gate(function () { fn(el, e); }); };
+    });
     document.addEventListener('click', onClick);
     document.addEventListener('keydown', onKey);
 
@@ -75,10 +120,10 @@ var App = (function () {
     Backup.register();
     GoogleProgress.register();
     Router.start(s.meta.welcomed ? 'home' : 'welcome');
+    GoogleProgress.start();
 
-    if (window.isSecureContext && /^https?:$/.test(location.protocol) && window.self === window.top && 'serviceWorker' in navigator) {
-      navigator.serviceWorker.register('./sw.js').catch(function () {});
-    }
+    App._updater = Updater;
+    Updater.start();
 
     // Збереження файлів у переглядачі артефактів (якщо доступне).
     try {

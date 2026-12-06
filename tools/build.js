@@ -9,7 +9,7 @@ const { ROOT, dataFiles } = require('./course');
 
 const APP_MODULES = [
   'util', 'icons', 'version', 'storage', 'tts', 'quiz-engine',
-  'ui', 'router', 'screens', 'quiz-view', 'backup', 'google', 'app'
+  'ui', 'router', 'screens', 'quiz-view', 'backup', 'drive-sync', 'google', 'app'
 ];
 
 function read(rel) { return fs.readFileSync(path.join(ROOT, rel), 'utf8'); }
@@ -18,7 +18,7 @@ function build() {
   const today = new Date().toISOString().slice(0, 10);
   const clientId = (process.env.GOOGLE_CLIENT_ID || read('src/google-client-id.txt')).trim();
   if (clientId && !/^\d+-[\w-]+\.apps\.googleusercontent\.com$/.test(clientId)) throw Error('Invalid public Google OAuth client ID');
-  const parts = ['var APP_BUILD = ' + JSON.stringify(today) + '; var GOOGLE_CLIENT_ID = ' + JSON.stringify(clientId) + ';'];
+  const parts = ['var APP_BUILD = ' + JSON.stringify(today) + '; var GOOGLE_CLIENT_ID = ' + JSON.stringify(clientId) + '; var APP_BUILD_ID = "%BUILD_ID%";'];
   for (const f of dataFiles()) {
     parts.push('/* ' + path.relative(ROOT, f) + ' */\n' + fs.readFileSync(f, 'utf8'));
   }
@@ -26,6 +26,9 @@ function build() {
     parts.push('/* src/app/' + m + '.js */\n' + read('src/app/' + m + '.js'));
   }
   let js = parts.join('\n\n');
+  // Ідентифікатор збірки: від вмісту (код, дані, стилі, Client ID) — щоб сайт помічав власні оновлення.
+  const buildId = crypto.createHash('sha256').update(js).update(read('src/styles.css')).update(read('src/index.html')).digest('hex').slice(0, 16);
+  js = js.replace('%BUILD_ID%', buildId);
 
   // Перевірка синтаксису всього скрипта.
   try { new vm.Script(js, { filename: 'bundle.js' }); }
@@ -58,15 +61,18 @@ function build() {
 
   if (/(src|href)=["'](https?:)?\/\//i.test(html)) { console.error('Знайдено зовнішнє посилання на ресурс.'); process.exit(1); }
 
-  fs.mkdirSync(path.join(ROOT, 'dist'), { recursive: true });
-  fs.writeFileSync(path.join(ROOT, 'dist', 'index.html'), html);
-  fs.copyFileSync(path.join(ROOT, 'src', 'icon.svg'), path.join(ROOT, 'dist', 'icon.svg'));
-  fs.copyFileSync(path.join(ROOT, 'src', 'icon-180.png'), path.join(ROOT, 'dist', 'icon-180.png'));
-  fs.copyFileSync(path.join(ROOT, 'src', 'site.webmanifest'), path.join(ROOT, 'dist', 'site.webmanifest'));
-  const hash = crypto.createHash('sha256').update(html).digest('hex').slice(0, 20);
-  fs.writeFileSync(path.join(ROOT, 'dist', 'sw.js'), read('src/sw.js').replace('%CACHE_VERSION%', hash));
+  // BUILD_OUT — інша тека (для тестів із тестовим Client ID), щоб не чіпати dist/.
+  const OUT = process.env.BUILD_OUT ? path.resolve(process.env.BUILD_OUT) : path.join(ROOT, 'dist');
+  fs.mkdirSync(OUT, { recursive: true });
+  fs.writeFileSync(path.join(OUT, 'index.html'), html);
+  fs.copyFileSync(path.join(ROOT, 'src', 'icon.svg'), path.join(OUT, 'icon.svg'));
+  fs.copyFileSync(path.join(ROOT, 'src', 'icon-180.png'), path.join(OUT, 'icon-180.png'));
+  fs.copyFileSync(path.join(ROOT, 'src', 'site.webmanifest'), path.join(OUT, 'site.webmanifest'));
+  fs.writeFileSync(path.join(OUT, 'sw.js'), read('src/sw.js').replace('%CACHE_VERSION%', buildId));
+  const version = /APP_VERSION\s*=\s*'([^']+)'/.exec(read('src/app/version.js'))[1];
+  fs.writeFileSync(path.join(OUT, 'version.json'), JSON.stringify({ version: version, build: buildId }) + '\n');
   const kb = (Buffer.byteLength(html) / 1024).toFixed(1);
-  console.log('dist/index.html — ' + kb + ' КБ, збірка ' + today);
+  console.log(path.relative(ROOT, OUT) + '/index.html — ' + kb + ' КБ, збірка ' + today + ' (' + buildId + ')');
 }
 
 build();

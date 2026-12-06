@@ -20,7 +20,10 @@
 (function () {
   try {
     var d = document.documentElement, s = null;
-    try { s = JSON.parse(localStorage.getItem('espanol-tests-progress-v1') || 'null'); } catch (e) { s = null; }
+    var k = 'espanol-tests-progress-v1', a = null;
+    try { a = JSON.parse(localStorage.getItem('espanol-tests-account-v1') || 'null'); } catch (e) { a = null; }
+    if (a && a.choice === 'google' && /^\d{1,100}$/.test(a.sub || '')) k += '-google-' + a.sub;
+    try { s = JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { s = null; }
     var st = (s && s.settings) || {}, t = st.theme || 'system';
     var sys = !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
     if (t === 'dark' || (t === 'system' && sys)) d.className += ' dark';
@@ -34,6 +37,7 @@
 </head>
 <body>
 <div id="app"><p class="boot">Español · Тести</p></div>
+<div id="update-bar" role="status" hidden></div>
 <noscript><p class="boot">Для роботи додатка потрібен JavaScript.</p></noscript>
 <div id="modal-root"></div>
 <div id="toast" role="status" aria-live="polite"></div>

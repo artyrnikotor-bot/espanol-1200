@@ -34,7 +34,7 @@ var Store = (function () {
       answers: {}, favorites: [], theoryRead: [], days: [],
       position: {}, resume: null, exams: [],
       settings: copySettings(DEFAULT_SETTINGS),
-      meta: { welcomed: false, knownTopics: null, backupHiddenAt: 0 }
+      meta: { welcomed: false, knownTopics: null, backupHiddenAt: 0, resetAt: 0 }
     };
   }
 
@@ -135,6 +135,7 @@ var Store = (function () {
       s.meta.welcomed = !!o.meta.welcomed;
       s.meta.knownTopics = Array.isArray(o.meta.knownTopics) ? uniqStr(o.meta.knownTopics, 500) : null;
       s.meta.backupHiddenAt = num(o.meta.backupHiddenAt, 0);
+      s.meta.resetAt = num(o.meta.resetAt, 0);
     }
     return s;
   }
@@ -168,18 +169,24 @@ var Store = (function () {
     return state;
   }
 
+  // Кожна зміна (зокрема кожна відповідь) одразу записується в localStorage.
   function save() {
     if (!state) return false;
     state.updatedAt = Date.now();
-    if (!persistent) return false;
-    try {
-      window.localStorage.setItem(activeKey, JSON.stringify(state));
-      return true;
-    } catch (e) {
-      if (onSaveError) onSaveError(e);
-      return false;
+    var ok = false;
+    if (persistent) {
+      try {
+        window.localStorage.setItem(activeKey, JSON.stringify(state));
+        ok = true;
+      } catch (e) {
+        if (onSaveError) onSaveError(e);
+      }
     }
+    for (var i = 0; i < listeners.length; i++) { try { listeners[i](ok); } catch (e) { /* ignore */ } }
+    return ok;
   }
+  var listeners = [];
+  function onSaved(fn) { listeners.push(fn); }
 
   function get() { return state; }
   function isPersistent() { return persistent; }
@@ -189,6 +196,8 @@ var Store = (function () {
     var keep = state ? state.meta : null;
     state = defaults();
     if (keep) { state.meta.welcomed = true; state.meta.knownTopics = keep.knownTopics; }
+    // Старіші копії (наприклад, на Google Drive) не повернуть скинуті відповіді.
+    state.meta.resetAt = Date.now();
     save();
     return state;
   }
@@ -210,7 +219,7 @@ var Store = (function () {
   }
 
   function buildPayload(s) {
-    var ids = Object.keys(s.answers);
+    var ids = Object.keys(s.answers).sort();
     var days = s.days.map(U.dayNum).sort(function (a, b) { return a - b; });
     var d = days.map(function (v, i) { return i ? v - days[i - 1] : v; });
     return {
@@ -496,8 +505,21 @@ var Store = (function () {
     });
   }
 
-  function mergeStates(cur, inc) {
+  // Об'єднання нічого не видаляє: для кожної відповіді перемагає новіша, лічильники — максимальні.
+  // incAt — коли зроблено копію; дані, старші за скидання прогресу на цьому пристрої, не повертаються.
+  function mergeStates(cur, inc, incAt) {
     var out = JSON.parse(JSON.stringify(cur));
+    var resetAt = (cur.meta && cur.meta.resetAt) || 0;
+    if (resetAt) {
+      var fresh = {};
+      Object.keys(inc.answers).forEach(function (id) { if (inc.answers[id].t > resetAt) fresh[id] = inc.answers[id]; });
+      var lists = !incAt || incAt > resetAt;
+      inc = {
+        answers: fresh, createdAt: inc.createdAt,
+        favorites: lists ? inc.favorites : [], theoryRead: lists ? inc.theoryRead : [], days: lists ? inc.days : [],
+        exams: inc.exams.filter(function (e) { return e.t > resetAt; })
+      };
+    }
     Object.keys(inc.answers).forEach(function (id) {
       var a = out.answers[id], b = inc.answers[id];
       if (!a) { out.answers[id] = b; return; }
@@ -529,7 +551,7 @@ var Store = (function () {
       next.resume = null;
       next.lastBackupAt = parsed.exportedAt || Date.now();
     } else {
-      next = sanitize(mergeStates(state, inc));
+      next = sanitize(mergeStates(state, inc, parsed.exportedAt));
     }
     state = next;
     save();
@@ -538,6 +560,37 @@ var Store = (function () {
 
   function markBackup() { if (state) { state.lastBackupAt = Date.now(); save(); } }
 
+  // Відбиток навчального прогресу (без часу експорту й порядку записів): однакові дані — однаковий рядок.
+  function fingerprint(s) {
+    var p = buildPayload(s || state);
+    delete p.x;
+    function sortRows(obj) {
+      var o = {};
+      Object.keys(obj).sort().forEach(function (k) {
+        o[k] = obj[k].slice().sort(function (a, b) {
+          var x = Array.isArray(a) ? a[0] : a, y = Array.isArray(b) ? b[0] : b;
+          return x < y ? -1 : x > y ? 1 : 0;
+        });
+      });
+      return o;
+    }
+    p.a = sortRows(p.a);
+    p.f = sortRows(p.f);
+    p.r = p.r.slice().sort();
+    var keys = Object.keys(p.s).sort(), set = {};
+    keys.forEach(function (k) { set[k] = p.s[k]; });
+    p.s = set;
+    return JSON.stringify([p.v, p.c, p.a, p.f, p.r, p.d, p.e, p.s]);
+  }
+
+  // Гостьовий прогрес (без перемикання профілю) — лише для читання.
+  function peekGuest() {
+    try {
+      var raw = window.localStorage.getItem(KEY);
+      return raw ? sanitize(JSON.parse(raw)) : null;
+    } catch (e) { return null; }
+  }
+
   return {
     KEY: KEY,
     useGoogleProfile: function (sub) {
@@ -545,6 +598,8 @@ var Store = (function () {
       activeKey = sub === null ? KEY : KEY + '-google-' + sub;
       return load();
     },
+    profileKey: function () { return activeKey; },
+    onSaved: onSaved, fingerprint: fingerprint, peekGuest: peekGuest,
     load: load, save: save, get: get, isPersistent: isPersistent, setErrorHandler: setErrorHandler,
     resetAll: resetAll, exportCode: exportCode, exportFile: exportFile,
     parseBackup: parseBackup, applyImport: applyImport, markBackup: markBackup,

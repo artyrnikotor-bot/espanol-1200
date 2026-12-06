@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: 24
-      - run: node tools/validate.js && node tools/test-storage.js && node tools/build.js
+      - run: node tools/validate.js && node tools/test-storage.js && node tools/test-sync.js && node tools/build.js
         env:
           GOOGLE_CLIENT_ID: ${{ vars.GOOGLE_CLIENT_ID }}
       - uses: actions/upload-pages-artifact@v4

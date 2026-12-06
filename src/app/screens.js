@@ -56,7 +56,9 @@ var Screens = (function () {
       '<ul class="wel-list">' +
       li(ICONS.topics, 'Теми від простого до складного', 'До кожної — короткий урок із прикладами та озвучкою.') +
       li(ICONS.exam, 'Режим «Іспит»', '20 питань з усіх тем. Третя помилка — іспит не складено.') +
-      li(ICONS.backup, 'Прогрес зберігається на цьому пристрої', 'Без реєстрації. Час від часу робіть бекап: Налаштування → Бекап прогресу.') +
+      (GoogleProgress.enabled()
+        ? li(ICONS.backup, 'Кожна відповідь зберігається одразу', 'На цьому пристрої — завжди. Увійдіть через Google, і копія прогресу автоматично оновлюватиметься на вашому Google Drive.')
+        : li(ICONS.backup, 'Прогрес зберігається на цьому пристрої', 'Без реєстрації. Час від часу робіть бекап: Налаштування → Бекап прогресу.')) +
       li(ICONS.phone, 'Додайте сайт на головний екран', 'iPhone: «Поділитися» → «На початковий екран». Android: ⋮ → «Додати на головний екран».') +
       '</ul>' +
       '<div class="bar">' + btn('Почати', 'welcomeDone', 'primary') + '</div></main>';
@@ -66,7 +68,8 @@ var Screens = (function () {
     var s = st();
     s.meta.welcomed = true;
     Store.save();
-    Router.start('home');
+    if (GoogleProgress.needsChoice()) Router.start('signin', { first: true });
+    else Router.start('home');
   };
 
   // ---------- головний екран «Мій шлях» ----------
@@ -96,7 +99,7 @@ var Screens = (function () {
 
   function needBackup(s) {
     var ids = Object.keys(s.answers);
-    if (!ids.length) return false;
+    if (!ids.length || GoogleProgress.backedUpRecently()) return false;
     var ref = s.lastBackupAt;
     if (!ref) {
       ref = Date.now();
@@ -114,6 +117,11 @@ var Screens = (function () {
 
   function banners() {
     var s = st(), out = '';
+    var g = GoogleProgress.banner();
+    if (g) {
+      out += banner('warn', ICONS.backup, g.title, g.text,
+        '<button type="button" class="link" data-act="' + g.act + '"' + (g.to ? ' data-to="' + g.to + '"' : '') + '>' + U.esc(g.label) + '</button>', g.close || null);
+    }
     if (!Store.isPersistent()) {
       out += banner('warn', ICONS.warn, 'Прогрес у цьому браузері не зберігається — скористайся Експортом',
         'Після закриття сторінки відповіді зникнуть. Перед виходом зробіть експорт коду прогресу.',
@@ -207,7 +215,7 @@ var Screens = (function () {
       '<button type="button" class="btn btn-continue" data-act="continue"><span class="bc-t"><b>' + c.label + '</b><small>' + U.esc(c.sub) + '</small></span>' + ICONS.play + '</button>' +
       '</div></section>' +
       '<main class="wrap home">' + banners() + tiles() + topicList(true) +
-      '<p class="foot">Прогрес зберігається лише в цьому браузері. Версія ' + U.esc(App.version()) + '</p></main>';
+      '<p class="foot">' + U.esc(GoogleProgress.storageNote()) + ' Версія ' + U.esc(App.version()) + '</p></main>';
   }
 
   A.go = function (el) { Router.go(el.getAttribute('data-to')); };
@@ -454,12 +462,12 @@ var Screens = (function () {
         row('Розмір шрифту', seg('font', [['normal', 'Звичайний'], ['large', 'Великий']], 'Шрифт'))) +
       group('Озвучка', ttsCtrl) +
       group('Дані',
-        linkRow('go', ICONS.backup, 'Google-вхід і хмарний прогрес', ' data-to="google"') +
+        linkRow('go', ICONS.backup, U.esc(GoogleProgress.settingsLabel()), ' data-to="google"') +
         linkRow('go', ICONS.backup, 'Бекап прогресу', ' data-to="backup"') +
         linkRow('howto', ICONS.phone, 'Як додати на головний екран') +
         linkRow('resetAll', ICONS.trash, 'Скинути весь прогрес')) +
       '<p class="foot">«Español · Тести», версія ' + U.esc(App.version()) + '<br>' + Engine.topics.length + ' ' + U.plural(Engine.topics.length, 'тема', 'теми', 'тем') + ', ' + U.nq(Engine.total) +
-      '<br>Прогрес зберігається лише в цьому браузері на цьому пристрої.</p></main>';
+      '<br>' + U.esc(GoogleProgress.storageNote()) + '</p></main>';
   }
 
   A.set = function (el) {
@@ -491,7 +499,8 @@ var Screens = (function () {
   };
 
   A.resetAll = function () {
-    UI.confirm('Скинути весь прогрес?', 'Усі відповіді, обране, історія іспитів і позначки теорії будуть видалені з цього пристрою.', 'Скинути', 'Скасувати', true)
+    var cloud = GoogleProgress.signedIn() ? ' Копія на Google Drive теж стане порожньою, а старіші копії не повернуть скинуті відповіді.' : '';
+    UI.confirm('Скинути весь прогрес?', 'Усі відповіді, обране, історія іспитів і позначки теорії будуть видалені з цього пристрою.' + cloud, 'Скинути', 'Скасувати', true)
       .then(function (yes) {
         if (!yes) return null;
         return UI.confirm('Точно скинути?', 'Цю дію не можна скасувати. Якщо прогрес може знадобитися, спершу зробіть бекап.', 'Так, скинути все', 'Ні, залишити', true);

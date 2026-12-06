@@ -136,6 +136,41 @@ async function main() {
   const weird = Store._sanitize({ answers: { 'x-001': { c: -5, w: 'a', last: 7, t: 'z' } }, settings: { delay: 777, theme: 'pink' }, exams: 'nope' });
   ok(weird.settings.delay === 1000 && weird.settings.theme === 'system' && Array.isArray(weird.exams), 'перевірка даних при завантаженні');
 
+  console.log('7. Google-профіль, гостьовий прогрес, відбиток стану');
+  ls = fakeStorage(false);
+  Store = freshStore(ls);
+  s = Store.load();
+  s.answers['greetings-001'] = { c: 1, w: 0, last: 1, t: now };
+  Store.save();
+  let calls = 0;
+  Store.onSaved(() => calls++);
+  Store.useGoogleProfile('123');
+  ok(Object.keys(Store.get().answers).length === 0 && Store.profileKey() === 'espanol-tests-progress-v1-google-123', 'профіль Google має окреме сховище');
+  ok(Object.keys(Store.peekGuest().answers).length === 1, 'гостьовий прогрес читається без перемикання');
+  Store.get().answers['greetings-002'] = { c: 1, w: 0, last: 1, t: now };
+  ok(Store.save() === true && calls === 1, 'кожне збереження одразу пишеться і сповіщає синхронізацію');
+  ok(JSON.parse(ls.getItem('espanol-tests-progress-v1')).answers['greetings-002'] === undefined, 'гостьовий прогрес не змінено');
+  Store.applyImport({ state: Store.peekGuest(), exportedAt: now }, 'merge');
+  ok(Object.keys(Store.get().answers).length === 2 && !!ls.getItem('espanol-tests-progress-v1'), 'перенесення: копія в профіль, гостьовий лишився');
+  const a1 = Store._sanitize({ answers: { 'b-001': { c: 1, w: 0, last: 1, t: now }, 'a-002': { c: 1, w: 1, last: 0, t: now } }, favorites: ['x', 'y'] });
+  const a2 = Store._sanitize({ answers: { 'a-002': { c: 1, w: 1, last: 0, t: now + 500 }, 'b-001': { c: 1, w: 0, last: 1, t: now } }, favorites: ['y', 'x'] });
+  ok(Store.fingerprint(a1) === Store.fingerprint(a2), 'відбиток не залежить від порядку і мілісекунд');
+  a2.answers['a-002'].last = 1; a2.answers['a-002'].c = 2;
+  ok(Store.fingerprint(a1) !== Store.fingerprint(a2), 'відбиток змінюється з відповіддю');
+  ok(Store.fingerprint(Store._unpack(Store._buildPayload(a1)).state) === Store.fingerprint(a1), 'відбиток копії = відбиток стану');
+
+  console.log('8. Скидання і старі копії');
+  const before = Store._sanitize({ answers: { 'greetings-001': { c: 3, w: 0, last: 1, t: now - 60e3 } }, favorites: ['greetings-001'] });
+  Store.resetAll();
+  const resetAt = Store.get().meta.resetAt;
+  ok(resetAt > 0, 'скидання запам’ятовує час');
+  Store.applyImport({ state: before, exportedAt: now - 30e3 }, 'merge');
+  ok(Object.keys(Store.get().answers).length === 0 && Store.get().favorites.length === 0, 'старіша копія не повертає скинуте');
+  const after = Store._sanitize({ answers: { 'greetings-002': { c: 1, w: 0, last: 1, t: resetAt + 60e3 } } });
+  Store.applyImport({ state: after, exportedAt: resetAt + 60e3 }, 'merge');
+  ok(!!Store.get().answers['greetings-002'], 'новіші відповіді після скидання об’єднуються');
+  ok(Store._sanitize(JSON.parse(JSON.stringify(Store.get()))).meta.resetAt === resetAt, 'час скидання зберігається');
+
   console.log(fails ? '\nПРОВАЛЕНО: ' + fails : '\nУсі перевірки сховища пройдено.');
   process.exit(fails ? 1 : 0);
 }

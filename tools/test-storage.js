@@ -1,0 +1,143 @@
+/* Перевірка модуля збереження: код прогресу (експорт → імпорт), контрольна сума,
+   запасне розпакування gzip, об'єднання, робота без localStorage.
+   Запуск: node tools/test-storage.js */
+'use strict';
+const fs = require('fs');
+const path = require('path');
+const vm = require('vm');
+const zlib = require('zlib');
+
+const ROOT = path.resolve(__dirname, '..');
+let fails = 0;
+function ok(cond, msg) { if (cond) console.log('  ✓ ' + msg); else { fails++; console.log('  ✗ ' + msg); } }
+
+function fakeStorage(broken) {
+  const m = new Map();
+  return {
+    getItem: (k) => { if (broken) throw new Error('denied'); return m.has(k) ? m.get(k) : null; },
+    setItem: (k, v) => { if (broken) throw new Error('denied'); m.set(k, String(v)); },
+    removeItem: (k) => { m.delete(k); },
+    _map: m
+  };
+}
+
+function freshStore(ls) {
+  global.window = global;
+  global.localStorage = ls;
+  for (const f of ['src/app/util.js', 'src/app/storage.js']) {
+    vm.runInThisContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), { filename: f });
+  }
+  return global.Store;
+}
+
+async function expectErr(p, code) {
+  try { await p; return false; } catch (e) { return e && e.code === code; }
+}
+
+async function main() {
+  console.log('1. Завантаження і збереження');
+  let ls = fakeStorage(false);
+  let Store = freshStore(ls);
+  let s = Store.load();
+  ok(Store.isPersistent(), 'localStorage доступний');
+  ok(s.version === 1 && s.settings.delay === 1000, 'стан за замовчуванням');
+  const now = Date.now();
+  s.answers['greetings-001'] = { c: 2, w: 1, last: 1, t: now - 3600e3 };
+  s.answers['greetings-002'] = { c: 0, w: 1, last: 0, t: now - 7200e3 };
+  s.answers['pronouns-ser-030'] = { c: 1, w: 0, last: 1, t: now };
+  s.answers['odd_id'] = { c: 1, w: 0, last: 1, t: now };
+  s.favorites = ['greetings-002', 'pronouns-ser-030'];
+  s.theoryRead = ['greetings'];
+  s.days = ['2026-12-01', '2026-12-02', '2026-12-06'];
+  s.exams = [{ t: now - 86400e3, mistakes: 3, passed: false, seconds: 95, n: 7 }, { t: now, mistakes: 1, passed: true, seconds: 400, n: 20 }];
+  s.settings.delay = 600;
+  s.settings.theme = 'dark';
+  Store.save();
+  ok(JSON.parse(ls.getItem(Store.KEY)).answers['greetings-001'].c === 2, 'зберігається в localStorage');
+  Store = freshStore(ls);
+  s = Store.load();
+  ok(s.answers['greetings-002'].last === 0 && s.favorites.length === 2, 'після «перезавантаження» дані на місці');
+
+  console.log('2. Код прогресу');
+  const code = await Store.exportCode(s);
+  ok(/^ESP1Z:[A-Za-z0-9_-]+\.[0-9a-f]{8}$/.test(code), 'стиснений код ESP1Z (' + code.length + ' символів)');
+  const p = await Store.parseBackup('Мій код:\n' + code.slice(0, 40) + '\n' + code.slice(40) + '\n');
+  const r = p.state;
+  ok(Object.keys(r.answers).length === 4, 'усі 4 відповіді (і нестандартний id)');
+  ok(Math.abs(r.answers['greetings-001'].t - s.answers['greetings-001'].t) <= 60000, 'час відповіді з точністю до хвилини');
+  ok(r.answers['greetings-002'].last === 0 && r.answers['greetings-001'].c === 2 && r.answers['greetings-001'].w === 1, 'лічильники і остання відповідь');
+  ok(r.favorites.join() === s.favorites.join() && r.theoryRead.join() === 'greetings', 'обране і теорія');
+  ok(r.days.join() === s.days.join(), 'дні занять');
+  ok(r.exams.length === 2 && r.exams[1].passed === true && r.exams[0].n === 7, 'історія іспитів');
+  ok(p.hasSettings && r.settings.delay === 600 && r.settings.theme === 'dark', 'налаштування');
+  ok(p.summary.answers === 4 && p.summary.exams === 2, 'підсумок для екрана імпорту');
+  const bad = code.slice(0, 20) + (code[20] === 'A' ? 'B' : 'A') + code.slice(21);
+  ok(await expectErr(Store.parseBackup(bad), 'checksum'), 'зіпсований символ → помилка контрольної суми');
+  ok(await expectErr(Store.parseBackup(code.slice(0, code.length - 30)), 'checksum'), 'обрізаний код → помилка');
+  ok(await expectErr(Store.parseBackup('привіт'), 'format'), 'не код → помилка формату');
+
+  console.log('3. Файл бекапу і код без стиснення');
+  const file = Store.exportFile(s);
+  const pf = await Store.parseBackup(file);
+  ok(Object.keys(pf.state.answers).length === 4 && pf.exportedAt > 0, 'файл JSON читається');
+  const CS = global.CompressionStream;
+  global.CompressionStream = undefined;
+  const plain = await Store.exportCode(s);
+  global.CompressionStream = CS;
+  ok(/^ESP1:/.test(plain), 'без CompressionStream — код ESP1');
+  ok(Object.keys((await Store.parseBackup(plain)).state.answers).length === 4, 'код ESP1 читається');
+
+  console.log('4. Запасне розпакування gzip');
+  const samples = [
+    Buffer.from(JSON.stringify(Store._buildPayload(s))),
+    Buffer.from('a'.repeat(5000) + 'Español · Тести ¿¡ñ'.repeat(200)),
+    Buffer.from(Array.from({ length: 4000 }, (_, i) => String.fromCharCode(32 + (i * 7919) % 90)).join('')),
+    Buffer.alloc(0)
+  ];
+  let allOk = true;
+  for (const b of samples) {
+    for (const level of [0, 1, 6, 9]) {
+      const gz = zlib.gzipSync(b, { level });
+      const out = Buffer.from(Store._gunzipJS(new Uint8Array(gz)));
+      if (!out.equals(b)) { allOk = false; console.log('    розбіжність: розмір ' + b.length + ', рівень ' + level); }
+    }
+  }
+  ok(allOk, 'gunzipJS збігається з zlib (16 варіантів, усі типи блоків)');
+
+  console.log('5. Імпорт: об’єднати і замінити');
+  Store = freshStore(fakeStorage(false));
+  s = Store.load();
+  s.answers['greetings-001'] = { c: 5, w: 0, last: 0, t: now + 600e3 };   // новіша відповідь на цьому пристрої
+  s.answers['greetings-010'] = { c: 1, w: 0, last: 1, t: now };
+  s.favorites = ['greetings-010'];
+  s.settings.delay = 1500;
+  Store.applyImport(p, 'merge');
+  s = Store.get();
+  ok(s.answers['greetings-001'].last === 0 && s.answers['greetings-001'].c === 5 && s.answers['greetings-001'].w === 1, 'об’єднання: новіша відповідь і максимальні лічильники');
+  ok(!!s.answers['greetings-010'] && !!s.answers['pronouns-ser-030'], 'об’єднання нічого не губить');
+  ok(s.favorites.length === 3 && s.exams.length === 2, 'обране і іспити об’єднано');
+  Store.applyImport(p, 'merge');
+  ok(Store.get().exams.length === 2, 'повторне об’єднання не дублює іспити');
+  Store.applyImport(p, 'replace');
+  s = Store.get();
+  ok(Object.keys(s.answers).length === 4 && !s.answers['greetings-010'], 'заміна: лише дані з бекапу');
+  ok(s.meta.welcomed === true && s.resume === null, 'заміна не показує вітання і скидає незавершений тест');
+
+  console.log('6. Без localStorage і з пошкодженими даними');
+  Store = freshStore(fakeStorage(true));
+  s = Store.load();
+  ok(!Store.isPersistent() && s.version === 1, 'без доступу до сховища — працює в пам’яті');
+  ok(Store.save() === false, 'save() не падає');
+  ls = fakeStorage(false);
+  ls.setItem('espanol-tests-progress-v1', '{зламано');
+  Store = freshStore(ls);
+  s = Store.load();
+  ok(s.version === 1 && [...ls._map.keys()].some((k) => k.indexOf('-damaged-') > 0), 'пошкоджений JSON відкладено в копію, старт з нуля');
+  const weird = Store._sanitize({ answers: { 'x-001': { c: -5, w: 'a', last: 7, t: 'z' } }, settings: { delay: 777, theme: 'pink' }, exams: 'nope' });
+  ok(weird.settings.delay === 1000 && weird.settings.theme === 'system' && Array.isArray(weird.exams), 'перевірка даних при завантаженні');
+
+  console.log(fails ? '\nПРОВАЛЕНО: ' + fails : '\nУсі перевірки сховища пройдено.');
+  process.exit(fails ? 1 : 0);
+}
+
+main().catch((e) => { console.error('ЗБІЙ:', e); process.exit(1); });

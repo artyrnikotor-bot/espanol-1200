@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Español · Тести</title>
+<meta name="description" content="Іспанська з нуля у форматі тестів: теми, іспит, робота над помилками, коротка теорія з озвучкою.">
+<meta name="theme-color" id="theme-color" content="#FFC21A">
+<meta name="color-scheme" content="light dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Español">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" type="image/svg+xml" href="%ICON_SVG%">
+<link rel="apple-touch-icon" href="%ICON_PNG%">
+<script>
+/* Тема і розмір шрифту до першого малювання, щоб не блимало. */
+(function () {
+  try {
+    var d = document.documentElement, s = null;
+    try { s = JSON.parse(localStorage.getItem('espanol-tests-progress-v1') || 'null'); } catch (e) { s = null; }
+    var st = (s && s.settings) || {}, t = st.theme || 'system';
+    var sys = !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    if (t === 'dark' || (t === 'system' && sys)) d.className += ' dark';
+    if (st.font === 'large') d.className += ' font-large';
+  } catch (e) { /* ignore */ }
+})();
+</script>
+<style>
+/*INJECT:CSS*/
+</style>
+</head>
+<body>
+<div id="app"><p class="boot">Español · Тести</p></div>
+<noscript><p class="boot">Для роботи додатка потрібен JavaScript.</p></noscript>
+<div id="modal-root"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+/*INJECT:JS*/
+</script>
+</body>
+</html>

@@ -40,7 +40,7 @@ async function main() {
   let Store = freshStore(ls);
   let s = Store.load();
   ok(Store.isPersistent(), 'localStorage доступний');
-  ok(s.version === 1 && s.settings.delay === 1000, 'стан за замовчуванням');
+  ok(s.version === 1 && s.settings.delay === 0 && s.settings.goal === 50 && s.lvl.theta === null, 'стан за замовчуванням');
   const now = Date.now();
   s.answers['greetings-001'] = { c: 2, w: 1, last: 1, t: now - 3600e3 };
   s.answers['greetings-002'] = { c: 0, w: 1, last: 0, t: now - 7200e3 };
@@ -134,7 +134,7 @@ async function main() {
   s = Store.load();
   ok(s.version === 1 && [...ls._map.keys()].some((k) => k.indexOf('-damaged-') > 0), 'пошкоджений JSON відкладено в копію, старт з нуля');
   const weird = Store._sanitize({ answers: { 'x-001': { c: -5, w: 'a', last: 7, t: 'z' } }, settings: { delay: 777, theme: 'pink' }, exams: 'nope' });
-  ok(weird.settings.delay === 1000 && weird.settings.theme === 'system' && Array.isArray(weird.exams), 'перевірка даних при завантаженні');
+  ok(weird.settings.delay === 0 && weird.settings.theme === 'system' && Array.isArray(weird.exams), 'перевірка даних при завантаженні');
 
   console.log('7. Google-профіль, гостьовий прогрес, відбиток стану');
   ls = fakeStorage(false);

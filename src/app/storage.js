@@ -20,10 +20,16 @@ var Store = (function () {
     theme: ['system', 'light', 'dark'],
     font: ['normal', 'large'],
     tts: [true, false],
-    shuffle: [false, true]
+    shuffle: [false, true],
+    anim: [true, false],                  // анімації інтерфейсу
+    goal: [20, 50, 100, 150],             // щоденна ціль, XP
+    explain: ['auto', 'full', 'short'],   // глибина пояснень: під рівень / завжди детально / коротко
+    ttsRate: ['normal', 'slow']
   };
-  var DEFAULT_SETTINGS = { delay: 1000, timer: false, timerMin: 20, examSource: 'all', theme: 'system', font: 'normal', tts: true, shuffle: false };
-  var MODES = ['exam', 'topic', 'mistakes', 'favorites', 'review'];
+  var DEFAULT_SETTINGS = { delay: 0, timer: false, timerMin: 20, examSource: 'all', theme: 'system', font: 'normal', tts: true, shuffle: false,
+    anim: true, goal: 50, explain: 'auto', ttsRate: 'normal' };
+  var MODES = ['exam', 'topic', 'mistakes', 'favorites', 'review', 'smart', 'srs', 'weak', 'vocab', 'conj', 'listen', 'dict'];
+  var SRS_RE = /^[a-z]:[A-Za-z0-9\u00C0-\u017F.@_-]{1,80}$|^[a-z0-9-]+-\d{3}$/;
   var DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
   var hasOwn = Object.prototype.hasOwnProperty;
 
@@ -33,6 +39,10 @@ var Store = (function () {
       version: VERSION, createdAt: now, updatedAt: now, lastBackupAt: 0,
       answers: {}, favorites: [], theoryRead: [], days: [],
       position: {}, resume: null, exams: [],
+      srs: {},                                    // інтервальне повторення: ключ → {r, i, e, d, l, t}
+      lvl: { theta: null, n: 0, placed: 0, t: 0, hist: [] },   // оцінка рівня (θ) та її історія
+      story: {},                                  // сцени «Нове життя в Іспанії»: id → {s: зірки, t}
+      xp: {},                                     // бали за день: 'РРРР-ММ-ДД' → XP
       settings: copySettings(DEFAULT_SETTINGS),
       meta: { welcomed: false, knownTopics: null, backupHiddenAt: 0, resetAt: 0 }
     };
@@ -85,7 +95,7 @@ var Store = (function () {
     var log = [];
     if (Array.isArray(r.log)) {
       r.log.forEach(function (l) {
-        if (Array.isArray(l) && isId(l[0])) log.push([l[0], int(l[1], 0, 0, 3), l[2] ? 1 : 0]);
+        if (Array.isArray(l) && isId(l[0])) log.push([l[0], int(l[1], 0, -1, 4), l[2] ? 1 : 0]);
       });
     }
     return {
@@ -93,6 +103,61 @@ var Store = (function () {
       i: int(r.i, 0, 0, ids.length), log: log, wrong: int(r.wrong, 0, 0, 2000),
       elapsed: num(r.elapsed, 0), timeLimit: num(r.timeLimit, 0), started: num(r.started, Date.now())
     };
+  }
+
+  function cleanSrs(o) {
+    var out = {}, n = 0;
+    if (!o || typeof o !== 'object') return out;
+    var keys = Object.keys(o).filter(function (k) { return hasOwn.call(o, k) && SRS_RE.test(k); });
+    // Якщо записів забагато — лишаємо новіші.
+    if (keys.length > 6000) keys = keys.sort(function (a, b) { return num(o[b] && o[b].t, 0) - num(o[a] && o[a].t, 0); }).slice(0, 6000);
+    keys.forEach(function (k) {
+      var r = o[k];
+      if (!r || typeof r !== 'object') return;
+      out[k] = { r: int(r.r, 0, 0, 1000), i: int(r.i, 0, 0, 3650), e: int(r.e, 250, 130, 350), d: int(r.d, 0, 0, 1e6), l: int(r.l, 0, 0, 1000), t: num(r.t, 0) };
+      n++;
+    });
+    return out;
+  }
+
+  function cleanLvl(o) {
+    var out = { theta: null, n: 0, placed: 0, t: 0, hist: [] };
+    if (!o || typeof o !== 'object') return out;
+    if (typeof o.theta === 'number' && isFinite(o.theta)) out.theta = Math.max(-3, Math.min(6, o.theta));
+    out.n = int(o.n, 0, 0, 1e6);
+    out.placed = num(o.placed, 0);
+    out.t = num(o.t, 0);
+    if (Array.isArray(o.hist)) {
+      var seen = {};
+      o.hist.forEach(function (h) {
+        if (!Array.isArray(h) || typeof h[0] !== 'number' || typeof h[1] !== 'number' || !isFinite(h[1])) return;
+        var d = Math.round(h[0]);
+        seen[d] = [d, Math.max(-300, Math.min(600, Math.round(h[1])))];
+      });
+      out.hist = Object.keys(seen).map(function (k) { return seen[k]; }).sort(function (a, b) { return a[0] - b[0]; }).slice(-120);
+    }
+    if (out.theta === null) { out.n = 0; }
+    return out;
+  }
+
+  function cleanStory(o) {
+    var out = {};
+    if (!o || typeof o !== 'object') return out;
+    for (var k in o) {
+      if (!hasOwn.call(o, k) || !/^[a-z0-9-]{1,40}$/.test(k)) continue;
+      var r = o[k];
+      if (!r || typeof r !== 'object') continue;
+      out[k] = { s: int(r.s, 1, 1, 3), t: num(r.t, 0) };
+    }
+    return out;
+  }
+
+  function cleanXp(o) {
+    var out = {};
+    if (!o || typeof o !== 'object') return out;
+    var days = Object.keys(o).filter(function (d) { return hasOwn.call(o, d) && DAY_RE.test(d); }).sort().slice(-400);
+    days.forEach(function (d) { var v = int(o[d], 0, 0, 100000); if (v) out[d] = v; });
+    return out;
   }
 
   function sanitize(o) {
@@ -126,6 +191,10 @@ var Store = (function () {
     if (Array.isArray(o.exams)) {
       s.exams = o.exams.map(cleanExam).filter(Boolean).sort(function (x, y) { return x.t - y.t; }).slice(-100);
     }
+    s.srs = cleanSrs(o.srs);
+    s.lvl = cleanLvl(o.lvl);
+    s.story = cleanStory(o.story);
+    s.xp = cleanXp(o.xp);
     if (o.settings && typeof o.settings === 'object') {
       for (var k in ALLOWED) {
         if (ALLOWED[k].indexOf(o.settings[k]) >= 0) s.settings[k] = o.settings[k];
@@ -231,7 +300,12 @@ var Store = (function () {
       r: s.theoryRead.slice(),
       d: d,
       e: s.exams.map(function (e) { return [toMin(e.t), e.mistakes, e.passed ? 1 : 0, e.seconds, e.n, e.timeout ? 1 : 0]; }),
-      s: copySettings(s.settings)
+      s: copySettings(s.settings),
+      // Нові поля (старіші версії додатка їх просто ігнорують):
+      k: Object.keys(s.srs || {}).sort().map(function (key) { var r = s.srs[key]; return [key, r.r, r.i, r.e, r.d, r.l, toMin(r.t)]; }),
+      l: s.lvl && s.lvl.theta !== null ? [Math.round(s.lvl.theta * 100), s.lvl.n, s.lvl.placed ? toMin(s.lvl.placed) : 0, toMin(s.lvl.t), s.lvl.hist.slice()] : null,
+      y: Object.keys(s.story || {}).sort().map(function (id) { return [id, s.story[id].s, toMin(s.story[id].t)]; }),
+      g: Object.keys(s.xp || {}).sort().map(function (d) { return [U.dayNum(d), s.xp[d]]; })
     };
   }
 
@@ -270,6 +344,23 @@ var Store = (function () {
       });
     }
     if (p.s && typeof p.s === 'object') o.settings = p.s;
+    if (Array.isArray(p.k)) {
+      o.srs = {};
+      p.k.forEach(function (r) {
+        if (Array.isArray(r) && typeof r[0] === 'string' && r.length >= 7) o.srs[r[0]] = { r: r[1], i: r[2], e: r[3], d: r[4], l: r[5], t: fromMin(r[6]) };
+      });
+    }
+    if (Array.isArray(p.l) && p.l.length >= 4 && typeof p.l[0] === 'number') {
+      o.lvl = { theta: p.l[0] / 100, n: p.l[1], placed: p.l[2] ? fromMin(p.l[2]) : 0, t: fromMin(p.l[3]), hist: Array.isArray(p.l[4]) ? p.l[4] : [] };
+    }
+    if (Array.isArray(p.y)) {
+      o.story = {};
+      p.y.forEach(function (r) { if (Array.isArray(r) && typeof r[0] === 'string') o.story[r[0]] = { s: r[1], t: fromMin(r[2] || 0) }; });
+    }
+    if (Array.isArray(p.g)) {
+      o.xp = {};
+      p.g.forEach(function (r) { if (Array.isArray(r) && typeof r[0] === 'number') o.xp[U.dayFromNum(r[0])] = r[1]; });
+    }
     o.createdAt = typeof p.c === 'number' ? fromMin(p.c) : Date.now();
     var clean = sanitize(o);
     return {
@@ -281,7 +372,9 @@ var Store = (function () {
         exams: clean.exams.length,
         favorites: clean.favorites.length,
         theory: clean.theoryRead.length,
-        days: clean.days.length
+        days: clean.days.length,
+        srs: Object.keys(clean.srs).length,
+        story: Object.keys(clean.story).length
       }
     };
   }
@@ -514,12 +607,43 @@ var Store = (function () {
       var fresh = {};
       Object.keys(inc.answers).forEach(function (id) { if (inc.answers[id].t > resetAt) fresh[id] = inc.answers[id]; });
       var lists = !incAt || incAt > resetAt;
+      var srs = {}, story = {};
+      Object.keys(inc.srs || {}).forEach(function (k) { if (inc.srs[k].t > resetAt) srs[k] = inc.srs[k]; });
+      Object.keys(inc.story || {}).forEach(function (k) { if (inc.story[k].t > resetAt) story[k] = inc.story[k]; });
       inc = {
         answers: fresh, createdAt: inc.createdAt,
         favorites: lists ? inc.favorites : [], theoryRead: lists ? inc.theoryRead : [], days: lists ? inc.days : [],
-        exams: inc.exams.filter(function (e) { return e.t > resetAt; })
+        exams: inc.exams.filter(function (e) { return e.t > resetAt; }),
+        srs: srs, story: story, xp: lists ? inc.xp : {},
+        lvl: inc.lvl && inc.lvl.t > resetAt ? inc.lvl : null
       };
     }
+    // Повторення: для кожного ключа перемагає новіший запис.
+    out.srs = out.srs || {};
+    Object.keys(inc.srs || {}).forEach(function (k) {
+      var a = out.srs[k], b = inc.srs[k];
+      if (!a || b.t > a.t) out.srs[k] = b;
+    });
+    // Рівень: новіша оцінка; історія — об'єднання по днях.
+    var la = out.lvl || { theta: null, n: 0, placed: 0, t: 0, hist: [] }, lb = inc.lvl;
+    if (lb && lb.theta !== null && lb.theta !== undefined) {
+      var hist = {};
+      (la.hist || []).forEach(function (h) { hist[h[0]] = h; });
+      (lb.hist || []).forEach(function (h) { if (!hist[h[0]] || lb.t > la.t) hist[h[0]] = h; });
+      var newer = la.theta === null || lb.t > la.t ? lb : la;
+      out.lvl = { theta: newer.theta, n: Math.max(la.n || 0, lb.n || 0), placed: Math.max(la.placed || 0, lb.placed || 0), t: newer.t,
+        hist: Object.keys(hist).map(function (k) { return hist[k]; }).sort(function (x, y) { return x[0] - y[0]; }).slice(-120) };
+    }
+    // Історії: найкращий результат.
+    out.story = out.story || {};
+    Object.keys(inc.story || {}).forEach(function (k) {
+      var a = out.story[k], b = inc.story[k];
+      if (!a) out.story[k] = b;
+      else out.story[k] = { s: Math.max(a.s, b.s), t: Math.max(a.t, b.t) };
+    });
+    // XP: за кожен день — більше значення.
+    out.xp = out.xp || {};
+    Object.keys(inc.xp || {}).forEach(function (d) { out.xp[d] = Math.max(out.xp[d] || 0, inc.xp[d] || 0); });
     Object.keys(inc.answers).forEach(function (id) {
       var a = out.answers[id], b = inc.answers[id];
       if (!a) { out.answers[id] = b; return; }
@@ -580,7 +704,7 @@ var Store = (function () {
     var keys = Object.keys(p.s).sort(), set = {};
     keys.forEach(function (k) { set[k] = p.s[k]; });
     p.s = set;
-    return JSON.stringify([p.v, p.c, p.a, p.f, p.r, p.d, p.e, p.s]);
+    return JSON.stringify([p.v, p.c, p.a, p.f, p.r, p.d, p.e, p.s, p.k, p.l, p.y, p.g]);
   }
 
   // Гостьовий прогрес (без перемикання профілю) — лише для читання.

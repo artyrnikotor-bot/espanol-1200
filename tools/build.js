@@ -8,8 +8,9 @@ const crypto = require('crypto');
 const { ROOT, dataFiles } = require('./course');
 
 const APP_MODULES = [
-  'util', 'icons', 'version', 'storage', 'tts', 'quiz-engine',
-  'ui', 'router', 'screens', 'quiz-view', 'backup', 'drive-sync', 'google', 'app'
+  'util', 'icons', 'version', 'storage', 'tts', 'quiz-engine', 'learn', 'conj',
+  'ui', 'router', 'explain', 'items', 'screens', 'train', 'quiz-view', 'story', 'intro',
+  'backup', 'drive-sync', 'google', 'app'
 ];
 
 function read(rel) { return fs.readFileSync(path.join(ROOT, rel), 'utf8'); }

@@ -25,6 +25,15 @@ var Engine = (function () {
     allTopics: [], topics: [], topicById: {}, qById: {}, qByTopic: {}, theory: {}, total: 0
   };
 
+  // «Знайдіть помилку»: правильний вибір — речення З помилкою, а say — його виправлений варіант.
+  E.isErrorQ = function (q) { return !!q && q.type === 'error' && typeof q.say === 'string' && q.say.trim() !== ''; };
+  // Правильна відповідь для списків повторення (підсумок, іспит, обране).
+  E.answerHtml = function (q) {
+    var a = q.answers[q.correct];
+    if (E.isErrorQ(q)) return 'помилка: <s lang="es">' + U.esc(a) + '</s> → <span lang="es">' + U.esc(q.say) + '</span>';
+    return U.esc(a);
+  };
+
   function validQ(q) {
     return q && typeof q.id === 'string' && typeof q.question === 'string' &&
       Array.isArray(q.answers) && q.answers.length === 4 &&

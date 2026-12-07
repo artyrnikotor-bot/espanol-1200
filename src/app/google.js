@@ -1,8 +1,11 @@
 /* Вхід через Google (Google Identity Services, лише публічний Client ID — без секрету) і Google-профіль.
-   - Екран «Увійти через Google» показується перед першими вправами (можна продовжити без входу).
+   - Вхід обов'язковий: без нього вправи не відкриваються (екран входу — корінь застосунку).
+     Збірка без Client ID (локальна розробка) працює без входу.
    - Профіль запам'ятовується на пристрої, тож після перезавантаження чи оновлення сайту він не зникає.
-   - Гостьовий прогрес ніколи не видаляється; перенести його до профілю можна лише за згодою.
-   - Токен доступу (лише drive.appdata, ~1 година) живе в пам'яті й у sessionStorage цієї вкладки. */
+   - Гостьовий прогрес (зі старих версій без входу) ніколи не видаляється; після входу пропонуємо перенести
+     його до профілю — лише за згодою.
+   - Токен доступу (лише drive.appdata, ~1 година) живе в пам'яті й у sessionStorage цієї вкладки.
+     Коли він закінчується, вправи працюють далі, а копія на Google Drive чекає на «Продовжити копіювання». */
 var GoogleProgress = (function () {
   'use strict';
   var A = {};
@@ -18,7 +21,6 @@ var GoogleProgress = (function () {
   var auth = null;            // { resolve, reject } поточного запиту доступу
   var busy = false;
   var message = '';
-  var gatePending = null;     // що запустити після екрана входу
 
   function enabled() { return typeof GOOGLE_CLIENT_ID === 'string' && !!GOOGLE_CLIENT_ID; }
   function signedIn() { return account.choice === 'google' && !!account.sub; }
@@ -185,7 +187,8 @@ var GoogleProgress = (function () {
 
   function switchProfile(sub) {
     QuizView.clear();
-    if (sub) Store.useGoogleProfile(sub); else Store.load();
+    // Після виходу закриваємо профіль: на пристрої відкривається гостьове сховище, а не дані акаунта.
+    Store.useGoogleProfile(sub || null);
     App.applyPrefs();
     App.newTopics = [];
     var s = Store.get();
@@ -260,7 +263,7 @@ var GoogleProgress = (function () {
           message = (note ? note + ' ' : '') + 'Доступ до Google Drive не надано: відповіді зберігаються лише на цьому пристрої.';
         }
         busy = false;
-        finishGate();
+        afterSignIn();
       } catch (e) {
         message = authError(e);
       } finally {
@@ -310,23 +313,19 @@ var GoogleProgress = (function () {
     return DriveSync.sync().then(function () { busy = false; report(syncSentence()); });
   };
 
-  A.googleGuestChoice = function () {
-    if (!signedIn()) { account.choice = 'guest'; writeAccount(); }
-    finishGate();
-  };
-
   A.googleOut = function () {
     if (busy) return;
     return UI.confirm('Вийти з Google-профілю?',
       'Відповіді профілю залишаться на цьому пристрої' + (DriveSync.pending() && account.drive ? ', але останні зміни ще не скопійовані на Google Drive' : ' і на Google Drive') +
-      '. Після виходу відкриється гостьовий прогрес.', 'Вийти', 'Скасувати', false).then(function (yes) {
+      '. Щоб продовжити заняття, знову увійдіть через Google.', 'Вийти', 'Скасувати', true).then(function (yes) {
       if (!yes) return;
       dropToken();
-      account.choice = 'guest';
+      account.choice = '';
       writeAccount();
       switchProfile(null);
       syncState();
-      report('Ви вийшли. Відповіді профілю збережено на пристрої — увійдіть знову, щоб продовжити з ними.');
+      message = 'Ви вийшли. Відповіді профілю збережено на пристрої — увійдіть знову, щоб продовжити з ними.';
+      Router.start('signin', {}, 'fade');
     });
   };
 
@@ -346,27 +345,30 @@ var GoogleProgress = (function () {
   A.googleRetry = function () { message = ''; loadGis(true); };
   A.googleHideNoDrive = function () { account.hideNoDrive = true; writeAccount(); draw(); };
 
-  // ---------- екран входу перед вправами ----------
-  function needsChoice() { return enabled() && !account.choice; }
+  // ---------- обов'язковий вхід ----------
+  function required() { return enabled() && !signedIn(); }
 
-  function gate(fn) {
-    if (!needsChoice()) { fn(); return; }
-    gatePending = fn;
-    loadGis();
-    Router.go('signin', {});
+  // Новий профіль (немає ні рівня, ні відповідей) — спершу «звідки починаємо», інакше — головний екран.
+  function firstScreen() {
+    var s = Store.get();
+    var fresh = !Learn.known(s) && !Object.keys(s.answers).length && !Object.keys(s.srs).length;
+    return fresh ? 'onboard' : 'home';
   }
 
-  function finishGate() {
+  function afterSignIn() {
     var c = Router.cur();
-    if (!c || c.name !== 'signin') return;
-    var fn = gatePending;
-    gatePending = null;
-    if (c.params && c.params.first) {
-      Router.start('home');
-      return;
-    }
-    if (fn) Router.asReplace(fn);
-    if (Router.cur() && Router.cur().name === 'signin') Router.back(true);
+    if (c && c.name !== 'signin') { draw(); return; }
+    var note = message;
+    message = '';
+    Router.start(firstScreen(), {}, 'fade');
+    setTimeout(function () { UI.hud('Ви увійшли', 'check', 1100); }, 350);
+    if (note) setTimeout(function () { UI.toast(note, 4500); }, 1600);
+  }
+
+  function gate(fn) {
+    if (!required()) { fn(); return; }
+    loadGis();
+    Router.start('signin', {}, 'fade');
   }
 
   var GLOGO = '<svg class="g-logo" width="20" height="20" viewBox="0 0 48 48" aria-hidden="true" focusable="false">' +
@@ -381,35 +383,40 @@ var GoogleProgress = (function () {
     if (busy) { off = ' disabled'; }
     else if (!gis.ready) { off = ' disabled'; label = gis.failed ? 'Вхід Google недоступний' : 'Завантажуємо вхід Google…'; }
     var out = '<button type="button" class="btn btn-google" data-act="googleIn" id="google-signin"' + off + '>' + GLOGO + '<span>' + label + '</span></button>';
-    if (!gis.ready && gis.slow && !gis.failed) out += '<p class="muted small">Google відповідає повільно. Зачекайте або перевірте інтернет.</p>';
+    if (!gis.ready && gis.slow && !gis.failed) out += '<p class="muted small center">Google відповідає повільно. Зачекайте або перевірте інтернет.</p>';
     if (!gis.ready && gis.failed) {
-      out += '<p class="note-bad" role="alert">Не вдалося завантажити вхід Google. Перевірте інтернет. Якщо в Safari увімкнено блокувальник вмісту або «Приватне перенаправлення», вимкніть їх для цього сайту.</p>' +
-        Screens.btn('Спробувати ще раз', 'googleRetry', 'ghost');
+      out += '<p class="note-bad" role="alert">' + (offline() ? 'Немає інтернету. Для входу потрібне з’єднання — щойно воно з’явиться, кнопка запрацює.' :
+        'Не вдалося завантажити вхід Google. Перевірте інтернет. Якщо в Safari увімкнено блокувальник вмісту або «Приватне перенаправлення», вимкніть їх для цього сайту.') + '</p>' +
+        '<div class="top-gap">' + Screens.btn('Спробувати ще раз', 'googleRetry', 'ghost') + '</div>';
     }
     return out;
   }
+  function offline() { return navigator.onLine === false; }
 
   function standaloneNote() {
-    return standalone() ? '<p class="muted small">Ви відкрили сайт з іконки на головному екрані. Якщо вікно Google не відкривається або не повертає вас назад, відкрийте сайт у Safari й увійдіть там.</p>' : '';
+    return standalone() ? '<p class="muted small center">Ви відкрили сайт з іконки на головному екрані. Якщо вікно Google не відкривається або не повертає вас назад, відкрийте сайт у Safari й увійдіть там.</p>' : '';
   }
 
-  function renderSignin(p) {
+  function li(ic, color, text) { return '<li>' + Screens.icon(ic, color) + '<span>' + text + '</span></li>'; }
+
+  function renderSignin() {
     var guest = guestAnswers();
-    return (p && p.first ? '' : Screens.top({ title: 'Вхід' })) +
-      '<main class="wrap signin"><div class="card signin-card">' +
-      '<span class="signin-i">' + GLOGO + '</span>' +
-      '<h1 data-focus tabindex="-1">Увійти через Google</h1>' +
-      '<p>Увійдіть перед вправами, щоб мати власний профіль:</p>' +
+    return '<div class="signin-bg" aria-hidden="true"></div><div class="signin">' +
+      '<div class="signin-top"><span class="app-icon">' + ICONS.logo + '</span><h1 lang="es">Español</h1><p>Іспанська від нуля до вільного володіння</p></div>' +
+      '<div class="signin-card"><h2 data-focus tabindex="-1">Увійдіть, щоб почати</h2>' +
+      '<p class="sub">Ваш прогрес — у вашому Google-акаунті</p>' +
+      // Кнопка — одразу під заголовком, щоб на малих екранах її було видно без прокрутки.
+      signInButton() +
+      '<p class="muted small" role="status">' + U.esc(message || (offline() && gis.ready ? 'Немає інтернету. Для входу потрібне з’єднання.' : '')) + '</p>' +
       '<ul class="signin-list">' +
-      '<li>кожна відповідь одразу зберігається на цьому пристрої;</li>' +
-      '<li>копія прогресу автоматично оновлюється на вашому Google Drive (у прихованій папці застосунку);</li>' +
-      '<li>на іншому пристрої увійдіть у той самий акаунт — прогрес підтягнеться сам.</li></ul>' +
-      '<div class="stack">' + signInButton() +
-      Screens.btn('Продовжити без входу', 'googleGuestChoice', 'ghost') + '</div>' +
-      '<p class="muted small" role="status">' + U.esc(message) + '</p>' +
-      (guest ? '<p class="muted small">Ваш гостьовий прогрес (' + guest + ' ' + U.plural(guest, 'відповідь', 'відповіді', 'відповідей') + ') не зникне. Після входу ми запитаємо, чи перенести його до профілю.</p>' : '') +
+      li('target', 'orange', 'Рівень від A1 до C2 і завдання під нього: програма підлаштовується після кожної відповіді.') +
+      li('chat', 'purple', 'Історія «Нове життя в Іспанії»: живі діалоги від аеропорту до роботи мрії.') +
+      li('backup', 'blue', 'Кожна відповідь зберігається одразу, копія — на вашому Google Drive. На іншому пристрої прогрес підтягнеться сам.') +
+      '</ul>' +
+      (guest ? '<p class="muted small center">На цьому пристрої є ваш прогрес без входу (' + guest + ' ' + U.plural(guest, 'відповідь', 'відповіді', 'відповідей') + '). Він не зникне: після входу ми запитаємо, чи перенести його до профілю.</p>' : '') +
       standaloneNote() +
-      '</div></main>';
+      '<p class="fine">Ми бачимо лише вашу адресу Google, щоб відкрити профіль. Копія зберігається в прихованій папці застосунку на вашому Google Drive — інші файли недоступні.</p>' +
+      '</div></div>';
   }
 
   // ---------- стан синхронізації: тексти ----------
@@ -429,26 +436,27 @@ var GoogleProgress = (function () {
   }
 
   function renderGoogle() {
-    var content;
+    var S = Screens, body;
     if (!enabled()) {
-      content = '<p>Вхід через Google у цій версії сайту не налаштовано. Гостьовий режим працює: відповіді зберігаються на цьому пристрої.</p>';
+      body = S.group('', S.cell({ cls: 'col', t: 'Вхід через Google не налаштовано', s: 'У цій збірці немає Client ID. Відповіді зберігаються на цьому пристрої.' }));
     } else if (signedIn()) {
       var renew = !hasToken() || !account.drive;
-      content = '<p>Профіль: <b>' + U.esc(account.email || 'Google-акаунт') + '</b></p>' +
-        '<p>Кожна відповідь одразу зберігається на цьому пристрої. Копія на Google Drive оновлюється автоматично, коли є інтернет і доступ до Google. На іншому пристрої увійдіть у той самий акаунт — прогрес об’єднається, новіші відповіді не затираються старішими.</p>' +
-        '<p class="sync-line" role="status">' + U.esc(syncSentence()) + '</p>' +
-        '<div class="stack">' +
-        (renew ? Screens.btn(account.drive ? 'Продовжити копіювання' : 'Дозволити Google Drive', 'googleReauth', 'primary', busy ? ' disabled' : '') :
-          Screens.btn('Синхронізувати зараз', 'googleSync', 'primary', busy ? ' disabled' : '')) +
-        (guestAnswers() ? Screens.btn('Перенести гостьовий прогрес', 'googleGuest', 'ghost', busy ? ' disabled' : '') : '') +
-        Screens.btn('Вийти з профілю', 'googleOut', 'ghost', busy ? ' disabled' : '') + '</div>' +
-        (renew && !gis.ready ? signInButtonStatus() : '');
+      var dis = busy ? ' disabled' : '';
+      body = S.group('Профіль', S.cell({ icHtml: '<span class="ic ic-white" aria-hidden="true">' + ICONS.google + '</span>', cls: 'cell-big', t: U.esc(account.email || 'Google-акаунт'), s: 'Ви увійшли через Google' })) +
+        S.group('Копія на Google Drive',
+          '<div class="cell col"><span class="sync-line" role="status">' + U.esc(syncSentence()) + '</span></div>' +
+          (renew ? S.cell({ act: 'googleReauth', attrs: dis, cls: 'act', t: account.drive ? 'Продовжити копіювання' : 'Дозволити Google Drive', chev: false })
+            : S.cell({ act: 'googleSync', attrs: dis, cls: 'act', t: 'Синхронізувати зараз', chev: false })) +
+          (renew && !gis.ready ? '<div class="cell col">' + signInButtonStatus() + '</div>' : ''),
+          'Кожна відповідь одразу зберігається на цьому пристрої. Копія на Google Drive оновлюється сама, коли є інтернет і доступ до Google. На іншому пристрої увійдіть у той самий акаунт — прогрес об’єднається, новіші відповіді не затираються старішими.') +
+        (guestAnswers() ? S.group('Прогрес без входу', S.cell({ act: 'googleGuest', attrs: dis, cls: 'act', t: 'Перенести гостьовий прогрес', chev: false }),
+          'На цьому пристрої є відповіді, зроблені без входу. Їх можна додати до профілю — гостьовий прогрес при цьому не видалиться.') : '') +
+        S.group('', S.cell({ act: 'googleOut', attrs: dis, cls: 'danger', t: 'Вийти з профілю', chev: false }));
     } else {
-      content = '<p>Зараз ви навчаєтеся без входу: відповіді зберігаються на цьому пристрої. Увійдіть, щоб мати профіль і автоматичну копію на Google Drive.</p>' +
-        '<div class="stack">' + signInButton() + '</div>' + standaloneNote();
+      body = '<div class="wrap"><div class="card">' + signInButton() + standaloneNote() + '</div></div>';
     }
-    return Screens.top({ title: 'Google-профіль' }) + '<main class="wrap"><div class="card">' + content +
-      (message ? '<p class="muted small" role="status">' + U.esc(message) + '</p>' : '') + '</div></main>';
+    return S.nav({ title: 'Google', back: true, focus: true }) + '<div class="pg">' + body +
+      (message ? '<p class="note" role="status">' + U.esc(message) + '</p>' : '') + '</div>';
   }
 
   function signInButtonStatus() {
@@ -483,7 +491,7 @@ var GoogleProgress = (function () {
 
   function settingsLabel() {
     if (!enabled()) return 'Google-профіль';
-    return signedIn() ? 'Google-профіль: ' + (account.email || 'увійшли') : 'Увійти через Google';
+    return signedIn() ? (account.email || 'Google-профіль') : 'Увійти через Google';
   }
 
   function storageNote() {
@@ -499,18 +507,19 @@ var GoogleProgress = (function () {
     });
     syncState();
     loadGis();
-    window.addEventListener('online', function () { if (gis.failed) loadGis(true); });
+    window.addEventListener('online', function () { if (gis.failed) loadGis(true); else draw(); });
+    window.addEventListener('offline', function () { draw(); });
     if (signedIn() && enabled() && hasToken()) setTimeout(function () { DriveSync.sync(); }, 300);
     window.addEventListener('pageshow', function (e) { if (e.persisted) { draw(); if (hasToken()) DriveSync.schedule(500); } });
   }
 
   function register() {
-    Router.reg('signin', { render: renderSignin, after: function () { loadGis(); } });
-    Router.reg('google', { render: renderGoogle, after: function () { loadGis(); } });
+    Router.reg('signin', { render: renderSignin, after: function () { loadGis(); }, root: 'signin', title: 'Вхід' });
+    Router.reg('google', { render: renderGoogle, after: function () { loadGis(); }, tab: true, title: 'Google' });
   }
 
   return {
-    actions: A, register: register, boot: boot, start: start, gate: gate, needsChoice: needsChoice,
+    actions: A, register: register, boot: boot, start: start, gate: gate, required: required, firstScreen: firstScreen,
     banner: banner, backedUpRecently: backedUpRecently, settingsLabel: settingsLabel, storageNote: storageNote,
     signedIn: function () { return signedIn() && enabled(); }, enabled: enabled
   };

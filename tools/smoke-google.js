@@ -1,4 +1,4 @@
-/* Браузерний тест Google-входу й автоматичної копії на Drive (Playwright, емуляція iPhone).
+/* Браузерний тест інтро, обов'язкового входу через Google і автоматичної копії на Drive (Playwright, емуляція iPhone).
    Збирає сайт із тестовим публічним Client ID у тимчасову теку, роздає його локально з кешуванням
    як у GitHub Pages (max-age=600) і підміняє Google: справжніх запитів до Google немає.
    Запуск: node tools/smoke-google.js   (знімки — у $SHOTS або /tmp/espanol-shots) */
@@ -113,19 +113,28 @@ async function main() {
     page.on('console', (m) => { if (m.type() === 'error' && !/ERR_FAILED|net::|Failed to load resource/.test(m.text())) errors.push(m.text()); });
     return { ctx, page };
   }
-  const screen = (p) => p.getAttribute('#app', 'data-screen');
+  const screen = (p) => p.evaluate(() => (Router.cur() || {}).name);
   const act = (p, name, extra) => p.locator('[data-act="' + name + '"]' + (extra || '')).first().click();
+  const dialogBtn = (p, label) => p.locator('.alert-back:not(.out) [data-mi]', { hasText: label }).first().click();
+  const pageText = (p) => p.evaluate(() => { const el = Router.page(); return el ? el.textContent : ''; });
+  // Інтро грає під час кожного відкриття; торкання його пропускає.
+  async function skipIntro(p) {
+    if (await p.locator('#intro').count()) await p.locator('#intro').click({ timeout: 2000 }).catch(() => {});
+    await p.waitForFunction(() => !document.getElementById('intro'), null, { timeout: 5000 });
+  }
+  // Одна відповідь у темі курсу (питання йдуть по черзі, тож кожного разу — нове).
   async function answerOne(p) {
-    await act(p, 'continue');
-    await p.waitForSelector('#app[data-screen="quiz"]');
-    const c = await p.evaluate(() => Engine.q(QuizView._session().cur.qid).correct);
-    await p.click('.opt[data-i="' + c + '"]');
-    const id = await p.evaluate(() => QuizView._session().cur.qid);
+    await p.evaluate(() => QuizView.startTopic('greetings'));
+    await p.waitForFunction(() => Router.cur().name === 'quiz' && QuizView._session() && QuizView._session().cur && !document.querySelector('.page.top'));
+    const it = await p.evaluate(() => { const S = QuizView._session(); return { key: S.cur.key, c: S.cur.it.correct }; });
+    await p.click('.opt[data-i="' + it.c + '"]');
     await p.waitForTimeout(150);
     await act(p, 'qclose');
-    await p.locator('#modal-root [data-mi="0"]').click();
-    await p.waitForSelector('#app[data-screen="home"]');
-    return id;
+    await dialogBtn(p, 'Вийти');
+    await p.waitForFunction(() => Router.cur().name !== 'quiz');
+    await p.evaluate(() => Router.home());
+    await p.waitForFunction(() => Router.cur().name === 'home' && !document.querySelector('.page.top'));
+    return it.key;
   }
   async function until(p, fn, ms, label) {
     try { await p.waitForFunction(fn, null, { timeout: ms || 8000 }); return true; } catch (e) { console.log('    (не дочекалися: ' + label + ')'); return false; }
@@ -136,14 +145,20 @@ async function main() {
     return false;
   }
 
-  // ---------- 1. Екран входу і кнопка Google на «iPhone» ----------
-  console.log('1. Екран «Увійти через Google» (iPhone 13, повільне завантаження Google)');
+  // ---------- 1. Інтро й обов'язковий вхід на «iPhone» ----------
+  console.log('1. Інтро і обов’язковий екран входу (iPhone 13, повільне завантаження Google)');
   let release; G.gisHold = new Promise((r) => { release = r; });
   const { ctx: ctx1, page: p } = await newPage();
   await p.goto(URL0, { waitUntil: 'domcontentloaded' });
-  await act(p, 'welcomeDone');
-  ok(await screen(p) === 'signin', 'після «Почати» — окремий екран входу');
-  ok((await p.textContent('h1')).includes('Увійти через Google'), 'заголовок «Увійти через Google»');
+  ok(await p.locator('#intro.hello').count() === 1, 'без входу грає інтро-привітання');
+  ok(await screen(p) === 'signin', 'під інтро — екран входу, а не вправи');
+  await p.waitForTimeout(1700);
+  await p.screenshot({ path: path.join(SHOTS, 'g0-intro.png') });
+  await skipIntro(p);
+  ok(await p.evaluate(() => !document.documentElement.classList.contains('intro-wait')), 'торкання пропускає інтро');
+  ok((await p.textContent('.signin h2')).includes('Увійдіть, щоб почати'), 'заголовок «Увійдіть, щоб почати»');
+  ok(await p.evaluate(() => document.getElementById('tabbar').hidden), 'без входу немає панелі розділів');
+  ok(await p.locator('[data-act="googleGuestChoice"], [data-act="continue"], [data-act="onbZero"]').count() === 0, 'немає шляху до вправ без входу');
   const btn = p.locator('#google-signin');
   ok(await btn.isVisible(), 'кнопка Google видима, поки бібліотека ще вантажиться');
   ok((await btn.textContent()).includes('Завантажуємо') && await btn.isDisabled(), 'поки вантажиться — пояснення на кнопці');
@@ -154,31 +169,40 @@ async function main() {
   ok(logo && logo.width === 20 && logo.height === 20, 'логотип Google 20×20');
   ok((await btn.textContent()).trim() === 'Увійти через Google', 'текст кнопки');
   await p.screenshot({ path: path.join(SHOTS, 'g1-signin-iphone.png') });
-  await act(p, 'googleGuestChoice');
-  ok(await screen(p) === 'home', '«Продовжити без входу» — на головний');
 
-  // ---------- 2. Гість відповідає, потім входить і погоджується перенести ----------
+  // ---------- 2. Прогрес без входу (зі старої версії) і перенесення за згодою ----------
   console.log('2. Гостьовий прогрес і вхід');
-  const q1 = await answerOne(p);
-  ok(await p.evaluate((id) => !!JSON.parse(localStorage.getItem('espanol-tests-progress-v1')).answers[id], q1), 'гостьова відповідь одразу в localStorage');
-  await act(p, 'go', '[data-to="settings"]');
-  await act(p, 'go', '[data-to="google"]');
+  const q1 = 'greetings-030';
+  await p.evaluate((id) => {
+    localStorage.setItem('espanol-tests-progress-v1', JSON.stringify({ meta: { welcomed: true }, answers: { [id]: { c: 1, w: 0, last: 1, t: Date.now() } } }));
+    localStorage.setItem('espanol-tests-account-v1', JSON.stringify({ choice: 'guest' }));
+  }, q1);
+  await p.reload({ waitUntil: 'domcontentloaded' });
+  ok(await screen(p) === 'signin', 'колишній вибір «без входу» більше не пропускає вхід');
+  await skipIntro(p);
+  ok((await p.textContent('.signin')).includes('(1 відповідь)'), 'пояснення, що прогрес без входу не зникне');
+  await p.waitForSelector('#google-signin:not([disabled])');
   await act(p, 'googleIn');
   await p.getByText('Перенести гостьовий прогрес?').waitFor();
   await p.screenshot({ path: path.join(SHOTS, 'g2-transfer.png') });
-  await p.getByRole('button', { name: 'Перенести', exact: true }).click();
+  await dialogBtn(p, 'Перенести');
+  ok(await until(p, () => Router.cur().name === 'home', 10000, 'home'), 'після входу — головний екран');
   ok(await untilNode(() => driveHas(q1)), 'після згоди прогрес у профілі й на Google Drive');
   ok(await p.evaluate(() => Store.profileKey()) === 'espanol-tests-progress-v1-google-1001', 'відкрито Google-профіль');
   ok(await p.evaluate((id) => !!JSON.parse(localStorage.getItem('espanol-tests-progress-v1')).answers[id], q1), 'гостьовий прогрес не видалено');
-  ok(await until(p, () => /Копію на Google Drive оновлено|актуальна/.test(document.body.textContent), 5000, 'статус'), 'статус: копію оновлено');
+  ok(await p.locator('#tabbar').isVisible(), 'після входу з’являється панель розділів');
+  await act(p, 'tab', '[data-tab="settings"]');
+  await act(p, 'go', '[data-to="google"]');
+  ok(await until(p, () => /Копію на Google Drive оновлено|актуальна/.test(Router.page().textContent), 5000, 'статус'), 'статус: копію оновлено');
   await p.screenshot({ path: path.join(SHOTS, 'g3-profile.png') });
 
-  // ---------- 3. Після перезавантаження профіль на місці; автокопія ----------
+  // ---------- 3. Перезавантаження: коротке інтро і одразу головний; автокопія ----------
   console.log('3. Перезавантаження і автоматична копія');
   await p.reload({ waitUntil: 'domcontentloaded' });
-  await p.waitForSelector('#app[data-screen="home"]');
+  ok(await p.locator('#intro.launch').count() === 1, 'після входу — коротке інтро запуску');
+  ok(await screen(p) === 'home', 'одразу головний екран, без повторного входу');
+  await p.waitForFunction(() => !document.getElementById('intro'), null, { timeout: 4000 });
   ok(await p.evaluate(() => Store.profileKey()).then((k) => k.endsWith('google-1001')), 'після перезавантаження — той самий профіль');
-  ok(await until(p, () => !document.getElementById('google-signin') && document.readyState === 'complete', 3000, 'ready'), 'гостьовий режим не ввімкнувся сам');
   const q2 = await answerOne(p);
   ok(await p.evaluate((id) => !!Store.get().answers[id] && !!JSON.parse(localStorage.getItem(Store.profileKey())).answers[id], q2), 'відповідь одразу на пристрої');
   ok(await untilNode(() => driveHas(q2), 9000), 'за кілька секунд відповідь у копії на Drive (без натискань)');
@@ -187,18 +211,18 @@ async function main() {
   console.log('4. Немає інтернету');
   await ctx1.setOffline(true);
   const q3 = await answerOne(p);
-  ok(await until(p, () => /Немає інтернету/.test(document.querySelector('.home').textContent), 9000, 'банер'), 'банер «Немає інтернету» з поясненням');
+  ok(await until(p, () => /Немає інтернету/.test(Router.page().textContent), 9000, 'банер'), 'банер «Немає інтернету» з поясненням');
   ok(await p.evaluate((id) => !!JSON.parse(localStorage.getItem(Store.profileKey())).answers[id], q3), 'відповідь збережена локально');
   await p.screenshot({ path: path.join(SHOTS, 'g4-offline.png') });
   await ctx1.setOffline(false);
   ok(await untilNode(() => driveHas(q3), 9000), 'інтернет з’явився — копія оновилася сама');
-  ok(await until(p, () => !/Немає інтернету/.test(document.querySelector('.home').textContent), 5000, 'банер зник'), 'банер зник');
+  ok(await until(p, () => !/Немає інтернету/.test(Router.page().textContent), 5000, 'банер зник'), 'банер зник');
 
   // ---------- 5. Доступ до Google закінчився ----------
   console.log('5. Доступ закінчився');
   G.valid.clear();
   const q4 = await answerOne(p);
-  ok(await until(p, () => /Доступ до Google закінчився/.test(document.querySelector('.home').textContent), 9000, 'банер auth'), 'банер «Доступ до Google закінчився»');
+  ok(await until(p, () => /Доступ до Google закінчився/.test(Router.page().textContent), 9000, 'банер auth'), 'банер «Доступ до Google закінчився»');
   ok(await p.evaluate((id) => !!JSON.parse(localStorage.getItem(Store.profileKey())).answers[id], q4), 'локальні відповіді збережено');
   await p.screenshot({ path: path.join(SHOTS, 'g5-expired.png') });
   await act(p, 'googleReauth');
@@ -209,39 +233,38 @@ async function main() {
   console.log('6. Інший пристрій');
   const { ctx: ctx2, page: p2 } = await newPage();
   await p2.goto(URL0, { waitUntil: 'domcontentloaded' });
-  await act(p2, 'welcomeDone');
+  await skipIntro(p2);
   await p2.waitForSelector('#google-signin:not([disabled])');
   await act(p2, 'googleIn');
-  await p2.waitForSelector('#app[data-screen="home"]', { timeout: 10000 });
+  ok(await until(p2, () => Router.cur().name === 'home', 12000, 'home'), 'після входу — головний екран (не «звідки почнемо»)');
   ok(await p2.evaluate((ids) => ids.every((id) => !!Store.get().answers[id]), [q1, q2, q3, q4]), 'прогрес з Drive відновлено автоматично');
   ok(!(await p2.getByText('Перенести гостьовий прогрес?').count()), 'без гостьового прогресу — нічого не питаємо');
   await ctx2.close();
 
-  // ---------- 7. Наявний користувач: екран входу перед вправою ----------
-  console.log('7. Екран входу перед вправами для наявного гостя');
-  const { ctx: ctx3, page: p3 } = await newPage();
-  await p3.goto(URL0, { waitUntil: 'domcontentloaded' });
-  await p3.evaluate(() => { localStorage.setItem('espanol-tests-progress-v1', JSON.stringify({ meta: { welcomed: true, knownTopics: ['greetings', 'pronouns-ser'] }, answers: { 'greetings-001': { c: 1, w: 0, last: 1, t: Date.now() } } })); });
-  await p3.reload({ waitUntil: 'domcontentloaded' });
-  ok(await screen(p3) === 'home', 'головний екран');
-  await act(p3, 'continue');
-  ok(await screen(p3) === 'signin', '«Продовжити» спершу відкриває екран входу');
-  ok((await p3.textContent('.signin')).includes('гостьовий прогрес (1'), 'пояснення, що гостьовий прогрес не зникне');
-  await act(p3, 'googleGuestChoice');
-  ok(await screen(p3) === 'quiz', 'після вибору одразу відкривається вправа');
-  await act(p3, 'qclose');
-  await p3.locator('#modal-root [data-mi="0"]').click();
-  ok(await screen(p3) === 'home', 'з вправи «Назад» — на головний (екран входу не повторюється)');
-  await act(p3, 'continue');
-  ok(await screen(p3) === 'quiz', 'вдруге екран входу не показується');
-  await ctx3.close();
+  // ---------- 7. Вихід повертає на екран входу ----------
+  console.log('7. Вихід із профілю');
+  await act(p, 'tab', '[data-tab="settings"]');
+  await act(p, 'go', '[data-to="google"]');
+  await act(p, 'googleOut');
+  await dialogBtn(p, 'Вийти');
+  ok(await until(p, () => Router.cur().name === 'signin', 3000, 'signin'), 'після виходу — екран входу');
+  ok(await p.evaluate(() => document.getElementById('tabbar').hidden), 'панель розділів схована');
+  ok(await p.evaluate((id) => Store.profileKey() === 'espanol-tests-progress-v1' && !Store.get().answers[id], q2), 'профіль закрито: його відповідей більше не видно');
+  await p.reload({ waitUntil: 'domcontentloaded' });
+  ok(await screen(p) === 'signin', 'після перезавантаження — знову вхід');
+  await skipIntro(p);
+  await p.waitForSelector('#google-signin:not([disabled])');
+  await act(p, 'googleIn');
+  ok(await until(p, () => Router.cur().name === 'home', 10000, 'home'), 'повторний вхід — одразу головний екран');
+  ok(!(await p.getByText('Перенести гостьовий прогрес?').count()), 'про перенесення вдруге не питаємо');
+  ok(await p.evaluate((id) => !!Store.get().answers[id], q4), 'відповіді профілю на місці');
 
   // ---------- 8. Google недоступний / вікно закрито / Drive не дозволено ----------
   console.log('8. Збої Google');
   G.gisBlocked = true;
   const { ctx: ctx4, page: p4 } = await newPage();
   await p4.goto(URL0, { waitUntil: 'domcontentloaded' });
-  await act(p4, 'welcomeDone');
+  await skipIntro(p4);
   ok(await until(p4, () => /Не вдалося завантажити вхід Google/.test(document.body.textContent), 5000, 'помилка'), 'заблокований Google — зрозуміле пояснення');
   ok(await p4.locator('#google-signin').isVisible(), 'кнопка лишається видимою');
   await p4.screenshot({ path: path.join(SHOTS, 'g6-blocked.png') });
@@ -255,8 +278,9 @@ async function main() {
   await p4.evaluate(() => { window.__gisMode = ''; window.__noDrive = true; });
   G.subject = '2002';
   await act(p4, 'googleIn');
-  await p4.waitForSelector('#app[data-screen="home"]', { timeout: 10000 });
-  ok(await until(p4, () => /Копія на Google Drive вимкнена/.test(document.body.textContent), 3000, 'nodrive'), 'без дозволу Drive — профіль працює, банер пояснює');
+  ok(await until(p4, () => Router.cur().name === 'onboard', 10000, 'onboard'), 'новий профіль — екран «звідки почнемо»');
+  await act(p4, 'onbZero');
+  ok(await until(p4, () => Router.cur().name === 'home' && /Копія на Google Drive вимкнена/.test(Router.page().textContent), 3000, 'nodrive'), 'без дозволу Drive — профіль працює, банер пояснює');
   await ctx4.close();
 
   // ---------- 9. Оновлення сайту ----------
@@ -275,12 +299,13 @@ async function main() {
   }
   await p5.evaluate(() => { App._updater.check(); });
   ok(await until(p5, () => !document.getElementById('update-bar').hidden, 5000, 'bar'), 'відкрита сторінка помічає нову версію і пропонує «Оновити»');
+  await skipIntro(p5);
   await p5.screenshot({ path: path.join(SHOTS, 'g7-update.png') });
   await p5.goto('about:blank');
   await p5.goto(URL0, { waitUntil: 'domcontentloaded' });   // звичайний перехід, а не примусове оновлення: HTTP-кеш дозволив би стару сторінку
   const newBuild = await p5.evaluate(() => APP_BUILD_ID);
   ok(newBuild !== oldBuild, 'після оновлення сайту відкривається нова версія');
-  ok(await p5.evaluate(() => !!document.getElementById('google-signin') || document.querySelector('#app').dataset.screen === 'welcome'), 'нова версія працює');
+  ok(await p5.evaluate(() => !!document.getElementById('google-signin') && Router.cur().name === 'signin'), 'нова версія працює (екран входу)');
   await ctx5.close();
 
   ok(errors.length === 0, 'немає помилок JavaScript' + (errors.length ? ': ' + errors.join(' | ') : ''));

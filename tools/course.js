@@ -25,6 +25,11 @@ function dataFiles() {
       if (name.endsWith('.js') && files.indexOf(f) < 0) files.push(f);
     }
   }
+  // Словник, дієслова, тест рівня та історія — окремі файли поза темами.
+  for (const name of ['verbs', 'vocab', 'placement', 'story']) {
+    const f = path.join(ROOT, 'data', name + '.js');
+    if (fs.existsSync(f)) files.push(f);
+  }
   return files;
 }
 

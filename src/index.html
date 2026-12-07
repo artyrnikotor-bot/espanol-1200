@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Español · Тести</title>
-<meta name="description" content="Іспанська з нуля у форматі тестів: теми, іспит, робота над помилками, коротка теорія з озвучкою.">
-<meta name="theme-color" id="theme-color" content="#FFC21A">
+<title>Español</title>
+<meta name="description" content="Іспанська від нуля до вільного володіння: рівень від A1 до C2, завдання під ваш рівень, слова, дієслова, аудіювання, вимова й інтерактивна історія «Нове життя в Іспанії».">
+<meta name="theme-color" id="theme-color" content="#F7F7F7">
 <meta name="color-scheme" content="light dark">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -36,13 +36,19 @@
 </style>
 </head>
 <body>
-<div id="app"><p class="boot">Español · Тести</p></div>
+<div id="splash" aria-hidden="true"><span class="app-icon"><svg viewBox="0 0 40 40" width="40" height="40"><path d="M12.5 30V15.5L27.5 30V15.5" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 9.6c2.2-2.2 4.6-2.2 6.9 0s4.7 2.2 7 0" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg></span></div>
+<div id="app"></div>
+<nav id="tabbar" class="tabbar" aria-label="Розділи" hidden></nav>
 <div id="update-bar" role="status" hidden></div>
-<noscript><p class="boot">Для роботи додатка потрібен JavaScript.</p></noscript>
+<noscript><style>#splash{display:none}</style><p class="boot">Для роботи додатка потрібен JavaScript.</p></noscript>
 <div id="modal-root"></div>
 <div id="toast" role="status" aria-live="polite"></div>
 <script>
 /*INJECT:JS*/
+</script>
+<script>
+/* Якщо щось пішло не так під час запуску — не тримати заставку вічно. */
+setTimeout(function () { var s = document.getElementById('splash'); if (s && s.parentNode) s.parentNode.removeChild(s); }, 8000);
 </script>
 </body>
 </html>

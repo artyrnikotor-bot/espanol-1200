@@ -55,8 +55,10 @@ var Conj = (function () {
   }
 
   // Правопис на стику основи й закінчення.
+  var NAIVE = false;   // лише для irregularity(): форма без правописних змін
   function join(stem, ending, inf) {
     var f = ending.charAt(0);
+    if (NAIVE) return stem + ending;
     if ((f === 'e' || f === 'é') && /ar$/.test(inf)) {
       if (/c$/.test(stem)) stem = stem.slice(0, -1) + 'qu';
       else if (/g$/.test(stem)) stem = stem.slice(0, -1) + 'gu';
@@ -178,19 +180,49 @@ var Conj = (function () {
   }
   function form(vb, tense, person) { var f = forms(vb, tense); return f ? f[person] : null; }
 
+  // Форми відрізняються лише правописом, який зберігає вимову: c→qu, g→gu, z→c, g→j, gu→g, c→z, i→y
+  // (busqué, llegué, empecé, cojo, sigo, venzo, leyó) або зниклим наголосом (vio, dio).
+  // Доданий наголос (dé, esté, envío) — це вже особлива форма.
+  var SPELL = [['qu', 'c'], ['gu', 'g'], ['c', 'z'], ['j', 'g'], ['g', 'gu'], ['z', 'c'], ['y', 'i']];
+  // Наголос, доданий лише щоб розбити дифтонг (leíste, leímos, oímos), — теж правопис.
+  function hiatusOnly(real, plain) {
+    for (var i = 0; i < real.length; i++) {
+      if (real[i] === plain[i] || !/[áéíóú]/.test(real[i])) continue;
+      if (!/[íú]/.test(real[i]) || !(/[aeoáéó]/.test(real[i - 1] || '') || /[aeoáéó]/.test(real[i + 1] || ''))) return false;
+    }
+    return true;
+  }
+  function spellingOnly(real, plain) {
+    var a = U.noAccents(real), b = U.noAccents(plain);
+    if (a === b) return real.length === plain.length && hiatusOnly(real, plain);
+    var i = 0;
+    while (i < a.length && i < b.length && a[i] === b[i]) i++;
+    var j = 0;
+    while (j < a.length - i && j < b.length - i && a[a.length - 1 - j] === b[b.length - 1 - j]) j++;
+    var x = a.slice(i, a.length - j), y = b.slice(i, b.length - j);
+    return SPELL.some(function (p) { return p[0] === x && p[1] === y; });
+  }
+
   // Чим ця форма відрізняється від «правильного» дієслова.
   function irregularity(vb, tense, person) {
     if (typeof vb === 'string') vb = byV[vb];
     var real = raw(vb, tense), plainF = raw(vb, tense, { plain: true }), noStemF = raw(vb, tense, { noStem: true });
     if (!real) return null;
+    var naiveF;
+    NAIVE = true;
+    try { naiveF = raw(vb, tense, { plain: true }); } finally { NAIVE = false; }
     var idx = person == null ? [0, 1, 2, 3, 4, 5] : [person];
     var kind = 'regular';
     idx.forEach(function (i) {
       if (real[i] === null || real[i] === undefined) return;
-      if (real[i] === plainF[i]) return;
-      var k = noStemF && noStemF[i] === real[i] ? 'spelling' : (noStemF && noStemF[i] !== real[i] && plainF[i] === noStemF[i] ? 'stem' : 'irregular');
-      // Різниця лише в c/qu, g/gu, z/c, g/j — правопис.
-      if (k !== 'stem' && U.noAccents(real[i]).replace(/qu|gu|c|j|z|g/g, '*') === U.noAccents(plainF[i]).replace(/qu|gu|c|j|z|g/g, '*') && real[i].length >= plainF[i].length) k = 'spelling';
+      if (real[i] === plainF[i]) {
+        if (naiveF && naiveF[i] && naiveF[i] !== real[i] && kind === 'regular') kind = 'spelling';   // busqué, llegué, empecé
+        return;
+      }
+      // Без чергування форма стає правильною — отже, це лише чергування в основі.
+      // Інакше (власна таблиця форм, особлива форма yo, сильна основа) — неправильна, якщо не лише правопис.
+      var k = noStemF && noStemF[i] !== real[i] && plainF[i] === noStemF[i] ? 'stem' : 'irregular';
+      if (k !== 'stem' && spellingOnly(real[i], plainF[i])) k = 'spelling';
       var rank = { regular: 0, spelling: 1, stem: 2, irregular: 3 };
       if (rank[k] > rank[kind]) kind = k;
     });

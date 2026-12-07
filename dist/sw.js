@@ -2,7 +2,7 @@
 /* Сторінка завжди береться з мережі в обхід HTTP-кешу (інакше Safari до 10 хвилин після оновлення
    сайту показує стару версію, зокрема без кнопки Google-входу). Кеш — лише для роботи без інтернету. */
 const prefix = 'espanol-tests-' + self.registration.scope + ':';
-const cacheName = prefix + '7b222b096010d550';
+const cacheName = prefix + 'c01df91b0e88aca3';
 const shell = ['./', './site.webmanifest', './icon.svg', './icon-180.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName)

@@ -20,9 +20,12 @@ var Backup = (function () {
     var s = st();
     var n = Object.keys(s.answers).length;
     var B = Screens.btn;
-    return Screens.top({ title: 'Бекап прогресу' }) + '<main class="wrap backup">' +
-      '<div class="card note-card"><p><b>Навіщо це?</b> Прогрес зберігається лише в цьому браузері на цьому пристрої. Якщо очистити дані браузера, змінити телефон чи браузер — прогрес зникне.</p>' +
-      '<p>Раз на тиждень копіюйте код прогресу і зберігайте його, наприклад, в «Обраному» Telegram або в Нотатках. Відновити прогрес можна тут же, через «Імпорт».</p>' +
+    var intro = GoogleProgress.signedIn()
+      ? '<p><b>Навіщо це?</b> Ваш прогрес і так автоматично копіюється на Google Drive. Код прогресу — додатковий спосіб: перенести прогрес вручну або зберегти копію, наприклад, у Нотатках.</p>'
+      : '<p><b>Навіщо це?</b> Прогрес зберігається в цьому браузері на цьому пристрої. Якщо очистити дані браузера, змінити телефон чи браузер — прогрес зникне.</p>' +
+        '<p>Раз на тиждень копіюйте код прогресу і зберігайте його, наприклад, в «Обраному» Telegram або в Нотатках. Відновити прогрес можна тут же, через «Імпорт».</p>';
+    return Screens.nav({ title: 'Бекап', back: true, focus: true }) + '<div class="pg"><div class="wrap backup">' +
+      '<div class="card note-card">' + intro +
       '<p class="muted">Останній бекап: ' + U.esc(U.ago(s.lastBackupAt)) + ' · відповідей зараз: ' + n + '</p></div>' +
 
       '<h2 class="h2">Експорт</h2><div class="card">' +
@@ -41,7 +44,7 @@ var Backup = (function () {
       '<div class="stack">' + B('Перевірити код', 'bkCheck', 'primary', '', ICONS.check) +
       '<label class="btn btn-ghost file-btn">' + ICONS.upload + '<span>Вибрати файл бекапу</span><input type="file" id="bk-filein" accept=".json,.txt,application/json,text/plain"></label></div>' +
       '<div id="bk-result" aria-live="polite"></div></div>' +
-      '</main>';
+      '</div></div>';
   }
 
   function after() {
@@ -210,7 +213,7 @@ var Backup = (function () {
       });
   };
 
-  function register() { Router.reg('backup', { render: render, after: after }); }
+  function register() { Router.reg('backup', { render: render, after: after, tab: true, title: 'Бекап' }); }
 
   return { actions: A, register: register };
 })();

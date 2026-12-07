@@ -126,6 +126,15 @@ ok(Conj.list().every((v) => Conj.TENSES.every((t) => {
   const f = Conj.forms(v.v, t.id);
   return f === null || f.every((x, i) => (t.id === 'imper' && i === 0 ? x === null : typeof x === 'string' && x.length > 1 && !/undefined/.test(x)));
 })), 'усі дієслова × усі часи дають форми');
+// Тип неправильності: від нього залежать пояснення, довідник і фільтр «Неправильні».
+const irr = { 'ser pres': 'irregular', 'hacer pres': 'irregular', 'tener pres': 'irregular', 'dar subj': 'irregular',
+  'pedir pres': 'stem', 'dormir pret': 'stem', 'pensar pres': 'stem',
+  'buscar pret': 'spelling', 'llegar subj': 'spelling', 'leer pret': 'spelling',
+  'hablar pres': 'regular', 'vivir impf': 'regular' };
+for (const k of Object.keys(irr)) {
+  const [v, t] = k.split(' ');
+  eq(Conj.irregularity(v, t), irr[k], 'тип форм ' + k);
+}
 
 section('2. Розбір помилок у формах');
 const an = (v, t, p, s) => Conj.analyze(v, t, p, s);

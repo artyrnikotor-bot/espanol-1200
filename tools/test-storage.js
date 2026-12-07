@@ -171,6 +171,39 @@ async function main() {
   ok(!!Store.get().answers['greetings-002'], 'новіші відповіді після скидання об’єднуються');
   ok(Store._sanitize(JSON.parse(JSON.stringify(Store.get()))).meta.resetAt === resetAt, 'час скидання зберігається');
 
+  console.log('9. Рівень, повторення, історії й бали — у копії та при об’єднанні');
+  const T0 = Date.UTC(2026, 11, 1, 10, 0);
+  const rich = Store._sanitize({
+    answers: { 'greetings-001': { c: 1, w: 0, last: 1, t: T0 } },
+    lvl: { theta: 0.73, n: 25, placed: T0, t: T0 + 60e3, hist: [['2026-12-01', 73]] },
+    srs: { 'w:casa@m': { r: 3, i: 6, e: 240, d: 20429, l: 1, t: T0 }, 'c:ser.pres.0@i': { r: 1, i: 1, e: 210, d: 20424, l: 0, t: T0 } },
+    story: { arrival: { s: 2, t: T0 } },
+    xp: { '2026-12-01': 120, '2026-12-02': 35 }
+  });
+  ok(rich.lvl.theta === 0.73 && Object.keys(rich.srs).length === 2 && rich.story.arrival.s === 2 && rich.xp['2026-12-01'] === 120, 'нові поля проходять перевірку');
+  const back = Store._unpack(Store._buildPayload(rich)).state;
+  ok(Math.abs(back.lvl.theta - 0.73) < 1e-9 && back.lvl.n === 25 && back.lvl.placed > 0, 'рівень зберігається в копії');
+  ok(back.srs['w:casa@m'] && back.srs['w:casa@m'].i === 6 && back.srs['w:casa@m'].e === 240 && back.srs['w:casa@m'].d === 20429 && back.srs['c:ser.pres.0@i'].l === 0, 'інтервальне повторення зберігається в копії');
+  ok(back.story.arrival && back.story.arrival.s === 2, 'зірки історій зберігаються в копії');
+  ok(back.xp['2026-12-01'] === 120 && back.xp['2026-12-02'] === 35, 'бали за дні зберігаються в копії');
+  ok(Store.fingerprint(back) === Store.fingerprint(rich), 'відбиток копії з новими полями = відбиток стану');
+  const fpA = Store.fingerprint(back);
+  back.srs['w:casa@m'].i = 7;
+  const fpB = Store.fingerprint(back);
+  back.story.arrival.s = 3;
+  ok(fpA !== fpB && fpB !== Store.fingerprint(back), 'зміна повторення чи історії змінює відбиток — копія на Drive оновиться');
+  const other = Store._sanitize({
+    lvl: { theta: 1.2, n: 30, placed: 0, t: T0 + 120e3, hist: [['2026-12-02', 120]] },
+    srs: { 'w:casa@m': { r: 4, i: 15, e: 250, d: 20442, l: 2, t: T0 + 3600e3 }, 'w:perro@e': { r: 1, i: 1, e: 250, d: 20425, l: 0, t: T0 } },
+    story: { arrival: { s: 1, t: T0 + 3600e3 }, coffee: { s: 3, t: T0 } },
+    xp: { '2026-12-01': 80, '2026-12-03': 50 }
+  });
+  const m = Store._sanitize(Store._merge(rich, other, T0 + 3600e3));
+  ok(Math.abs(m.lvl.theta - 1.2) < 1e-9 && m.lvl.n === 30, 'рівень: перемагає новіша оцінка');
+  ok(m.srs['w:casa@m'].i === 15 && !!m.srs['w:perro@e'] && !!m.srs['c:ser.pres.0@i'], 'повторення: новіший запис слова, решта додається');
+  ok(m.story.arrival.s === 2 && m.story.coffee.s === 3, 'історії: зірки не зменшуються');
+  ok(m.xp['2026-12-01'] === 120 && m.xp['2026-12-02'] === 35 && m.xp['2026-12-03'] === 50, 'бали: за кожен день — більше значення');
+
   console.log(fails ? '\nПРОВАЛЕНО: ' + fails : '\nУсі перевірки сховища пройдено.');
   process.exit(fails ? 1 : 0);
 }

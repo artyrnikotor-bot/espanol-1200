@@ -146,7 +146,7 @@ var Learn = (function () {
   // «Я починаю з нуля» — без тесту.
   function startFromZero(st) {
     var L = st.lvl;
-    L.theta = -2.0; L.n = 4; L.placed = Date.now(); L.t = Date.now();
+    L.theta = -2.0; L.n = 4; L.t = Date.now();   // placed лишається 0: тест ще не проходили
     noteHistory(L);
   }
 

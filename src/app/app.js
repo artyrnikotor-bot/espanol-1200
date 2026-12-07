@@ -1,10 +1,10 @@
-/* Запуск додатка: тема, делегування подій, перший екран. */
+/* Запуск додатка: тема, анімації, делегування подій, інтро і перший екран.
+   Перший екран: без входу — «Увійти через Google» (обов'язково, якщо в збірці є Client ID);
+   новий профіль — «Звідки почнемо?»; інакше — «Шлях». */
 var App = (function () {
   'use strict';
   var A = {};
   var mql = null, rmql = null;
-  var GATED = ['continue', 'startTopic', 'restartTopic', 'reviewTopic', 'checkSelf', 'exam',
-    'mistakesAll', 'mistakesTopic', 'favAll'];
 
   /* Оновлення сайту: service worker без кешу для сторінки + перевірка version.json.
      Якщо вийшла нова збірка, показуємо смужку «Оновити» (відповіді вже збережені). */
@@ -50,6 +50,12 @@ var App = (function () {
     version: function () { return (typeof APP_VERSION !== 'undefined' ? APP_VERSION : 'dev') + (typeof APP_BUILD !== 'undefined' ? ' · ' + APP_BUILD : ''); },
     reducedMotion: function () { try { return !!(rmql && rmql.matches); } catch (e) { return false; } }
   };
+  // Анімації: налаштування «Анімації» і системне «Зменшення руху».
+  App.animations = function () {
+    var s = null;
+    try { s = Store.get(); } catch (e) { s = null; }
+    return !(s && s.settings && s.settings.anim === false) && !App.reducedMotion();
+  };
 
   // Тема: налаштування додатка → тема переглядача (data-theme) → системна.
   App.applyPrefs = function () {
@@ -61,8 +67,9 @@ var App = (function () {
     d.classList.toggle('dark', dark);
     d.classList.toggle('font-large', s.font === 'large');
     d.classList.toggle('no-tts', !TTS.supported || !s.tts);
+    d.classList.toggle('no-anim', !App.animations());
     var meta = document.getElementById('theme-color');
-    if (meta) meta.setAttribute('content', dark ? '#141311' : '#FFC21A');
+    if (meta) meta.setAttribute('content', dark ? '#1C1C1E' : '#F7F7F7');
   };
 
   function listen(m, fn) {
@@ -84,7 +91,8 @@ var App = (function () {
 
   App.boot = function () {
     Engine.init();
-    var s = GoogleProgress.boot();   // гість або збережений Google-профіль
+    Items.init();
+    var s = GoogleProgress.boot();   // збережений Google-профіль (або гостьове сховище до входу)
     Store.setErrorHandler(function () {
       if (App._warned) return;
       App._warned = true;
@@ -93,6 +101,7 @@ var App = (function () {
     try { mql = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null; } catch (e) { mql = null; }
     try { rmql = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null; } catch (e) { rmql = null; }
     listen(mql, App.applyPrefs);
+    listen(rmql, App.applyPrefs);
     try {
       new MutationObserver(App.applyPrefs).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
     } catch (e) { /* ignore */ }
@@ -103,24 +112,26 @@ var App = (function () {
     if (!s.meta.knownTopics) { s.meta.knownTopics = avail; Store.save(); }
     else App.newTopics = avail.filter(function (id) { return s.meta.knownTopics.indexOf(id) < 0; });
 
-    [Screens.actions, QuizView.actions, Backup.actions, GoogleProgress.actions].forEach(function (src) {
-      for (var k in src) A[k] = src[k];
-    });
-    // Перед першими вправами — екран «Увійти через Google» (якщо людина ще не обрала).
-    GATED.forEach(function (name) {
-      var fn = A[name];
-      if (fn) A[name] = function (el, e) { GoogleProgress.gate(function () { fn(el, e); }); };
+    [Screens.actions, Train.actions, QuizView.actions, Story.actions, Backup.actions, GoogleProgress.actions].forEach(function (src) {
+      for (var k in src) {
+        if (A[k] && window.console) console.warn('Дія «' + k + '» визначена двічі');
+        A[k] = src[k];
+      }
     });
     document.addEventListener('click', onClick);
     document.addEventListener('keydown', onKey);
 
     Router.init(document.getElementById('app'));
     Screens.register();
+    Train.register();
     QuizView.register();
+    Story.register();
     Backup.register();
     GoogleProgress.register();
-    Router.start(s.meta.welcomed ? 'home' : 'welcome');
+    var first = GoogleProgress.required() ? 'signin' : GoogleProgress.firstScreen();
+    Router.start(first);
     GoogleProgress.start();
+    Intro.play(first === 'signin' ? 'hello' : 'launch');
 
     App._updater = Updater;
     Updater.start();

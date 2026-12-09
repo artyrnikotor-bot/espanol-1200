@@ -1,0 +1,16 @@
+{
+  "name": "treat-trouble",
+  "version": "1.0.0",
+  "private": true,
+  "description": "3D third-person arcade game: a fluffy dog catches treats falling from the owner's bag and dodges pencils and knives.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test/smoke.mjs",
+    "soak": "node test/soak.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.187.0"
+  }
+}

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Treat Trouble</title>
+<meta name="claude:search" content="A playable 3D third-person arcade game in the browser. You steer a fluffy cream-coloured dog around a bright, cozy house (living room, hallway and kitchen), running and jumping over furniture to catch the snacks that tumble out of the owner's leaky tote bag while dodging falling pencils, pushpins and knives. Score counter, heart lives, start, pause and game-over screens, synthesized sound effects and touch controls. A catch-the-falling-objects arcade game with a pet theme.">
+<meta name="theme-color" content="#1d2850">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: playful and cozy, a picture-book arcade game about one beloved pup.
+IDEA: the dog's own navy-and-white "zebra" duvet is the game's housing: its wavy stripes crown every card.
+PICTURE: the live 3D house with the pup front and centre; menus sit beside it, never on top of the dog.
+COLOUR and TYPE: duvet navy #1d2850 leads, apricot cream #f6e3bd supports, coral #ff5a5f marks hearts and danger; Fredoka throughout.
+LAYOUT: full-bleed canvas; HUD chips in the top corners; the menu docks left on wide screens and to the bottom on phones.
+*/
+:root{color-scheme:light dark;
+  --navy:#1d2850;--navy2:#2c3b70;--cream:#f6e3bd;--apricot:#e7c08a;--coral:#ff5a5f;--gold:#ffc53d;
+  --card:light-dark(#fffaf1,#141b36);--ink:light-dark(#1d2850,#f7eedc);--muted:light-dark(#566086,#b9c0da);
+  --line:light-dark(#eadfca,#2a3462);--soft:light-dark(#f6ecd9,#1c2546);
+  --font:"Fredoka",ui-rounded,"Arial Rounded MT Bold","Nunito",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#efe2cd;color:var(--ink);font:16px/1.45 var(--font);overflow:hidden;
+  -webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
+button,input{font:inherit;color:inherit}
+#scene{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:none}
+[hidden]{display:none!important}
+
+/* ---------- HUD ---------- */
+.hud{position:fixed;inset:0;pointer-events:none}
+.hud-l,.hud-r{position:absolute;top:max(14px,env(safe-area-inset-top));display:flex;gap:10px;align-items:flex-start}
+.hud-l{left:max(14px,env(safe-area-inset-left));flex-direction:column}
+.hud-r{right:max(14px,env(safe-area-inset-right))}
+.chip{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 16px;border-radius:999px;border:0;
+  background:rgba(23,31,64,.8);color:#fff;font-weight:600;font-size:19px;box-shadow:0 6px 18px rgba(12,18,44,.22);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.chip .ico{width:26px;height:26px;flex:none}
+.score b{font-size:27px;font-variant-numeric:tabular-nums;min-width:1.4ch;text-align:right}
+.score.bump{animation:bump .35s ease-out}
+.lives{gap:4px;padding:0 12px}
+.lives svg{width:28px;height:28px;color:var(--coral);transition:opacity .3s,color .3s}
+.lives svg.lost{color:#7c84a6;opacity:.45;animation:heart-lost .5s ease-out}
+.clock{font-variant-numeric:tabular-nums;font-size:17px;gap:10px}
+.clock .lv{color:var(--gold)}
+.btn-ico{width:46px;justify-content:center;padding:0;cursor:pointer;pointer-events:auto}
+.btn-ico:focus-visible,.btn:focus-visible,.field input:focus-visible,.toggle input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.hint{position:absolute;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translateX(-50%);margin:0;
+  padding:8px 16px;border-radius:999px;background:rgba(23,31,64,.72);color:#fff;font-size:14px;white-space:nowrap;
+  transition:opacity .8s}
+.hint.fade{opacity:0}
+kbd{display:inline-block;min-width:1.6em;padding:0 .35em;border-radius:6px;background:rgba(255,255,255,.18);
+  font:600 12px/1.6 var(--font);text-align:center}
+#mute{position:fixed;top:max(14px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));z-index:6}
+.hud-r{right:calc(max(14px,env(safe-area-inset-right)) + 56px)}
+
+/* ---------- in-world feedback ---------- */
+.pops{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.pop{position:absolute;left:0;top:0;transform:translate(-50%,-50%);font:700 30px/1 var(--font);color:var(--gold);white-space:nowrap;
+  text-shadow:0 2px 0 #8a5600,0 6px 14px rgba(0,0,0,.25);animation:pop-up .95s ease-out forwards}
+.pop.bad{color:#ff6b70;text-shadow:0 2px 0 #7c1020,0 6px 14px rgba(0,0,0,.25)}
+.flash{position:fixed;inset:0;pointer-events:none;opacity:0;
+  background:radial-gradient(ellipse at center,rgba(255,90,95,0) 40%,rgba(255,50,65,.6) 100%)}
+.flash.on{animation:flash .55s ease-out}
+.flash.deadly{background:radial-gradient(ellipse at center,rgba(255,255,255,.35) 0%,rgba(255,40,60,.75) 100%);animation:flash 1.4s ease-out}
+.banner{position:fixed;left:50%;top:26%;transform:translate(-50%,-50%);margin:0;pointer-events:none;opacity:0;white-space:nowrap;
+  font:700 clamp(34px,8vw,82px)/1 var(--font);color:#fff;text-shadow:0 4px 0 var(--navy),0 12px 30px rgba(0,0,0,.25)}
+.banner.show{animation:banner 1.5s ease-out forwards}
+.banner small{display:block;margin-top:10px;font-size:clamp(16px,2.4vw,24px);font-weight:600;text-align:center}
+.warn{position:fixed;left:0;top:0;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:var(--coral);color:#fff;
+  font:700 31px/46px var(--font);text-align:center;box-shadow:0 0 0 4px #fff,0 8px 18px rgba(0,0,0,.28);opacity:0;pointer-events:none}
+.warn.on{opacity:1;animation:wobble .28s ease-in-out infinite alternate}
+.pin{position:fixed;left:0;top:0;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(23,31,64,.82);box-shadow:0 0 0 3px rgba(255,255,255,.75),0 6px 14px rgba(0,0,0,.22);opacity:0;transition:opacity .25s;pointer-events:none}
+.pin svg{width:25px;height:25px}
+.pin.on{opacity:1}
+
+/* ---------- cards ---------- */
+.screen{position:fixed;inset:0;display:flex;align-items:center;pointer-events:none;
+  padding:max(18px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}
+.screen-start{justify-content:flex-start;padding-left:max(4vw,18px)}
+.screen-center{justify-content:center;background:rgba(18,24,52,.38)}
+.card{pointer-events:auto;width:min(430px,100%);max-height:100%;overflow:auto;overscroll-behavior:contain;background:var(--card);color:var(--ink);
+  border-radius:28px;box-shadow:0 24px 60px rgba(14,20,48,.32),0 0 0 1px rgba(29,40,80,.06);animation:card-in .45s cubic-bezier(.2,.9,.3,1.2)}
+.card-sm{width:min(380px,100%);text-align:center}
+.duvet{display:block;width:100%;height:58px}
+.card-body{padding:18px 26px 24px}
+h1,h2{margin:0;line-height:1.05;text-wrap:balance;color:var(--ink);font-weight:700}
+h1{font-size:46px;letter-spacing:-.5px}
+h2{font-size:38px}
+.lede{margin:10px 0 16px;color:var(--muted);font-size:16px}
+.legend{list-style:none;margin:0 0 16px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.legend li{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 6px 9px;border-radius:18px;background:var(--soft);text-align:center;font-size:13px;line-height:1.2}
+.legend .sprites{display:flex;height:40px;align-items:center}
+.legend .sprites svg{width:38px;height:38px}
+.legend b{font-weight:600;font-size:14px}
+.legend .good span:last-child{color:#2f8f5b}
+.legend .bad span:last-child{color:#d9661e}
+.legend .deadly span:last-child{color:#e0323e;font-weight:600}
+:root[data-theme=dark] .legend .good span:last-child{color:#6fd39b}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .legend .good span:last-child{color:#6fd39b}}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:14px;font-size:14px;color:var(--muted)}
+.field input{height:46px;padding:0 14px;border-radius:14px;border:2px solid var(--line);background:var(--soft);color:var(--ink);font-size:17px;outline:none;-webkit-user-select:text;user-select:text}
+.field input:focus{border-color:var(--navy2)}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:52px;margin-top:10px;border-radius:16px;border:2px solid var(--line);
+  background:transparent;color:var(--ink);font-size:18px;font-weight:600;cursor:pointer;transition:transform .12s,background .2s}
+.btn:active{transform:scale(.97)}
+.btn.primary{height:60px;border:0;background:var(--coral);color:#fff;font-size:22px;box-shadow:0 6px 0 #c63c48,0 12px 24px rgba(255,90,95,.32)}
+.btn.primary:hover{background:#ff6b70}
+.btn.primary:disabled{background:#c9c3b6;box-shadow:0 6px 0 #a59f93;cursor:progress}
+.row{display:flex;gap:10px}
+.keys{margin:16px 0 0;color:var(--muted);font-size:13px;line-height:1.9}
+.keys kbd{background:var(--soft);border:1px solid var(--line);color:var(--ink)}
+.best{margin:12px 0 0;font-size:15px;color:var(--muted)}
+.best b{color:var(--ink)}
+.reason{margin:10px 0 4px;color:var(--muted);font-size:16px;text-wrap:balance}
+.final{margin:12px 0 2px}
+.final b{display:block;font-size:76px;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
+.final span{font-size:14px;color:var(--muted)}
+.stats{margin:6px 0 0;color:var(--muted);font-size:15px}
+.newbest{display:inline-block;margin:10px 0 0;padding:4px 14px;border-radius:999px;background:var(--gold);color:#4b3200;font-weight:600}
+.toggles{display:flex;justify-content:center;gap:18px;margin-top:16px}
+.toggle{display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-size:15px}
+.toggle input{position:absolute;opacity:0;pointer-events:none}
+.toggle span{position:relative;width:44px;height:26px;border-radius:999px;background:var(--line);transition:background .2s}
+.toggle span::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .2s}
+.toggle input:checked+span{background:var(--navy2)}
+.toggle input:checked+span::after{transform:translateX(18px)}
+.webgl-error{margin:12px 0 0;padding:12px;border-radius:14px;background:#ffe3e3;color:#7c1020;font-size:14px}
+
+/* ---------- touch ---------- */
+.touch{position:fixed;inset:0;pointer-events:none}
+.stick{position:absolute;left:max(26px,env(safe-area-inset-left));bottom:max(30px,env(safe-area-inset-bottom));width:136px;height:136px;border-radius:50%;
+  background:rgba(23,31,64,.28);border:2px solid rgba(255,255,255,.65);pointer-events:auto;touch-action:none}
+.knob{position:absolute;left:50%;top:50%;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;background:rgba(255,255,255,.92);box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.jump{position:absolute;right:max(26px,env(safe-area-inset-right));bottom:max(40px,env(safe-area-inset-bottom));width:96px;height:96px;border-radius:50%;border:0;
+  background:var(--coral);color:#fff;font:600 19px var(--font);box-shadow:0 6px 0 #c63c48,0 10px 20px rgba(0,0,0,.2);pointer-events:auto;touch-action:none}
+.jump:active{transform:translateY(3px);box-shadow:0 3px 0 #c63c48}
+
+/* ---------- motion ---------- */
+@keyframes bump{40%{transform:scale(1.18)}}
+@keyframes heart-lost{0%{transform:scale(1.5)}100%{transform:scale(1)}}
+@keyframes pop-up{0%{opacity:0;margin-top:0;scale:.6}15%{opacity:1;scale:1.18}30%{scale:1}100%{opacity:0;margin-top:-80px}}
+@keyframes flash{0%{opacity:1}100%{opacity:0}}
+@keyframes banner{0%{opacity:0;scale:.5}14%{opacity:1;scale:1.1}24%{scale:1}78%{opacity:1}100%{opacity:0;margin-top:-30px}}
+@keyframes wobble{from{rotate:-12deg;scale:1}to{rotate:12deg;scale:1.12}}
+@keyframes card-in{from{opacity:0;transform:translateY(16px) scale(.97)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}}
+
+/* ---------- narrow screens ---------- */
+@media (max-width:760px){
+  .screen-start{align-items:flex-end;justify-content:center;padding:12px max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+  .screen-start .card{width:100%;max-width:560px;max-height:76vh}
+  h1{font-size:32px}
+  .duvet{height:30px}
+  .card-body{padding:12px 18px 16px}
+  .lede{margin:4px 0 10px;font-size:14px;line-height:1.4}
+  .legend{gap:6px;margin-bottom:10px}
+  .legend li{padding:7px 4px 6px;border-radius:14px}
+  .legend .sprites{height:30px}
+  .legend .sprites svg{width:30px;height:30px}
+  .field{margin-bottom:8px;gap:4px}
+  .field input{height:42px}
+  .btn{height:46px}
+  .btn.primary{height:52px;font-size:20px}
+  .chip{height:42px;font-size:17px;padding:0 13px}
+  .score b{font-size:23px}
+  .lives svg{width:24px;height:24px}
+  .btn-ico{width:42px}
+  .hud-r{right:calc(max(14px,env(safe-area-inset-right)) + 50px)}
+  .final b{font-size:60px}
+}
+@media (max-width:420px){.clock .lv{display:none}.legend li{font-size:12px}}
+@media (max-height:540px){
+  .lede{display:none}
+  h1{font-size:30px}
+  h2{font-size:30px}
+  .duvet{height:26px}
+  .card-body{padding:10px 18px 14px}
+  .legend{margin-bottom:10px}
+  .legend .sprites{height:28px}
+  .legend .sprites svg{width:28px;height:28px}
+  .btn{height:44px;margin-top:8px}
+  .btn.primary{height:50px;font-size:20px}
+  .final b{font-size:52px}
+  .reason{margin:6px 0 2px}
+}
+@media (pointer:coarse){.keys,.hint{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="duvet" viewBox="0 0 440 64" preserveAspectRatio="none">
+      <rect width="440" height="64" fill="#edf0f8"/>
+      <g fill="#1d2850">
+        <path d="M-8 9c28-9 50 5 84 1s44-14 74-9 24 15 2 17-48-5-80 1-56 7-80-2z"/>
+        <path d="M146 31c24-13 62-11 88-3s34 22 9 21-35-11-59-7-48 6-38-11z"/>
+        <path d="M252 5c26 5 46-6 74-2s42 12 70 6 34-6 52 0v11c-22 6-44 1-70 6s-46 6-72-2-62-9-54-19z"/>
+        <path d="M18 45c18-10 47-8 67 0s30 18 6 18-41-6-61-4-31-4-12-14z"/>
+        <path d="M300 39c21-8 49-6 71 2s50 4 77-4v15c-27 10-55 12-81 6s-48 4-66-2-13-13-1-17z"/>
+        <path d="M108 51c15-6 35-2 47 4s4 10-12 9-31-2-41-4-7-6 6-9z"/>
+        <path d="M206 54c12-5 30-4 42 1s8 9-6 9-30-1-38-3-8-4 2-7z"/>
+      </g>
+    </symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21C6 16.6 2.4 13.3 2.4 9.1 2.4 6.1 4.7 3.8 7.6 3.8c1.9 0 3.5 1 4.4 2.5.9-1.5 2.5-2.5 4.4-2.5 2.9 0 5.2 2.3 5.2 5.3 0 4.2-3.6 7.5-9.6 11.9z"/></symbol>
+    <symbol id="bone" viewBox="0 0 24 24"><g fill="#ffd58a"><circle cx="5.4" cy="9.4" r="2.9"/><circle cx="5.4" cy="14.6" r="2.9"/><circle cx="18.6" cy="9.4" r="2.9"/><circle cx="18.6" cy="14.6" r="2.9"/><rect x="5.4" y="9.5" width="13.2" height="5" rx="1.2"/></g></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="5" width="4.2" height="14" rx="1.4" fill="currentColor"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.4" fill="currentColor"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path fill="currentColor" d="M4 9.2h3.6L12.4 5v14l-4.8-4.2H4z"/><path d="M15.4 8.6a5 5 0 0 1 0 6.8M18 6a8.6 8.6 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><path fill="currentColor" d="M4 9.2h3.6L12.4 5v14l-4.8-4.2H4z"/><path d="M15.5 9.2l5 5.6m0-5.6l-5 5.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-drum" viewBox="0 0 40 40"><g transform="rotate(-38 20 20)"><rect x="17.2" y="21" width="5.6" height="12" rx="2" fill="#f4ecdc"/><circle cx="16.6" cy="34.4" r="3.3" fill="#f4ecdc"/><circle cx="23.4" cy="34.4" r="3.3" fill="#f4ecdc"/><ellipse cx="20" cy="14" rx="10.5" ry="12" fill="#b4592f"/><ellipse cx="16.5" cy="10.5" rx="3.6" ry="4.6" fill="#d98048" opacity=".85"/><ellipse cx="23" cy="18" rx="2" ry="1.4" fill="#7e3a1c" opacity=".7"/></g></symbol>
+    <symbol id="i-cake" viewBox="0 0 40 40"><path d="M5 32h30V17L5 26z" fill="#f3d39b"/><path d="M5 29.4h30v-3.2H5z" fill="#fff6ea"/><path d="M5 26l30-9v-3.4L5 22.6z" fill="#ff8fb1"/><circle cx="29.5" cy="11.4" r="4.2" fill="#e63950"/><path d="M29.5 7.4c.6-2 2.4-3.2 4.2-3.2" stroke="#3a7d3a" stroke-width="1.6" fill="none" stroke-linecap="round"/></symbol>
+    <symbol id="i-pencil" viewBox="0 0 40 40"><g transform="rotate(-40 20 20)"><rect x="9" y="16.5" width="19" height="7" fill="#f6c431"/><rect x="9" y="16.5" width="19" height="2.3" fill="#ffdd6e"/><rect x="5.6" y="16.5" width="3.6" height="7" fill="#c0c6cf"/><rect x="1.8" y="16.5" width="4.2" height="7" rx="1.6" fill="#f49ac1"/><path d="M28 16.5 36.4 20 28 23.5z" fill="#ebc69c"/><path d="M33.4 18.6 36.4 20l-3 1.4z" fill="#3a3a3a"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 40 40"><path d="M20 26v11" stroke="#9aa3ad" stroke-width="2.4" stroke-linecap="round"/><ellipse cx="20" cy="25" rx="9.5" ry="3.2" fill="#c7313a"/><rect x="15.4" y="11" width="9.2" height="14" rx="3" fill="#e5484d"/><ellipse cx="20" cy="10" rx="8.4" ry="4.2" fill="#ff6b6f"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M8.6 9.4V7.6a3.4 3.4 0 0 1 6.8 0v1.8" fill="none" stroke="#f6e3bd" stroke-width="1.8" stroke-linecap="round"/><path d="M5.4 9.2h13.2l-1.1 10.2a1.6 1.6 0 0 1-1.6 1.4H8.1a1.6 1.6 0 0 1-1.6-1.4z" fill="#efe3c6"/><path d="M5.7 11.6h12.6l-.2 2H5.9z" fill="#1d2850"/><circle cx="9" cy="7.2" r="1.6" fill="#7ed957"/><rect x="13.2" y="4.6" width="1.8" height="5" rx=".9" fill="#d99a52" transform="rotate(18 14 7)"/></symbol>
+    <symbol id="i-knife" viewBox="0 0 40 40"><g transform="rotate(-40 20 20)"><path d="M14 15.8 38 17.4c-2 3.8-7.4 5.8-24 5.8z" fill="#cfd5dd"/><path d="M14 15.8 38 17.4 14 18.6z" fill="#f5f7fa"/><rect x="1.6" y="16.2" width="13.4" height="6.4" rx="2.4" fill="#2b2b30"/><circle cx="5.6" cy="19.4" r="1" fill="#c9ced6"/><circle cx="10.4" cy="19.4" r="1" fill="#c9ced6"/></g></symbol>
+  </defs>
+</svg>
+
+<canvas id="scene" tabindex="0" aria-label="Game view: a dog in a cozy house"></canvas>
+
+<div class="hud" id="hud" hidden>
+  <div class="hud-l">
+    <div class="chip score" id="score-chip" title="Treats caught"><svg class="ico"><use href="#bone"/></svg><b id="score">0</b></div>
+    <div class="chip lives" id="lives" aria-label="Lives"></div>
+  </div>
+  <div class="hud-r">
+    <div class="chip clock"><span class="lv" id="level">Lv 1</span><span id="time">0:00</span></div>
+    <button class="chip btn-ico" id="btn-pause" type="button" aria-label="Pause (P)"><svg class="ico"><use href="#i-pause"/></svg></button>
+  </div>
+  <p class="hint" id="hint"><kbd>WASD</kbd> or <kbd>&uarr;&darr;&larr;&rarr;</kbd> move &middot; <kbd>Space</kbd> jump &middot; <kbd>Shift</kbd> sprint &middot; drag or click to look, <kbd>Q</kbd><kbd>E</kbd> turn camera &middot; <kbd>P</kbd> pause &middot; <kbd>M</kbd> mute</p>
+</div>
+<button class="chip btn-ico" id="mute" type="button" aria-label="Mute sound (M)" aria-pressed="false"><svg class="ico"><use href="#i-sound"/></svg></button>
+
+<div class="pops" id="pops" aria-hidden="true"></div>
+<div class="flash" id="flash" aria-hidden="true"></div>
+<p class="banner" id="banner" aria-live="polite"></p>
+<div class="warn" id="warn" aria-hidden="true">!</div>
+<div class="pin" id="pin" aria-hidden="true"><svg><use href="#i-bag"/></svg></div>
+
+<section class="screen screen-start" id="start" aria-labelledby="title">
+  <div class="card">
+    <svg class="duvet" aria-hidden="true"><use href="#duvet"/></svg>
+    <div class="card-body">
+      <h1 id="title">Treat Trouble</h1>
+      <p class="lede">The owner's tote bag is leaking snacks all over the house, and one fluffy pup is on the case. Catch every treat, dodge the sharp stuff.</p>
+      <ul class="legend">
+        <li class="good"><span class="sprites"><svg><use href="#i-drum"/></svg><svg><use href="#i-cake"/></svg></span><b>Snacks</b><span>+1 point</span></li>
+        <li class="bad"><span class="sprites"><svg><use href="#i-pencil"/></svg><svg><use href="#i-pin"/></svg></span><b>Pencils &amp; pins</b><span>&minus;1 heart</span></li>
+        <li class="deadly"><span class="sprites"><svg><use href="#i-knife"/></svg></span><b>Knives</b><span>Game over</span></li>
+      </ul>
+      <label class="field"><span>Your dog's name</span><input id="dog-name" maxlength="14" autocomplete="off" spellcheck="false" placeholder="Pup" enterkeyhint="go"></label>
+      <button class="btn primary" id="btn-play" type="button" disabled>Loading&hellip;</button>
+      <p class="keys"><kbd>WASD</kbd>/<kbd>&uarr;&darr;&larr;&rarr;</kbd> run &middot; <kbd>Space</kbd> jump &middot; <kbd>Shift</kbd> sprint &middot; mouse drag or <kbd>Q</kbd><kbd>E</kbd> camera &middot; wheel zoom &middot; <kbd>P</kbd> pause &middot; <kbd>M</kbd> mute</p>
+      <p class="best" id="best-start" hidden></p>
+      <p class="webgl-error" id="webgl-error" hidden>This browser could not start 3D graphics (WebGL). Try another browser or turn on hardware acceleration.</p>
+    </div>
+  </div>
+</section>
+
+<section class="screen screen-center" id="pause" hidden aria-labelledby="pause-title">
+  <div class="card card-sm">
+    <svg class="duvet" aria-hidden="true"><use href="#duvet"/></svg>
+    <div class="card-body">
+      <h2 id="pause-title">Paused</h2>
+      <button class="btn primary" id="btn-resume" type="button">Resume</button>
+      <div class="row"><button class="btn" id="btn-restart" type="button">Restart</button><button class="btn" id="btn-menu" type="button">Menu</button></div>
+      <div class="toggles">
+        <label class="toggle"><input type="checkbox" id="opt-music"><span></span>Music</label>
+        <label class="toggle"><input type="checkbox" id="opt-sound"><span></span>Sound</label>
+      </div>
+      <p class="keys"><kbd>WASD</kbd>/<kbd>&uarr;&darr;&larr;&rarr;</kbd> run &middot; <kbd>Space</kbd> jump &middot; <kbd>Shift</kbd> sprint &middot; <kbd>Q</kbd><kbd>E</kbd> camera &middot; <kbd>P</kbd>/<kbd>Esc</kbd> resume</p>
+    </div>
+  </div>
+</section>
+
+<section class="screen screen-start" id="over" hidden aria-labelledby="over-title">
+  <div class="card card-sm">
+    <svg class="duvet" aria-hidden="true"><use href="#duvet"/></svg>
+    <div class="card-body">
+      <h2 id="over-title">Game over</h2>
+      <p class="reason" id="over-reason"></p>
+      <div class="final"><b id="over-score">0</b><span id="over-label">treats caught</span></div>
+      <p class="stats" id="over-stats"></p>
+      <p class="newbest" id="over-best" hidden>New best!</p>
+      <button class="btn primary" id="btn-again" type="button">Play again</button>
+      <button class="btn" id="btn-over-menu" type="button">Menu</button>
+    </div>
+  </div>
+</section>
+
+<div class="touch" id="touch" hidden>
+  <div class="stick" id="stick"><div class="knob" id="knob"></div></div>
+  <button class="jump" id="btn-jump" type="button" aria-label="Jump">Jump</button>
+</div>
+
+<noscript><p style="position:fixed;inset:auto 0 0;margin:0;padding:16px;background:#fff;text-align:center">Treat Trouble needs JavaScript to run.</p></noscript>
+<!--INJECT:SCRIPT-->
+</body>
+</html>
